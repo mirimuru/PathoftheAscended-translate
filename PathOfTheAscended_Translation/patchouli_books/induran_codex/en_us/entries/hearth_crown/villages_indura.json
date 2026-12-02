@@ -1,0 +1,23 @@
+{
+  "name": "Villages of Indura",
+  "icon": "minecraft:emerald",
+  "category": "patchouli:hearth_crown",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Villages are places to restock, find work and form lasting relationships. Residents have personalities, families and changing trade offers.$(br2)Many villages also have Waystones and Quest Boards, making them useful bases between expeditions."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Residents remember how you treat them. Their personalities and moods affect conversations, gifts and relationships. You can build a home and a family here, or simply get to know the locals as you travel.",
+      "title": "Living Residents"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A village can offer trading, travel, settlement building and Mebahel's contracts.$(br2)For quests and reputation, read $(l:patchouli:hearth_crown/bounties_trade)Villager Quests & Trade$(/l). For managing buildings and village ranks, read $(l:patchouli:hearth_crown/village_management)Village Management$(/l).",
+      "title": "Village Services"
+    }
+  ],
+  "priority": true
+}

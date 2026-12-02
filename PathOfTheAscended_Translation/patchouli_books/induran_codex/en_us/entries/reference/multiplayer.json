@@ -1,0 +1,33 @@
+{
+  "name": "Multiplayer & Servers",
+  "icon": "minecraft:oak_boat",
+  "category": "patchouli:reference",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Multiplayer Support",
+      "text": "Path of the Ascended supports cooperative play, shared quest progression, internet hosting from a local world, and dedicated servers.$(br2)When playing together, use the built-in team system so progression and quest rewards are shared correctly."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Server Pack",
+      "text": "For dedicated servers, use the official $(n)Server Pack$().$(br2)It contains all required configs, scripts, datapacks, and default settings for running PotA correctly.$(br2)The server pack is available on CurseForge alongside the main modpack."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Hosting Friends",
+      "text": "You can open a singleplayer world to friends over the internet without running a dedicated server.$(br2)Your machine hosts the game, so multiplayer performance depends on your hardware, system load, upload speed, and connection quality."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Teams",
+      "text": "Use the team button in the top-left of the inventory screen to form a party and invite friends.$(br2)Team members can share quest progression and work through objectives together."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fair Use Policy",
+      "text": "$(n)Important:$() Path of the Ascended servers must be free to join.$(br2)Paid whitelist entry, server access fees, and monetised progression are not permitted. This protects the modpack's licensing and creator rights."
+    }
+  ]
+}

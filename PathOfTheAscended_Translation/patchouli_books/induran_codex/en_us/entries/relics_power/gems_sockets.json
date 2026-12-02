@@ -1,0 +1,41 @@
+{
+    "name": "Gems, Sockets & Cutting",
+    "icon": "zenith:gem",
+    "category": "patchouli:relics_power",
+    "sortnum": 4,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Gems are socketed build modifiers. The same Gem can give different bonuses depending on the equipment type it enters.$(br2)Use the Gem tooltip for exact effects; this chapter focuses on how sockets and Gem progression work.",
+            "title": "Gems"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Gems can be found in chest loot and can rarely drop from mobs killed directly by a real player. Bosses have a higher chance to drop them.$(br2)Automated kills do not satisfy the player-kill requirement for Gem drops.",
+            "title": "Finding Gems"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Combine a compatible Gem with a socketed item in a Smithing Table. The Gem tooltip shows valid equipment and its effect.$(br2)$(n)Unique$() Gems cannot be duplicated in the same item, but the same Gem identity can be used on other equipped items where allowed.",
+            "title": "Socketing"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "zenith:sigil_of_socketing",
+            "title": "Sigil of Socketing",
+            "text": "A Sigil of Socketing adds one socket to a compatible item through the Smithing Table, creating space for an additional Gem."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "zenith:sigil_of_withdrawal",
+            "title": "Removing Gems",
+            "text": "A Sigil of Withdrawal can be used in a Smithing Table to remove socketed Gems without destroying the item or the Gems."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "zenith:gem_cutting_table",
+            "title": "Gem Cutting Table",
+            "text": "The Gem Cutting Table upgrades Gems using Gem Dust, Rarity Materials, and a second Gem of the same rarity.$(br2)Higher-rarity Gems require more valuable materials to improve."
+        }
+    ]
+}

@@ -1,0 +1,16 @@
+{
+	hide_tooltip: true
+	icon: "zenith:gem"
+	id: "492B79B848337186"
+	loot_size: 1
+	order_index: 14
+	rewards: [{
+		tags: [
+			"pota_dynamic_reward"
+			"pota_dynamic_easy_gemologist"
+		]
+		type: "custom"
+	}]
+	title: "Easy Gemologist Crate"
+	use_title: true
+}

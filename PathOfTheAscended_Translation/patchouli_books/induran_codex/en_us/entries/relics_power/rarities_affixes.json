@@ -1,0 +1,56 @@
+{
+  "name": "Item Rolls & Rarities",
+  "icon": "minecraft:nether_star",
+  "category": "patchouli:relics_power",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Affixes",
+      "text": "An $(n)Affix$() is a stat or special effect rolled onto equipment. Items may also have $(n)Gem sockets$(). Rarity determines the kinds and number of bonuses available.$(br2)Hover any affixed item to inspect its real benefits rather than judging it by colour alone."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Roll Types",
+      "text": "$(n)Stat Affixes$() provide attributes such as damage, defence or speed. $(n)Effect Affixes$() add special behaviour and start appearing at Rare. $(n)Sockets$() let you fit Gems.$(br2)Enchantments are a different system, handled by Runic Attunement."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Common",
+      "text": "$(7)Common$() items always roll one Stat Affix and have a small chance to receive a second."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Uncommon",
+      "text": "$(2)Uncommon$() items always roll two Stat Affixes and can receive a third.$(br2)They can also roll one socket."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Rare",
+      "text": "$(9)Rare$() items roll three Stat Affixes and one Effect Affix, with a chance to receive a second Effect.$(br2)They can also roll one socket."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Epic",
+      "text": "$(5)Epic$() items roll three Stat Affixes and one Effect Affix. They can gain a fourth Stat, a second Effect, and up to two sockets."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Mythic",
+      "text": "$(6)Mythic$() is the highest obtainable PotA rarity. Mythic items roll four Stat Affixes and two Effect Affixes, with a chance to receive a third Effect and up to three sockets."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Realm Rarity Progression",
+      "text": "Natural affix loot follows realm progression: the $(n)Overworld$() reaches Rare, the $(n)Nether$() reaches Epic, and the $(n)End$() reaches Mythic.$(br2)Item rarity and enemy difficulty are separate systems."
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "Related Chapters",
+      "entries": [
+        "patchouli:steel_sorcery/realm_difficulty"
+      ],
+      "text": "Read these entries for details and related mechanics."
+    }
+  ]
+}

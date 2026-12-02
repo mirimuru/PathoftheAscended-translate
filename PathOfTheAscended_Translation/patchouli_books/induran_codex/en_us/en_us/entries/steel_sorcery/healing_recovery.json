@@ -1,0 +1,35 @@
+{
+    "name": "Healing & Recovery",
+    "icon": "minecraft:golden_apple",
+    "category": "patchouli:steel_sorcery",
+    "sortnum": 2,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Hunger does not restore Health. Passive recovery happens while you are out of combat, while active combat healing comes from preparation, equipment, consumables, and abilities."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Health regenerates at 1 HP every 3 seconds while out of combat, increasing over time up to 1 HP per second.$(br2)Taking damage resets the recovery window and pauses regeneration for 10 seconds.",
+            "title": "Passive Recovery"
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "minecraft:campfire",
+            "title": "Campfires",
+            "text": "Nearby Campfires improve passive recovery, making camps and safe staging areas valuable during long expeditions."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "passiveregen_bandages:cloth_bandage",
+            "title": "Bandages",
+            "text": "Bandages provide reliable active recovery and are especially useful during early exploration. Stronger variants can improve recovery further or clear status effects."
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "minecraft:potion{Potion:\"minecraft:healing\"}",
+            "title": "Combat Healing",
+            "text": "Healing and Regeneration potions, healing spells, class abilities, consumables, and other active effects can keep you alive when passive regeneration is unavailable.$(br2)Do not expect out-of-combat healing to rescue you during a bad engagement. Carry a deliberate source of active recovery."
+        }
+    ]
+}

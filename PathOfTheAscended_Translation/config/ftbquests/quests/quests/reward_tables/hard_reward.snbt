@@ -1,0 +1,80 @@
+{
+	icon: "minecraft:netherite_scrap"
+	id: "0EA8785569E33F33"
+	loot_size: 1
+	order_index: 7
+	rewards: [
+		{
+			table_id: 1275925266059494777L
+			type: "random"
+			weight: 7.0f
+		}
+		{
+			table_id: 6279583186276131572L
+			type: "random"
+			weight: 7.0f
+		}
+		{
+			table_id: 6698294199195634843L
+			type: "random"
+			weight: 7.0f
+		}
+		{
+			table_id: 2465836362350824317L
+			type: "random"
+			weight: 7.0f
+		}
+		{
+			table_id: 3797026393101845962L
+			type: "random"
+			weight: 10.0f
+		}
+		{
+			table_id: 3462903989537979376L
+			type: "random"
+			weight: 8.0f
+		}
+		{
+			table_id: 342208888177526630L
+			type: "random"
+			weight: 9.0f
+		}
+		{
+			table_id: 3387297548524488419L
+			type: "random"
+			weight: 7.0f
+		}
+		{
+			table_id: 1670072754777064137L
+			type: "random"
+			weight: 8.0f
+		}
+		{
+			table_id: 9212894209384045169L
+			type: "random"
+			weight: 9.0f
+		}
+		{
+			table_id: 2218467210931023192L
+			type: "random"
+			weight: 9.0f
+		}
+		{
+			table_id: 4108841429653716562L
+			type: "random"
+			weight: 9.0f
+		}
+		{
+			table_id: 597042573974062201L
+			type: "random"
+			weight: 8.0f
+		}
+		{
+			table_id: 7642608567647731716L
+			type: "random"
+			weight: 6.0f
+		}
+	]
+	title: "Hard Reward"
+	use_title: true
+}

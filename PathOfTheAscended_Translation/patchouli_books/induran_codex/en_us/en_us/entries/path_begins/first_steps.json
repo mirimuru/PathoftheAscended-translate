@@ -1,0 +1,80 @@
+{
+  "name": "First Steps",
+  "icon": "minecraft:flint",
+  "category": "patchouli:path_begins",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "PotA starts with $(n)primitive survival$().$(br2)Wooden tools do not exist, and you cannot fell a tree by hand.$(br2)You will need basic flint tools before normal resource gathering opens up."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:flint",
+      "text": "You can find Flint in the usual way from sifting $(n)gravel$().$(br2)You can also create Flint by gathering and combining compatible $(n)splitters$().$(br2)Small $(n)pieces of gravel$() may also appear on gravel patches, and provide Flint when broken.",
+      "title": "Finding Flint"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Break loose rocks to collect Splitters. Combine $(n)two compatible Splitters$() in the crafting grid to make one Flint. This is an early alternative when gravel is scarce.$(br2)The matching recipe is shown on the next page.",
+      "title": "Flint from Splitters"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "pota:splitter_to_flint",
+      "title": "Crafting Recipe",
+      "text": "Two compatible splitters can be chipped together to create a piece of Flint."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "notreepunching:flint_shard",
+      "text": "Knap Flint against a hard stone surface to create $(n)Flint Shards$().$(br2)These sharp fragments form the working edge of your first primitive tools. Pair them with Sticks and other simple materials as their recipes require.",
+      "title": "Flint Shards"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "rocks:oak_stick",
+      "title": "Gathering Fallen Sticks",
+      "text": "Loose $(n)sticks$() can often be found lying on the ground in wooded and grassy regions.$(br2)Search beneath trees, around bushes, and across patches of open grass. Gathering these fallen sticks is the safest way to obtain your first tool handles without disturbing a tree."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": {
+        "tag": "regions_unexplored:branches"
+      },
+      "title": "Leaves and Branches",
+      "text": "Leaves can drop Sticks, and low branches can be snapped by hand for one Stick each.$(br2)Tree trunks require an Axe, so gather branches and loose materials to make the tools you need for proper woodcutting."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "pota:flint_knife_sapling_to_stick",
+      "title": "Sticks from Saplings",
+      "text": "Once you have a $(n)Flint Knife$(), spare saplings can be stripped into sticks within the crafting grid.$(br2)This provides a useful purpose for leftover saplings and helps maintain a supply of handles for future tools. The knife is returned after crafting."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "notreepunching:flint_knife",
+      "title": "Your First Tool",
+      "text": "With $(n)Flint Shards$() and sticks gathered, you can craft your first real tool: the $(n)Flint Knife$().$(br2)Use the knife to cut Plant Fibre from grass and small plants. This opens the path toward cordage, bindings, and additional flint tools and weapons."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": [
+        {
+          "item": "notreepunching:plant_fiber"
+        },
+        {
+          "item": "notreepunching:plant_string"
+        }
+      ],
+      "title": "Fibre & String",
+      "text": "Cut grass and small plants with a $(n)Flint Knife$() to collect Plant Fibre, then craft it into $(n)Plant String$(). It works in many early bindings and often substitutes for ordinary String, so extra fibre stays useful."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The opening chapter of $(l:patchouli:path_begins/journal_of_kaelen)Kaelen's Journal$(/l) walks you through the first days of survival. It is there when you want direction, not to stop you exploring.$(br2)Once you can gather wood and stone safely, choose whether to settle, travel or begin your next challenge.",
+      "title": "Follow the Trail"
+    }
+  ],
+  "priority": true
+}

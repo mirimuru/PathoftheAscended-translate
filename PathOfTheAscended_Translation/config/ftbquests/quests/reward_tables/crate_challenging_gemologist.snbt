@@ -1,0 +1,16 @@
+{
+	hide_tooltip: true
+	icon: "zenith:gem"
+	id: "01A251A6F6B6A024"
+	loot_size: 1
+	order_index: 41
+	rewards: [{
+		tags: [
+			"pota_dynamic_reward"
+			"pota_dynamic_challenging_gemologist"
+		]
+		type: "custom"
+	}]
+	title: "Challenging Gemologist Crate"
+	use_title: true
+}

@@ -1,0 +1,16 @@
+{
+	hide_tooltip: true
+	icon: "zenith:sigil_of_rebirth"
+	id: "703AB59FBDA4096D"
+	loot_size: 1
+	order_index: 66
+	rewards: [{
+		tags: [
+			"pota_dynamic_reward"
+			"pota_dynamic_very_hard_reforger"
+		]
+		type: "custom"
+	}]
+	title: "Very Hard Reforger Crate"
+	use_title: true
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Diet & Nutrition",
+  "icon": "farmersdelight:roast_chicken_block",
+  "category": "patchouli:life_indura",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Diet rewards eating a varied range of foods. PotA tracks four nutrition groups, each granting bonuses while kept at $(n)75% or higher$().$(br2)You can survive without perfect nutrition, but preparing balanced meals helps you travel and fight more effectively."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(n)Carbohydrates$(): grains, starches and sugar-rich foods$(li)$(n)Proteins$(): meat, seafood and animal products$(li)$(n)Fats$(): rich foods and oils$(li)$(n)Micronutrients$(): fruit and vegetables$(br2)Check an individual food's tooltip to see which groups it supports.",
+      "title": "Four Nutrition Groups"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(n)Carbohydrates$(): movement, attack and mining speed$(li)$(n)Proteins$(): melee damage, armour piercing and incoming healing$(li)$(n)Fats$(): armour, toughness and knockback resistance$(li)$(n)Micronutrients$(): magic resistance, health and Minecraft XP gain",
+      "title": "Dietary Effects"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Soups, stews, dumplings, sandwiches, and other prepared dishes can support multiple groups at once. Complex meals are therefore more efficient for maintaining a broad set of bonuses during long journeys.",
+      "title": "Complex Meals"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "farmersdelight:chicken_sandwich",
+      "title": "Travel Food",
+      "text": "Compact meals are useful expedition food because they can support several nutrition groups without consuming large amounts of inventory space."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Nutrition rises when you eat foods containing that group, then needs maintaining over time. Hunger and Diet are related, but they are not the same bar.$(br2)Take a mix of ingredients and proper meals on long journeys; inspect the nutrition tooltip to plan what you are missing.",
+      "title": "Keeping Diet Balanced"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Kaelen's Journal includes $(n)Well Fed$() for reaching 75% in any one group and $(n)Four Pillars$() for all four together.$(br2)These are optional milestones. The ongoing bonuses come from keeping your groups above the threshold, not just reaching it once.",
+      "title": "Diet Milestones"
+    }
+  ]
+}

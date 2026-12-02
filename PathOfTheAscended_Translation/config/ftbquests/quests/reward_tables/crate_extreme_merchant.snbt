@@ -1,0 +1,16 @@
+{
+	hide_tooltip: true
+	icon: "minecraft:emerald"
+	id: "7D92EE6620B3C514"
+	loot_size: 1
+	order_index: 85
+	rewards: [{
+		tags: [
+			"pota_dynamic_reward"
+			"pota_dynamic_extreme_merchant"
+		]
+		type: "custom"
+	}]
+	title: "Extreme Merchant Crate"
+	use_title: true
+}

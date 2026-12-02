@@ -1,0 +1,3417 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "the_heralds_of_indura"
+	group: "1A7DE79858E225C2"
+	icon: "soulsweapons:lord_soul_purple"
+	id: "0A0FD35791613E72"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["503E9661B8ED964C"]
+			description: [
+				"\"Some dangers in &3Indura&r do more than guard treasure. They close roads, bind old powers in place, and twist the land around them simply by remaining alive."
+				""
+				"I gathered what I could learn of these gatekeepers: the blind horror beneath the old city, lords called from altars, dead champions who refuse rest, and things waiting in fire, frost, rot, and void-touched places."
+				""
+				"Do not hunt them for pride. Check your &eweapons&r and &earmour&r, fill the pack, and read the warning beside each name before you step forward. Good steel may carry the hand. It cannot make the decision for you.\""
+				""
+				"&bComplete \"The Alchemical Marriage\" in \"The Art of Survival\" to unlock Boss Progression quests.&r"
+				""
+				"&bMore information: Induran Codex - Bosses and Elite Threats, page 1 (Boss Encounters).&r"
+				"&bMore information: Induran Codex - Realm Difficulty, page 1 (Realm Progression).&r"
+			]
+			entity_vis_size: 1.0f
+			hide_until_deps_visible: true
+			id: "7E036D688A3C2E6E"
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "Some roads have guardians of their own"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "minecraft:dragon_egg"
+				id: "18F88A18001E953E"
+				title: "Unlock Boss Progression Quests"
+				type: "advancement"
+			}]
+			title: "Gatekeepers of the Realm"
+			x: 1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"72400CDDE0F8AA35"
+				"7E036D688A3C2E6E"
+			]
+			description: [
+				"\"I thought &3the Nether&r was the farthest shape horror could take. The &3Nether&r is loud, bright, and cruel. The place below the deepest caves is worse because it is quiet."
+				""
+				"Search the lowest &6stone&r for an old city carved into &6deepslate&r. The dark there listens. Black growths vein the walls, shriekers wait for careless sound, and every footstep feels too loud against the floor."
+				""
+				"The wealth beneath that silence is real, but it is not free. Move slowly, carry &6wool&r if it can be spared, and remember that noise is a wound down there. Too many cries will call the &cWarden&r.\""
+				""
+				"&bMore information: Induran Codex - Bosses and Elite Threats, page 1 (Boss Encounters).&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:sculk"
+			id: "0803DE1E7231128D"
+			invisible: true
+			optional: true
+			rewards: [
+				{
+					id: "54961273E47C3CCF"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "69A34FC5CB64E2EB"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3C0625A8388C4A28"
+					table_id: 1056226420862435123L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "&7Difficulty: &cHard&r | Locate an Old City"
+			tasks: [{
+				icon: "minecraft:sculk"
+				id: "039D28D76EF78DBE"
+				structure: "#minecraft:ancient_city"
+				title: "Locate an Ancient City"
+				type: "structure"
+			}]
+			title: "The Ears in the Dark"
+			x: 1.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["0803DE1E7231128D"]
+			description: [
+				"\"The shriekers are the city's alarm. Three cries are warning enough. On the fourth, the &6stone&r itself seems to answer."
+				""
+				"Kill the &cWarden&r only if there is no other path. It has no eyes, but it does not need them. It hears breath, footfall, and the smallest mistake. If distance is kept, it can turn sound into force strong enough to punish even heavy &earmour&r."
+				""
+				"Take what can be taken quietly. If the ground begins to split and that thing climbs from the dark, do not let pride choose the next step.\""
+				""
+				"&bMore information: Induran Codex - Bosses and Elite Threats, page 1 (Boss Encounters).&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:echo_shard"
+			id: "6008F110595F3E8B"
+			optional: true
+			rewards: [
+				{
+					id: "26C11A332D258F2C"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "7DF40388503DA985"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4EA46CE5C5CE3EBA"
+					table_id: 7733246273925847345L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &5Very Hard&r | Kill the Warden"
+			tasks: [{
+				entity: "minecraft:warden"
+				entity_use_tag: false
+				entity_vis_cycle_seconds: 0.0f
+				entity_vis_enabled: false
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_slim_arms: false
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_tag_cycle_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				icon: "minecraft:sculk_sensor"
+				id: "39A76CDAC8299E94"
+				title: "Defeat the Warden"
+				type: "kill"
+				value: 1L
+			}]
+			title: "The Warden of the Deep"
+			x: 1.5d
+			y: -6.5d
+		}
+		{
+			dependencies: [
+				"72400CDDE0F8AA35"
+				"7E036D688A3C2E6E"
+			]
+			description: [
+				"\"I found broken &6obsidian&r arches scattered across the land like black teeth. They hummed when the air grew still, and the cracked faces of the &6stone&r looked almost wet in stormlight."
+				""
+				"&6Diamond&r &etools&r were needed before I could shape enough of the hard &6glass&r to repair one. When the frame stood complete and I set it alight, the centre filled with purple fire. Heat rolled from it carrying sulphur, ash, and something worse beneath both."
+				""
+				"I called the place beyond it &3the Nether&r. It is neither here nor gone from here, a furnace under the skin of &3Indura&r. To begin the first true hunts, step through with food, blocks, healing, and the sense to retreat before the heat owns you.\""
+				""
+				""
+				"&bMore information: Induran Codex - Bosses and Elite Threats, page 1 (Boss Encounters).&r"
+				"&bMore information: Induran Codex - Item Rolls and Rarities, page 8 (Realm Rarity Progression).&r"
+			]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			id: "3D633DC06DD36FB5"
+			rewards: [
+				{
+					auto: "enabled"
+					icon: "mcwwindows:hammer"
+					id: "5D6F9B77E9DD9208"
+					title: "The Furnace Door"
+					type: "custom"
+				}
+				{
+					auto: "invisible"
+					command: "/tellraw @s {\"text\":\"*The air beyond that portal feels wrong. I should not treat this like another cave.*\",\"color\":\"red\",\"italic\":false}"
+					elevate_perms: true
+					id: "2D11B702F08EAC55"
+					silent: true
+					type: "command"
+				}
+				{
+					id: "0C7E6893A2C65060"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "526FF18AB99464F8"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "07E4E423D8E09587"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:ender_eye"
+					id: "444B77861AAFD31B"
+					stage: "pota_progress_nether"
+					team_reward: false
+					title: "Progression Unlocked: Nether"
+					type: "gamestage"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			subtitle: "&7Difficulty: &6Challenging&r | Enter the Nether"
+			tasks: [{
+				dimension: "minecraft:the_nether"
+				id: "4AFEF2344D92ECC9"
+				title: "Enter the Nether"
+				type: "dimension"
+			}]
+			title: "&bThe Gates of Hell&r"
+			x: 1.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["3D633DC06DD36FB5"]
+			description: [
+				"\"The lords that must be hunted do not simply wander into reach. Some must be invited, and every invitation of that kind should make the hand hesitate."
+				""
+				"Craft the &aOld Moon Altar&r from &6obsidian&r, &6Moonstone&r, and distilled soul. Smelt &6soul sand&r until the grit burns away and something cold remains, humming faintly in the hand. Bind the pieces carefully at the table."
+				""
+				"This is not a shrine for comfort. It is a door with no hinge. Build it only when the &eweapon&r is ready for whatever answers the knock.\""
+				""
+				"&bMore information: Induran Codex - Bosses and Elite Threats, page 1 (Boss Encounters).&r"
+			]
+			entity_vis_size: 1.0f
+			id: "33CEC749FF4A3E5D"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/tellraw @s {\"text\":\"*The altar is built. Now I need to be sure what I ask it to wake.*\",\"color\":\"aqua\",\"italic\":false}"
+					elevate_perms: true
+					id: "38B9F5799236AC32"
+					silent: true
+					type: "command"
+				}
+				{
+					id: "4D60986F79FE461B"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "4FBD04C3453FA584"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2B811C7CF7CB1709"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Craft the Old Moon Altar"
+			tasks: [{
+				id: "6E134DCE2A77AB46"
+				item: "soulsweapons:altar_block"
+				title: "Craft the Old Moon Altar"
+				type: "item"
+			}]
+			title: "The Old Moon Altar"
+			x: -2.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["236FBFC9D9E26440"]
+			description: [
+				"\"I first saw the pattern in village paintings: four blocks of &6soul sand&r set like a body, with three dark skulls watching from above. At the time, I thought it madness."
+				""
+				"The truth waited in a &3Nether fortress&r, among red brick, ash, and black-boned skeletons. Their skulls matched the painted rite. Gather the materials only when prepared, then build the shape far from anything worth keeping."
+				""
+				"Kill the &cWither&r and claim the shard it leaves behind. The ritual is destructive, and the thing it calls is ruin given wings. Fight where the land can afford to be scarred.\""
+				""
+				"&bMore information: Induran Codex - Bosses and Elite Threats, page 1 (Boss Encounters).&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:wither_skeleton_skull"
+			icon_scale: 1.1d
+			id: "3CC54C0961C723C0"
+			rewards: [
+				{
+					id: "2610A249736AD08D"
+					item: "soulsweapons:shard_of_uncertainty"
+					type: "item"
+				}
+				{
+					id: "6092E19657AF3784"
+					item: "soulsweapons:lord_soul_void"
+					type: "item"
+				}
+				{
+					id: "2A542C757E6C83B2"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "5E694205CD5AE0BA"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "15F53978B820587B"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | Kill the Wither and Pick Up the Shard"
+			tasks: [
+				{
+					entity: "minecraft:wither"
+					entity_use_tag: false
+					entity_vis_cycle_seconds: 0.0f
+					entity_vis_enabled: false
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_slim_arms: false
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_tag_cycle_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					icon: "minecraft:wither_skeleton_skull"
+					id: "0637C941512381E9"
+					title: "Defeat the Wither"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "7A38907D7D6F0E36"
+					item: "soulsweapons:shard_of_uncertainty"
+					optional_task: true
+					title: "Collect the Wither Shard"
+					type: "item"
+				}
+			]
+			title: "The Three-Headed Calamity"
+			x: -3.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["236FBFC9D9E26440"]
+			description: [
+				"\"In the cold reaches of the land, I found tombs half-buried in snow and &6stone&r. They belonged to old champions whose strength had not fully loosened from their bones."
+				""
+				"Destroy the &cOld Champion's Remains&r and free the soul bound inside. Time and rot have made those remains cruel. They lie still until the living draw too close, then answer with the strength they carried in life."
+				""
+				"Their remains can be used for &eweapons&r powerful enough to cut through more than flesh, and their spark may be needed for darker summons. I left notes for a &ecompass&r that can seek their graves by resonance. Use it with caution. The dead do not always welcome release.\""
+				""
+				"&bMore information: Induran Codex - Bosses and Elite Threats, page 1 (Boss Encounters).&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "soulsweapons:essence_of_eventide"
+			id: "427B6D167385EFCD"
+			rewards: [
+				{
+					id: "70CCA63F00BC4786"
+					item: "soulsweapons:essence_of_eventide"
+					type: "item"
+				}
+				{
+					id: "5FCE22A0981A9C02"
+					item: "soulsweapons:lord_soul_dark"
+					type: "item"
+				}
+				{
+					id: "5F2C0B6D625B96AE"
+					type: "xp"
+					xp: 300
+				}
+				{
+					command: "/playerstats @s add experience 300"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "5E7E362E668B1000"
+					silent: true
+					title: "300 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7DED7EF289FACBD8"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | Destroy the Old Champion's Remains"
+			tasks: [
+				{
+					entity: "soulsweapons:draugr_boss"
+					entity_use_tag: false
+					entity_vis_cycle_seconds: 0.0f
+					entity_vis_enabled: false
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_slim_arms: false
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_tag_cycle_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					icon: "soulsweapons:essence_of_eventide"
+					id: "52E846749E31E7BB"
+					title: "Destroy the Old Champion's Remains"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "5948422615E2823E"
+					item: "soulsweapons:boss_compass"
+					title: "Craft a Moonstone Compass"
+					type: "item"
+				}
+			]
+			title: "The Weight of Legacy"
+			x: -5.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["236FBFC9D9E26440"]
+			description: [
+				"\"Somewhere in the sulphur-heavy lands of &3the Nether&r sits the throne of a ruined lord. The &cDecaying King&r was once bound to life and rule. What remains is bone, filth, heat, and command without mercy."
+				""
+				"Find his &3fortress&r and kill the &cDecaying King&r. He is no simple knight in a broken cloak. He carries the weight of a fallen court and a heavy &eblade&r burning with molten fury."
+				""
+				"Prepare for rot as much as steel. The air around such a lord can weaken resolve before the &eblade&r ever lands.\""
+				""
+				"&bMore information: Induran Codex - Bosses and Elite Threats, page 1 (Boss Encounters).&r"
+			]
+			entity_vis_size: 1.0f
+			id: "58686D86BB16B567"
+			rewards: [
+				{
+					id: "1BA6ADE45C982191"
+					item: "soulsweapons:withered_demon_heart"
+					type: "item"
+				}
+				{
+					id: "4046BB8DB6C8EB98"
+					item: "soulsweapons:lord_soul_red"
+					type: "item"
+				}
+				{
+					id: "004A4DF5313900E7"
+					type: "xp"
+					xp: 300
+				}
+				{
+					command: "/playerstats @s add experience 300"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "2517429F15CB1E11"
+					silent: true
+					title: "300 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5E3C12F34191E473"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | Kill the Decaying King"
+			tasks: [{
+				entity: "soulsweapons:accursed_lord_boss"
+				entity_use_tag: false
+				entity_vis_cycle_seconds: 0.0f
+				entity_vis_enabled: false
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_slim_arms: false
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_tag_cycle_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				icon: "soulsweapons:withered_demon_heart"
+				id: "26CEDCAE1800A775"
+				title: "Defeat the Decaying King"
+				type: "kill"
+				value: 1L
+			}]
+			title: "The Throne of Fire"
+			x: -7.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3CC54C0961C723C0"]
+			description: [
+				"\"The next working needs more than an altar. It needs a seat of black &6stone&r dense enough to hold what the &cWither&r left behind."
+				""
+				"Craft a &aBlackstone Pedestal&r and set the shard into it only when ready. The &6stone&r must be dark, solid, and steady under the hand. If it cracks, abandon the work and start again."
+				""
+				"This pedestal is a beacon for the &cMonarch of Chaos&r. Do not build it near anything that cannot be lost.\""
+				""
+				"&bMore information: Induran Codex - Bosses and Elite Threats, page 1 (Boss Encounters).&r"
+			]
+			entity_vis_size: 1.0f
+			id: "4A28007BB320806B"
+			rewards: [
+				{
+					id: "623C549CFD80CA11"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "6907C3A16AA01822"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "02E65A549A281EED"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Craft a Blackstone Pedestal"
+			tasks: [{
+				id: "2EC4B81608C70828"
+				item: "soulsweapons:blackstone_pedestal"
+				title: "Craft a Blackstone Pedestal"
+				type: "item"
+			}]
+			title: "The Blackstone Seat"
+			x: -3.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["4A28007BB320806B"]
+			description: [
+				"\"The Monarch does not move with rhythm. That is what makes it dangerous. One breath it strikes like lightning, the next it tears the space around the body and drags the fight out of shape."
+				""
+				"Kill the &cMonarch of Chaos&r by reacting, not predicting. Watch the shoulders, the ground, the pull in the air, and every sudden shift of distance. It wields raw spark without discipline, and that makes each moment unstable."
+				""
+				"Keep the feet ready and the mind clear. Survive long enough to shatter its form, and chaos will learn that will can be a harder thing to break.\""
+				""
+				"&bMore information: Induran Codex - Bosses and Elite Threats, page 1 (Boss Encounters).&r"
+			]
+			entity_vis_size: 1.0f
+			id: "22EAD26D06F08837"
+			rewards: [
+				{
+					id: "5294DD1B1E5FC2A1"
+					item: {
+						Count: 1
+						id: "soulsweapons:chaos_crown"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1DF3565F5F4E2511"
+					type: "xp"
+					xp: 400
+				}
+				{
+					command: "/playerstats @s add experience 400"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "2FC7CEBC5951D41D"
+					silent: true
+					title: "400 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "34A7FE37D908732C"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | Kill the Monarch of Chaos"
+			tasks: [{
+				entity: "soulsweapons:chaos_monarch"
+				entity_use_tag: false
+				entity_vis_cycle_seconds: 0.0f
+				entity_vis_enabled: false
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_slim_arms: false
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_tag_cycle_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				icon: {
+					Count: 1
+					id: "soulsweapons:chaos_crown"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "6046BE29E333508B"
+				title: "Defeat the Monarch of Chaos"
+				type: "kill"
+				value: 1L
+			}]
+			title: "The Architect of Uncertainty"
+			x: -3.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["427B6D167385EFCD"]
+			description: [
+				"\"The essence taken from the champions can be offered through another &aOld Moon Altar&r. This summons what remains of the commander once tied to the &cReturning Knight&r."
+				""
+				"Kill the &cFallen Icon&r only after proper preparation. It may resemble the knight's line of command, but it fights with a sharper hatred and less restraint."
+				""
+				"Set the altar in open ground, clear the area, and keep enough space to move. Graves remember discipline, but fallen commanders remember war.\""
+				""
+				"&bMore information: Induran Codex - Bosses and Elite Threats, page 1 (Boss Encounters).&r"
+			]
+			entity_vis_size: 1.0f
+			id: "659F24F61B5671B5"
+			rewards: [
+				{
+					id: "6B78CC7A65F25C8B"
+					item: "soulsweapons:essence_of_luminescence"
+					type: "item"
+				}
+				{
+					id: "60F208718ABCF0F3"
+					item: "soulsweapons:lord_soul_white"
+					type: "item"
+				}
+				{
+					id: "63C6C18E2557201A"
+					type: "xp"
+					xp: 400
+				}
+				{
+					command: "/playerstats @s add experience 400"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "5AFF4AE98E280022"
+					silent: true
+					title: "400 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7C3D664ECC8DD807"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | Kill the Fallen Icon"
+			tasks: [{
+				entity: "soulsweapons:moonknight"
+				entity_use_tag: false
+				entity_vis_cycle_seconds: 0.0f
+				entity_vis_enabled: false
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_slim_arms: false
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_tag_cycle_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				icon: "soulsweapons:essence_of_luminescence"
+				id: "7216D3D26A2966CB"
+				title: "Defeat the Fallen Icon"
+				type: "kill"
+				value: 1L
+			}]
+			title: "The Defiler"
+			x: -5.5d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"22EAD26D06F08837"
+				"659F24F61B5671B5"
+				"58686D86BB16B567"
+			]
+			description: [
+				"\"The fragments gathered from the lords are not only trophies. Bound together, they form the &eOrb of Chaos&r, a thing that pulses like a heart held too close to flame."
+				""
+				"Stand beneath open sky and cast the orb upward only when fully prepared. The notes I found claim that the souls within it answer the heavens, and the Twin Heralds descend in turn."
+				""
+				"When one pulls away, the other comes down. This is not two fights placed side by side. It is one rhythm with two &eblades&r. Survive them, and the final gate spoken of in old records may finally stand within reach.\""
+				""
+				"&bMore information: Induran Codex - Bosses and Elite Threats, page 1 (Boss Encounters).&r"
+			]
+			entity_vis_size: 1.0f
+			id: "2960BC77829A6020"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/tellraw @s {\"text\":\"*The orb twists in my hand like it wants a sky to break.*\",\"color\":\"red\",\"italic\":false}"
+					elevate_perms: true
+					id: "508946E0E19733F0"
+					silent: true
+					type: "command"
+				}
+				{
+					id: "6CA585A2CA82AABA"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "1E36BD1C60FD4068"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4C88FCF9FE90BDEF"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Face the Celestial Convergence"
+			tasks: [{
+				id: "1D7F7C527311A483"
+				item: "soulsweapons:chaos_orb"
+				title: "Craft the Chaos Orb"
+				type: "item"
+			}]
+			title: "The Twin Heralds"
+			x: -5.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["2960BC77829A6020"]
+			description: [
+				"\"The first herald carries solar fury in every movement. Its strikes blind, burst, and leave heat crawling through the body long after impact."
+				""
+				"Kill the &cDay Stalker&r before the fight stretches too long. When the sun-flare rises, press carefully but do not freeze. Its heat will wear down resolve if given too much time."
+				""
+				"Keep healing close, watch the bright tells before each strike, and never stare directly into the flare when movement matters more.\""
+				""
+				"&bMore information: Induran Codex - Bosses and Elite Threats, page 1 (Boss Encounters).&r"
+			]
+			entity_vis_size: 1.0f
+			id: "0E28E58FF863B6B1"
+			rewards: [
+				{
+					id: "2323BA8286EB2B5D"
+					item: "soulsweapons:lord_soul_day_stalker"
+					type: "item"
+				}
+				{
+					id: "486C8B1CE43E86D6"
+					type: "xp"
+					xp: 500
+				}
+				{
+					command: "/playerstats @s add experience 500"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "1DBC5251FD7D6E71"
+					silent: true
+					title: "500 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "48137CFA7C6A4A8A"
+					table_id: 4837476676751910490L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &4Extreme&r | Kill the Day Stalker"
+			tasks: [{
+				entity: "soulsweapons:day_stalker"
+				entity_use_tag: false
+				entity_vis_cycle_seconds: 0.0f
+				entity_vis_enabled: false
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_slim_arms: false
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_tag_cycle_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				icon: {
+					Count: 1
+					id: "soulsweapons:dawnbreaker"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "29C6B78AF021C442"
+				title: "Defeat the Day Stalker"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Kill the Day Stalker"
+			x: -6.5d
+			y: -9.5d
+		}
+		{
+			dependencies: ["2960BC77829A6020"]
+			description: [
+				"\"The second herald is colder and quieter. It moves through its own shadow like a &eblade&r dragged under black water."
+				""
+				"Kill the &cNight Prowler&r by sharpening the senses beyond sight. It will try to bleed strength away before the body fully understands where the cut came from."
+				""
+				"Listen for the step that does not match the dark. Keep the back guarded, and do not let fear make the hands swing at empty air.\""
+				""
+				"&bMore information: Induran Codex - Bosses and Elite Threats, page 1 (Boss Encounters).&r"
+			]
+			entity_vis_size: 1.0f
+			id: "6BDFE7C33A64D5CB"
+			rewards: [
+				{
+					id: "575FD7E5CDFDFE6D"
+					item: "soulsweapons:lord_soul_night_prowler"
+					type: "item"
+				}
+				{
+					id: "5D0E3D1A4E4577C3"
+					type: "xp"
+					xp: 500
+				}
+				{
+					command: "/playerstats @s add experience 500"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "106989F70C243F8C"
+					silent: true
+					title: "500 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "78AAE747CBF655BE"
+					table_id: 4837476676751910490L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &4Extreme&r | Kill the Night Prowler"
+			tasks: [{
+				entity: "soulsweapons:night_prowler"
+				entity_use_tag: false
+				entity_vis_cycle_seconds: 0.0f
+				entity_vis_enabled: false
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_slim_arms: false
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_tag_cycle_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				icon: {
+					Count: 1
+					id: "soulsweapons:soul_reaper"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "116BE8D992DAD6F8"
+				title: "Defeat the Night Prowler"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Kill the Night Prowler"
+			x: -4.5d
+			y: -9.5d
+		}
+		{
+			dependencies: ["236FBFC9D9E26440"]
+			description: [
+				"\"When a lord falls, what remains is more than a corpse. A &eLord Soul&r can linger in the air like a dying star, violent enough to make common &etools&r feel thin and foolish."
+				""
+				"Collect the &eLord Soul&r and carry it in a vessel worthy of the weight. Binding such power into a &eweapon&r is not ordinary smithing. The hilt, balance, temper, and edge must all be prepared to hold what wants to break free."
+				""
+				"Do not force it into poor steel. A careless forge will lose the &eblade&r, the soul, and the hand that thought itself ready.\""
+				""
+				"&bMore information: Induran Codex - Bosses and Elite Threats, page 1 (Boss Encounters).&r"
+			]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			id: "14869FF6546A267A"
+			optional: true
+			rewards: [
+				{
+					id: "54A3FA018113AD16"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "7212B9AF6495245F"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7EB07ED19B6AD880"
+					table_id: 4223013475937780200L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &6Challenging&r | Collect a Lord Soul"
+			tasks: [{
+				id: "00E2AF2545D43136"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "soulsweapons:lord_soul"
+					}
+				}
+				title: "Collect a Lord Soul"
+				type: "item"
+			}]
+			title: "The Vessel of Ambition"
+			x: -5.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"72400CDDE0F8AA35"
+				"7E036D688A3C2E6E"
+			]
+			description: [
+				"\"A &eSoul Star&r does not glow like a hearth. It pulses with cold light, draining warmth from the palm until the fingers ache."
+				""
+				"Obtain the first &eSoul Star&r and keep it wrapped until needed. Old records speak of frozen towers where a lord of the dead keeps watch, and the star seems made to answer such a place."
+				""
+				"If the tower is sought, prepare for cold, height, and the kind of silence that belongs to graves rather than snow.\""
+				""
+				"&bMore information: Induran Codex - Bosses and Elite Threats, page 1 (Boss Encounters).&r"
+			]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			id: "3CB42C1C237F8578"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/tellraw @s {\"text\":\"*This star feels like a wound given shape.*\",\"color\":\"red\",\"italic\":false}"
+					elevate_perms: true
+					id: "4335A1C1C64687D7"
+					silent: true
+					type: "command"
+				}
+				{
+					id: "5B26769CDAB9D757"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "52A4909AC44F241E"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5B978E936AEDACB5"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Obtain a Soul Star"
+			tasks: [{
+				id: "40B01F37B8C4EDC0"
+				item: "bosses_of_mass_destruction:soul_star"
+				title: "Obtain a Soul Star"
+				type: "item"
+			}]
+			title: "The Cold Ember"
+			x: 0.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["06A055F80310969E"]
+			description: [
+				"\"The &cNight Lich&r is a lord of frost, old death, and will that refuses to loosen. Its tower will not feel like &6stone&r alone. It will feel like a body holding its breath."
+				""
+				"Defeat the &cNight Lich&r and search the remains for the &eAncient Anima&r. The notes I found describe it as a blue flame that does not warm, an old and concentrated power unlike anything carried by the ordinary dead."
+				""
+				"Do not dismiss the Anima as a trophy. Power like this may have uses in advanced mechanisms or forms of magic beyond anything I have yet understood. Wrap it, guard it, and question it.\""
+				""
+				"&bMore information: Induran Codex - Bosses and Elite Threats, page 1 (Boss Encounters).&r"
+			]
+			entity_vis_size: 1.0f
+			id: "2F671B02991E2AB0"
+			rewards: [
+				{
+					id: "51875042BCDDE572"
+					item: "bosses_of_mass_destruction:ancient_anima"
+					type: "item"
+				}
+				{
+					id: "362FC2C90B545925"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "0A9489CFB68EB776"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "261E65180497A289"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Defeat the Night Lich"
+			tasks: [{
+				entity: "bosses_of_mass_destruction:lich"
+				entity_use_tag: false
+				entity_vis_cycle_seconds: 0.0f
+				entity_vis_enabled: false
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_slim_arms: false
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_tag_cycle_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				icon: "bosses_of_mass_destruction:ancient_anima"
+				id: "43D76D39B221DEDD"
+				title: "Defeat the Night Lich"
+				type: "kill"
+				value: 1L
+			}]
+			title: "The Lord of the Spire"
+			x: 0.5d
+			y: -8.5d
+		}
+		{
+			dependencies: ["3CB42C1C237F8578"]
+			description: [
+				"\"The tower rises like a needle of &6stone&r and ice against the grey. Inside, four pedestals wait in a circle, each surface carved with binding marks."
+				""
+				"Find the &3Lich's Tower&r and activate it with four &eSoul Stars&r. Place each one carefully. The air should grow heavy when the ritual takes hold, and the tower itself may groan under the strain."
+				""
+				"Once the path opens, do not mistake access for victory. Stairs are only the beginning.\""
+				""
+				"&bMore information: Induran Codex - Bosses and Elite Threats, page 1 (Boss Encounters).&r"
+			]
+			entity_vis_size: 1.0f
+			id: "06A055F80310969E"
+			rewards: [
+				{
+					id: "4028C90939038513"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "4B311AE3E855CB78"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "218EDF92EB25BE78"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Find and Activate the Lich's Tower"
+			tasks: [{
+				icon: "minecraft:ice"
+				id: "605CF698C82A4154"
+				structure: "bosses_of_mass_destruction:lich_tower"
+				title: "Find the Lich's Tower"
+				type: "structure"
+			}]
+			title: "The Eternal Night"
+			x: 0.5d
+			y: -6.5d
+		}
+		{
+			dependencies: [
+				"72400CDDE0F8AA35"
+				"7E036D688A3C2E6E"
+			]
+			description: [
+				"\"Deep caverns change their smell when the &cVoid Blossom&r is near. Damp &6stone&r and &6iron&r give way to a heavy sweetness that makes the head swim."
+				""
+				"Follow the spores to find the &3Void Blossom's Lair&r. Spore blossoms cling to the ceiling like warning lamps, dropping bright pollen through air that grows stranger with every step."
+				""
+				"Move carefully. When cave walls begin to pulse with violet light, the path is no longer simply underground. It is leading into the mouth of something rooted and hungry.\""
+				""
+				"&bMore information: Induran Codex - Bosses and Elite Threats, page 1 (Boss Encounters).&r"
+			]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			id: "638559B08D924D91"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/tellraw @s {\"text\":\"*The spores lead to a place where the earth itself feels sick.*\",\"color\":\"red\",\"italic\":false}"
+					elevate_perms: true
+					id: "1BAFBD642AAE022E"
+					silent: true
+					type: "command"
+				}
+				{
+					id: "71A531E4EDD739D1"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "5D9F30F4CE96237A"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7CC9CA05B1A36765"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Follow the Spores to the Void Blossom's Lair"
+			tasks: [{
+				icon: "minecraft:spore_blossom"
+				id: "1694B25EBC618C3B"
+				structure: "bosses_of_mass_destruction:void_blossom"
+				title: "Find the Void Blossom's Lair"
+				type: "structure"
+			}]
+			title: "The Scent of Decay"
+			x: 2.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["638559B08D924D91"]
+			description: [
+				"\"The &cVoid Blossom&r is less a flower than a wound that learned to bloom. Its petals hide spite, and its vines can crush &earmour&r if the feet are careless."
+				""
+				"Defeat the &cVoid Blossom&r by staying out of the grip of its roots and cutting the openings when they appear. Do not stand where the ground begins to answer it."
+				""
+				"When it withers, gather the &eVoid Thorns&r with care. They are cold, sharp, and slick as black &6glass&r. Such thorns are not decorations. They are pieces of a key.\""
+				""
+				"&bMore information: Induran Codex - Bosses and Elite Threats, page 1 (Boss Encounters).&r"
+			]
+			entity_vis_size: 1.0f
+			id: "3B8D9CA27945AF16"
+			rewards: [
+				{
+					id: "445B3E12E7362394"
+					item: "bosses_of_mass_destruction:void_thorn"
+					type: "item"
+				}
+				{
+					id: "0158B4A892C47248"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "5908DC473E11F91D"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "52CDDB646C407697"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Defeat the Void Blossom"
+			tasks: [{
+				entity: "bosses_of_mass_destruction:void_blossom"
+				entity_use_tag: false
+				entity_vis_cycle_seconds: 0.0f
+				entity_vis_enabled: false
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_slim_arms: false
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_tag_cycle_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				icon: "bosses_of_mass_destruction:void_thorn"
+				id: "5D4BE5414F84AC86"
+				title: "Defeat the Void Blossom"
+				type: "kill"
+				value: 1L
+			}]
+			title: "The Heart of the Abyss"
+			x: 2.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["3D633DC06DD36FB5"]
+			description: [
+				"\"In &3the Nether&r, some heat simply burns. Near the gauntlet's arena, the heat beats like a hammer. The basalt trembles, and the air carries ozone under the brimstone."
+				""
+				"Find the &3Gauntlet Arena&r and break the Eye Block within. This is no &3fortress&r or bridge. It is a ring built around something massive trying to rise through the crust."
+				""
+				"Enter only after the route out is known. Arenas are made to hold bodies where the crowd, or the fire, can watch them break.\""
+				""
+				"&bMore information: Induran Codex - Bosses and Elite Threats, page 1 (Boss Encounters).&r"
+			]
+			entity_vis_size: 1.0f
+			id: "18776942D2AA2ACF"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/tellraw @s {\"text\":\"*The arena is found. Whatever waits there was built to test more than strength.*\",\"color\":\"red\",\"italic\":false}"
+					elevate_perms: true
+					id: "7C6B8A54C74920A4"
+					silent: true
+					type: "command"
+				}
+				{
+					id: "4B03751494782D98"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "4BF40E1E94B50131"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5E34A32F21B7D01A"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Find the Gauntlet Arena and Break the Eye Block"
+			tasks: [{
+				icon: "artifacts:fire_gauntlet"
+				id: "19809F4C7840E2E7"
+				structure: "bosses_of_mass_destruction:gauntlet_arena"
+				title: "Find the Gauntlet Arena"
+				type: "structure"
+			}]
+			title: "The Tremor in the Depths"
+			x: 1.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["18776942D2AA2ACF"]
+			description: [
+				"\"The &cNether Gauntlet&r strikes like the realm itself grew a fist. Every impact can shake &earmour&r, &6stone&r, and nerve together."
+				""
+				"Defeat &3the Nether&r Gauntlet by respecting its reach and weight. Stay moving, recover quickly, and do not let one heavy blow set the rhythm for the next."
+				""
+				"When it falls, claim the &eBlazing Eye&r from its core. It should feel heavy and warm, pulsing with a steadier strength than the fire around it.\""
+				""
+				"&bMore information: Induran Codex - Bosses and Elite Threats, page 1 (Boss Encounters).&r"
+			]
+			entity_vis_size: 1.0f
+			id: "54AA21F699CD456B"
+			rewards: [
+				{
+					id: "18B2ACDA5F661A42"
+					item: "bosses_of_mass_destruction:blazing_eye"
+					type: "item"
+				}
+				{
+					id: "6F13D7A8737CFA7F"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "030C6C2F3438C0AB"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4DE0331C321AF0A7"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | Defeat the Nether Gauntlet"
+			tasks: [{
+				entity: "bosses_of_mass_destruction:gauntlet"
+				entity_use_tag: false
+				entity_vis_cycle_seconds: 0.0f
+				entity_vis_enabled: false
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_slim_arms: false
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_tag_cycle_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				icon: "bosses_of_mass_destruction:blazing_eye"
+				id: "3ED830312243B0B8"
+				title: "Defeat the Nether Gauntlet"
+				type: "kill"
+				value: 1L
+			}]
+			title: "The Crushing Grip"
+			x: 3.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7E036D688A3C2E6E"]
+			description: [
+				"&cBOSS DIFFICULTY WARNING&r"
+				""
+				"Many major bosses in Path of the Ascended are deliberately much more dangerous than their standard versions. Certain powerful bosses are also affected by Boss Ultimatum, making preparation essential."
+				""
+				"&cDeath penalty:&r If an eligible Boss Ultimatum boss kills you, it heals &c20%&r of its maximum health."
+				"&cThree deaths:&r After three qualifying deaths to that boss, it despawns. You must summon or find it again."
+				"&bException:&r The Ender Dragon does not use this despawn rule."
+				""
+				"Before taking on a major boss, we recommend:"
+				""
+				"&eArmour:&r Reach at least Tier 2 class armour."
+				"&eWeaponry:&r Use at least Iron-tier weapons, or magic equipment of comparable strength."
+				"&6Consumables:&r Carry comforting foods, golden apples, healing supplies, and useful trinkets."
+				"&aEnchanting:&r Seek out &6Runic Tablets&r while exploring. Place them in nearby &eChiseled Bookshelves&r and use a &aRunic Attunement Table&r to attune your gear with their enchantments."
+				"&aReforging:&r Salvage marked equipment at the &aSalvaging Table&r, then improve your chosen gear at the &aReforging Table&r. See the \"Gear Enhancement\" chapter for the full system."
+				"&dMagic:&r Brew potions and bind useful spells before the fight."
+				"&eMobility:&r Bring tools such as a Grappling Hook when an encounter rewards rapid movement."
+				""
+				"&bMore information: Induran Codex - Bosses and Elite Threats, page 2 (Boss Ultimatum).&r"
+			]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			hide_until_deps_complete: true
+			icon: "artifacts:obsidian_skull"
+			icon_scale: 1.4d
+			id: "72400CDDE0F8AA35"
+			rewards: [{
+				id: "2F9CFBCEA922875E"
+				item: "minecraft:paper"
+				type: "item"
+			}]
+			shape: "gear"
+			size: 1.25d
+			subtitle: "Read Before Proceeding"
+			tasks: [{
+				id: "674353545EDD622E"
+				title: "Confirm You Are Ready"
+				type: "checkmark"
+			}]
+			title: "&bBOSS DIFFICULTY&r"
+			x: -0.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["33CEC749FF4A3E5D"]
+			description: [
+				"\"When the fight is chosen, find a wide, flat clearing. Place the &aOld Moon Altar&r and prepare the soul offering with enough room to move once the answer comes."
+				""
+				"The &cReturning Knight&r will not arrive quietly. He is huge, &earmoured&r in &6iron&r scarred by old wars, and armed with a lantern &estaff&r and a &eshield&r that can turn aside distant shots."
+				""
+				"Watch the lamp. He can call ghostly sorcerers to mend his wounds, and they must be cut down quickly or the fight will drag beyond endurance. He can also raise the dead from the soil to swarm the feet and steal attention."
+				""
+				"This is a fight of patience. Dodge the heavy swings, clear the reinforcements, and strike when the plates open. Win, and the power of a lost age may be claimed.\""
+				""
+				"&bMore information: Induran Codex - Bosses and Elite Threats, page 1 (Boss Encounters).&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "soulsweapons:altar_block"
+			id: "236FBFC9D9E26440"
+			rewards: [
+				{
+					id: "7249E20080514503"
+					item: "soulsweapons:lord_soul_rose"
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "/tellraw @s {\"text\":\"*The knight returned once. I should not assume death will hold it kindly.*\",\"color\":\"red\",\"italic\":false}"
+					elevate_perms: true
+					id: "78F0A2054A018C1B"
+					silent: true
+					type: "command"
+				}
+				{
+					id: "25D98770CCAEBE72"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "23B268E8C66FEE1C"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5AE448F3587E1876"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | Take Down the Returning Knight"
+			tasks: [{
+				entity: "soulsweapons:returning_knight"
+				entity_use_tag: false
+				entity_vis_cycle_seconds: 0.0f
+				entity_vis_enabled: false
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_slim_arms: false
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_tag_cycle_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				icon: {
+					Count: 1
+					id: "minecraft:iron_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "403E623628E863FF"
+				title: "Defeat the Returning Knight"
+				type: "kill"
+				value: 1L
+			}]
+			title: "The Iron Colossus"
+			x: -5.5d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"7E036D688A3C2E6E"
+				"72400CDDE0F8AA35"
+			]
+			description: [
+				"\"The horizon is a liar. It promises an end to the road, then offers only more distance, more ridges, and more places for the sought thing to hide."
+				""
+				"Craft an &eExplorer's Compass&r from materials touched by stranger lands. A common compass leads back towards the world’s spawn. This one can be tuned toward sunken cities, buried bastions, &3fortresses&r, and other marks worth finding."
+				""
+				"Hold it steady and trust it only as far as caution allows. A &ecompass&r can point toward a place. It cannot promise the place wants to be found.\""
+				""
+				"&bMore information: Induran Codex - Navigation, page 1.&r"
+			]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			id: "5CBAE13140D4B2CE"
+			optional: true
+			rewards: [
+				{
+					id: "7E2CFE1EBDBFF503"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "214011368451CE75"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3C21EF4A5BE15341"
+					table_id: 7953085469394052508L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &eModerate&r | Craft an Explorer's Compass"
+			tasks: [{
+				id: "19ADF4F7B42643CD"
+				item: {
+					Count: 1
+					id: "explorerscompass:explorerscompass"
+					tag: { }
+				}
+				title: "Craft an Explorer's Compass"
+				type: "item"
+			}]
+			title: "The Seeking Compass"
+			x: 3.5d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"48B2EA319637A24D"
+				"7E036D688A3C2E6E"
+				"72400CDDE0F8AA35"
+			]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			id: "1F80FE9885DCE3CD"
+			optional: true
+			rewards: [
+				{
+					id: "26F388C71393C10C"
+					type: "xp"
+					xp: 500
+				}
+				{
+					command: "/playerstats @s add experience 500"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "1A5A408A7E88E159"
+					silent: true
+					title: "500 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6588C2F90F156AAC"
+					table_id: 4837476676751910490L
+					type: "choice"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &4Extreme&r | Defeat the Obsidilith"
+			tasks: [{
+				advancement: "darkbosses:obsidilith_boss"
+				criterion: ""
+				id: "66B6A54610AEE972"
+				title: "Defeat the Obsidilith"
+				type: "advancement"
+			}]
+			title: "The Void-Eater’s Remnant"
+			x: 3.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["14869FF6546A267A"]
+			dependency_requirement: "one_completed"
+			description: [
+				"\"The first time I held a &eweapon&r that felt older than its maker, I understood the difference between steel and legacy. Most &eblades&r answer the hand. The rarest &eweapons&r answer something deeper."
+				""
+				"Find, craft, or earn such a &eweapon&r and study it before trusting it. The balance may feel strange. The edge may carry a hunger of its own. Some were forged for kings, some for monsters, and some for hands that never lived long enough to regret using them."
+				""
+				"Do not swing such a &eweapon&r like common &6iron&r. Learn its weight. Learn its reach. Learn what it asks from the body. Power that great demands endurance before mastery.\""
+				""
+				"&bMore information: Induran Codex - RPG Equipment, page 1.&r"
+			]
+			entity_vis_size: 1.0f
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "soulsweapons:featherlight"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "2B53F947097AD793"
+			invisible_until_tasks: 1
+			optional: true
+			rewards: [
+				{
+					id: "250FF95CE6FCBCCB"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "2B4698A865E0B71E"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1CBF4784FCE858D0"
+					table_id: 1056226420862435123L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "&7Difficulty: &cHard&r | Craft or acquire a Legendary Weapon"
+			tasks: [
+				{
+					id: "496F93F61D900E8B"
+					item: {
+						Count: 1
+						id: "soulsweapons:bloodthirster"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					title: "Obtain Bloodthirster"
+					type: "item"
+				}
+				{
+					id: "3585E970B8C1CF94"
+					item: {
+						Count: 1
+						id: "soulsweapons:comet_spear"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					title: "Obtain Comet Spear"
+					type: "item"
+				}
+				{
+					id: "799EE66132F75EEC"
+					item: {
+						Count: 1
+						id: "soulsweapons:crucible_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					title: "Obtain Crucible Sword"
+					type: "item"
+				}
+				{
+					id: "653050CAB514A53A"
+					item: {
+						Count: 1
+						id: "soulsweapons:darkin_blade"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					title: "Obtain Darkin Blade"
+					type: "item"
+				}
+				{
+					id: "1F9669ECF50309F1"
+					item: {
+						Count: 1
+						id: "soulsweapons:darkin_scythe_pre"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					title: "Obtain Darkin Scythe"
+					type: "item"
+				}
+				{
+					id: "4058556B793EBDC5"
+					item: {
+						Count: 1
+						id: "soulsweapons:darkmoon_longbow"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					title: "Obtain Darkmoon Longbow"
+					type: "item"
+				}
+				{
+					id: "701DAB4068426D9A"
+					item: {
+						Count: 1
+						id: "soulsweapons:dawnbreaker"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					title: "Obtain Dawnbreaker"
+					type: "item"
+				}
+				{
+					id: "40B12B5D153D0E89"
+					item: {
+						Count: 1
+						id: "soulsweapons:dragonslayer_swordspear"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					title: "Obtain Dragonslayer Swordspear"
+					type: "item"
+				}
+				{
+					id: "182A2ADC9F19DA0E"
+					item: {
+						Count: 1
+						id: "soulsweapons:dragon_staff"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					title: "Obtain Dragon Staff"
+					type: "item"
+				}
+				{
+					id: "6FADF8A65C256029"
+					item: {
+						Count: 1
+						id: "soulsweapons:draugr"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					title: "Obtain Draugr"
+					type: "item"
+				}
+				{
+					id: "3A7FCF46C7DA193D"
+					item: {
+						Count: 1
+						id: "soulsweapons:draupnir_spear"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					title: "Obtain Draupnir Spear"
+					type: "item"
+				}
+				{
+					id: "7A7C4A2B3E387347"
+					item: {
+						Count: 1
+						id: "soulsweapons:featherlight"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					title: "Obtain Featherlight"
+					type: "item"
+				}
+				{
+					id: "36030D0F30F902F1"
+					item: {
+						Count: 1
+						id: "soulsweapons:forlorn_scythe"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					title: "Obtain Forlorn Scythe"
+					type: "item"
+				}
+				{
+					id: "1A2AF3A6D46AE000"
+					item: {
+						Count: 1
+						id: "soulsweapons:freyr_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					title: "Obtain Freyr Sword"
+					type: "item"
+				}
+				{
+					id: "18266EAB9ED87690"
+					item: {
+						Count: 1
+						id: "soulsweapons:frostmourne"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					title: "Obtain Frostmourne"
+					type: "item"
+				}
+				{
+					id: "040D1DDD35B5D293"
+					item: {
+						Count: 1
+						id: "soulsweapons:galeforce"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					title: "Obtain Galeforce"
+					type: "item"
+				}
+				{
+					id: "144C014126C5A576"
+					item: {
+						Count: 1
+						id: "soulsweapons:empowered_dawnbreaker"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					title: "Obtain Empowered Dawnbreaker"
+					type: "item"
+				}
+				{
+					id: "66005C1BA6B35DD5"
+					item: {
+						Count: 1
+						id: "soulsweapons:rageblade"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					title: "Obtain Rageblade"
+					type: "item"
+				}
+				{
+					id: "75CD740A775384A2"
+					item: {
+						Count: 1
+						id: "soulsweapons:guts_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					title: "Obtain Guts Sword"
+					type: "item"
+				}
+				{
+					id: "3A13224FF2F0B4B5"
+					item: {
+						Count: 1
+						id: "soulsweapons:leviathan_axe"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					title: "Obtain Leviathan Axe"
+					type: "item"
+				}
+				{
+					id: "048AC7984046F7E7"
+					item: {
+						Count: 1
+						id: "soulsweapons:master_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					title: "Obtain Master Sword"
+					type: "item"
+				}
+				{
+					id: "63360FAEA0B94844"
+					item: {
+						Count: 1
+						id: "soulsweapons:mjolnir"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					title: "Obtain Mjolnir"
+					type: "item"
+				}
+				{
+					id: "7F1E1CAEE95FA608"
+					item: {
+						Count: 1
+						id: "soulsweapons:pure_moonlight_greatsword"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					title: "Obtain Pure Moonlight Greatsword"
+					type: "item"
+				}
+				{
+					id: "3392F633EA7A9D77"
+					item: {
+						Count: 1
+						id: "soulsweapons:holy_moonlight_greatsword"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					title: "Obtain Holy Moonlight Greatsword"
+					type: "item"
+				}
+				{
+					id: "521A3130ACD4423E"
+					item: {
+						Count: 1
+						id: "soulsweapons:nightfall"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					title: "Obtain Nightfall"
+					type: "item"
+				}
+				{
+					id: "7A3D3C7ECB734843"
+					item: {
+						Count: 1
+						id: "soulsweapons:nights_edge_item"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					title: "Obtain Night's Edge"
+					type: "item"
+				}
+				{
+					id: "78A8AAAA497324E0"
+					item: {
+						Count: 1
+						id: "soulsweapons:shadow_assassin_scythe"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					title: "Obtain Shadow Assassin Scythe"
+					type: "item"
+				}
+				{
+					id: "615F2E1FAE5A5507"
+					item: {
+						Count: 1
+						id: "soulsweapons:skofnung"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					title: "Obtain Skofnung"
+					type: "item"
+				}
+				{
+					id: "39B179661B311ED7"
+					item: {
+						Count: 1
+						id: "soulsweapons:soul_reaper"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					title: "Obtain Soul Reaper"
+					type: "item"
+				}
+				{
+					id: "5E8D7E0C24D747B8"
+					item: {
+						Count: 1
+						id: "soulsweapons:whirligig_sawblade"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					title: "Obtain Whirligig Sawblade"
+					type: "item"
+				}
+				{
+					id: "4AAA6DBEFF1D6C7F"
+					item: {
+						Count: 1
+						id: "soulsweapons:sting"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					title: "Obtain Sting"
+					type: "item"
+				}
+				{
+					id: "6D5E5650C0BADDBC"
+					item: {
+						Count: 1
+						id: "tide:starlight_bow"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					title: "Obtain Starlight Bow"
+					type: "item"
+				}
+				{
+					id: "6FDE3F8291F0461C"
+					item: {
+						Count: 1
+						id: "mca:scythe"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					title: "Obtain Scythe"
+					type: "item"
+				}
+				{
+					id: "5AAED8DAEA8EAE2B"
+					item: {
+						Count: 1
+						id: "mca:staff_of_life"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					title: "Obtain Staff of Life"
+					type: "item"
+				}
+			]
+			title: "A Weapon Worth Remembering"
+			x: -7.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["14869FF6546A267A"]
+			dependency_requirement: "one_completed"
+			description: [
+				"\"One &elegendary weapon&r can change a fight. All of them together tell the history of &3Indura&r through &eblade&r, haft, edge, and wound."
+				""
+				"Gather every &eLegendary Weapon&r that can still be found, forged, or reclaimed. Some will lie buried in vaults. Some will demand rare materials and cruel labour. Some may only be taken after a great foe has fallen and the ground has stopped shaking beneath its corpse."
+				""
+				"Do not gather them for vanity. Each &eweapon&r is a lesson left behind by someone who reached too far, survived too much, or failed with power still clenched in their hands. Study them. Respect them. Let the arsenal remind you that strength alone never saved anyone for long.\""
+				""
+				"&bMore information: Induran Codex - RPG Equipment, page 1.&r"
+			]
+			entity_vis_size: 1.0f
+			hide_until_deps_visible: true
+			id: "0F6589D6F1425740"
+			invisible_until_tasks: 1
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "38F8B565C00D23ED"
+					table_id: 4837476676751910490L
+					type: "all_table"
+				}
+				{
+					id: "30EC627FF1D35087"
+					type: "xp"
+					xp: 5000
+				}
+				{
+					command: "/playerstats @s add experience 5000"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "20C39436304BC5FC"
+					silent: true
+					title: "5000 LevelZ Experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "&7Difficulty: &4Extreme&r | Collect every Legendary Weapon"
+			tasks: [
+				{
+					id: "72F131B181ABF4ED"
+					item: {
+						Count: 1
+						id: "soulsweapons:bloodthirster"
+						tag: {
+							Damage: 0
+						}
+					}
+					title: "Obtain Bloodthirster"
+					type: "item"
+				}
+				{
+					id: "70C2FDEAA13BF214"
+					item: {
+						Count: 1
+						id: "soulsweapons:comet_spear"
+						tag: {
+							Damage: 0
+						}
+					}
+					title: "Obtain Comet Spear"
+					type: "item"
+				}
+				{
+					id: "7DDBD5ABDA37185F"
+					item: {
+						Count: 1
+						id: "soulsweapons:crucible_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					title: "Obtain Crucible Sword"
+					type: "item"
+				}
+				{
+					id: "09059A4E9496F97C"
+					item: {
+						Count: 1
+						id: "soulsweapons:darkin_blade"
+						tag: {
+							Damage: 0
+						}
+					}
+					title: "Obtain Darkin Blade"
+					type: "item"
+				}
+				{
+					id: "7ED72B48EE7FDF25"
+					item: {
+						Count: 1
+						id: "soulsweapons:darkin_scythe_pre"
+						tag: {
+							Damage: 0
+						}
+					}
+					title: "Obtain Darkin Scythe"
+					type: "item"
+				}
+				{
+					id: "7F73E0A98331AEB1"
+					item: {
+						Count: 1
+						id: "soulsweapons:darkmoon_longbow"
+						tag: {
+							Damage: 0
+						}
+					}
+					title: "Obtain Darkmoon Longbow"
+					type: "item"
+				}
+				{
+					id: "1F0589C536DB20A1"
+					item: {
+						Count: 1
+						id: "soulsweapons:dawnbreaker"
+						tag: {
+							Damage: 0
+						}
+					}
+					title: "Obtain Dawnbreaker"
+					type: "item"
+				}
+				{
+					id: "4700B2DC15F35BF6"
+					item: {
+						Count: 1
+						id: "soulsweapons:dragonslayer_swordspear"
+						tag: {
+							Damage: 0
+						}
+					}
+					title: "Obtain Dragonslayer Swordspear"
+					type: "item"
+				}
+				{
+					id: "638B69D91C1F6596"
+					item: {
+						Count: 1
+						id: "soulsweapons:dragon_staff"
+						tag: {
+							Damage: 0
+						}
+					}
+					title: "Obtain Dragon Staff"
+					type: "item"
+				}
+				{
+					id: "463C3FBA75458D46"
+					item: {
+						Count: 1
+						id: "soulsweapons:draugr"
+						tag: {
+							Damage: 0
+						}
+					}
+					title: "Obtain Draugr"
+					type: "item"
+				}
+				{
+					id: "35F500AB599EBA1F"
+					item: {
+						Count: 1
+						id: "soulsweapons:draupnir_spear"
+						tag: {
+							Damage: 0
+						}
+					}
+					title: "Obtain Draupnir Spear"
+					type: "item"
+				}
+				{
+					id: "456C6A47B86A6605"
+					item: {
+						Count: 1
+						id: "soulsweapons:featherlight"
+						tag: {
+							Damage: 0
+						}
+					}
+					title: "Obtain Featherlight"
+					type: "item"
+				}
+				{
+					id: "1FC51B11D092D8AE"
+					item: {
+						Count: 1
+						id: "soulsweapons:forlorn_scythe"
+						tag: {
+							Damage: 0
+						}
+					}
+					title: "Obtain Forlorn Scythe"
+					type: "item"
+				}
+				{
+					id: "4F88A0BD15EC87AB"
+					item: {
+						Count: 1
+						id: "soulsweapons:freyr_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					title: "Obtain Freyr Sword"
+					type: "item"
+				}
+				{
+					id: "017AED032C781160"
+					item: {
+						Count: 1
+						id: "soulsweapons:frostmourne"
+						tag: {
+							Damage: 0
+						}
+					}
+					title: "Obtain Frostmourne"
+					type: "item"
+				}
+				{
+					id: "2145BF84545CCA4E"
+					item: {
+						Count: 1
+						id: "soulsweapons:galeforce"
+						tag: {
+							Damage: 0
+						}
+					}
+					title: "Obtain Galeforce"
+					type: "item"
+				}
+				{
+					id: "3D450B82C4B02E84"
+					item: {
+						Count: 1
+						id: "soulsweapons:empowered_dawnbreaker"
+						tag: {
+							Damage: 0
+						}
+					}
+					title: "Obtain Empowered Dawnbreaker"
+					type: "item"
+				}
+				{
+					id: "306942452659FB00"
+					item: {
+						Count: 1
+						id: "soulsweapons:rageblade"
+						tag: {
+							Damage: 0
+						}
+					}
+					title: "Obtain Rageblade"
+					type: "item"
+				}
+				{
+					id: "27F155E14984AB2D"
+					item: {
+						Count: 1
+						id: "soulsweapons:guts_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					title: "Obtain Guts Sword"
+					type: "item"
+				}
+				{
+					id: "2A142A5E30411E93"
+					item: {
+						Count: 1
+						id: "soulsweapons:leviathan_axe"
+						tag: {
+							Damage: 0
+						}
+					}
+					title: "Obtain Leviathan Axe"
+					type: "item"
+				}
+				{
+					id: "754749497865B988"
+					item: {
+						Count: 1
+						id: "soulsweapons:master_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					title: "Obtain Master Sword"
+					type: "item"
+				}
+				{
+					id: "4BF5AF680E7D71F8"
+					item: {
+						Count: 1
+						id: "soulsweapons:mjolnir"
+						tag: {
+							Damage: 0
+						}
+					}
+					title: "Obtain Mjolnir"
+					type: "item"
+				}
+				{
+					id: "2DB4789DEB56FF9D"
+					item: {
+						Count: 1
+						id: "soulsweapons:pure_moonlight_greatsword"
+						tag: {
+							Damage: 0
+						}
+					}
+					title: "Obtain Pure Moonlight Greatsword"
+					type: "item"
+				}
+				{
+					id: "3B947A44F0C40AAE"
+					item: {
+						Count: 1
+						id: "soulsweapons:holy_moonlight_greatsword"
+						tag: {
+							Damage: 0
+						}
+					}
+					title: "Obtain Holy Moonlight Greatsword"
+					type: "item"
+				}
+				{
+					id: "7795554C06BFB948"
+					item: {
+						Count: 1
+						id: "soulsweapons:nightfall"
+						tag: {
+							Damage: 0
+						}
+					}
+					title: "Obtain Nightfall"
+					type: "item"
+				}
+				{
+					id: "64D9FB571D8B3CED"
+					item: {
+						Count: 1
+						id: "soulsweapons:nights_edge_item"
+						tag: {
+							Damage: 0
+						}
+					}
+					title: "Obtain Night's Edge"
+					type: "item"
+				}
+				{
+					id: "7DBAD0CE7767EE55"
+					item: {
+						Count: 1
+						id: "soulsweapons:shadow_assassin_scythe"
+						tag: {
+							Damage: 0
+						}
+					}
+					title: "Obtain Shadow Assassin Scythe"
+					type: "item"
+				}
+				{
+					id: "287FD1C2347F9E2C"
+					item: {
+						Count: 1
+						id: "soulsweapons:skofnung"
+						tag: {
+							Damage: 0
+						}
+					}
+					title: "Obtain Skofnung"
+					type: "item"
+				}
+				{
+					id: "25B42482CCA4D643"
+					item: {
+						Count: 1
+						id: "soulsweapons:soul_reaper"
+						tag: {
+							Damage: 0
+						}
+					}
+					title: "Obtain Soul Reaper"
+					type: "item"
+				}
+				{
+					id: "4833D376127ADF69"
+					item: {
+						Count: 1
+						id: "soulsweapons:whirligig_sawblade"
+						tag: {
+							Damage: 0
+						}
+					}
+					title: "Obtain Whirligig Sawblade"
+					type: "item"
+				}
+				{
+					id: "4C3023C2E06FA403"
+					item: {
+						Count: 1
+						id: "soulsweapons:sting"
+						tag: {
+							Damage: 0
+						}
+					}
+					title: "Obtain Sting"
+					type: "item"
+				}
+				{
+					id: "5ED3F788CF7EEB73"
+					item: {
+						Count: 1
+						id: "tide:starlight_bow"
+						tag: {
+							Damage: 0
+						}
+					}
+					title: "Obtain Starlight Bow"
+					type: "item"
+				}
+				{
+					id: "5783E692007F7BCD"
+					item: {
+						Count: 1
+						id: "mca:scythe"
+						tag: {
+							Damage: 0
+						}
+					}
+					title: "Obtain Scythe"
+					type: "item"
+				}
+				{
+					id: "067DC58E333897A0"
+					item: {
+						Count: 1
+						id: "mca:staff_of_life"
+						tag: {
+							Damage: 0
+						}
+					}
+					title: "Obtain Staff of Life"
+					type: "item"
+				}
+			]
+			title: "An Arsenal of Legends"
+			x: -9.5d
+			y: 2.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["236FBFC9D9E26440"]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			id: "1587EE669C4C767D"
+			optional: true
+			rewards: [
+				{
+					id: "008158B3F0DA373D"
+					item: "soulsweapons:lord_soul_rose"
+					type: "item"
+				}
+				{
+					id: "4969C37629CB0CA1"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "3FF1FEA5035699A4"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "66509A970EB814E3"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+			]
+			shape: "diamond"
+			subtitle: "&7Difficulty: &5Very Hard&r | Defeat the Returning Knight"
+			tasks: [{
+				entity: "soulsweapons:returning_knight"
+				entity_use_tag: false
+				entity_vis_cycle_seconds: 0.0f
+				entity_vis_enabled: false
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_slim_arms: false
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_tag_cycle_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				icon: {
+					Count: 1
+					id: "soulsweapons:nightfall"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "2BBE9AE9CBADB2A0"
+				title: "Defeat the Returning Knight"
+				type: "kill"
+				value: 1L
+			}]
+			title: "The \"Returning\" Knight"
+			x: -7.0d
+			y: 0.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["3CC54C0961C723C0"]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			id: "4210E8123018D61E"
+			optional: true
+			rewards: [
+				{
+					id: "6671F6B057EB8AF3"
+					item: "soulsweapons:lord_soul_void"
+					type: "item"
+				}
+				{
+					id: "428A61FED64A65B5"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "391A278D813DB531"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "52FE301C02F61A76"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+			]
+			shape: "diamond"
+			subtitle: "&7Difficulty: &5Very Hard&r | Defeat the Wither"
+			tasks: [{
+				entity: "minecraft:wither"
+				entity_use_tag: false
+				entity_vis_cycle_seconds: 0.0f
+				entity_vis_enabled: false
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_slim_arms: false
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_tag_cycle_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				icon: "minecraft:wither_rose"
+				id: "6BE48DB4132DC3C8"
+				title: "Defeat the Wither"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Purging the Three-Headed Blight"
+			x: -2.0d
+			y: -1.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["22EAD26D06F08837"]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			id: "173E532DF0BFBA06"
+			optional: true
+			rewards: [
+				{
+					id: "3F78045FE189CA98"
+					type: "xp"
+					xp: 400
+				}
+				{
+					command: "/playerstats @s add experience 400"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "2417F420B936DE69"
+					silent: true
+					title: "400 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "585D70DD23C7DE71"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+			]
+			shape: "diamond"
+			subtitle: "&7Difficulty: &5Very Hard&r | Defeat the Monarch of Chaos"
+			tasks: [{
+				entity: "soulsweapons:chaos_monarch"
+				entity_use_tag: false
+				entity_vis_cycle_seconds: 0.0f
+				entity_vis_enabled: false
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_slim_arms: false
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_tag_cycle_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				icon: {
+					Count: 1
+					id: "soulsweapons:chaos_robes"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "1089D6F6B514A472"
+				title: "Defeat the Monarch of Chaos"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Stilling the Chaotic Crown"
+			x: -2.0d
+			y: -5.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["58686D86BB16B567"]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			id: "3208B799E6157F2B"
+			optional: true
+			rewards: [
+				{
+					id: "4E1FA7C51E8862AD"
+					item: "soulsweapons:lord_soul_red"
+					type: "item"
+				}
+				{
+					id: "1D33FFD9E8C94BE9"
+					type: "xp"
+					xp: 300
+				}
+				{
+					command: "/playerstats @s add experience 300"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "1F035E9294213405"
+					silent: true
+					title: "300 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5ECE4C9B04D555BE"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+			]
+			shape: "diamond"
+			subtitle: "&7Difficulty: &5Very Hard&r | Defeat the Decaying King"
+			tasks: [{
+				entity: "soulsweapons:accursed_lord_boss"
+				entity_use_tag: false
+				entity_vis_cycle_seconds: 0.0f
+				entity_vis_enabled: false
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_slim_arms: false
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_tag_cycle_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				icon: {
+					Count: 1
+					id: "soulsweapons:crucible_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "562E7990B36AE5F5"
+				title: "Defeat the Decaying King"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Severing the Rotted Bloodline"
+			x: -9.0d
+			y: -3.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6BDFE7C33A64D5CB"]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			id: "2477DEEDE04F7E9C"
+			optional: true
+			rewards: [
+				{
+					id: "6D6DA50880CD3D64"
+					item: "soulsweapons:lord_soul_night_prowler"
+					type: "item"
+				}
+				{
+					id: "4BFA08FF5F1CB978"
+					type: "xp"
+					xp: 500
+				}
+				{
+					command: "/playerstats @s add experience 500"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "1894A6BCDD3CBCC2"
+					silent: true
+					title: "500 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7ABFFE7D54897EA1"
+					table_id: 4837476676751910490L
+					type: "choice"
+				}
+			]
+			shape: "diamond"
+			subtitle: "&7Difficulty: &4Extreme&r | Defeat the Night Prowler"
+			tasks: [{
+				entity: "soulsweapons:night_prowler"
+				entity_use_tag: false
+				entity_vis_cycle_seconds: 0.0f
+				entity_vis_enabled: false
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_slim_arms: false
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_tag_cycle_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				icon: {
+					Count: 1
+					id: "minecraft:lingering_potion"
+					tag: {
+						Potion: "minecraft:long_night_vision"
+					}
+				}
+				id: "4303D57726993639"
+				title: "Defeat the Night Prowler"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Hunting the Shadowed Beast"
+			x: -4.5d
+			y: -11.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["0E28E58FF863B6B1"]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			id: "360DF8DDE332F97C"
+			optional: true
+			rewards: [
+				{
+					id: "3CF86E1E2D5E69C7"
+					item: "soulsweapons:lord_soul_day_stalker"
+					type: "item"
+				}
+				{
+					id: "26D2930ECDEFB26D"
+					type: "xp"
+					xp: 500
+				}
+				{
+					command: "/playerstats @s add experience 500"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "45E3A4DD49C945D0"
+					silent: true
+					title: "500 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1C8B9A581FCD4C25"
+					table_id: 4837476676751910490L
+					type: "choice"
+				}
+			]
+			shape: "diamond"
+			subtitle: "&7Difficulty: &4Extreme&r | Defeat the Day Stalker"
+			tasks: [{
+				entity: "soulsweapons:day_stalker"
+				entity_use_tag: false
+				entity_vis_cycle_seconds: 0.0f
+				entity_vis_enabled: false
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_slim_arms: false
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_tag_cycle_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				icon: "minecraft:clock"
+				id: "4DBE1DBEE86FF370"
+				title: "Defeat the Day Stalker"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Quieting the Daylight Whispers"
+			x: -6.5d
+			y: -11.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["2F671B02991E2AB0"]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			id: "3F0C671D63DC5055"
+			optional: true
+			rewards: [
+				{
+					id: "6F2FD3F8AEF45359"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "2ACC7A21E87E862B"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5800F27A810F8F59"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+			]
+			shape: "diamond"
+			subtitle: "&7Difficulty: &cHard&r | Defeat the Night Lich"
+			tasks: [{
+				entity: "bosses_of_mass_destruction:lich"
+				entity_use_tag: false
+				entity_vis_cycle_seconds: 0.0f
+				entity_vis_enabled: false
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_slim_arms: false
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_tag_cycle_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				icon: "bosses_of_mass_destruction:soul_star"
+				id: "7A1B858C8AEF1A86"
+				title: "Defeat the Night Lich"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Shattering the Lunar Phylactery"
+			x: 0.5d
+			y: -10.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6008F110595F3E8B"]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			id: "5058236692284A45"
+			optional: true
+			rewards: [
+				{
+					id: "5C7AA5D33DB74651"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "102124C023759DD9"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "64813701B6FC2FA2"
+					table_id: 7733246273925847345L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			subtitle: "&7Difficulty: &5Very Hard&r | Defeat the Warden"
+			tasks: [{
+				entity: "minecraft:warden"
+				entity_use_tag: false
+				entity_vis_cycle_seconds: 0.0f
+				entity_vis_enabled: false
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_slim_arms: false
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_tag_cycle_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				icon: "minecraft:sculk_catalyst"
+				id: "077BB66E98333160"
+				title: "Defeat the Warden"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Evading the Blind Wrath"
+			x: 1.5d
+			y: -8.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["3B8D9CA27945AF16"]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			id: "13917A4AD8429E5E"
+			optional: true
+			rewards: [
+				{
+					id: "6DFF260E05D6F4A5"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "62FD0B81F8825590"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "74BB7B7733A043EA"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+			]
+			shape: "diamond"
+			subtitle: "&7Difficulty: &cHard&r | Defeat the Void Blossom"
+			tasks: [{
+				entity: "bosses_of_mass_destruction:void_blossom"
+				entity_use_tag: false
+				entity_vis_cycle_seconds: 0.0f
+				entity_vis_enabled: false
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_slim_arms: false
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_tag_cycle_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				icon: "bosses_of_mass_destruction:void_lily"
+				id: "42D4CD328E2F324B"
+				title: "Defeat the Void Blossom"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Uprooting the Dark Flora"
+			x: 2.5d
+			y: -8.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["54AA21F699CD456B"]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			id: "7856959EA8081056"
+			optional: true
+			rewards: [
+				{
+					id: "4E4ACE1178BF0369"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "33B670747F2DE311"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "57355CB4A42625AD"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+			]
+			shape: "diamond"
+			subtitle: "&7Difficulty: &5Very Hard&r | Conquer the Nether Gauntlet"
+			tasks: [{
+				entity: "bosses_of_mass_destruction:gauntlet"
+				entity_use_tag: false
+				entity_vis_cycle_seconds: 0.0f
+				entity_vis_enabled: false
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_slim_arms: false
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_tag_cycle_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				icon: "bosses_of_mass_destruction:blazing_eye"
+				id: "27C2C68AC44134A2"
+				title: "Conquer the Nether Gauntlet"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Surviving the Brimstone Trial"
+			x: 5.0d
+			y: 2.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1F80FE9885DCE3CD"]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			id: "584B96C410E406DE"
+			optional: true
+			rewards: [
+				{
+					id: "5724B3BEAEDA7CEE"
+					type: "xp"
+					xp: 500
+				}
+				{
+					command: "/playerstats @s add experience 500"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "14CFF1EA50989F14"
+					silent: true
+					title: "500 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "39FD2F5BFC0F1B5D"
+					table_id: 4837476676751910490L
+					type: "choice"
+				}
+			]
+			shape: "diamond"
+			subtitle: "&7Difficulty: &4Extreme&r | Defeat the Obsidilith"
+			tasks: [{
+				entity: "bosses_of_mass_destruction:obsidilith"
+				entity_use_tag: false
+				entity_vis_cycle_seconds: 0.0f
+				entity_vis_enabled: false
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_slim_arms: false
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_tag_cycle_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				icon: "bosses_of_mass_destruction:obsidian_heart"
+				id: "2C1B4D110B085A7C"
+				title: "Defeat the Obsidilith"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Fracturing the Volcanic Core"
+			x: 5.0d
+			y: -1.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["427B6D167385EFCD"]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			id: "7F6906AA69431BDD"
+			optional: true
+			rewards: [
+				{
+					id: "344F62E4AA18F8BB"
+					item: "soulsweapons:lord_soul_dark"
+					type: "item"
+				}
+				{
+					id: "68AECA0B3F49FC46"
+					type: "xp"
+					xp: 300
+				}
+				{
+					command: "/playerstats @s add experience 300"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "1AEEA86D61536285"
+					silent: true
+					title: "300 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0269D6622FC29B21"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+			]
+			shape: "diamond"
+			subtitle: "&7Difficulty: &5Very Hard&r | Defeat the Old Champion"
+			tasks: [{
+				entity: "soulsweapons:draugr_boss"
+				entity_use_tag: false
+				entity_vis_cycle_seconds: 0.0f
+				entity_vis_enabled: false
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_slim_arms: false
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_tag_cycle_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				icon: {
+					Count: 1
+					id: "paladins:iron_kite_shield"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "079042E4A13918C7"
+				type: "kill"
+				value: 1L
+			}]
+			title: "A Warrior's Final Rest"
+			x: -4.5d
+			y: -3.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["659F24F61B5671B5"]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			id: "612A2A9C5EC6530F"
+			optional: true
+			rewards: [
+				{
+					id: "75E2E43A3D9AC4E5"
+					item: "soulsweapons:lord_soul_white"
+					type: "item"
+				}
+				{
+					id: "1415E9070D65FB15"
+					type: "xp"
+					xp: 400
+				}
+				{
+					command: "/playerstats @s add experience 400"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "619A6EFC6BA57331"
+					silent: true
+					title: "400 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4DE704A77E920EBC"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+			]
+			shape: "diamond"
+			subtitle: "&7Difficulty: &5Very Hard&r | Defeat the Fallen Icon"
+			tasks: [{
+				entity: "soulsweapons:moonknight"
+				entity_use_tag: false
+				entity_vis_cycle_seconds: 0.0f
+				entity_vis_enabled: false
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_slim_arms: false
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_tag_cycle_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				icon: {
+					Count: 1
+					id: "soulsweapons:moonveil"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "0A7B5381C263B52C"
+				title: "Defeat the Fallen Icon"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Toppling the Broken Statue"
+			x: -6.5d
+			y: -3.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6C837C80FBA30017"
+			invisible: true
+			optional: true
+			tasks: [{
+				id: "2FB98AA7E857D0E4"
+				type: "checkmark"
+			}]
+			title: "LEAVE BLANK> JUST FOR POSITIONING"
+			x: -13.0d
+			y: 3.0d
+		}
+	]
+	title: "The Heralds of Indura"
+}

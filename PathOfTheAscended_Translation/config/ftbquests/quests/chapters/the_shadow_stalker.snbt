@@ -1,0 +1,656 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "the_shadow_stalker"
+	group: "37BB129C78134CD3"
+	icon: {
+		Count: 1
+		id: "rogues:iron_dagger"
+		tag: {
+			Damage: 0
+		}
+	}
+	id: "1A046CED9047E043"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["49E46FC33C7B7139"]
+			description: [
+				"\"Not every fight in &3Indura&r should be met head on. Some are won by a soft step, a patient hand, and a blade placed where &earmour&r does not cover."
+				""
+				"The way of the rogue demands light &earmour&r and &eweapons&r that move quickly. Daggers and sickles are small enough to &6hide&r, but sharp enough to decide a fight before it becomes loud."
+				""
+				"Do not confuse silence with safety. Silence only buys the first strike. Make it count.\""
+				""
+				"&bMore information: Induran Codex - Classes and Skill Sets, page 2 (The Eight Classes).&r"
+			]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "rogues:iron_dagger"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "05188F57671129EC"
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "Choose the Way of the Rogue"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: {
+					Count: 1
+					id: "rogues:iron_dagger"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "75FE2C2FEDF177A3"
+				title: "Choose the Way of the Rogue"
+				type: "advancement"
+			}]
+			title: "The Quiet Road"
+			x: 1.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["05188F57671129EC"]
+			description: [
+				"\"Heavy &earmour&r announces itself with every step. A rogue needs gear that moves quietly, bends easily, and does not catch on &estone&r, brush, or broken wood."
+				""
+				"Craft a full set of &eRogue Armour&r. Keep the straps flat and the edges dark. If a buckle clicks when walking, wrap it or replace it."
+				""
+				"This &earmour&r is not made to endure a long exchange. It is made to keep you alive until the first clean opening appears.\""
+				""
+				"&cLevel 10 Resilience is required to wear this armour, alongside level 10 Smithing to craft it.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "78104762F2C88B0A"
+			rewards: [
+				{
+					id: "52AEA83694A485A8"
+					item: {
+						Count: 1
+						id: "rogues:rogue_spell_book"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "6A94F8AE9103C2C6"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "6DCCC2ACD4AFCB05"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3475F27D5EB57239"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "rogues:rogue_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7B104762F2C88B0A"
+					stage: "pota_armory_78104762f2c88b0a"
+					team_reward: false
+					title: "Unlocks Cloth for Quiet Work in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Craft a Full Set of Rogue Armour"
+			tasks: [
+				{
+					id: "251576C4C51998D4"
+					item: {
+						Count: 1
+						id: "rogues:rogue_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "033355009B39C505"
+					item: {
+						Count: 1
+						id: "rogues:rogue_armor_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "427BDD345FB165FB"
+					item: {
+						Count: 1
+						id: "rogues:rogue_armor_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5AECF52EE8E9B2C7"
+					item: {
+						Count: 1
+						id: "rogues:rogue_armor_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Cloth for Quiet Work"
+			x: 1.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["78104762F2C88B0A"]
+			description: [
+				"\"&2Assassin &earmour&r is for work done close enough to smell the enemy's breath. It must move with the body and leave the hands free for quick, ugly work."
+				""
+				"Smith a full set of &eAssassin Armour&r. The chest should sit tight, the boots should land soft, and the gloves must not dull the grip on a blade."
+				""
+				"If the &earmour&r drags when crouching or turning, fix it before trusting it in the dark.\""
+				"&bSmithing: &eOverworld Upgrade Template&r + one piece of &eRogue Armour&r + &6Ink Sac&r = matching &eAssassin Armour&r. Repeat for all four pieces.&r"
+				"&cLevel 30 Resilience is required to wear this armour, alongside level 30 Smithing to perform the upgrade.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "251D493BF8F48C76"
+			rewards: [
+				{
+					id: "0927342EECF1C353"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "1E1EADB63C993691"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "08399BA55BF16C74"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "rogues:assassin_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7B1D493BF8F48C76"
+					stage: "pota_armory_251d493bf8f48c76"
+					team_reward: false
+					title: "Unlocks Assassin's Leathers in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Craft a Full Set of Assassin Armour"
+			tasks: [
+				{
+					id: "70B19469BCAD19D8"
+					item: {
+						Count: 1
+						id: "rogues:assassin_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4B430EC1E266F8EE"
+					item: {
+						Count: 1
+						id: "rogues:assassin_armor_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "67DCAD597EA5444D"
+					item: {
+						Count: 1
+						id: "rogues:assassin_armor_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "47F10C0C203459C0"
+					item: {
+						Count: 1
+						id: "rogues:assassin_armor_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Assassin's Leathers"
+			x: 1.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["251D493BF8F48C76"]
+			description: [
+				"\"&6Netherite&r is not quiet by nature, but thin pieces can be worked into assassin gear without ruining the step."
+				""
+				"Upgrade the &eAssassin Armour&r with &6netherite&r. Place the metal where a desperate strike is most likely to land, but keep the joints clear and the boots light."
+				""
+				"The point is not to become a wall. The point is to survive the mistake that follows a missed kill.\""
+				""
+				"&cLevel 50 Resilience is required to wear this armour, alongside level 50 Smithing to craft it.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "3F002FAB8795199E"
+			rewards: [
+				{
+					id: "533118A224256E3F"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "2614EFEA87768986"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6FF7D8F0769CADD4"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "rogues:netherite_assassin_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7B002FAB8795199E"
+					stage: "pota_armory_3f002fab8795199e"
+					team_reward: false
+					title: "Unlocks Assassin Armour Reinforced in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | Upgrade Your Assassin Armour to Netherite"
+			tasks: [
+				{
+					id: "680C171DAC27908B"
+					item: {
+						Count: 1
+						id: "rogues:netherite_assassin_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "762B9E6B64A19277"
+					item: {
+						Count: 1
+						id: "rogues:netherite_assassin_armor_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "357BA5156372D85E"
+					item: {
+						Count: 1
+						id: "rogues:netherite_assassin_armor_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0E83FDEC6528CC1B"
+					item: {
+						Count: 1
+						id: "rogues:netherite_assassin_armor_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Assassin Armour Reinforced"
+			x: 1.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["05188F57671129EC"]
+			description: [
+				"\"Rogue spellwork favours misdirection, speed, and the sudden opening made before an enemy understands what has happened."
+				""
+				"You will need to collect every &eRogue Spell&r and infuse them into the proper &ebook&r until all four unique spells are held within it. The &ebook&r keeps the methods together. The spells are what make the hand quicker than the eye."
+				""
+				"Use them sparingly. A trick repeated too often stops being a trick.\""
+			]
+			entity_vis_size: 1.0f
+			id: "29BB1C6235630D39"
+			optional: true
+			rewards: [
+				{
+					id: "1AB426D0BCBBF374"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "65B9FC4879714D38"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3CC96F27AA2CCC50"
+					table_id: 7733246273925847345L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &5Very Hard&r | Collect Every Rogue Spell"
+			tasks: [{
+				advancement: "rpg_series:spell_master_rogue"
+				criterion: ""
+				id: "12FB3B32B707CF92"
+				type: "advancement"
+			}]
+			title: "The Hidden Hand"
+			x: -1.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["05188F57671129EC"]
+			description: [
+				"\"&6Iron&r is heavy, but a small blade can still move quickly if the balance is right."
+				""
+				"Craft an &eIron Dagger&r or &eIron Sickle&r. Keep the edge narrow and the grip firm. A rogue &eweapon&r should turn easily in the hand without slipping free."
+				""
+				"Test it with short movements. Wide swings waste the very advantage the &eweapon&r gives.\""
+			]
+			entity_vis_size: 1.0f
+			id: "79CC952D6EC473F5"
+			rewards: [
+				{
+					id: "0492A650CB34578C"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "2238D4D27AA73037"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "68561896F293D29A"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "rogues:iron_dagger"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7BCC952D6EC473F5"
+					stage: "pota_armory_79cc952d6ec473f5"
+					team_reward: false
+					title: "Unlocks Iron in the Sleeve in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Craft an Iron Rogue Weapon"
+			tasks: [
+				{
+					id: "7C7A7B9F7FB0BBC9"
+					item: {
+						Count: 1
+						id: "rogues:iron_dagger"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "4C66037AC4800B35"
+					item: {
+						Count: 1
+						id: "rogues:iron_sickle"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "Iron in the Sleeve"
+			x: 1.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["79CC952D6EC473F5"]
+			description: [
+				"\"Armoured threats need sharper answers. &6Diamond&r holds a cruel edge and slips through gaps that &6iron&r may only scrape."
+				""
+				"Smith a &eDiamond Dagger&r or &eDiamond Sickle&r. Hone the edge cleanly and keep the point protected until it is needed."
+				""
+				"A small &eweapon&r with a perfect edge is worth more than a heavy &eweapon&r swung too late.\""
+				""
+				"&bSmithing: Overworld Upgrade Template + Iron Dagger or Iron Sickle + Diamond = the matching Diamond weapon.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "068F81BCB2AFCB5F"
+			rewards: [
+				{
+					id: "78A48960CF40B840"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "0BFA9CDB705D3724"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "34CF3F01190B77F7"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "rogues:diamond_dagger"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7B8F81BCB2AFCB5F"
+					stage: "pota_armory_068f81bcb2afcb5f"
+					team_reward: false
+					title: "Unlocks The Diamond Sting in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Craft a Diamond Rogue Weapon"
+			tasks: [
+				{
+					id: "0D52C067B4C33A51"
+					item: {
+						Count: 1
+						id: "rogues:diamond_dagger"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "1420692575C440B7"
+					item: {
+						Count: 1
+						id: "rogues:diamond_sickle"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "The Diamond Sting"
+			x: 1.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["068F81BCB2AFCB5F"]
+			description: [
+				"\"A rogue depends on an edge that can slip through stronger defences without forcing a slow, clumsy strike. Upgrade your &6diamond&r &eDagger&r or &eSickle&r to its matching &6Netherite&r form. Keep the reach and handling that suit you."
+				""
+				"A good strike is the one you can make and still escape from.\""
+			]
+			entity_vis_size: 1.0f
+			id: "02F64DF71E2B93C0"
+			rewards: [
+				{
+					id: "437EA73CA1BE42B7"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "3043C4D8CAD075F0"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "77BAD8BD3D8CD57F"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "rogues:netherite_dagger"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7BF64DF71E2B93C0"
+					stage: "pota_armory_02f64df71e2b93c0"
+					team_reward: false
+					title: "Unlocks Blackened Fangs in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Upgrade Your Rogue Weapon to Netherite"
+			tasks: [
+				{
+					id: "70197D4A637321DB"
+					item: {
+						Count: 1
+						id: "rogues:netherite_dagger"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "2BD80C76246BD537"
+					item: {
+						Count: 1
+						id: "rogues:netherite_sickle"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "Blackened Fangs"
+			x: 1.0d
+			y: 7.0d
+		}
+	]
+	title: "The Shadow Stalker"
+}

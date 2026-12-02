@@ -1,0 +1,28 @@
+{
+  "name": "Quest Book",
+  "icon": "minecraft:writable_book",
+  "category": "patchouli:path_begins",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(n)Kaelen's Journal$() is your guided route through Indura, from primitive survival to the unfinished work Kaelen left behind.$(br2)It is a companion, not a mandatory checklist. Follow a chapter when you need direction, or step away to build, travel or pursue your own goals.",
+      "title": "Your Progression Guide"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Kaelen's Logs are fragments of a journey that came before yours. Find them through exploration and major milestones to learn what Kaelen discovered, feared and left unresolved.$(br2)They are optional, but readers who follow the mystery will find their clues valuable.",
+      "title": "Kaelen's Logs"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The main chapters explain the world's progression and offer one-time rewards. Optional and repeatable Guild Jobs provide extra challenges and resources.$(br2)This Codex covers how systems work; use EMI for recipes and the Quest Book when you want a clear next objective.",
+      "title": "Quests and Repeatables"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The Journal also recognises milestones from Mebahel's Villager Quests: your first contract, helping a village repeatedly and travelling with a companion.$(br2)Village contracts have their own objectives and payment. Claim those in the villager interface, then collect any separate Journal milestone rewards.",
+      "title": "Village Quest Milestones"
+    }
+  ]
+}

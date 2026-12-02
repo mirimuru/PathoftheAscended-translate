@@ -1,0 +1,8 @@
+{
+  "attribute.name.generic.item_use_stamina_cost": "Item Use Stamina Cost",
+  "attribute.name.generic.stamina_regeneration": "Stamina Regeneration",
+  "attribute.name.generic.max_stamina": "Max Stamina",
+  "attribute.name.generic.stamina_regeneration_delay_threshold": "Stamina Regeneration Delay (Ticks)",
+  "attribute.name.generic.depleted_stamina_regeneration_delay_threshold": "Depleted Stamina Regeneration Delay (Ticks)",
+  "hud.message.staminaTooLow": ""
+}

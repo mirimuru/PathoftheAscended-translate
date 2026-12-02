@@ -1,0 +1,16 @@
+{
+	hide_tooltip: true
+	icon: "minecraft:raw_iron"
+	id: "5370F67135070AF0"
+	loot_size: 1
+	order_index: 62
+	rewards: [{
+		tags: [
+			"pota_dynamic_reward"
+			"pota_dynamic_very_hard_mineral"
+		]
+		type: "custom"
+	}]
+	title: "Very Hard Mineral Crate"
+	use_title: true
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Animal Materials",
+  "icon": "fleshz:hide",
+  "category": "patchouli:life_indura",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Animal material progression begins with $(n)Raw Hide$().$(br2)Many land animals drop Raw Hide, which can be prepared and dried into usable Leather. The following pages explain each processing step."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "fleshz:hide",
+      "text": "Raw Hide is an important animal material for leather progression.$(br2)Find and slay animals to gather Raw Hide. The larger the animal, the more Hide it will drop.",
+      "title": "Raw Hide"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "fleshz:prepared_hide",
+      "text": "Prepared Hide is made from Hide and Sugar. Raw Hide has to be prepared before it can be dried and turned into leather.",
+      "title": "Prepared Hide"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "fleshz:wood_rack",
+      "text": "The Wood Rack dries prepared hide, and after a period of time will cure into usable Leather.",
+      "title": "Wood Rack"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "fleshz:rotten_leather",
+      "text": "Two pieces of Rotten Flesh can be crafted into Rotten Leather, which can be dried into Hide, then prepared and dried into Leather.",
+      "title": "Rotten Leather"
+    }
+  ]
+}

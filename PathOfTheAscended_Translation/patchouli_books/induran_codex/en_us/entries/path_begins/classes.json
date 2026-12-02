@@ -1,0 +1,40 @@
+{
+  "name": "Classes & Skill Sets",
+  "icon": "minecraft:diamond_chestplate",
+  "category": "patchouli:path_begins",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "PotA features $(n)8 combat classes$(): Paladin, Priest, Wizard, Archer, Rogue, Warrior, Forcemaster, and Death Knight.$(br2)Your class supplies the skill set, spells or abilities, class equipment, and combat identity you begin building around.$(br2)A class is a foundation, not a prison."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "The Eight Classes",
+      "text": "$(li)Paladin: defensive holy combat$(li)Priest: healing and support$(li)Wizard: offensive spellcasting$(li)Archer: ranged precision$(li)Rogue: speed and close-range aggression$(li)Warrior: heavy melee combat$(li)Forcemaster: kinetic impact and control$(li)Death Knight: dark magic and sustain"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Changing Your Path",
+      "text": "Classes are not permanent. You can change class as your equipment, spells, or preferred playstyle changes.$(br2)Your class, LevelZ disciplines, equipment, and Skill Tree are separate layers of the same build. Changing one does not force the others to follow it."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Hybrid Builds",
+      "text": "Your class sets a starting identity, not a hard limit. The Ascendant Path, LevelZ, gear, Trinkets, and Gems can reinforce that role or push it in another direction.$(br2)Build around the playstyle you want, not the label you started with."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Respecialising Stats",
+      "text": "Use a $(n)Strange Potion$() to reset your LevelZ disciplines and rebuild your Stat Point allocation.$(br2)The Ascendant Path has a separate reset at the $(n)Waters of Lethe$()."
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "Related Chapters",
+      "entries": [
+        "patchouli:path_begins/sixfold_path"
+      ],
+      "text": "Read these entries for details and related mechanics."
+    }
+  ]
+}

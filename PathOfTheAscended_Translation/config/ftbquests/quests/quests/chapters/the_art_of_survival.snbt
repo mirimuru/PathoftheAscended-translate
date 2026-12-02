@@ -1,0 +1,3566 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "the_art_of_survival"
+	group: "6E78539B2E3F3FEC"
+	hide_quest_until_deps_visible: true
+	icon: {
+		Count: 1
+		id: "minecraft:iron_pickaxe"
+		tag: {
+			Damage: 0
+		}
+	}
+	id: "5ED8BE87464EE8C6"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5BC51974163631A1"]
+			description: [
+				"\"Whatever else you do, start with &6flint&r. I wasted most of my first morning trying to make the trees yield to bare hands. They did not."
+				""
+				"The safer place to look is &6gravel&r. Search &3riverbeds&r, &3shallow caves&r, and &3cuts in the hills&r, then work through it until you find a piece large enough to use."
+				""
+				"If &6gravel&r refuses to show itself, watch the ground for loose &6Stone Splitters&r. Two can be chipped together into a workable piece of &6Flint&r. It is rough work, but it is better than waiting for the land to hand you the perfect stone."
+				""
+				"Once you have &6Flint&r, take it to exposed stone and knap it until the edge fractures into sharp &6Flint Shards&r. Those little pieces are enough to begin.\""
+				""
+				"&bNeed more guidance? The Induran Codex explains first-day survival, early tools, and many of the systems in Path of the Ascended.&r"
+				""
+				"&bMore information: Induran Codex - First Steps, page 1.&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:flint"
+			id: "15ABAB95832BB358"
+			rewards: [
+				{
+					id: "2EEA531698D781E9"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "3119DDAC38F4E60C"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "519D781490215B20"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Locate gravel, acquire flint, and knap into shards"
+			tasks: [
+				{
+					entity_vis_cycle_seconds: 0.0f
+					entity_vis_enabled: false
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_slim_arms: false
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_tag_cycle_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					icon: "minecraft:gravel"
+					id: "3FED1A09FFD389F5"
+					observe_type: 0
+					optional_task: true
+					timer: 0L
+					title: "Locate some Gravel"
+					to_observe: "minecraft:gravel"
+					type: "observation"
+				}
+				{
+					id: "17174DCB8B280233"
+					item: "minecraft:flint"
+					title: "Acquire Flint from Gravel or chipping Splitters together"
+					type: "item"
+				}
+				{
+					id: "2EF6EABD6DE70F93"
+					item: "notreepunching:flint_shard"
+					title: "Knap the flint on a stone surface to acquire Flint Shards"
+					type: "item"
+				}
+			]
+			title: "The First Step"
+			x: -5.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["15ABAB95832BB358"]
+			description: [
+				"\"You need a workable handle next. Snap a branch from a tree or bush, strip a sapling, or gather a loose Stick from the ground."
+				""
+				"Bind a &6Flint Shard&r to it and you have a &eFlint Knife&r. Mine was ugly enough to embarrass a butcher, but it opened the door to fibre, hide, and half the other things I needed during those first days.\""
+				""
+				"&bClick an item task to inspect recipes, sources and other useful information when its recipe-view option is available.&r"
+				""
+				"&bMore information: Induran Codex - First Steps, page 9 (Your First Tool).&r"
+			]
+			entity_vis_size: 1.0f
+			icon: {
+				Count: 1
+				id: "notreepunching:flint_knife"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "24A56B402D963EE7"
+			rewards: [
+				{
+					id: "3353CC6F4AD91AD7"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "1259F6E6A7A91FB9"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "650B62081101A724"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Fashion a Flint Knife"
+			tasks: [
+				{
+					id: "79B8E868EB926ED1"
+					item: "minecraft:stick"
+					title: "Find and Acquire some Sticks"
+					type: "item"
+				}
+				{
+					id: "55D65975E81A8C46"
+					item: {
+						Count: 1
+						id: "notreepunching:flint_knife"
+						tag: {
+							Damage: 0
+						}
+					}
+					title: "Combine a Stick and Flint Shard to create a Flint Knife"
+					type: "item"
+				}
+			]
+			title: "The Weaver’s Knife"
+			x: -3.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1F542C02687A0A08"]
+			description: [
+				"\"Bare hands will not keep you alive for long. Before you push farther into the wild, make something you can trust when teeth or steel come out."
+				""
+				"Your first weapon does not bind you to an oath. Choose what feels natural now: a &6flint&r weapon for close work, a simple &eWand&r if you can already feel the pull of magic, or a &eBow&r if distance feels safer."
+				""
+				"I changed my own methods more than once. You can do the same. Make one reliable weapon before you leave the safety of your first camp, then learn what kind of fighter you are by surviving with it.\""
+			]
+			entity_vis_size: 1.0f
+			id: "3B196C34B3D7CAA2"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "execute at @p run summon zombie ^ ^ ^-10 {ArmorItems:[{},{},{},{id:\"minecraft:leather_helmet\",Count:1b}],PersistenceRequired:1b}"
+					elevate_perms: true
+					id: "10FE70BDE2A91517"
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/tellraw @s {\"text\":\"*I swear I heard something behind me...*\",\"color\":\"red\",\"italic\":false}"
+					elevate_perms: true
+					id: "1020584DE27F0433"
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "execute at @p run playsound minecraft:entity.zombie.ambient hostile @p ^ ^ ^-10 1 0.5"
+					elevate_perms: true
+					id: "7010179CE682226B"
+					silent: true
+					type: "command"
+				}
+				{
+					id: "492FB620B9A668EF"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "27812BC5F38D5CC7"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4D36E6D610E3D1AC"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Craft a Starter Weapon"
+			tasks: [
+				{
+					id: "2BA79AC19F59113B"
+					item: {
+						Count: 1
+						id: "rogues:flint_dagger"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "7EA74E68D386B9E9"
+					item: {
+						Count: 1
+						id: "archers:flint_spear"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "4CB35FA90CBA082E"
+					item: {
+						Count: 1
+						id: "berserker_rpg:flint_berserker_axe"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "40C31993D17493B5"
+					item: {
+						Count: 1
+						id: "paladins:acolyte_wand"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "1544C2E48790754A"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:wand_kelp"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "02C428D3A0182865"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:wand_clay"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "25E127AF484C77C7"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:wand_feather"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "1BB793FF33B4C88B"
+					item: {
+						Count: 1
+						id: "wizards:wand_novice"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "7F63943BAEF36437"
+					item: {
+						Count: 1
+						id: "minecraft:bow"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "6C15A791F0DCEBC4"
+					item: {
+						Count: 1
+						id: "archers:composite_longbow"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "The Prey"
+			x: 4.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3B196C34B3D7CAA2"]
+			description: [
+				"\"Sooner or later, survival asks you to hunt. Stone and timber can shelter you, but they cannot provide everything a body needs."
+				""
+				"Bring down one of the local animals and recover its &6Raw Hide&r. The first hide I carried home was ugly proof that I could provide for myself. Once cured, &6leather&r becomes armour, straps, packs, and a dozen other things that make the road less punishing."
+				""
+				"Bring the hide back intact. After that, you are ready to think beyond the next meal and decide what sort of path you mean to walk.\""
+				""
+				"&bThis quest is a progression milestone. Completing it unlocks Class Specific Quests, and Alchemy Quests. Milestone quests use the distinctive octagon shape.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "34DEE4A4247961D3"
+			rewards: [
+				{
+					auto: "enabled"
+					icon: "minecraft:smithing_table"
+					id: "5CD71217F7ED3EDE"
+					title: "Unlocks Class Quests"
+					type: "custom"
+				}
+				{
+					auto: "enabled"
+					icon: "minecraft:brewing_stand"
+					id: "5A59DC6AEAC86EA6"
+					title: "Unlocks Alchemy Quests"
+					type: "custom"
+				}
+				{
+					id: "78DB7D715DEE4D05"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "6421B43D0FC65138"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6AB96A39376BC109"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "fleshz:hide"
+					id: "3AAE8E79F1737B69"
+					stage: "pota_crafting_hide"
+					team_reward: false
+					title: "Unlocks Raw Hide Progression"
+					type: "gamestage"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			subtitle: "&7Difficulty: &aEasy&r | Kill an animal and collect some hide"
+			tasks: [{
+				id: "32A8C25555F608BF"
+				item: "fleshz:hide"
+				title: "Kill an animal and claim its raw Hide"
+				type: "item"
+			}]
+			title: "&bThe Predator&r"
+			x: 6.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["34DEE4A4247961D3"]
+			description: [
+				"\"&6Raw Hide&r spoils quickly if you leave it wet and untreated. Before it can become useful &6leather&r, it needs to be cured."
+				""
+				"Look along &3riverbanks&r and &3marshes&r for &6Sugar Cane&r. Crush the stalks into &6Sugar&r, then work it thoroughly into the &6Raw Hide&r. The grains draw out moisture and help preserve the skin, leaving you with &6Prepared Hide&r."
+				""
+				"Do not mistake prepared for finished. The skin still needs time and air before it will hold stitching without tearing.\""
+				""
+				"&bMore information: Induran Codex - Animal Materials, page 2 (Raw Hide).&r"
+			]
+			entity_vis_size: 1.0f
+			id: "75A08AE0B174D28D"
+			rewards: [
+				{
+					id: "49E4385DBA9E4ABD"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "50803B989676379A"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4FAD0E5DBF375DEC"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:crafting_table"
+					id: "0D9F86A4072D5ECB"
+					stage: "pota_crafting_prepared_hide"
+					team_reward: false
+					title: "Unlocks Prepared Hide Rewards in Crafter's Supplies"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Gather some sugar cane and prepare a Raw Hide"
+			tasks: [
+				{
+					count: 3L
+					id: "4992C3A2F004A129"
+					item: "minecraft:sugar_cane"
+					title: "Gather some Sugar Cane"
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "01FFB5DFEBA40390"
+					item: { Count: 3, id: "minecraft:sugar" }
+					title: "Refine the Canes into Sugar"
+					type: "item"
+				}
+				{
+					id: "472420BBE2819F8F"
+					item: "fleshz:prepared_hide"
+					title: "Combine the Sugar and Raw Hide to create Prepared Hide"
+					type: "item"
+				}
+			]
+			title: "Curing the Flesh"
+			x: 6.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["75A08AE0B174D28D"]
+			description: [
+				"\"&6Prepared Hide&r is still too green for armour or heavy straps. Build a &aDrying Rack&r from timber and sticks, mount it somewhere safe, and hang the hide where air can reach both sides."
+				""
+				"Leave it alone until the fibres stiffen and the damp has gone from the centre. I ruined more than one piece by being impatient. When it is ready, take it down and you will have proper &6Leather&r, tough enough for clothing, packs, and the first pieces of armour.\""
+				""
+				"&bMore information: Induran Codex - Animal Materials, page 3 (Prepared Hide).&r"
+			]
+			entity_vis_size: 1.0f
+			id: "12AEF414962EA5B1"
+			rewards: [
+				{
+					id: "7651895AF9597841"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "7489EA76F683AAC4"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7779BF4413373A87"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:crafting_table"
+					id: "29ECDDAA68988DE1"
+					stage: "pota_crafting_leather"
+					team_reward: false
+					title: "Unlocks Leather Rewards in Crafter's Supplies"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Craft a wooden Drying Rack and dry some Prepared Hide into Leather"
+			tasks: [
+				{
+					id: "41DC0C09619780A5"
+					item: "fleshz:wood_rack"
+					title: "Construct a Drying Rack"
+					type: "item"
+				}
+				{
+					id: "3CBCC4AE7E6BDF81"
+					item: "minecraft:leather"
+					title: "Hang and dry your Prepared Hide until it becomes Leather"
+					type: "item"
+				}
+			]
+			title: "The Drying Process"
+			x: 6.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["12AEF414962EA5B1"]
+			description: [
+				"\"The first &eLeather Armour&r I made was stiff, badly stitched, and smelled of smoke for weeks. I was still grateful for every piece of it."
+				""
+				"Cut your &6Leather&r into a full set: cap, tunic, leggings, and boots. It will not stop a heavy blade, but it will turn glancing blows, claws, and rough country that would otherwise leave you bleeding."
+				""
+				"Wear it before you range farther from shelter. A little protection changes how much room you have to make a mistake.\""
+			]
+			entity_vis_size: 1.0f
+			id: "59538BFABCEBFADD"
+			rewards: [
+				{
+					id: "46A3F2E679C7C130"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "51847A7D7BF4C3F3"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "62DF6E9A3ED55CB5"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Craft a set of Leather Armour"
+			tasks: [
+				{
+					id: "1C78754A40E63186"
+					item: {
+						Count: 1
+						id: "minecraft:leather_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "35B648510296E781"
+					item: {
+						Count: 1
+						id: "minecraft:leather_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "046B17385AB3DAA0"
+					item: {
+						Count: 1
+						id: "minecraft:leather_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2DD0997EC94967FC"
+					item: {
+						Count: 1
+						id: "minecraft:leather_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Outfitted for Survival"
+			x: 6.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["34DEE4A4247961D3"]
+			description: [
+				"\"Your knife and axe will see you through the first day, but they cannot do much against solid stone. Before you start digging in earnest, make a &eFlint Pickaxe&r and a &eFlint Shovel&r."
+				""
+				"Fit sharp &6Flint Shards&r to sturdy wooden handles, binding the heads firmly in place. Use the shovel to move soil, &6gravel&r and &6clay&r, and the pickaxe to work exposed stone once your Mining skill allows it."
+				""
+				"They're rough tools, but they'll get you below the surface. I would have saved myself a great deal of wasted effort if I'd made them sooner.\""
+			]
+			entity_vis_size: 1.0f
+			id: "1E549F7B0CC944E0"
+			rewards: [
+				{
+					auto: "enabled"
+					icon: "minecraft:anvil"
+					id: "0A8DB4C209AD66F8"
+					title: "Unlocks Advanced Survival Quests"
+					type: "custom"
+				}
+				{
+					id: "3A6F61C2BE82A86E"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "22392411F2EBAF57"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3D5CA0FC01DABFB3"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			subtitle: "&7Difficulty: &aEasy&r | Craft a Flint Pickaxe and Shovel"
+			tasks: [
+				{
+					id: "18D5748CBD89840F"
+					item: {
+						Count: 1
+						id: "notreepunching:flint_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "01C89EFF275B2D75"
+					item: {
+						Count: 1
+						id: "notreepunching:flint_shovel"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&bTeeth to Bite the Earth&r"
+			x: 8.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["0F63DF8DCF177780"]
+			description: [
+				"\"After a few nights on the ground, even a poor bed begins to sound luxurious. Gather three blocks of &6Wool&r and some wooden &6Planks&r, then lay them together into a proper &eBed&r."
+				""
+				"Keep it inside a shelter if you can. Sleeping there carries you through the night, and using the bed sets the place where you will awaken if death finds you. I learned to choose that place carefully; an exposed camp is a miserable welcome after a bad fight."
+				""
+				"Build somewhere you can return to. You'll be glad of it.\""
+				""
+				"&bMore information: Induran Codex - First Steps, page 1.&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:white_bed"
+			id: "647BD85A578E7003"
+			optional: true
+			rewards: [
+				{
+					id: "6E30705E8E026840"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "209341AA49111F00"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5812A07D04667721"
+					table_id: 2434854630311904583L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &aEasy&r | Construct a Bed"
+			tasks: [{
+				id: "4F4A615E5079C4F9"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "minecraft:beds"
+					}
+				}
+				title: "Any #minecraft:beds"
+				type: "item"
+			}]
+			title: "A Place to Rest"
+			x: 4.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["647BD85A578E7003"]
+			description: [
+				"\"A bed is worth having, but carrying your home with you isn't always possible. On a long journey you may need to sleep far from the place you mean to return to."
+				""
+				"Stitch your &6Wool&r into a portable &eSleeping Bag&r and keep it in your travelling pack. It lets you pass the night without changing the place where you will awaken after death. A bed will move that point; a sleeping bag will not."
+				""
+				"I wish I'd known the difference before my first long expedition.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "comforts:sleeping_bag_white"
+			id: "4CBB498FF0648E65"
+			optional: true
+			rewards: [
+				{
+					id: "4CE02A8D271AC306"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "68B5436E344CB49B"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "51C71B0B6BB759AC"
+					table_id: 2434854630311904583L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &aEasy&r | Craft a Sleeping Bag"
+			tasks: [{
+				id: "322E7E5BFA77D03B"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "comforts:sleeping_bags"
+					}
+				}
+				title: "Craft any Sleeping Bag"
+				type: "item"
+			}]
+			title: "Asleep Under the Stars"
+			x: 5.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["647BD85A578E7003"]
+			description: [
+				"\"Sometimes you need the night rather than the day. Certain plants open after dusk, and more than a few dangerous creatures wait for the sun to leave before showing themselves."
+				""
+				"A &eHammock&r gives you a way to sleep through daylight without moving the place your soul returns to after death. Forge the &eRope and Nails&r, stretch the sling between two firm supports, and keep it somewhere secure."
+				""
+				"I thought it was an indulgence until I needed to leave camp at dusk with a full day of rest behind me. After that, I stopped laughing at it.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "comforts:hammock_white"
+			id: "283DEB4CA39B95A9"
+			optional: true
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/tellraw @s {\"text\":\"*Resting through daylight could make the night useful.*\",\"color\":\"aqua\",\"italic\":false}"
+					elevate_perms: true
+					id: "55A50F366421C992"
+					silent: true
+					type: "command"
+				}
+				{
+					id: "7D7C4DC72537359D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "78CE36A7CBF1C1D8"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1628FDC5BD327FE1"
+					table_id: 2434854630311904583L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &aEasy&r | Craft a Hammock, Rope, and Nails"
+			tasks: [
+				{
+					id: "4C494CA366F3B4BB"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "comforts:hammocks"
+						}
+					}
+					title: "Craft any Hammock"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "393CFA32329B4417"
+					item: { Count: 2, id: "comforts:rope_and_nail" }
+					title: "Craft 2 Rope and Nails"
+					type: "item"
+				}
+			]
+			title: "Chasing the Shadows"
+			x: 4.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["1E549F7B0CC944E0"]
+			description: [
+				"\"Foraging works until the land decides not to provide what you need. A &eFlint Hoe&r gives you the first real answer to that uncertainty."
+				""
+				"Work the soil beside water and make room for crops of your own. A hoe also lets you harvest many wild crops cleanly instead of tearing everything out by the roots, which means less replanting and fewer wasted seeds."
+				""
+				"Once you can make food grow where you choose, hunger stops setting the route for every journey.\""
+				""
+				"&bThis quest is a progression milestone. Completing it unlocks Farming Quests. Milestone quests use the distinctive octagon shape.&r"
+				""
+				"&bMore information: Induran Codex - Farming and Seasons, page 1 (Farming in Indura).&r"
+			]
+			entity_vis_size: 1.0f
+			id: "6C3443C97A930035"
+			rewards: [
+				{
+					auto: "enabled"
+					icon: "minecraft:wheat"
+					id: "103BB9C52FE59D64"
+					title: "Unlocks Farming Quests"
+					type: "custom"
+				}
+				{
+					id: "6C118CE85E803715"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "622E32A05E835B59"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "28DED71E139E934B"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			subtitle: "&7Difficulty: &aEasy&r | Craft a Flint Hoe"
+			tasks: [{
+				id: "20AAA6DAA2A9E3DF"
+				item: {
+					Count: 1
+					id: "notreepunching:flint_hoe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "&bThe Turning of the Soil&r"
+			x: 8.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["52E8271C1C620625"]
+			description: [
+				"\"This is where survival begins. I cannot promise these notes will make the first nights easy, but they should keep you from repeating every mistake I made."
+				""
+				"You may be wondering where you are. We call this place &3Indura&r. I never learned whether the name came from having to endure it, or from the way everything here seems determined to last forever. The scholars who might have answered that question are long gone."
+				""
+				"Speculation can wait. For now, find shelter, gather supplies, learn what the land will give you, and make yourself difficult to kill. There will be time for greater questions once you have earned another sunrise."
+				""
+				"Let us start with the things that kept me alive.\""
+				""
+				"&bYou can pin quests using the pin icon in the top-right corner of a quest window. Pinned objectives are shown on your HUD, and may prove useful to keep track of currently active quests.&r"
+			]
+			disable_toast: true
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			icon: "minecraft:flint"
+			id: "5BC51974163631A1"
+			rewards: [
+				{
+					auto: "enabled"
+					icon: {
+						Count: 1
+						id: "zenith:gem"
+						tag: {
+							affix_data: {
+								rarity: "zenith:ancient"
+							}
+							gem: "zenith:overworld/royalty"
+						}
+					}
+					id: "4A8FFDB9009752FA"
+					title: "Unlocks Gear Enhancement Quests"
+					type: "custom"
+				}
+				{
+					auto: "enabled"
+					icon: "minecraft:map"
+					id: "26B8315AEC2F45BC"
+					title: "Unlocks Exploration Quests"
+					type: "custom"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "Basic Survival Quests"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				disable_toast: true
+				icon: "minecraft:flint"
+				id: "48C6FA98E6D2AB6C"
+				title: "Basic Survival Quests Unlocked"
+				type: "advancement"
+			}]
+			title: "&bBasic Survival&r"
+			x: -8.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3B196C34B3D7CAA2"]
+			description: [
+				"\"You will need &6Wool&r before you can make a place to sleep. Find sheep on the open plains and collect their wool. You can hunt them, or use shears if you have managed to make a pair. Gather three blocks in all."
+				""
+				"If sheep are scarce, spiders leave &6String&r behind. Gather enough of it and weave it into wool instead. I would rather face a sheep than a spider after dark, but the choice may not always be yours."
+				""
+				"Keep the wool dry and set it aside. Soon enough you'll have somewhere better to rest than the bare ground.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:white_wool"
+			id: "0F63DF8DCF177780"
+			optional: true
+			rewards: [
+				{
+					id: "0CC6EF584C189A22"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "5F547B6684D84D8A"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "73FD8965D9D21999"
+					table_id: 2434854630311904583L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &aEasy&r | Gather 3 Wool Blocks"
+			tasks: [{
+				count: 3L
+				id: "700AE930529BBF92"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "minecraft:wool"
+					}
+				}
+				title: "Gather 3 of any wool"
+				type: "item"
+			}]
+			title: "Threads of the Restless"
+			x: 4.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["473DEB3CCF99D989"]
+			description: [
+				"\"Wandering forever is a poor survival plan. Sooner or later the cold wins, your supplies become impossible to organise, or something in the dark learns your habits."
+				""
+				"Claim a piece of ground and put a roof over it. A proper shelter gives you somewhere to store what you have earned, work without watching every shadow, and decide where the next road begins."
+				""
+				"If you are not ready to build much yet, make use of my old Tent. It is crude, but it carried me through more wet nights than I care to remember, and it leaves room for a &eSleeping Bag&r when the road runs long.\""
+				""
+				"&bThis quest is a progression milestone. Completing it unlocks Building Quests. Milestone quests use the distinctive octagon shape.&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:oak_door"
+			id: "3393CF2573AE2017"
+			rewards: [
+				{
+					auto: "enabled"
+					icon: "minecraft:bricks"
+					id: "6A9160DB8934D5E3"
+					title: "Unlocks Building Quests"
+					type: "custom"
+				}
+				{
+					id: "29523705A08D1788"
+					item: "simplytents:zip_tent"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			subtitle: "A roof before the moon"
+			tasks: [{
+				id: "0BA4C80125D5B616"
+				title: "Time to Build!"
+				type: "checkmark"
+			}]
+			title: "&bShelter and Sanctuary&r"
+			x: 0.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["15ABAB95832BB358"]
+			description: [
+				"&6&lDYNAMIC QUEST REWARDS&r"
+				""
+				"Some quests award a &eTiered Reward&r."
+				""
+				"Each crate rolls &eweighted, random items&r. Higher-tier quests offer more rewards and stronger possibilities."
+				""
+				"&dYour progression matters!&r New items can enter the pools as you complete quests and discover new content."
+				""
+				"&6&lWHAT'S INSIDE EACH CRATE?&r"
+				""
+				"&6Chef &7- Meat, crops, cooking ingredients and unlocked meals."
+				""
+				"&aHomesteading &7- Seeds, crops, compost and farming supplies."
+				""
+				"&eArchitect &7- Wood, stone and building materials."
+				""
+				"&3Mineral &7- Coal, ores, metals and jewellery gemstones."
+				""
+				"&fCrafter's Supplies &7- String, hide, leather, flint and rope."
+				""
+				"&bFishing &7- Bait, fish and rare ocean treasures."
+				""
+				"&cHealing &7- Bandages, healing potions and golden apples."
+				""
+				"&dScholar &7- Books, XP bottles, runic dust and tablets."
+				""
+				"&4Hunter &7- Arrows, monster drops and rare hunting materials."
+				""
+				"&6Merchant &7- Coins and occasional money bags."
+				""
+				"&5Alchemist &7- Brewing ingredients and potions."
+				""
+				"&9Armory &7- Weapons and armour from your unlocked sets."
+				""
+				"&3Gemologist &7- Zenith gems of unlocked rarities."
+				""
+				"&5Reforger &7- Zenith materials, sigils and rare affixed gear."
+				""
+				"&dArtificer &7- An artifact plus crafting supplies. &8(Very Hard+)"
+				""
+				"&7Exact drops are random; rarer rewards depend on the quest tier and your progress."
+				""
+				"&a&lRemember to claim your rewards after each quest!&r"
+			]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			icon: "minecraft:trapped_chest"
+			id: "5B46FD4D2104DED5"
+			rewards: [
+				{
+					id: "3E0E7F06A91D0AD1"
+					type: "xp"
+					xp: 5
+				}
+				{
+					command: "/playerstats @s add experience 5"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "6E0F9E959DF1F2DE"
+					silent: true
+					title: "5 LevelZ Experience"
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			tasks: [{
+				id: "442A4F48ED1B2203"
+				type: "checkmark"
+			}]
+			title: "&bQuest Loot Rewards&r"
+			x: -5.5d
+			y: -3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5B6B6963B6243CAC"
+			shape: "octagon"
+			size: 1.25d
+			subtitle: "Welcome to Path of the Ascended!"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "minecraft:grass_block"
+				id: "7BE0FB94430C063D"
+				title: "Awaken in the land of Indura"
+				type: "advancement"
+			}]
+			title: "So, You're Finally Awake..."
+			x: -14.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["5B6B6963B6243CAC"]
+			description: [
+				"\"My name is... was, Kaelen. I write these words because I refuse to let the dark erase the fact that I was here. That I existed."
+				""
+				"I am sitting at the edge of a precipice, staring into an endless field of stars beyond the final gate. This is the &3End&r of my journey. The way is open, and I know in my bones that I may not return from whatever waits beyond."
+				""
+				"If I fail, this ink will be my final act of defiance. I am binding this journal to the very fabric of this world with what strength I have left, with one instruction: find the next soul who wakes hollow-eyed and nameless beneath the same sky that greeted me."
+				""
+				"I know the confusion in your mind. I know the panic that comes with remembering too little and needing too much. I spent a long time stumbling through the dark, relearning skills I should have known."
+				""
+				"Within these pages are the things I learned. Use them."
+				""
+				"I leave you my guidance and my knowledge. The strength, however... that you must find for yourself."
+				""
+				"Pick yourself up. Dust yourself off. It is time for your first steps.\""
+				""
+				"&bIf you feel lost, consult The Induran Codex awarded from this quest. It explains first-day survival, early tools, and the many custom systems used in Indura.&r"
+			]
+			disable_toast: true
+			entity_vis_size: 1.0f
+			icon: "waystones:return_scroll"
+			id: "52E8271C1C620625"
+			rewards: [
+				{
+					auto: "enabled"
+					icon: "minecraft:flint"
+					id: "60C3119C9B18BD9A"
+					title: "Unlocks Basic Survival Quests"
+					type: "custom"
+				}
+				{
+					auto: "invisible"
+					command: "/tellraw @s {\"text\":\"*I have the journal now. I need to keep moving.*\",\"color\":\"green\",\"italic\":false}"
+					elevate_perms: true
+					id: "0E4B41B834093B6A"
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					icon: "fieldguide:page"
+					id: "7C149117FBD7F065"
+					title: "Unlocks Kaelen's Logs"
+					type: "custom"
+				}
+				{
+					auto: "enabled"
+					id: "384AAC42D8F9D978"
+					item: {
+						Count: 1
+						id: "patchouli:guide_book"
+						tag: {
+							"patchouli:book": "patchouli:induran_codex"
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 2.0d
+			subtitle: "If you find this... read me."
+			tasks: [{
+				id: "2520C5D1D3E36AC6"
+				title: "I'm ready..."
+				type: "checkmark"
+			}]
+			title: "To Those Who Come After"
+			x: -11.5d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"5B6B6963B6243CAC"
+				"52E8271C1C620625"
+			]
+			description: [
+				"These are the default controls for Path of the Ascended. You can change any of them in Options > Controls > Key Binds."
+				""
+				"Common defaults:"
+				""
+				"&b- G = Open the Quest Book.&r"
+				"&b- TAB = Open/close your inventory.&r"
+				"&b- SHIFT = Toggle sprint.&r"
+				"&b- CONTROL = Hold to crouch.&r"
+				"&b- M = Open the atlas.&r"
+				"&b- C = Combat roll.&r"
+				"&b- B = Open your backpack, if equipped.&r"
+				"&b- K = Open the Level Screen.&r"
+				"&b- P = Open the Skill Tree.&r"
+				"&b- J = Open the Field Guide.&r"
+				"&b- Z = Zoom with a spyglass, if equipped.&r"
+				"&b- T = Open your Toolbelt, if equipped.&r"
+				"&b- F = Swap between 3rd and 1st person combat cameras.&r"
+				""
+				"Additional controls are available, and some are intentionally unbound. Adjust them to suit your own layout."
+			]
+			disable_toast: true
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			icon: "mcwwindows:key"
+			id: "708BFD5CE1A0D708"
+			shape: "gear"
+			size: 2.0d
+			subtitle: "Common controls and shortcuts"
+			tasks: [{
+				id: "4BF508DD1C406FD7"
+				title: "Understood!"
+				type: "checkmark"
+			}]
+			title: "&bDefault Keybinds&r"
+			x: -14.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"5B6B6963B6243CAC"
+				"52E8271C1C620625"
+			]
+			description: [
+				"Quests in the journal use six main shapes. Each one tells you what kind of quest it is."
+				""
+				"&b- Rounded Square = Mainline progression quest. Usually has a task to complete and moves the chapter forward.&r"
+				""
+				"&b- Circle = Optional quest. Extra goals and rewards that aren't usually needed to finish a chapter.&r"
+				""
+				"&b- Diamond = Repeatable quest. An optional quest you can complete as many times as you like for more rewards.&r"
+				""
+				"&b- Hexagon = Informational quest. Introduces a mechanic, system, or chapter. Usually just needs to be read.&r"
+				""
+				"&b- Gear = Technical information. Used when a game mechanic or mod needs a clearer explanation than lore alone can give.&r"
+				""
+				"&b- Octagon = Milestone quest. Marks important progress and often unlocks new chapters.&r"
+			]
+			disable_toast: true
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			icon: "supplementaries:cog_block"
+			id: "724E2CF6DFDAEE99"
+			shape: "gear"
+			size: 2.0d
+			subtitle: "How to read quest shapes"
+			tasks: [{
+				id: "716488684EB97C79"
+				title: "Understood!"
+				type: "checkmark"
+			}]
+			title: "&bQuest Shapes!&r"
+			x: -14.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["24A56B402D963EE7"]
+			description: [
+				"\"Nature will not provide glue, so you need something that can bind wood and stone together. Use your &eFlint Knife&r on tall grass, reeds, and wild sprouts to gather tough &6Plant Fibre&r."
+				""
+				"Twist the fibres into &6Plant String&r. It is crude, but strong enough to lash &6Flint&r to a wooden handle."
+				""
+				"With that binding you can make your first &eFlint Axe&r. Treat it well. Until you can work heavier materials, that little axe is the difference between collecting fallen sticks and actually taking timber from the forest.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "notreepunching:plant_fiber"
+			id: "384DF87FE10BBA1D"
+			rewards: [
+				{
+					id: "0A9D6B3527DC3825"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "6E4499CA4BBF343B"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6D903492AAAB45D8"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Gather 4 Plant Fibers and craft 1 Plant String, then craft a Flint Axe"
+			tasks: [
+				{
+					count: 4L
+					id: "251F0B7053C386D7"
+					item: { Count: 4, id: "notreepunching:plant_fiber" }
+					title: "Use your knife to cut grasses and gather 4 Plant Fibre"
+					type: "item"
+				}
+				{
+					id: "795ADD68D25C47FF"
+					item: "notreepunching:plant_string"
+					title: "Weave the Plant Fibres together to craft a Plant String"
+					type: "item"
+				}
+				{
+					id: "6D68AF0633F9F77D"
+					item: {
+						Count: 1
+						id: "notreepunching:flint_axe"
+						tag: {
+							Damage: 0
+						}
+					}
+					title: "Combine a Flint Shard, Stick, and Plant String to make a crude Flint Axe"
+					type: "item"
+				}
+			]
+			title: "Binding the World"
+			x: -1.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["384DF87FE10BBA1D"]
+			description: [
+				"\"The trees here are stubborn things, with &6iron&r-hard rings that make a knife nearly useless. This is what the &eFlint Axe&r was for."
+				""
+				"Once the trunk finally yields, turn the &6Logs&r into workable &6Planks&r. Four &6Planks&r are enough to make a &aCrafting Table&r, the first proper work surface you can call your own."
+				""
+				"Wood becomes shelter, fuel, tools, storage, and half the things that follow. Gather enough to work with, but remember that daylight is also a resource.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:oak_log"
+			id: "473DEB3CCF99D989"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/tellraw @s {\"text\":\"*I should make a weapon. Whatever I heard did not sound friendly.*\",\"color\":\"red\",\"italic\":false}"
+					elevate_perms: true
+					id: "16E4B971176D0DEB"
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound minecraft:entity.zombie.ambient master @p ~ ~ ~ 0.5 0.5"
+					elevate_perms: true
+					id: "5D29131E0279D299"
+					silent: true
+					type: "command"
+				}
+				{
+					id: "75A9F2187775B2F7"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "5AF8047692CFD191"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7022DD619456B737"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Fell a tree, and convert the Log into Planks, then fashion a Crafting Table"
+			tasks: [
+				{
+					icon: "minecraft:oak_log"
+					id: "78DEBB59B72386E3"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "minecraft:logs"
+						}
+					}
+					title: "Chop down any tree and gather the logs"
+					type: "item"
+				}
+				{
+					count: 4L
+					icon: "minecraft:oak_planks"
+					id: "134F0AACE8427C4A"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "minecraft:planks"
+						}
+					}
+					title: "Craft a Log into 4 Planks"
+					type: "item"
+				}
+				{
+					id: "141A5E98104F284F"
+					item: "minecraft:crafting_table"
+					title: "Fashion the Planks into a Crafting Table"
+					type: "item"
+				}
+			]
+			title: "The Giant's Toll"
+			x: 0.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1E549F7B0CC944E0"]
+			description: [
+				"\"If you want to make vessels and pottery, look for &6Clay&r where water meets the earth. I found my first deposit along a riverbed, half-hidden among sand and &6gravel&r."
+				""
+				"Search the shallows of rivers and streams for smooth grey-blue blocks. Dig them out to recover &6Clay Balls&r, but mind the current while you work. It is easy to forget how deep the water is when you're staring at the riverbed.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:clay"
+			id: "27E7AB62E8BA2DAF"
+			optional: true
+			rewards: [
+				{
+					id: "0B7841EF4A549F9D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "29E89CE6349B847E"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6FCF7D20D66995F2"
+					table_id: 2434854630311904583L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &aEasy&r | Locate and gather some natural Clay"
+			tasks: [
+				{
+					entity_vis_cycle_seconds: 0.0f
+					entity_vis_enabled: false
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_slim_arms: false
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_tag_cycle_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					icon: "minecraft:clay"
+					id: "32032CB61AC3B923"
+					observe_type: 0
+					timer: 0L
+					title: "Locate some natural Clay"
+					to_observe: "minecraft:clay"
+					type: "observation"
+				}
+				{
+					id: "08640BDBED52A886"
+					item: "minecraft:clay_ball"
+					title: "Gather Clay Balls"
+					type: "item"
+				}
+			]
+			title: "Earth and Water"
+			x: 8.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["27E7AB62E8BA2DAF"]
+			description: [
+				"\"Raw &6Clay&r is easy to shape, but there is still some work between digging it from a riverbed and making usable pottery. Press your &6Clay Balls&r together into unfired &6Clay Bricks&r."
+				""
+				"Those pieces can be shaped into simple vessels, including a &eClay Bucket&r or a &eFlower Pot&r. If you want building bricks instead, fire the clay first. For now, make at least one raw brick so you have something to work with.\""
+			]
+			entity_vis_size: 1.0f
+			id: "2DCA67C654BA9928"
+			optional: true
+			rewards: [
+				{
+					id: "7BC8F3D44D249ADD"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "6FF306EC51FA271E"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "501AB7441358C48B"
+					table_id: 2434854630311904583L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &aEasy&r | Craft a Clay Brick"
+			tasks: [{
+				id: "1E693DBCD01788BA"
+				item: "notreepunching:clay_brick"
+				title: "Craft a Clay Brick"
+				type: "item"
+			}]
+			title: "Shaping the Earth"
+			x: 8.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["2DCA67C654BA9928"]
+			description: [
+				"\"A vessel shaped from wet &6Clay&r isn't ready to carry anything yet. It needs firing before you can put it to work."
+				""
+				"Shape the clay into a &eClay Bucket&r, a &eFlower Pot&r, or a &eSmall Ceramic Vessel&r. Then fire the unfired piece in a &akiln&r or &aFurnace&r until the clay hardens. Only after that do you have a usable container."
+				""
+				"Start with whichever vessel will help your camp most. You don't need a collection of pottery to learn the craft, though once you have a steady supply of clay, making more is worthwhile.\""
+			]
+			entity_vis_size: 1.0f
+			id: "2811E80B705CA97A"
+			optional: true
+			rewards: [
+				{
+					id: "2D350EBDCEC4615F"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "16D4F07E3C77F1D0"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0DDAB19AB9F794A9"
+					table_id: 7953085469394052508L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &eModerate&r | Craft a piece of Raw Pottery and Fire it"
+			tasks: [
+				{
+					id: "491947E3335AEC1B"
+					item: "notreepunching:ceramic_small_vessel"
+					optional_task: true
+					title: "Craft and fire a Small Ceramic Vessel"
+					type: "item"
+				}
+				{
+					id: "5576D05D1A1AD9A0"
+					item: "notreepunching:ceramic_bucket"
+					optional_task: true
+					title: "Craft and fire a Ceramic Bucket"
+					type: "item"
+				}
+				{
+					id: "7B4BB2BB4C55682C"
+					item: "minecraft:flower_pot"
+					optional_task: true
+					title: "Craft and fire a Flower Pot"
+					type: "item"
+				}
+			]
+			title: "Trial by Fire"
+			x: 8.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["75A08AE0B174D28D"]
+			description: [
+				"\"Small wounds become serious when you are cold, tired, and days from a safe &ebed&r. I learned very quickly to carry something clean enough to bind them before they became a larger problem."
+				""
+				"Layer &6Paper&r with strong fibre and tie it into a &eCloth Bandage&r. Spider silk works, as does the &6Plant String&r you have already learned to make."
+				""
+				"Keep several in your pack. When blood is running and your hands are shaking, you do not want to discover that the dressing you meant to make is still sitting on a workbench at home.\""
+				""
+				"&bBandages immediately begin passive health regeneration. Better bandages can improve the regeneration rate and cleanse harmful effects such as Poison or Wither.&r"
+				""
+				"&bMore information: Induran Codex - Healing and Recovery, page 4 (Bandages).&r"
+			]
+			entity_vis_size: 1.0f
+			id: "2E827EB0385C37BC"
+			rewards: [
+				{
+					id: "78EF5F98E17EF32A"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "7BDD557AD7AEAF54"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "22F5138C335CD5BC"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:golden_apple"
+					id: "441FF3D2FA8497F1"
+					stage: "pota_healing_cloth_bandage"
+					team_reward: false
+					title: "Healing Progress: Cloth Bandage"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Craft a Cloth Bandage"
+			tasks: [{
+				id: "1C7837FE2857CB7F"
+				item: "passiveregen_bandages:cloth_bandage"
+				title: "Craft a Cloth Bandage"
+				type: "item"
+			}]
+			title: "The Field Medic’s Necessity"
+			x: 6.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["52E8271C1C620625"]
+			description: [
+				"The quest you just completed unlocked the first of Kaelen's &6Logs&r."
+				""
+				"Kaelen wrote these &6logs&r to record his journey, rather than to give advice. They're more personal, and often more emotional, than the practical notes he left throughout the journal."
+				""
+				"There are more than 60 &6logs&r to uncover. The &6Kaelen's Logs&r chapter shows the milestones required to reveal each later entry."
+				""
+				"[ \"\\u00A7bYou can find the quest chapter and new log \", { \"text\": \"HERE\", \"color\": \"aqua\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"1ADA4C4208627E70\" } }, \"\\u00A7b!\" ]"
+				""
+				"&bMore information: Induran Codex - Quest Book, page 2 (Kaelen's Logs).&r"
+			]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			icon: "fieldguide:page"
+			id: "23212B11A529021A"
+			shape: "gear"
+			size: 1.25d
+			subtitle: "From the one who came before..."
+			tasks: [{
+				id: "2E2C1EF2DF1AF308"
+				type: "checkmark"
+			}]
+			title: "Kaelen's Logs"
+			x: -11.5d
+			y: -3.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["52E8271C1C620625"]
+			description: [
+				"This repeatable quest has a 60-second cooldown and provides another copy of the Induran Codex if your original is lost."
+				""
+				"The Codex explains many of &3Indura&r's custom mechanics and early survival systems, so keeping a copy nearby is recommended."
+				""
+				"&bMore information: Induran Codex - Welcome to Indura, page 2 (Where to Begin).&r"
+			]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "patchouli:guide_book"
+				tag: {
+					"patchouli:book": "patchouli:induran_codex"
+				}
+			}
+			id: "19B08E7E5CF98504"
+			optional: true
+			repeat_cooldown: 60
+			rewards: [{
+				id: "0EB902C2CFB48338"
+				item: {
+					Count: 1
+					id: "patchouli:guide_book"
+					tag: {
+						"patchouli:book": "patchouli:induran_codex"
+					}
+				}
+				type: "item"
+			}]
+			shape: "gear"
+			size: 1.25d
+			subtitle: "Please look after it this time!"
+			tasks: [{
+				id: "197C73818A7BA17D"
+				title: "HELP!"
+				type: "checkmark"
+			}]
+			title: "I lost my Guide Book!"
+			x: -11.5d
+			y: 1.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["5BC51974163631A1"]
+			description: [
+				"Want to change your character's appearance, height, hair, or another cosmetic choice?"
+				""
+				"Claim the reward to open the Character Editor. This quest can be used whenever you need it."
+			]
+			entity_vis_size: 1.0f
+			icon: "mca:villager_editor"
+			id: "751FB61355ED5AA6"
+			optional: true
+			rewards: [{
+				command: "/mca editor"
+				elevate_perms: true
+				icon: "mca:villager_editor"
+				id: "6A4C0F5456611DAF"
+				silent: true
+				title: "Open Character Editor"
+				type: "command"
+			}]
+			shape: "gear"
+			size: 1.25d
+			subtitle: "Change your appearance whenever you wish"
+			tasks: [{
+				id: "686BE3828E3B1B5F"
+				type: "checkmark"
+			}]
+			title: "Unhappy with your appearance?"
+			x: -8.5d
+			y: -3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "792B40BCB72E2913"
+			invisible: true
+			optional: true
+			tasks: [{
+				id: "0F6ADC6EC2E1F728"
+				type: "checkmark"
+			}]
+			title: "LEAVE BLANK> JUST FOR POSITIONING"
+			x: -43.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1E549F7B0CC944E0"]
+			description: [
+				"\"By now you should know how to gather &6Flint&r and put it to work. You may have built a shelter and learned to live off the land as well. I remember thinking that once I'd managed those things, I understood &3Indura&r. I had learned rather less than I thought."
+				""
+				"The next steps will take you beneath the surface. Stone and &6Iron&r will open places your first tools cannot reach, but you will also need proper workstations and the skill to use them. A better edge means little if you cannot work the material in the first place."
+				""
+				"I stopped trying to solve everything with whatever happened to be in my pack. A workshop makes the harder work possible, and a little patience makes it safer. Build what you need as you go. There is no prize for being first into a cave you cannot climb out of.\""
+				""
+				"&bComplete \"Teeth to Bite the Earth\" to unlock Advanced Survival quests.&r"
+			]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: false
+			hide_until_deps_visible: true
+			icon: "minecraft:anvil"
+			id: "54157D54CC633E77"
+			rewards: [
+				{
+					auto: "enabled"
+					icon: {
+						Count: 1
+						id: "jewelry:unique_arcane_ring"
+						tag: { }
+					}
+					id: "57A88FFEEC5AB4B2"
+					title: "Unlocks Trinket Quests"
+					type: "custom"
+				}
+				{
+					auto: "enabled"
+					icon: "minecraft:end_portal_frame"
+					id: "78529D1989BB1A52"
+					title: "Unlocks the 12 Rituals to the End"
+					type: "custom"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "Advanced Survival Quests"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "minecraft:anvil"
+				id: "15B55A69022D8597"
+				title: "Advanced Survival Quests Unlocked"
+				type: "advancement"
+			}]
+			title: "&bAdvanced Survival&r"
+			x: 11.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["54157D54CC633E77"]
+			description: [
+				"Path of the Ascended includes a Field Guide with descriptions and discovery information for many modded items, creatures, and plants."
+				""
+				"This quest provides a &eSpyglass&r. Use it to examine flora and fauna from a distance. Successful discoveries can award experience and add information to the Field Guide."
+				""
+				"Entries may include loot information, entity details, spawn biomes, and other useful reference data."
+				""
+				"&bMore information: Induran Codex - Navigation, page 1.&r"
+			]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			icon: "minecraft:spyglass"
+			id: "5D321FB0C3DCF6BD"
+			optional: true
+			rewards: [
+				{
+					id: "3304FC464D7E37AF"
+					item: "minecraft:spyglass"
+					type: "item"
+				}
+				{
+					id: "73CD9FCB0967AFF1"
+					type: "xp"
+					xp: 5
+				}
+				{
+					command: "/playerstats @s add experience 5"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "0EF6C04BF1033EE7"
+					silent: true
+					title: "5 LevelZ Experience"
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 1.235d
+			subtitle: "Learn to use the Field Guide and Spyglass"
+			tasks: [{
+				id: "2D2B2B2E480A82C2"
+				title: "Press J to open the Field Guide"
+				type: "checkmark"
+			}]
+			title: "&bThe Navigator’s Log&r"
+			x: 11.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["5D321FB0C3DCF6BD"]
+			description: [
+				"\"I have seen creatures in &3Indura&r that I could scarcely describe after meeting them. It helps to learn what you're looking at before you find yourself standing too close."
+				""
+				"Take a &eSpyglass&r and observe an unfamiliar creature or plant from a safe distance. Keep it in view long enough for the &eField Guide&r to record the discovery. The guide can then show you what has been learned about it, including useful details for the next encounter."
+				""
+				"You won't identify everything from the first glance. Still, knowing even a little about what lives in these wilds is better than walking into it blind.\""
+				""
+				"&bMore information: Induran Codex - The Field Guide, page 2 (Scanning the World).&r"
+			]
+			entity_vis_size: 1.0f
+			id: "27E9DF9534DCDA07"
+			optional: true
+			rewards: [
+				{
+					id: "5F321E94A20D67D5"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "5FDE9A6ED307AF47"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4A3D073F519ECF57"
+					table_id: 2434854630311904583L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &aEasy&r | Use a Spyglass to Document your first Discovery"
+			tasks: [{
+				advancement: "fieldguide:first_discovery"
+				criterion: ""
+				id: "75C352C83FA9BD10"
+				title: "Use a Spyglass to Document your first Discovery"
+				type: "advancement"
+			}]
+			title: "Mapping the Living Wilderness"
+			x: 11.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["54157D54CC633E77"]
+			description: [
+				"\"The roads would be quiet places if nobody carried what the settlements needed. Farmers need stores moved, smiths need ore, and travellers sometimes need food or medicine more urgently than they need a blade."
+				""
+				"You may find work recorded in the &eWayfarer's Ledger&r. Take a job you can finish, gather what is asked for, and see it delivered. The work is not glamorous, but it keeps supplies moving and can earn you something for your own journey."
+				""
+				"Don't promise what you cannot carry. I learned that even a simple errand can turn difficult when the road between you and the destination isn't safe.\""
+				""
+				"[ \"\\u00A7bThis quest unlocked Easy Repeatable Jobs, you can find them \", { \"text\": \"HERE\", \"color\": \"aqua\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"7EB9B38B57BAE8D1\" } }, \"\\u00A7b.\" ]"
+				""
+				"&bMore information: Induran Codex - Navigation, page 1.&r"
+			]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			icon: "minecraft:writable_book"
+			id: "2E782B5612673A86"
+			rewards: [
+				{
+					auto: "enabled"
+					icon: "mcwwindows:hammer"
+					id: "0E7132AA455A840E"
+					title: "Unlocks Easy Repeatable Jobs"
+					type: "custom"
+				}
+				{
+					id: "287D83E285B398F3"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "1E43F9A19B4AB42F"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1B1EB478979A617F"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			subtitle: "&7Difficulty: &aEasy&r | Tithe and Toll"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "minecraft:writable_book"
+				id: "103871ACEFA28B68"
+				title: "Unlock Repeatable Jobs"
+				type: "advancement"
+			}]
+			title: "&bThe Wayfarer’s Ledger&r"
+			x: 11.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["54157D54CC633E77"]
+			description: [
+				"\"Sooner or later, you'll need more than timber and dirt to build with. Take your &eFlint Pickaxe&r to an exposed hillside or a rocky stretch of riverbank and look for ordinary stone."
+				""
+				"Once you have reached &eMining Level 4&r, work the stone into &6Cobblestone&r. Gather at least ten pieces. That will give you material for a &aFurnace&r and leave some stone for the work that follows."
+				""
+				"Start somewhere you can see the rock ahead of you. Digging blindly beneath your feet is a poor way to learn what's under the next layer.\""
+				""
+				"&cYou need level 4 Mining to gather Cobblestone. Stronger materials will require higher levels in this stat going forward.&r"
+				""
+				"&bMore information: Induran Codex - LevelZ Disciplines, page 7 (Smithing & Mining).&r"
+			]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			id: "288B6A2F8675180C"
+			rewards: [
+				{
+					id: "667A6C6930C6D76B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "5E955C8C747E6875"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7ECD7143EEB8D131"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Gather 10 Cobblestone"
+			tasks: [
+				{
+					entity_vis_cycle_seconds: 0.0f
+					entity_vis_enabled: false
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_slim_arms: false
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_tag_cycle_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					icon: "minecraft:stone"
+					id: "73AF45D4CA37429A"
+					observe_type: 0
+					optional_task: true
+					timer: 0L
+					title: "Locate some exposed Stone"
+					to_observe: "minecraft:stone"
+					type: "observation"
+				}
+				{
+					count: 10L
+					id: "10C297D85324DE3A"
+					item: "minecraft:cobblestone"
+					title: "Reach Mining Level 4 and mine 10 Cobblestone"
+					type: "item"
+				}
+			]
+			title: "Breaking the Crust"
+			x: 13.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["288B6A2F8675180C"]
+			dependency_requirement: "one_completed"
+			description: [
+				"\"You'll need a steady supply of fuel once you begin smelting. &6Coal&r is the simplest answer: search exposed rocky hillsides or shallow caves for its dark veins and mine what you find."
+				""
+				"If coal is scarce, you can make &6Charcoal&r from timber. Cut some &6Logs&r and, once you've built a &aFurnace&r, heat them with whatever fuel you have available to start the fire. The logs will become charcoal you can use for the next load."
+				""
+				"Keep a little of either fuel set aside. A pile of ore won't do much for you while the furnace is cold.\""
+			]
+			entity_vis_size: 1.0f
+			id: "240E1E1A13005EBB"
+			rewards: [
+				{
+					id: "0FEBD35EA6FA1E56"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "0D3F615B7F0898DC"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "04070F446DC7FA0C"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:coal"
+					id: "676990F5351F75CB"
+					stage: "pota_mineral_coal"
+					team_reward: false
+					title: "Mining Progress: Coal"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Find and mine some Coal Ore, or smelt some logs into Charcoal"
+			tasks: [
+				{
+					entity_vis_cycle_seconds: 0.0f
+					entity_vis_enabled: false
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_slim_arms: false
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_tag_cycle_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					icon: "minecraft:coal_ore"
+					id: "576F137DA08E6496"
+					observe_type: 0
+					optional_task: true
+					timer: 0L
+					title: "Locate some natural Coal Ore"
+					to_observe: "minecraft:coal_ore"
+					type: "observation"
+				}
+				{
+					entity_vis_cycle_seconds: 0.0f
+					entity_vis_enabled: false
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_slim_arms: false
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_tag_cycle_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					icon: "minecraft:deepslate_coal_ore"
+					id: "504BA5E1325001B5"
+					observe_type: 0
+					optional_task: true
+					timer: 0L
+					title: "Locate some natural Deepslate Coal Ore"
+					to_observe: "minecraft:deepslate_coal_ore"
+					type: "observation"
+				}
+				{
+					id: "7C782DBB21A56B77"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "pota:coal_fuels"
+						}
+					}
+					title: "Find and mine some Coal Ore, or smelt some logs into Charcoal"
+					type: "item"
+				}
+			]
+			title: "The Burning Stone"
+			x: 15.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["288B6A2F8675180C"]
+			description: [
+				"\"Flint got you into the stone, but there are harder deposits ahead. &6Cobblestone&r can be worked into the heads of better tools, provided you have the Smithing skill to shape it."
+				""
+				"Fit stone to sturdy wooden handles to make a &eStone Pickaxe&r, &eStone Shovel&r and &eStone Axe&r. The pickaxe will reach materials flint cannot, while the axe and shovel make heavier work easier. Different tools answer different parts of the land; one alone will not do every job."
+				""
+				"Keep the flint tools if they're still useful, but learn when to reach for stone. The deeper veins won't yield to a weak edge.\""
+				""
+				"&cYou need level 8 Smithing to craft Stone Tools. Stone Pickaxes and Shovels require level 8 Mining to use; Stone Axes and Hoes require level 8 Agriculture. Better tools require higher levels in the same disciplines.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "0D257CCBAC6A02F3"
+			rewards: [
+				{
+					icon: "mcwwindows:hammer"
+					id: "12C2F6D9166ABD17"
+					title: "Unlocks Moderate Repeatable Jobs"
+					type: "custom"
+				}
+				{
+					id: "6C70E0102360D96C"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "37A29B948EE8A9BC"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7F9269C45A9F7F76"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			subtitle: "&7Difficulty: &eModerate&r | Craft a set of Stone Tools"
+			tasks: [
+				{
+					id: "09D47B4A118D86FF"
+					item: {
+						Count: 1
+						id: "minecraft:stone_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "22B7EB56126874DB"
+					item: {
+						Count: 1
+						id: "minecraft:stone_shovel"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4EF5DB5F5271E738"
+					item: {
+						Count: 1
+						id: "minecraft:stone_axe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&bTools of the Mountain&r"
+			x: 15.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["288B6A2F8675180C"]
+			description: [
+				"\"A good fire can warm you and cook a meal. A &aFurnace&r lets you put that heat to work on ore and clay as well."
+				""
+				"Arrange your &6Cobblestone&r into a hollow ring at a &aCrafting Table&r, leaving the centre open. Set the finished furnace somewhere safe, then feed it &6Coal&r, &6Charcoal&r, or another suitable fuel. It can cook food, turn raw metal into ingots and fire clay for later use."
+				""
+				"I kept my first furnace close to the workshop. There was always something waiting to go into it, and I grew tired of carrying ore back and forth.\""
+				""
+				"&cYou need level 4 Smithing to use a Furnace, and level 4 Mining to break one&r"
+				""
+				"&bMore information: Induran Codex - Alloy Forgery, page 1.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "1AA5D3E7C857999B"
+			rewards: [
+				{
+					id: "50717F3A210076D9"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "65A61A5A003C8E3A"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6D416115C222C1CC"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Craft a furnace"
+			tasks: [{
+				id: "5C7D0585663CB245"
+				item: "minecraft:furnace"
+				title: "Construct a Furnace"
+				type: "item"
+			}]
+			title: "The Hearth of Progress"
+			x: 15.5d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"0D257CCBAC6A02F3"
+				"1AA5D3E7C857999B"
+				"240E1E1A13005EBB"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"\"Stone will carry you through the shallow earth, but it will not open every vein you find. &6Iron&r is the next material worth seeking."
+				""
+				"Take a &eStone Pickaxe&r into the caves, ravines or exposed mountainsides and look for ore streaked with brown. You will need &eMining Level 8&r before you can work it. Break the ore free and gather at least eight pieces of &6Raw Iron&r to bring back to your furnace."
+				""
+				"It doesn't look like much when it comes out of the ground. I remember being surprised at how much it changed once I learned to put it through the fire.\""
+				""
+				"&cYou need level 8 Mining to mine Iron Ore. Future ores will require higher levels in Mining.&r"
+				""
+				"&bMore information: Induran Codex - LevelZ Disciplines, page 7 (Smithing & Mining).&r"
+			]
+			entity_vis_size: 1.0f
+			id: "5F88AF331C95E8FB"
+			rewards: [
+				{
+					id: "3A0E3B2CA098959A"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "54F1D67921F1800B"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "46F5FBB1CD2E35F4"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:iron_ingot"
+					id: "3B4A05A5F03620D1"
+					stage: "pota_mineral_iron"
+					team_reward: false
+					title: "Unlocks Iron Rewards in Mineral Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Find and mine some Iron Ore to acquire Raw Iron"
+			tasks: [
+				{
+					entity_vis_cycle_seconds: 0.0f
+					entity_vis_enabled: false
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_slim_arms: false
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_tag_cycle_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					icon: "minecraft:iron_ore"
+					id: "4DA9D7EFA9859F5C"
+					observe_type: 0
+					optional_task: true
+					timer: 0L
+					title: "Locate some natural Iron Ore"
+					to_observe: "minecraft:iron_ore"
+					type: "observation"
+				}
+				{
+					entity_vis_cycle_seconds: 0.0f
+					entity_vis_enabled: false
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_slim_arms: false
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_tag_cycle_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					icon: "minecraft:deepslate_iron_ore"
+					id: "4B49371A0E3BC1BA"
+					observe_type: 0
+					optional_task: true
+					timer: 0L
+					title: "Locate some natural Deepslate Iron Ore"
+					to_observe: "minecraft:deepslate_iron_ore"
+					type: "observation"
+				}
+				{
+					count: 8L
+					id: "15435FED5CFECB35"
+					item: "minecraft:raw_iron"
+					title: "Mine the ore to acquire Raw Iron"
+					type: "item"
+				}
+			]
+			title: "The Age of Iron"
+			x: 17.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["5F88AF331C95E8FB"]
+			description: [
+				"\"&6Raw Iron&r is only potential until fire has driven the stone and dirt out of it. Feed your &aFurnace&r with &6Coal&r or &6Charcoal&r and place the raw metal into the heat."
+				""
+				"When the impurities burn away and the metal cools into an &6Iron Ingot&r, you have crossed an important line. &6Iron&r holds an edge, takes a hammer well, and gives you access to tools and armour that &6flint&r and stone could never support."
+				""
+				"I remember the weight of my first ingot. It was only a bar of metal, but it meant the earth had started giving me answers instead of obstacles.\""
+				""
+				"&bCompleting this quest unlocks Boss Progression quests.&r"
+				""
+				"&bMore information: Induran Codex - Alloy Forgery, page 2 (Forge Controller).&r"
+			]
+			entity_vis_size: 1.0f
+			id: "503E9661B8ED964C"
+			rewards: [
+				{
+					auto: "enabled"
+					icon: "minecraft:dragon_egg"
+					id: "6FC4D0C5CF04CC68"
+					title: "Unlocks Boss Quests"
+					type: "custom"
+				}
+				{
+					id: "3FE6315FFDC9D585"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "65FDF3E196E4B740"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4D392580EBABA6A7"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:iron_ingot"
+					id: "2F1E650C134F54E9"
+					stage: "pota_mineral_smelted_metals"
+					team_reward: false
+					title: "Unlocks Smelted Metals Rewards in Mineral Crates"
+					type: "gamestage"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			subtitle: "&7Difficulty: &aEasy&r | Smelt raw iron into an ingot"
+			tasks: [{
+				id: "74BAB7C1653598E7"
+				item: "minecraft:iron_ingot"
+				title: "Smelt a piece of Raw Iron into an Iron Ingot using a Furnace"
+				type: "item"
+			}]
+			title: "&bThe Alchemical Marriage&r"
+			x: 19.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["503E9661B8ED964C"]
+			description: [
+				"\"The first &6Iron Ingot&r proved the furnace was worth building. Now put that metal to work."
+				""
+				"Take your &6Iron&r to a &aCrafting Table&r and fit it to wooden handles to make an &eIron Pickaxe&r, &eIron Shovel&r and &eIron Axe&r. The pickaxe can open harder veins than stone, including the diamonds you may eventually find, while the shovel and axe make short work of their own materials."
+				""
+				"A stronger edge will take you farther than a weaker one. It will not, however, tell you what is waiting in the dark beyond the next vein.\""
+			]
+			entity_vis_size: 1.0f
+			id: "0E692269E708FA63"
+			rewards: [
+				{
+					icon: "mcwwindows:hammer"
+					id: "780157222733B239"
+					title: "Unlocks Challenging Repeatable Jobs"
+					type: "custom"
+				}
+				{
+					id: "32EF451D504DEEB1"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "233DBB8E45C3178E"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7D7291954E051F86"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			subtitle: "&7Difficulty: &eModerate&r | Craft a set of Iron Tools"
+			tasks: [
+				{
+					id: "378D089995045DF5"
+					item: {
+						Count: 1
+						id: "minecraft:iron_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "057123BABEF200E0"
+					item: {
+						Count: 1
+						id: "minecraft:iron_shovel"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4586936C1C848AA5"
+					item: {
+						Count: 1
+						id: "minecraft:iron_axe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&bTools of the Forge&r"
+			x: 21.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["0E692269E708FA63"]
+			description: [
+				"\"There is a red mineral buried in the lower caves that behaves unlike anything I'd found closer to the surface. I thought it was little more than a curiosity until I saw what could be done with it."
+				""
+				"Take an &eIron Pickaxe&r into the deep stone and look for ore marked with dark-red flecks. Break it apart to collect &6Redstone Dust&r. It can carry signals through mechanisms, letting you build switches, traps and machines that respond when you need them to."
+				""
+				"I never found much use for it as a weapon, but for anyone building a workshop, it is worth bringing home.\""
+			]
+			entity_vis_size: 1.0f
+			id: "6C52BD8D854AA415"
+			optional: true
+			rewards: [
+				{
+					id: "7A0093475ACE8582"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "49EA8290F770874F"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "57DCA271E222DCAD"
+					table_id: 7953085469394052508L
+					type: "random"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:iron_ingot"
+					id: "22CB37772CB2B9A6"
+					stage: "pota_mineral_redstone"
+					team_reward: false
+					title: "Unlocks Redstone Rewards in Mineral Crates"
+					type: "gamestage"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &eModerate&r | Mine and obtain Redstone Dust"
+			tasks: [
+				{
+					entity_vis_cycle_seconds: 0.0f
+					entity_vis_enabled: false
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_slim_arms: false
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_tag_cycle_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					icon: "minecraft:redstone_ore"
+					id: "3EE7BA8DF63F9BCA"
+					observe_type: 0
+					optional_task: true
+					timer: 0L
+					title: "Locate some natural Redstone ore"
+					to_observe: "minecraft:redstone_ore"
+					type: "observation"
+				}
+				{
+					id: "76E0932CE83975C7"
+					item: "minecraft:redstone"
+					title: "Find and mine some Redstone"
+					type: "item"
+				}
+			]
+			title: "The Crimson Pulse"
+			x: 21.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["0E692269E708FA63"]
+			dependency_requirement: "one_completed"
+			description: [
+				"\"&6Iron&r will carry you a long way, but there are veins below the deepslate that ask for more. I spent weeks beneath the mountains before I saw the first pale-blue facets caught in my torchlight."
+				""
+				"&6Diamonds&r are scarce enough that I learned to count every one. Search the deepest layers of the world, or the locked stores of old ruins if the earth refuses to provide them. Use an &6Iron&r Pickaxe or better when you find a vein. A weaker tool will destroy the crystal and leave you with nothing."
+				""
+				"Bring the first ones home before deciding what to make. A &6diamond&r in the pack is possibility. A &6diamond&r in the wrong tool is a lesson.\""
+			]
+			entity_vis_size: 1.0f
+			id: "2B70279EE59DCE5B"
+			rewards: [
+				{
+					id: "7312D83270824D66"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "5A502A908E6F496D"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "510FC9038FFB58AB"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:iron_ingot"
+					id: "003F76CC1B9E5CD0"
+					stage: "pota_mineral_diamond"
+					team_reward: false
+					title: "Unlocks Diamond Rewards in Mineral Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Find some natural Diamond ore and mine it, or find Diamonds in loot chests"
+			tasks: [
+				{
+					entity_vis_cycle_seconds: 0.0f
+					entity_vis_enabled: false
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_slim_arms: false
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_tag_cycle_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					icon: "minecraft:diamond_ore"
+					id: "048AE6607B474C13"
+					observe_type: 0
+					optional_task: true
+					timer: 0L
+					title: "Locate some natural Diamond Ore"
+					to_observe: "minecraft:diamond_ore"
+					type: "observation"
+				}
+				{
+					entity_vis_cycle_seconds: 0.0f
+					entity_vis_enabled: false
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_slim_arms: false
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_tag_cycle_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					icon: "minecraft:deepslate_diamond_ore"
+					id: "18C2602A8BA378C6"
+					observe_type: 0
+					optional_task: true
+					timer: 0L
+					title: "Locate some natural Deepslate Diamond Ore"
+					to_observe: "minecraft:deepslate_diamond_ore"
+					type: "observation"
+				}
+				{
+					count: 8L
+					id: "64910FE8B6F2FA96"
+					item: "minecraft:diamond"
+					title: "Find or mine some Diamonds"
+					type: "item"
+				}
+			]
+			title: "Fortunes of the Deep"
+			x: 23.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2B70279EE59DCE5B"]
+			description: [
+				"\"Not every weapon, tool, or piece of armour you recover will remain useful forever. Some will be outgrown, others replaced, and many will simply become burdens carried long after their purpose has passed. Do not be too quick to discard them."
+				""
+				"An &aUncrafting Table&r traces the lingering Resonance of a made object backwards, pulling apart the pattern and returning materials that would otherwise be lost."
+				""
+				"There is a price. The process consumes some of the experience held within your Spark. Spend those memories carefully, but remember that a useless blade may still contain &6iron&r, &6leather&r, gems, or other materials worth recovering.\""
+				""
+				"&cThe Uncrafting Table consumes stored experience to dismantle compatible crafted items back into their original components.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "2DDF84A504CD3C04"
+			optional: true
+			rewards: [
+				{
+					id: "5EAC892CA0705A25"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "1EA6E0F301B8B94B"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2A7C4917465FD6C3"
+					table_id: 4223013475937780200L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &6Challenging&r | Craft an Uncrafting Table"
+			tasks: [{
+				id: "3D310AF4DBD60587"
+				item: "uncrafteverything:uncrafting_table"
+				title: "Craft an Uncrafting Table"
+				type: "item"
+			}]
+			title: "The Memory of Making"
+			x: 23.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2B70279EE59DCE5B"]
+			description: [
+				"\"Once you have enough &6Diamonds&r, take your &eIron Pickaxe, Axe, and Shovel&r to a &aSmithing Table&r. Upgrade each one with an &bOverworld Upgrade Template&r and a &6Diamond&r to obtain its diamond form."
+				""
+				"&6Diamond&r edges bite through dense stone and timber with far less effort, but the real reason to make them is what lies beyond ordinary rock. Obsidian will finally yield, and the buried metal of the &3Nether&r can be pried free without crumbling beneath the tool."
+				""
+				"This is the point where the deeper roads begin to open. Treat the tools accordingly.\""
+			]
+			entity_vis_size: 1.0f
+			id: "30463BE8A79FCC40"
+			rewards: [
+				{
+					icon: "mcwwindows:hammer"
+					id: "39AE81295F40CE03"
+					title: "Unlocks Very Hard Repeatable Jobs"
+					type: "custom"
+				}
+				{
+					id: "2690A6463C363794"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "5CC6F2CBB12FA683"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3966BAFF6160F1E9"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			subtitle: "&7Difficulty: &6Challenging&r | Craft a set of diamond tools"
+			tasks: [
+				{
+					id: "4C0BDBDBD409A227"
+					item: {
+						Count: 1
+						id: "minecraft:diamond_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "00DD822159671C0F"
+					item: {
+						Count: 1
+						id: "minecraft:diamond_shovel"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1B516AC152861725"
+					item: {
+						Count: 1
+						id: "minecraft:diamond_axe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&bMaster of the Crust&r"
+			x: 25.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["30463BE8A79FCC40"]
+			dependency_requirement: "one_completed"
+			description: [
+				"\"If you mean to work beyond &6diamond&r, you will eventually have to leave the safety of the &3Overworld&r. &6Ancient Debris&r lies buried in the &3Nether&r, hidden among &6netherrack&r and lava where ordinary mining becomes a test of patience and nerve."
+				""
+				"Listen for the change in the strike. &6Ancient Debris&r is dense, ugly, and stubborn enough to make the pick feel different in your hand. Use a &6Diamond&r Pickaxe or better and clear the surrounding ground before you commit to the vein. Lava has a habit of waiting on the other side."
+				""
+				"The debris itself does not look like much. Bring it home anyway. Some of &3Indura&r's most valuable materials are very good at looking worthless.\""
+			]
+			entity_vis_size: 1.0f
+			id: "2F3612F1A2A04C5E"
+			rewards: [
+				{
+					id: "27BFCE1F100BC693"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "6153C8B20DA7B551"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5CB0F9AC1618DA97"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Locate and mine some Ancient Debris"
+			tasks: [
+				{
+					entity_vis_cycle_seconds: 0.0f
+					entity_vis_enabled: false
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_slim_arms: false
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_tag_cycle_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					icon: "minecraft:ancient_debris"
+					id: "1FF80126D5251515"
+					observe_type: 0
+					optional_task: true
+					timer: 0L
+					title: "Find some natural Ancient Debris"
+					to_observe: "minecraft:ancient_debris"
+					type: "observation"
+				}
+				{
+					count: 4L
+					id: "3053E3E710CA4A24"
+					item: "minecraft:ancient_debris"
+					title: "Acquire some Ancient Debris"
+					type: "item"
+				}
+			]
+			title: "The Scraps of Old"
+			x: 27.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2F3612F1A2A04C5E"]
+			description: [
+				"\"&6Ancient Debris&r won't give up its metal in an ordinary campfire. You'll need a &aBlast Furnace&r to separate the useful &6Netherite Scrap&r from the surrounding material."
+				""
+				"Build one by fitting &6Iron Ingots&r around a regular &aFurnace&r and setting &6Smooth Stone&r beneath it. Once it's in place, fuel it and smelt the debris you brought back from the &3Nether&r. You'll need four pieces of &6Netherite Scrap&r for the alloy that follows."
+				""
+				"The blast furnace is useful for ordinary ores too, but this is the work that made me glad I'd built one. The debris is difficult enough to find without wasting it through guesswork.\""
+				""
+				"&bMore information: Induran Codex - Alloy Forgery, page 1.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "512942024772337B"
+			rewards: [
+				{
+					id: "70C9D8556012E78A"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "6318C2BE7ABE14B3"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7F4F2AB174FB6455"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:iron_ingot"
+					id: "568100702EB490F9"
+					stage: "pota_mineral_netherite_scrap"
+					team_reward: false
+					title: "Unlocks Netherite Scrap Rewards in Mineral Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Craft a Blast Furnace and purge the Ancient Debris"
+			tasks: [
+				{
+					id: "214181260C2B59D3"
+					item: "minecraft:blast_furnace"
+					title: "Construct a Blast Furnace"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "5A9185D199861299"
+					item: { Count: 4, id: "minecraft:netherite_scrap" }
+					title: "Cleanse the Ancient Debris to reveal the Netherite Scraps"
+					type: "item"
+				}
+			]
+			title: "The Infernal Forge"
+			x: 29.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["2F3612F1A2A04C5E"]
+			description: [
+				"\"If you intend to turn &6Netherite Scrap&r into something you can use, set aside some &6Gold&r. The two materials belong together in the alloy, and you'll need four &6Gold Ingots&r for the work ahead."
+				""
+				"Search for gold in deep caves or the dangerous reaches of the &3Nether&r. Mine the ore and smelt the raw metal in a &aFurnace&r, or take ready-made ingots from the old stores and chests you find on your travels."
+				""
+				"Keep the four ingots safe until you're ready to work the scrap. There is no need to wait for the other preparations before you start looking.\""
+				""
+				"&bMore information: Induran Codex - Alloy Forgery, page 2 (Forge Controller).&r"
+			]
+			entity_vis_size: 1.0f
+			id: "4D6739636E971C4B"
+			rewards: [
+				{
+					id: "35E53F04729C1F86"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "5F9E0D72F6A986D7"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7AE40E3242671FD9"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:iron_ingot"
+					id: "272426682E8D80E0"
+					stage: "pota_mineral_gold"
+					team_reward: false
+					title: "Unlocks Gold Rewards in Mineral Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Acquire some gold ingots"
+			tasks: [
+				{
+					entity_vis_cycle_seconds: 0.0f
+					entity_vis_enabled: false
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_slim_arms: false
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_tag_cycle_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					icon: "minecraft:gold_ore"
+					id: "4C486ECB331158EA"
+					observe_type: 0
+					optional_task: true
+					timer: 0L
+					title: "Locate some natural Gold Ore"
+					to_observe: "minecraft:gold_ore"
+					type: "observation"
+				}
+				{
+					entity_vis_cycle_seconds: 0.0f
+					entity_vis_enabled: false
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_slim_arms: false
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_tag_cycle_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					icon: "minecraft:deepslate_gold_ore"
+					id: "50AF02D5EC9367CB"
+					observe_type: 0
+					optional_task: true
+					timer: 0L
+					title: "Locate some natural Deepslate Gold Ore"
+					to_observe: "minecraft:deepslate_gold_ore"
+					type: "observation"
+				}
+				{
+					count: 4L
+					id: "6F5C45B5317701B0"
+					item: "minecraft:gold_ingot"
+					title: "Acquire some Gold Ingots from Smelting or Looting"
+					type: "item"
+				}
+			]
+			title: "The Conductor"
+			x: 29.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"512942024772337B"
+				"4D6739636E971C4B"
+			]
+			description: [
+				"\"&6Netherite Scrap&r and &6Gold&r will not become an ingot in an ordinary furnace. You need a reinforced alloy forge built for the job."
+				""
+				"Make the forge with the proper controller and a structure of &6Polished Blackstone&r from the &3Nether&r or &6Prismarine Bricks&r from the sea. Follow the Alloy Forgery instructions as you assemble it; the arrangement matters. Once it is ready, bring four &6Netherite Scrap&r and four &6Gold Ingots&r to the forge and combine them into one &6Netherite Ingot&r."
+				""
+				"I was pleased enough to see the first ingot emerge. After all the time spent in the Nether, it was good to have something more useful than an ugly heap of debris to show for it.\""
+				""
+				"[ \"\\u00A7bYou can find the Alloy Forgery questline \", { \"text\": \"HERE\", \"color\": \"aqua\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"6A8416C66949F865\" } }, \"\\u00A7b.\" ]"
+				""
+				"&bMore information: Induran Codex - Alloy Forgery, page 5 (Tier 2 Netherite).&r"
+			]
+			entity_vis_size: 1.0f
+			id: "640081962308FF77"
+			rewards: [
+				{
+					id: "2A2E7602F6D82954"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "75C3E42AFF47408D"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "421EC5B3B2DAD023"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Forge a Netherite Ingot"
+			tasks: [{
+				id: "53AAB43FEF1974D7"
+				item: "minecraft:netherite_ingot"
+				title: "Alloy Gold and Scrap to make a Netherite Ingot"
+				type: "item"
+			}]
+			title: "Binding the Unyielding Alloy"
+			x: 31.5d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"512942024772337B"
+				"4D6739636E971C4B"
+			]
+			description: [
+				"\"A &6Netherite Ingot&r is only part of the work. To upgrade &6Diamond&r equipment, you will also need a &eNetherite Upgrade Smithing Template&r. They aren't lying about in ordinary workshops."
+				""
+				"Search the &3Bastion Remnants&r of the &3Nether&r. Their chests may hold the pattern you need, but the piglins guarding those halls are not fond of visitors. The brutes, especially, are reason enough to plan an exit before you go looking for treasure."
+				""
+				"A template is consumed when you use it at a &aSmithing Table&r. Make copies first with &6Diamonds&r and &6Netherrack&r, so you don't have to raid another bastion for every upgrade. I would rather spend a few more diamonds than make that journey twice.\""
+				""
+				"&bMore information: Induran Codex - Alloy Forgery, page 5 (Tier 2 Netherite).&r"
+			]
+			entity_vis_size: 1.0f
+			id: "397A93415DA5D741"
+			rewards: [
+				{
+					id: "6604FDF5A8EB9939"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "146F1FEEEBE2A5C5"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5F2149EFC39ED4F3"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Find a Bastion and locate a Smithing Template"
+			tasks: [{
+				id: "74071F0F5E4D00DD"
+				item: "minecraft:netherite_upgrade_smithing_template"
+				title: "Find a Netherite Smithing Template"
+				type: "item"
+			}]
+			title: "The Ancient Matrix"
+			x: 31.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"397A93415DA5D741"
+				"640081962308FF77"
+			]
+			description: [
+				"\"You have the &6Netherite&r now. Take your &eDiamond Pickaxe, Axe and Shovel&r to a &aSmithing Table&r, along with your &6Netherite Ingots&r and the upgrade templates you recovered or copied."
+				""
+				"Upgrade each tool in turn. Each one needs its own ingot and template, so prepare enough for all three. &6Netherite&r gives the tools the edge to work the hardest materials ahead, where lesser heads may fail to bite."
+				""
+				"Keep them close. A stronger tool won't save you if it ends up at the bottom of a lava lake.\""
+			]
+			entity_vis_size: 1.0f
+			id: "5CDF1FCFD1CA6264"
+			rewards: [
+				{
+					id: "0C3EAC4D5407946B"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "410DBC3F1A1C8C08"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0D08603A6AACF57A"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | Smith a set of Netherite Tools"
+			tasks: [
+				{
+					id: "7FD92DC210034940"
+					item: {
+						Count: 1
+						id: "minecraft:netherite_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "48CD4A2D19BCD976"
+					item: {
+						Count: 1
+						id: "minecraft:netherite_shovel"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "64755ECAC9018AA3"
+					item: {
+						Count: 1
+						id: "minecraft:netherite_axe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "The Indestructible Will"
+			x: 33.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3B196C34B3D7CAA2"]
+			description: [
+				"\"The first thing that truly wants you dead teaches a lesson no quiet page can."
+				""
+				"Defeat any &chostile creature&r. This is not a demand to hunt recklessly; it is a simple mark that you have met the danger of this world face to face and survived it."
+				""
+				"Pick the ground, keep an escape route, and remember what the fight costs you. The first victory is small. Knowing you can earn another one matters more.\""
+			]
+			entity_vis_size: 1.0f
+			id: "25ECCD37040A5982"
+			optional: true
+			rewards: [
+				{
+					id: "4F4B6E7EAA89C64D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "7BCBFDFBB69A7C44"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1A00202472D8BE19"
+					table_id: 2434854630311904583L
+					type: "random"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:bone"
+					id: "58E6A03259C3E62A"
+					stage: "pota_hunter_hostile"
+					team_reward: false
+					title: "Unlocks Hostile Mob Drops in Hunter Crates"
+					type: "gamestage"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &aEasy&r | Get your first Hostile Kill"
+			tasks: [{
+				advancement: "pota:combat/monster_hunter"
+				criterion: ""
+				id: "319B55E8C5FA3A55"
+				type: "advancement"
+			}]
+			title: "First Blood"
+			x: 4.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["25ECCD37040A5982"]
+			description: [
+				"&bSYSTEM GUIDE — THE SKILL TREE&r"
+				""
+				"The &eSkill Tree&r is one of Path of the Ascended's core progression systems. Skill Points unlock passive bonuses, specialised branches, powerful Keystones, and eventually the choices that define your build."
+				""
+				"Press &bP&r by default to open the Skill Tree. If you have rebound the control, use your current binding under &eOptions > Controls > Key Binds&r."
+				""
+				"Spend your first Skill Point now. You can come back to the tree whenever you earn more."
+				""
+				"&bMore information: Induran Codex - The Ascendant Path, page 1.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "1D88B1F642AB39FF"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "056A66F44BDF53F5"
+					item: "numismatic-overhaul:bronze_coin"
+					type: "item"
+				}
+				{
+					id: "0A61AB10B480A87A"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "735D91E5A3A125E2"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			subtitle: "Spend your first Skill Point in the Skill Tree"
+			tasks: [{
+				advancement: "pota:ascension/skill_first_point"
+				criterion: ""
+				icon: "minecraft:oak_sapling"
+				id: "540DC082C27C58BC"
+				type: "advancement"
+			}]
+			title: "The Skill Tree"
+			x: 4.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["473DEB3CCF99D989"]
+			description: [
+				"&bTWO KINDS OF EXPERIENCE&r"
+				""
+				"Indura has two separate Experience systems. The green bar is your ordinary &aMinecraft Experience&r, while &bLevelZ Experience&r is used to level up your character and improve your Stats."
+				""
+				"As you earn LevelZ Experience, you'll automatically gain a &aStat Point&r each time you reach the next threshold. Your first point requires &e50 LevelZ XP&r, with each additional point requiring more."
+				""
+				"Press &eK&r to open the &6Stats Screen&r and spend your points however you like."
+				""
+				"&6WHAT STATS DO:&r"
+				""
+				"Some Stats unlock equipment, tools, resources and crafting stations. Others improve your character's abilities."
+				""
+				"&eVigour&r - Melee weapons"
+				"&eResilience&r - Armour and shields"
+				"&eMarksmanship&r - Ranged and thrown weapons"
+				"&eArcana&r - Magic, Mana and brewing"
+				"&eMining&r - Mining tools and ores"
+				"&eSmithing&r - Crafting and advanced stations"
+				"&eAgriculture&r - Farming, forestry and homesteading"
+				"&aFortitude&r - Health"
+				"&aDexterity&r - Movement and Combat Rolls"
+				"&aEndurance&r - Stamina"
+				"&aChance&r - Luck, Fortune and Critical Chance"
+				"&aCommerce&r - Villager prices and Coin rewards"
+				""
+				"&7Chance's Experience bonus only affects Minecraft XP, not LevelZ XP.&r"
+				""
+				"&6GETTING STARTED&r"
+				""
+				"A good place to start is &eMining 4&r, which lets you mine &fStone&r. At &eMining 8&r, you can use &fStone mining tools&r."
+				""
+				"You'll also want some points in &eSmithing&r to unlock Furnaces and useful crafting recipes."
+				""
+				"From there, it's up to you! Focus on the Stats that suit your playstyle, whether that's fighting, magic, exploration or building a home."
+				""
+				"You can check an item's Stat requirements in its tooltip. The &bJade popup&r also shows the Mining level required to break blocks and ores."
+				""
+				"&6EARNING LEVELZ EXPERIENCE&r"
+				""
+				"You earn LevelZ Experience through combat and other activities. Some Quests also reward LevelZ XP, marked by the &bLevelZ bottle&r icon."
+				""
+				"Remember, Minecraft XP and LevelZ XP are completely separate. Your ordinary Minecraft XP is still useful for things like &dRunic Attunement&r."
+				""
+				"If you haven't already, spend your first Stat Point to complete this Quest."
+				""
+				"And don't worry too much about where you spend your points. You can reset your Stats later using a &dStrange Potion&r."
+				""
+				"&8- The Architect&r"
+				""
+				"&bMore information: Induran Codex - LevelZ Disciplines, page 1.&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:diamond"
+			id: "1F542C02687A0A08"
+			rewards: [
+				{
+					id: "109A484A5A308D64"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "1D0891C173B75968"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "Earn and spend your first LevelZ Stat Point"
+			tasks: [
+				{
+					id: "29BF493D2375FFF0"
+					title: "I understand!"
+					type: "checkmark"
+				}
+				{
+					advancement: "pota:ascension/levelz_first_point"
+					criterion: ""
+					id: "353FD80BCF977526"
+					type: "advancement"
+				}
+			]
+			title: "&6The Measure of Growth&r"
+			x: 2.5d
+			y: -1.0d
+		}
+	]
+	title: "The Art of Survival"
+}

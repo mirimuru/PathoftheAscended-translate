@@ -1,0 +1,16 @@
+{
+	hide_tooltip: true
+	icon: "minecraft:bread"
+	id: "5D5F698F04C65005"
+	loot_size: 1
+	order_index: 20
+	rewards: [{
+		tags: [
+			"pota_dynamic_reward"
+			"pota_dynamic_moderate_food"
+		]
+		type: "custom"
+	}]
+	title: "Moderate Chef's Crate"
+	use_title: true
+}

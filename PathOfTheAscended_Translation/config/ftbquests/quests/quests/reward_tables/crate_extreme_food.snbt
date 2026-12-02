@@ -1,0 +1,16 @@
+{
+	hide_tooltip: true
+	icon: "minecraft:bread"
+	id: "762CA08E1C997CB1"
+	loot_size: 1
+	order_index: 73
+	rewards: [{
+		tags: [
+			"pota_dynamic_reward"
+			"pota_dynamic_extreme_food"
+		]
+		type: "custom"
+	}]
+	title: "Extreme Chef's Crate"
+	use_title: true
+}

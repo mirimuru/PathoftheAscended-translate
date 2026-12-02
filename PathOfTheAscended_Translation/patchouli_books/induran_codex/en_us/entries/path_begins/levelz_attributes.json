@@ -1,0 +1,84 @@
+{
+  "name": "LevelZ Disciplines",
+  "icon": "minecraft:experience_bottle",
+  "category": "patchouli:path_begins",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(n)LevelZ$() is PotA's long-term character progression. It has its own XP bar; filling it automatically awards a $(n)Stat Point$().$(br2)Press $(n)K$() to spend points across twelve disciplines. Hover a discipline to see its bonuses and unlocks.$(br2)Minecraft XP and Ascendant Path progress use separate systems."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Earning LevelZ XP",
+      "text": "Earn LevelZ XP through combat, mining, smelting, fishing, breeding, trading, XP Bottles, compatible harvesting, and quest rewards.$(br2)Harder enemies are generally worth more, and co-op players who recently helped damage an enemy receive full combat credit.$(br2)The $(n)Chance$() Experience bonus affects ordinary Minecraft XP, not LevelZ XP."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fortitude & Vigour",
+      "text": "$(n)Fortitude$()$(li)+1 Maximum Health per level$(li)+1% Passive Health Regeneration Speed per level$(br2)$(n)Vigour$()$(li)-0.5% Melee Stamina Cost per level$(li)Unlocks melee weapons and martial Spell Books"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Dexterity & Resilience",
+      "text": "$(n)Dexterity$()$(li)+0.5% Movement Speed per level$(li)+0.02 Roll Distance per level$(li)+0.1 Roll Recharge per level$(li)+1 Combat Roll at levels 10, 30, and 50$(br2)$(n)Resilience$()$(li)+0.2 Armour per level$(li)Unlocks armour and shields"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Endurance & Chance",
+      "text": "$(n)Endurance$()$(li)+1 Maximum Stamina per level$(li)+0.05 Stamina Regeneration per level$(li)+0.5% Food Effectiveness per level$(br2)$(n)Chance$()$(li)+0.1 Luck per level$(li)+0.05 average Fortune per level$(li)+0.1% Critical Chance per level$(li)+0.5% ordinary Minecraft XP gained per level"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Marksmanship & Commerce",
+      "text": "$(n)Marksmanship$()$(li)+0.5% Draw Speed per level$(li)Unlocks ranged and primarily thrown weapons$(li)Unlocks Archer Spell Books$(br2)$(n)Commerce$()$(li)-1% Villager Prices per level$(li)+0.5% Coin Rewards per level$(li)Level 50 protects Villager Reputation from attacks"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Smithing & Mining",
+      "text": "$(n)Smithing$() governs making and upgrading gear. It unlocks crafting stations and determines when you can use Smithing Table upgrades.$(br2)$(n)Mining$() governs Pickaxes, Shovels and mineable resources.$(br2)The $(n)Enchanting Table$() requires $(n)Arcana 10$() to use."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Agriculture & Arcana",
+      "text": "$(n)Agriculture$()$(li)+1% Crop Duplication per level$(li)Unlocks Axes, Hoes, Fishing Rods, and Shears$(li)Breeding at 10; Smoker at 20; +25% Twin Breeding at 50$(br2)$(n)Arcana$()$(li)+1 Mana and +0.04 Mana Regeneration per level$(li)$(n)Arcana 10$() unlocks the Runic Attunement Table$(li)Unlocks stronger magic weapons, caster Spell Books, and brewing"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Starter Combat",
+      "text": "Flint weapons, starter Wands and Bows let you begin combat before specialising.$(br2)As you progress, your LevelZ disciplines unlock stronger equipment and stations. Read an item's tooltip and check EMI for its particular recipe or upgrade."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Requirements",
+      "anchor": "requirements",
+      "text": "LevelZ can gate an item in different ways:$(li)$(n)Use$(): equip or wield it$(li)$(n)Craft$(): make it at a Crafting Table$(li)$(n)Smith$(): upgrade it at a Smithing Table$(li)$(n)Mine$(): harvest a block$(li)$(n)Brew$(): make a potion$(br2)These gates are separate."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Equipment Proficiency",
+      "text": "Finished equipment uses its matching discipline:$(li)Armour and shields: $(n)Resilience$()$(li)Melee weapons: $(n)Vigour$()$(li)Bows and ranged weapons: $(n)Marksmanship$()$(li)Magic weapons: $(n)Arcana$()$(li)Pickaxes and Shovels: $(n)Mining$()$(li)Agricultural tools: $(n)Agriculture$()$(br2)Upgrading gear uses $(n)Smithing$() instead."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Spell Book Disciplines",
+      "text": "Spell Books follow the combat style they support.$(li)Archer books: $(n)Marksmanship$()$(li)Paladin, Rogue, Warrior, Berserker, Forcemaster, and Death Knight books: $(n)Vigour$()$(li)Wizard, Elemental, and Priest books: $(n)Arcana$()$(br2)This keeps hybrid builds possible without forcing every spellcaster into one discipline."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Loot & Crafting",
+      "text": "Loot can bypass a crafting requirement, but it cannot bypass a separate $(n)Use Requirement$(). Trinkets and Jewellery can also have Smithing or recipe gates.$(br2)Connected-storage crafting respects LevelZ recipe requirements, so automated crafting follows the same progression rules."
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "Related Chapters",
+      "entries": [
+        "patchouli:path_begins/sixfold_path",
+        "patchouli:steel_sorcery/combat_resources",
+        "patchouli:relics_power/trinkets_equipment",
+        "patchouli:reference/using_emi"
+      ],
+      "text": "Read these entries for details and related mechanics."
+    }
+  ]
+}

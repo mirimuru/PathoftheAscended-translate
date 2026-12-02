@@ -1,0 +1,3837 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "putting_down_roots"
+	group: "706DF1FE14564DF6"
+	hide_quest_until_deps_visible: true
+	icon: "minecraft:bricks"
+	id: "3A5020C0BCE1C3F2"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3393CF2573AE2017"]
+			description: [
+				"\"For a long while I measured a good shelter by three things: a dry bed, a door that shut, and enough stone between me and the dark to sleep without gripping a weapon. That was enough when every morning began with counting food and every evening ended with checking the treeline."
+				""
+				"The change came slowly. A second chest became six. The forge needed its own corner. I built a table because I was tired of eating from my knees, then a shelf because the table disappeared beneath tools and notes. One evening I replaced a perfectly sound floor simply because I hated looking at it. I laughed when I realised what I was doing."
+				""
+				"These pages are about that change. Learn to store what you gather, give each kind of work a proper bench, shape the materials around you, and leave room for things that serve no purpose beyond making the place feel like yours. Surviving Indura takes stubbornness. Living here takes a little more imagination.\""
+				""
+				"&bRead the \"Shelter and Sanctuary\" quest in \"The Art of Survival\" to unlock Building Quests&r"
+			]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			icon: "minecraft:bricks"
+			id: "171B2B05C197918B"
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "Turn a shelter into somewhere worth returning to"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "supplementaries:timber_cross_brace"
+				id: "64450911ABCE9F11"
+				title: "Unlock Putting Down Roots"
+				type: "advancement"
+			}]
+			title: "Putting Down Roots"
+			x: -1.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["171B2B05C197918B"]
+			description: [
+				"\"My first storehouse was a wall of chests and a floor covered in whatever did not fit. I once spent ten panicked minutes looking for bandages while blood soaked through my sleeve. They were under a stack of spare pickaxes."
+				""
+				"A home becomes much easier to trust when every useful thing has somewhere sensible to live. Start simple, then learn the systems that let a large storehouse behave like one organised room.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:barrel"
+			id: "2874FCE9C6F63DB2"
+			rewards: [
+				{
+					id: "74276B582FADF19C"
+					type: "xp"
+					xp: 5
+				}
+				{
+					command: "/playerstats @s add experience 5"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "2954C205BA11A4A3"
+					silent: true
+					title: "5 LevelZ Experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Storage, drawers, and connected storehouses"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "minecraft:barrel"
+				id: "3CEC470907EF1ED9"
+				title: "Storage, drawers, and connected storehouses"
+				type: "advancement"
+			}]
+			title: "A Place for Everything"
+			x: -3.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2874FCE9C6F63DB2"]
+			description: [
+				"\"My first cabin had three chests. Within a month it had nine, and I still could not find anything when I needed it. The problem was not a lack of space. I had simply thrown everything wherever it would fit."
+				""
+				"Begin with a &aChest&r, made by enclosing an empty space with wooden planks, and a &aBarrel&r, fitted together from planks and slabs. A chest needs room for its lid; a barrel can sit beneath a shelf or in a tight corner and still be opened. Give each a purpose before you fill it.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:chest"
+			id: "25E2E0A962B8482E"
+			rewards: [
+				{
+					id: "3D3128EB0FE32737"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "6EF8A21914AE3669"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4C28E359D71B117D"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Make a Chest and a Barrel"
+			tasks: [
+				{
+					icon: "minecraft:chest"
+					id: "613353CD7D5CD583"
+					item: "minecraft:chest"
+					title: "Make a Chest"
+					type: "item"
+				}
+				{
+					icon: "minecraft:barrel"
+					id: "5D8DAC7DB2D2D25D"
+					item: "minecraft:barrel"
+					title: "Make a Barrel"
+					type: "item"
+				}
+			]
+			title: "The First Storehouse"
+			x: -4.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["25E2E0A962B8482E"]
+			description: [
+				"\"When the garden began producing more than I could eat, the kitchen floor disappeared beneath muddy roots and sacks of grain. Barnaby seemed delighted. I was not. Make a &aBasket&r and keep it close to the beds where you harvest. Moving food in sensible loads is less foolish than trying to carry everything in your arms.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "farmersdelight:bamboo_basket"
+			id: "20DEBA80AD4AC686"
+			rewards: [
+				{
+					id: "4FFB534F31186B1F"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "1FC113425CD189A8"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "21AD3AB49DECC575"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Make a Basket"
+			tasks: [{
+				id: "3CA58F5288DE4C74"
+				item: "farmersdelight:bamboo_basket"
+				title: "Make a Basket"
+				type: "item"
+			}]
+			title: "Harvest Has to Go Somewhere"
+			x: -4.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["20DEBA80AD4AC686"]
+			description: [
+				"\"Village kitchens taught me something my first hut did not: food stores should look like they belong near food. A chest full of iron beside a chest full of flour works until you reach into the wrong one with wet hands."
+				""
+				"Build any &aCabinet&r and give it a place in the kitchen or pantry. Different woods change the room more than I expected. I copied the first one from a quiet village cookhouse and improved the hinges when I got home.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "farmersdelight:oak_cabinet"
+			id: "16D697D21A895E35"
+			rewards: [
+				{
+					id: "2AAA0A4F531E4623"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "5A7575947E4CD056"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5CAB0A305E5AFC77"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Build any Farmer's Delight Cabinet"
+			tasks: [{
+				icon: "farmersdelight:oak_cabinet"
+				id: "59E9512FD580915F"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "farmersdelight:cabinets"
+					}
+				}
+				title: "Build any Cabinet"
+				type: "item"
+			}]
+			title: "A Proper Pantry"
+			x: -4.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["25E2E0A962B8482E"]
+			description: [
+				"\"Some things want to be thrown together: seeds, spare cloth, scraps of rope. Others make me uneasy when left in a chest beside the door. Keys, rare gems, notes I cannot replace."
+				""
+				"Keep a &aSack&r for the loose supplies, and make a &aSafe&r for what deserves more protection. They serve different purposes; put them where you would actually reach for them."
+				""
+				"I learned that distinction after finding a chest standing open on my return from a journey. Nothing obvious was missing, which was somehow worse.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "supplementaries:safe"
+			id: "4D6CAD781E09261C"
+			optional: true
+			rewards: [
+				{
+					id: "74B311098827A541"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "1BC67B86D77DADF9"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "31B556EFB6D2BB9F"
+					table_id: 7953085469394052508L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &eModerate&r | Make a Sack and a Safe"
+			tasks: [
+				{
+					icon: "supplementaries:sack"
+					id: "0CDE2C571D82C32F"
+					item: "supplementaries:sack"
+					title: "Make a Sack"
+					type: "item"
+				}
+				{
+					icon: "supplementaries:safe"
+					id: "7FE68B1FD946FF4D"
+					item: "supplementaries:safe"
+					title: "Make a Safe"
+					type: "item"
+				}
+			]
+			title: "Loose Things and Locked Things"
+			x: -4.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["25E2E0A962B8482E"]
+			description: [
+				"\"The first pair of &aEnder Chests&r unsettled me. I placed a loaf in one, walked half a day to the other and found the same loaf waiting. Then I tried a stone, a book and, finally, something I would have been sorry to lose."
+				""
+				"Surround an &eEye of Ender&r with &6Obsidian&r to make a chest of your own. The contents can be reached through any Ender Chest you open, so it is a sensible place for things you may need far from home. Keep in mind that each traveller sees their own belongings inside.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:ender_chest"
+			id: "7B7BEB4F34440DB7"
+			rewards: [
+				{
+					id: "2AD76BA35CED6917"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "6883D6E101941CA1"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "295EBFAC526B30C7"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Make an Ender Chest"
+			tasks: [{
+				id: "30737C7925594AFD"
+				item: "minecraft:ender_chest"
+				title: "Make an Ender Chest"
+				type: "item"
+			}]
+			title: "A Chest Between Places"
+			x: -4.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["2874FCE9C6F63DB2"]
+			description: [
+				"\"Cobblestone defeated my chests first. Then came timber, dirt and iron. Make a &aStorage Drawer&r and dedicate its front to one kind of material. Put several together where you can see what each holds; a glance along the wall is quicker than searching through six lids.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "storagedrawers:oak_full_drawers_1"
+			id: "142C3C077D48FC6F"
+			rewards: [
+				{
+					id: "605A4D870757D2F4"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "3106F8A7C1AE40EA"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3EC0D5DFF00E7037"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Make any Storage Drawer"
+			tasks: [{
+				icon: "storagedrawers:oak_full_drawers_1"
+				id: "524A8B27C9819D21"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "storagedrawers:drawers"
+					}
+				}
+				title: "Make any Storage Drawer"
+				type: "item"
+			}]
+			title: "One Face, One Material"
+			x: -3.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["2874FCE9C6F63DB2"]
+			description: [
+				"\"Once my chests filled an entire room, I grew tired of searching them one at a time. I wanted one place to ask what I had, instead of checking every lid."
+				""
+				"Build a &aStorage Terminal&r, an &aInventory Connector&r and some &6Inventory Cable&r. Attach the connector to the storage you mean to include, run the cable back to the terminal and check that its contents appear in the search. Add more connections as the room grows."
+				""
+				"I still label the awkward containers. A network is useful; knowing where the emergency supplies are without one is useful too.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "toms_storage:ts.storage_terminal"
+			id: "137DD321CDE87106"
+			rewards: [
+				{
+					id: "763EA5AA3B6B89DA"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "61E6FD6F84F892F2"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "760742BF9CF73121"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Build the first Tom's Simple Storage network"
+			tasks: [
+				{
+					id: "5868FF0073BD96C8"
+					item: "toms_storage:ts.storage_terminal"
+					title: "Make a Storage Terminal"
+					type: "item"
+				}
+				{
+					id: "0E7A22641C3375FD"
+					item: "toms_storage:ts.inventory_connector"
+					title: "Make an Inventory Connector"
+					type: "item"
+				}
+				{
+					id: "6ED86C41EA61A0D9"
+					item: "toms_storage:ts.inventory_cable"
+					title: "Make Inventory Cable"
+					type: "item"
+				}
+			]
+			title: "A Storehouse You Can Search"
+			x: -2.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["137DD321CDE87106"]
+			description: [
+				"\"My first network crossed the workshop floor like a tripwire. It worked beautifully until I caught my boot on the cable while carrying hot water."
+				""
+				"Fit an &aInventory Cable Connector&r at the store you want to reach, and join it to the rest of the line with &6Inventory Cable&r. Route the cable along walls or beneath the floor if you can. Check the terminal once it is connected; the new inventory should join the others without another journey across the room.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "toms_storage:ts.inventory_cable_connector"
+			id: "7A90E58B99232F0A"
+			rewards: [
+				{
+					id: "4247C7D16173E0B8"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "7D4A689B68118C77"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "10943A8B83BBCB16"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Add an Inventory Cable Connector"
+			tasks: [{
+				id: "1E0773B28B092DB0"
+				item: "toms_storage:ts.inventory_cable_connector"
+				title: "Make an Inventory Cable Connector"
+				type: "item"
+			}]
+			title: "Through the Walls"
+			x: -2.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["142C3C077D48FC6F"]
+			description: [
+				"\"I kept iron as nuggets, ingots and blocks, each in a different chest. I could never remember which one held the amount I needed until I had opened all three."
+				""
+				"A &aCompacting Drawer&r keeps those related forms together. Put a suitable material inside and the drawer presents its compacted or divided forms without your having to carry it to a bench each time. I made one for iron first. It did not remain the only one.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "storagedrawers:compacting_drawers_3"
+			id: "437CFCC02FA32077"
+			rewards: [
+				{
+					id: "487135D932C92331"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "7743BB2382D2B8AE"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3C2C826E0B162141"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Make any Compacting Drawer"
+			tasks: [{
+				icon: "storagedrawers:compacting_drawers_3"
+				id: "02B27C5C48E9BC8E"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "pota:compacting_drawers"
+					}
+				}
+				title: "Make any Compacting Drawer"
+				type: "item"
+			}]
+			title: "Three Sizes at Once"
+			x: -3.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["142C3C077D48FC6F"]
+			description: [
+				"\"A wall of drawers is tidy until it grows long enough that putting things away still means walking from end to end with full pockets. Set a &aDrawer Controller&r where it can reach the connected drawers. Feed items into the controller and let them find the appropriate places in the wall. Test it with something ordinary before trusting it with a full mining haul.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "storagedrawers:controller"
+			id: "7969FFE4AA4F4A31"
+			rewards: [
+				{
+					id: "35F00E34CC9533BB"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "3C74A756AF808673"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "21FEF5BDB826B8A8"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Make a Drawer Controller"
+			tasks: [{
+				id: "3D54B48BD6E4FF16"
+				item: "storagedrawers:controller"
+				title: "Make a Drawer Controller"
+				type: "item"
+			}]
+			title: "The Wall Learns to Listen"
+			x: -3.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["137DD321CDE87106"]
+			description: [
+				"\"I once walked between my storage terminal and crafting bench four times for one piece of equipment. Each trip was to fetch a different ingredient I had forgotten."
+				""
+				"Replace the ordinary terminal with a &aCrafting Terminal&r connected to the same storage network. It gives you a crafting grid beside the materials already in your stores. Less carrying, less searching, and far fewer opportunities to discover that the last component is still in a chest.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "toms_storage:ts.crafting_terminal"
+			id: "26B9E9C72AAAE6A1"
+			rewards: [
+				{
+					id: "691F016C6C72619A"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "0E6F533195FE1EBB"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "28CCA1097DC50B74"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Make a Crafting Terminal"
+			tasks: [{
+				id: "09A588D97C7CAF51"
+				item: "toms_storage:ts.crafting_terminal"
+				title: "Make a Crafting Terminal"
+				type: "item"
+			}]
+			title: "The Bench Comes to the Storehouse"
+			x: -2.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["7A90E58B99232F0A"]
+			description: [
+				"\"An unfiltered line is quick, but speed does not help when flour ends up among the ores and iron is pushed into a kitchen cupboard."
+				""
+				"Make an &aItem Filter&r and a &aFiltered Inventory Cable Connector&r. Put the filter on the connection that should only handle certain goods, then decide which items belong there. Test the line with a small amount before filling it."
+				""
+				"I learned to set those rules before connecting a busy storehouse, not after spending an evening emptying the wrong chests.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "toms_storage:ts.inventory_cable_connector_filtered"
+			id: "53FE0B66F9444994"
+			rewards: [
+				{
+					id: "6D50E98321A1B35C"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "0EBEC7871A0CC541"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "089E676DE19B47F0"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Make a Filtered Connector and an Item Filter"
+			tasks: [
+				{
+					id: "31285A361F91B345"
+					item: "toms_storage:ts.inventory_cable_connector_filtered"
+					title: "Make a Filtered Cable Connector"
+					type: "item"
+				}
+				{
+					id: "7B6AA5E3FCF6D6ED"
+					item: "toms_storage:ts.item_filter"
+					title: "Make an Item Filter"
+					type: "item"
+				}
+			]
+			title: "Teach the Line Some Manners"
+			x: -2.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["7969FFE4AA4F4A31"]
+			description: [
+				"\"I built the drawer wall against one side of the workshop, then discovered the delivery line needed access from the other. I was unwilling to move every drawer for the sake of one connection."
+				""
+				"A &aDrawer Controller I/O&r gives the connected wall another place to receive or hand off items. Put it where the cables or hoppers need access, while keeping the main controller where it is convenient to use.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "storagedrawers:controller_slave"
+			id: "5D1C2C12F0A9CC14"
+			optional: true
+			rewards: [
+				{
+					id: "116BBE864CE495F6"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "22B10FE2A9216880"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "135EE0C91BDF7FC5"
+					table_id: 7953085469394052508L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &eModerate&r | Make a Drawer Controller I/O"
+			tasks: [{
+				id: "02FFE0E27BC40821"
+				item: "storagedrawers:controller_slave"
+				title: "Make a Drawer Controller I/O"
+				type: "item"
+			}]
+			title: "One Door for the Whole Wall"
+			x: -3.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["7969FFE4AA4F4A31"]
+			description: [
+				"\"I once emptied a drawer by mistake and watched its contents give way to something entirely different. That was enough rearranging for one afternoon. Make a &eDrawer Key&r and an &eIron Storage Upgrade&r. Lock the drawers you want reserved for a particular material, then increase the capacity of the ones you fill most often. A place for everything is only useful when everything keeps its place.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "storagedrawers:drawer_key"
+			id: "6D9B3E90FABF1E33"
+			optional: true
+			rewards: [
+				{
+					id: "7D161C8FF4594E0E"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "5ABC829D0A2E883D"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "276134B1A73234FC"
+					table_id: 7953085469394052508L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &eModerate&r | Make a Drawer Key and an Iron Storage Upgrade"
+			tasks: [
+				{
+					id: "2AAA26858B68A2EF"
+					item: "storagedrawers:drawer_key"
+					title: "Make a Drawer Key"
+					type: "item"
+				}
+				{
+					id: "63E5D56C79968FD4"
+					item: "storagedrawers:iron_storage_upgrade"
+					title: "Make an Iron Storage Upgrade"
+					type: "item"
+				}
+			]
+			title: "Lock, Count, Expand"
+			x: -3.0d
+			y: 9.5d
+		}
+		{
+			dependencies: [
+				"26B9E9C72AAAE6A1"
+				"53FE0B66F9444994"
+			]
+			description: [
+				"\"I reached the northern mine once before realising the spare torches were all at home. Turning around cost most of the morning. I had several unkind things to say about my own planning."
+				""
+				"A &eWireless Terminal&r can bring the storage search to you. Make one, bind it to your connected network, and test it near the workshop before relying on it farther away. Its range is limited, and a distant terminal is no help if the network itself is unavailable.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "toms_storage:ts.wireless_terminal"
+			id: "1910D51C5F7438AB"
+			optional: true
+			rewards: [
+				{
+					id: "391F3A7631B2F8D4"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "233571C384CBA6BB"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0177D3C80715D0D4"
+					table_id: 4223013475937780200L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &6Challenging&r | Make a Wireless Terminal"
+			tasks: [{
+				id: "10D5AE5A8A64625C"
+				item: "toms_storage:ts.wireless_terminal"
+				title: "Make a Wireless Terminal"
+				type: "item"
+			}]
+			title: "The Storehouse in Your Pocket"
+			x: -2.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["0261BFE4086CC6BE"]
+			description: [
+				"\"I spent my first months cutting every stair, slab and wooden fitting with whatever tool I happened to have nearby. I made more offcuts than I care to count."
+				""
+				"A &aSawmill&r gives those jobs a proper bench. Set it near your timber stores and try the different cuts before committing to a whole room of one pattern. It is easier to change your mind at the bench than after you have laid the floor.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "sawmill:sawmill"
+			id: "154FC3E6358FE574"
+			rewards: [
+				{
+					id: "6E46E16245709355"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "6465585579D41D6D"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "17D7E0194711817D"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Make a Universal Sawmill"
+			tasks: [{
+				icon: "sawmill:sawmill"
+				id: "260D66A2D24976AD"
+				item: "sawmill:sawmill"
+				title: "Make a Universal Sawmill"
+				type: "item"
+			}]
+			title: "The Saw Earns Its Keep"
+			x: 1.0d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"0261BFE4086CC6BE"
+				"154FC3E6358FE574"
+			]
+			description: [
+				"\"The &aCarpenter's Table&r was the first of the specialist benches I copied from a ruined workshop. I lost an entire evening feeding planks through it just to see how many patterns came back out."
+				""
+				"Build a &aCarpenter's Table&r. Keep a few ordinary planks nearby and experiment. This bench is where plain timber begins turning into floors, panels, carved boards, and the little decisions that make two wooden rooms feel completely different.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "chipped:carpenters_table"
+			id: "4768775D2865708F"
+			rewards: [
+				{
+					id: "168B25969A934CCD"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "3C643DC640A2FA6D"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "712DA9B9C826748C"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Make a Carpenter's Table"
+			tasks: [{
+				icon: "chipped:carpenters_table"
+				id: "6ACA2A40856AFADC"
+				item: "chipped:carpenters_table"
+				title: "Make a Carpenter's Table"
+				type: "item"
+			}]
+			title: "Grain and Joinery"
+			x: 0.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["0261BFE4086CC6BE"]
+			description: [
+				"\"A campfire serves a traveller well, but I wanted a dedicated place to fire clay without occupying the furnace I needed for ore."
+				""
+				"Build a &aKiln&r and place it in the workshop where you can reach it with clay and fuel. Keep the work clear of the household stores. Mine still has a scorch mark above it from the first time I forgot how much heat I was making.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "kilnreborn:kiln"
+			id: "60FF74BC3A405B0C"
+			rewards: [
+				{
+					id: "563BCFA45D68B9A3"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "70366AD0E3F2E348"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5589D13276690BDD"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Build a Kiln"
+			tasks: [{
+				icon: "kilnreborn:kiln"
+				id: "7289E485834AB8EF"
+				item: "kilnreborn:kiln"
+				title: "Build a Kiln"
+				type: "item"
+			}]
+			title: "Fire for Clay"
+			x: 2.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["0261BFE4086CC6BE"]
+			description: [
+				"\"My first decorative stonework was done with a pick, a hammer, and far too much confidence. The result looked as though a creeper had been asked to carve a hearth."
+				""
+				"Build a &aMason Table&r. Stone rewards a steady hand and a surface made for the job. This bench opened the door to the carved pillars and patterned masonry that eventually replaced the rough blocks around my first hearth.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "chipped:mason_table"
+			id: "51B85500E80F7C9D"
+			rewards: [
+				{
+					id: "5F5A1A43AD7314D5"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "5E9BD26B3B22E297"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "47B154875410375E"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Make a Mason Table"
+			tasks: [{
+				icon: "chipped:mason_table"
+				id: "2BB0DCE49A8793CC"
+				item: "chipped:mason_table"
+				title: "Make a Mason Table"
+				type: "item"
+			}]
+			title: "Stone Under a Steady Hand"
+			x: 0.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["0261BFE4086CC6BE"]
+			description: [
+				"\"I used to treat glass as something to endure while placing it. One slip, one crack, and another clear square went into the wall. Then I learned how much character could be worked into it before it ever reached the frame."
+				""
+				"Build a &aGlassblower&r. Coloured panes, leaded patterns, and shaped glass can change the light of a whole room. The workshop window was my first attempt. I kept the crooked one because the morning sun looked better through it.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "chipped:glassblower"
+			id: "7AA91369D7B3624D"
+			rewards: [
+				{
+					id: "5E6771F9FC52DEB0"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "6AD780D86FD18603"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "35D96AA98007CBDA"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Make a Glassblower"
+			tasks: [{
+				icon: "chipped:glassblower"
+				id: "096A36AA4883A245"
+				item: "chipped:glassblower"
+				title: "Make a Glassblower"
+				type: "item"
+			}]
+			title: "Windows Worth Looking Through"
+			x: 0.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["0261BFE4086CC6BE"]
+			description: [
+				"\"I thought wool was good for beds and little else. Then I watched a bare room change with a rug underfoot and a length of cloth on the wall. Make a &aLoom Table&r for decorative patterns in cloth and wool. Try a small piece before dressing an entire room; my first attempt did rather too much of both.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "chipped:loom_table"
+			id: "2623AA083A196CB4"
+			rewards: [
+				{
+					id: "25C9AED5FD4A427B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "2659E88D18FEFD4E"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0A30580F06D15377"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Make a Loom Table"
+			tasks: [{
+				icon: "chipped:loom_table"
+				id: "2CEEC583A6B118B1"
+				item: "chipped:loom_table"
+				title: "Make a Loom Table"
+				type: "item"
+			}]
+			title: "Thread, Pattern, Patience"
+			x: 0.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["0261BFE4086CC6BE"]
+			description: [
+				"\"The botanist's bench taught me that leaves, roots, moss, and earth did not have to stay outside the walls. I had spent so long cutting the wild back from my shelters that inviting some of it indoors felt almost rebellious."
+				""
+				"Build a &aBotanist Workbench&r. Natural materials can be shaped into accents that soften hard timber and stone. My first attempts were excessive. The workshop looked as though the forest had won a siege. I eventually learned restraint.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "chipped:botanist_workbench"
+			id: "602E41A52B41D67A"
+			rewards: [
+				{
+					id: "051FE6800198D893"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "071BFA6FF50F537A"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3B6576EFA55A3AD7"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Make a Botanist Workbench"
+			tasks: [{
+				icon: "chipped:botanist_workbench"
+				id: "2946ABBBE5120818"
+				item: "chipped:botanist_workbench"
+				title: "Make a Botanist Workbench"
+				type: "item"
+			}]
+			title: "Green Things on the Bench"
+			x: 0.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["0261BFE4086CC6BE"]
+			description: [
+				"\"This bench has little to do with the potions in my other notes. Its purpose is quieter: taking mineral blocks and strange materials and teaching them to wear a different face."
+				""
+				"Build an &aAlchemy Bench&r for decorative mineral work. I resisted using precious blocks in a wall for years. Eventually I learned that a small piece of gold or amethyst placed with care can make a room feel richer without turning it into a treasury.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "chipped:alchemy_bench"
+			id: "09F7299C309C3B4B"
+			rewards: [
+				{
+					id: "30B9E7CE8079B750"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "7F8B7873158910F5"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "485035A1E737E7B1"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Make an Alchemy Bench"
+			tasks: [{
+				icon: "chipped:alchemy_bench"
+				id: "3B01EA6B26C8682B"
+				item: "chipped:alchemy_bench"
+				title: "Make an Alchemy Bench"
+				type: "item"
+			}]
+			title: "Colour in the Stone"
+			x: 0.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["0261BFE4086CC6BE"]
+			description: [
+				"\"Lanterns, bars, lamps, and the fiddly pieces around them are the sort of jobs that punish clumsy hands. I built the tinkering bench after dropping the same half-made fitting three times and nearly throwing it through a window."
+				""
+				"Make a &aTinkering Table&r. Use it for the smaller manufactured details that finish a workshop or home. These are rarely the first things you build, but they are often the pieces your eye notices once everything else is standing.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "chipped:tinkering_table"
+			id: "5AA7712449144C1D"
+			rewards: [
+				{
+					id: "600B852572CDE7BD"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "0352CCECDCD1AC2A"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "13582860CF575ABB"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Make a Tinkering Table"
+			tasks: [{
+				icon: "chipped:tinkering_table"
+				id: "5049363D34D6B1AA"
+				item: "chipped:tinkering_table"
+				title: "Make a Tinkering Table"
+				type: "item"
+			}]
+			title: "The Small Mechanisms"
+			x: 0.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["171B2B05C197918B"]
+			description: [
+				"\"I built the benches one at a time: a saw for timber, a proper surface for stone, a kiln near the forge and, eventually, an anvil heavy enough to make the floor complain."
+				""
+				"Only after they stood together did I realise how much time I had spent forcing materials to do things the hard way. Put the workstations near the materials they use. Even a small workshop feels larger when you stop carrying everything from one end to the other.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:crafting_table"
+			id: "0261BFE4086CC6BE"
+			rewards: [
+				{
+					id: "022F90568B9A11DD"
+					type: "xp"
+					xp: 5
+				}
+				{
+					command: "/playerstats @s add experience 5"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "190D7035FA6E06F6"
+					silent: true
+					title: "5 LevelZ Experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Build the workshop before the masterpiece"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "minecraft:crafting_table"
+				id: "3E46F02452011F4D"
+				title: "Build the workshop before the masterpiece"
+				type: "advancement"
+			}]
+			title: "Measure Twice"
+			x: 1.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["0261BFE4086CC6BE"]
+			description: [
+				"\"My first kitchen was simply the corner of the workshop nearest the fire. Sawdust drifted across supper, and I got tired of moving ore before I could cook."
+				""
+				"A &aSmoker&r belongs by the food stores, not among the smelting equipment. Take a &aFurnace&r and surround it with four logs to make one; then give it fuel and use it for cooking. The proper recipes are in my food notes. Here, the lesson is to give each kind of work its own place.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:smoker"
+			id: "5DAAF3BDFE7EAD62"
+			rewards: [
+				{
+					id: "2D3AAF596EED8086"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "3AF3E3BB9A44D1A3"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "70473988A03289C0"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Make a Smoker"
+			tasks: [{
+				icon: "minecraft:smoker"
+				id: "76A8E313D3E11E2F"
+				item: "minecraft:smoker"
+				title: "Make a Smoker"
+				type: "item"
+			}]
+			title: "Smoke Belongs in a Chimney"
+			x: 2.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["171B2B05C197918B"]
+			description: [
+				"\"I used to sort blocks by strength and abundance. Oak was oak. Stone was stone. Then I spent an afternoon at the new benches and discovered how many different rooms had been hiding inside the same pile of materials."
+				""
+				"Try the patterns. Waste a few blocks if you must. A builder learns by placing something, stepping back, deciding it looks dreadful, and trying again.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "chipped:oak_planks_panel"
+			id: "67C96979E19A940D"
+			rewards: [
+				{
+					id: "19BB7E6785EFC267"
+					type: "xp"
+					xp: 5
+				}
+				{
+					command: "/playerstats @s add experience 5"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "0253D4F37C5CC3BF"
+					silent: true
+					title: "5 LevelZ Experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Use Chipped to give familiar materials new forms"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "chipped:oak_planks_panel"
+				id: "6F1A6D3EBE384476"
+				title: "Use Chipped to give familiar materials new forms"
+				type: "advancement"
+			}]
+			title: "Shape What You Have"
+			x: -7.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["67C96979E19A940D"]
+			description: [
+				"\"The first patterned floor began as an accident. I meant to test three plank cuts beside the hearth and ended up replacing the entire room because the old boards suddenly looked unfinished."
+				""
+				"Use the &aCarpenter's Table&r and gather &e16 patterned wood blocks&r. Try more than one pattern before committing to a large build. Grain, direction, and repetition can make the same species of timber feel formal, rustic, heavy, or light.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "chipped:diamond_oak_planks"
+			id: "1C66E780056013B4"
+			rewards: [
+				{
+					id: "7E6890C9C348FCC0"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "0886B07EE7FA698F"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7F5CB9DB5993222B"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Gather 16 Chipped wood variants"
+			tasks: [{
+				count: 16L
+				icon: "chipped:diamond_oak_planks"
+				id: "03A47227DF397C32"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "pota:chipped_wood_variants"
+					}
+				}
+				title: "Gather 16 Chipped wood variants"
+				type: "item"
+			}]
+			title: "Boards With a Better Story"
+			x: -6.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["67C96979E19A940D"]
+			description: [
+				"\"I rebuilt the hearth pillars three times. Plain stone looked unfinished; the next attempt belonged in a tomb. The third finally suited the house."
+				""
+				"For this exercise, take the &aMason Table&r and gather &e16 patterned stone blocks&r. Try a carved course around a doorway or a few matching pillars before covering a whole wall. A little pattern makes the shape of a room easier to read.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "chipped:carved_stone"
+			id: "2387196A40298D41"
+			rewards: [
+				{
+					id: "6433E0462388C23F"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "5A656B77DC0B7A46"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "161D552FC733EDD9"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Gather 16 Chipped stone variants"
+			tasks: [{
+				count: 16L
+				icon: "chipped:carved_stone"
+				id: "0489FA5B7EBD85AB"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "pota:chipped_stone_variants"
+					}
+				}
+				title: "Gather 16 Chipped stone variants"
+				type: "item"
+			}]
+			title: "Stone That Was Chosen"
+			x: -7.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["67C96979E19A940D"]
+			description: [
+				"\"Morning light through patterned glass is one of those small pleasures I would have mocked during my first weeks here. I had more urgent concerns then. I also had a miserable little hut."
+				""
+				"Use the &aGlassblower&r and gather &e8 patterned glass pieces&r. Test them in daylight before sealing a wall. Dark patterns can turn a bright room gloomy, while a simple leaded pane can make sunrise worth noticing.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "chipped:fancy_leaded_glass"
+			id: "16437DD358B50D54"
+			rewards: [
+				{
+					id: "0AC5EEA0E9BD1D1E"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "4B90F1ADCF348E1F"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "520FDA4E26FE7058"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Gather 8 Chipped glass variants"
+			tasks: [{
+				count: 8L
+				icon: "chipped:fancy_leaded_glass"
+				id: "5E574BC5A6BB728C"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "pota:chipped_glass_variants"
+					}
+				}
+				title: "Gather 8 Chipped glass variants"
+				type: "item"
+			}]
+			title: "Morning Through Better Glass"
+			x: -8.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["67C96979E19A940D"]
+			description: [
+				"\"Stone floors are honest about being stone floors. After enough winters, honesty becomes overrated."
+				""
+				"At the &aLoom Table&r, make or gather &e8 patterned wool or carpet pieces&r. A runner beside the bed, a rug by the hearth or cloth along a bare wall can change a room without rebuilding it. Mine stopped sounding quite so empty once I started using them.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "chipped:knitted_white_wool"
+			id: "094C4EF02070EEB7"
+			rewards: [
+				{
+					id: "2C7A686E7C240A58"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "10F40A29AE591561"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "36007EB901A79519"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Gather 8 Chipped cloth variants"
+			tasks: [{
+				count: 8L
+				icon: "chipped:knitted_white_wool"
+				id: "32B8B2E2B3E50945"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "pota:chipped_cloth_variants"
+					}
+				}
+				title: "Gather 8 Chipped cloth variants"
+				type: "item"
+			}]
+			title: "Something Soft Underfoot"
+			x: -8.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["67C96979E19A940D"]
+			description: [
+				"\"I spent years keeping mud, leaves, vines, and moss outside. Then I built a planter along the workshop wall and discovered that a little wildness makes cut timber feel less severe."
+				""
+				"Use the &aBotanist Workbench&r and gather &e8 worked natural blocks&r. Dirt, leaves, moss, mushrooms, and other living materials can belong in a build when they are placed with purpose. Keep the roof intact while experimenting.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "chipped:dirt_bricks"
+			id: "1F69996CC74AA313"
+			rewards: [
+				{
+					id: "1B033C5FBEEE09BC"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "685BC5C1649AF1AE"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "65A22215C58A3FEF"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Gather 8 Chipped natural variants"
+			tasks: [{
+				count: 8L
+				icon: "chipped:dirt_bricks"
+				id: "7981EBB4AA424106"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "pota:chipped_natural_variants"
+					}
+				}
+				title: "Gather 8 Chipped natural variants"
+				type: "item"
+			}]
+			title: "Bring the Outside In"
+			x: -7.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["67C96979E19A940D"]
+			description: [
+				"\"I hoarded bright mineral blocks for years. They sat in a chest where I could admire them for a moment before closing the lid again. The first amethyst set into my study wall changed my mind. Use the &aAlchemy Bench&r to prepare &e4 worked mineral blocks&r. Try them as an inlay or a narrow border. A room does not need to be built from precious stone to benefit from a little of it.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "chipped:engraved_diamond_block"
+			id: "4F786771E54489D1"
+			rewards: [
+				{
+					id: "0241CDDDF6C33BC2"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "0B83FD1003C17F5E"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5865546A75EB3B83"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Gather 4 Chipped mineral variants"
+			tasks: [{
+				count: 4L
+				icon: "chipped:engraved_diamond_block"
+				id: "04B4E21B6A719DD5"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "pota:chipped_mineral_variants"
+					}
+				}
+				title: "Gather 4 Chipped mineral variants"
+				type: "item"
+			}]
+			title: "Spend the Pretty Stone"
+			x: -6.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["67C96979E19A940D"]
+			description: [
+				"\"For a long time I placed torches wherever I needed to see and thought no more about it. Later I noticed how much difference the fittings around the light could make."
+				""
+				"Find the &aTinkering Table&r and make &e4 worked metal or lighting pieces&r. Compare a few bars, lantern fittings or lamps before choosing what suits the room. I kept a plain light by the workshop door. It was the one I actually needed to find after dark.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "chipped:checkered_iron_lantern"
+			id: "713095667CEFACFB"
+			rewards: [
+				{
+					id: "0CBA62DB4F4757A6"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "68C1ABD77615D23C"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "31130A42BE6306F1"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Gather 4 Chipped metal or light variants"
+			tasks: [{
+				count: 4L
+				icon: "chipped:checkered_iron_lantern"
+				id: "06AAAD3385782F7F"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "pota:chipped_metal_light_variants"
+					}
+				}
+				title: "Gather 4 Chipped metal or light variants"
+				type: "item"
+			}]
+			title: "Light With a Little Character"
+			x: -6.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["67C96979E19A940D"]
+			description: [
+				"\"Before changing an entire room, I build a small piece of wall beside the workshop. Three blocks wide is enough to discover that two patterns which looked perfect in my head absolutely refuse to live beside each other."
+				""
+				"Make a small sample using at least three of the material families you have tried at these specialist benches. Step back from it in daylight and at night. Keep what works, break what does not, and only then commit the materials to the real build.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "chipped:oak_planks_mosaic"
+			id: "28E224E7EE580928"
+			rewards: [
+				{
+					id: "1BA62B37CD19F4EB"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "64A2EF913C75D0B8"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "Use several Chipped materials in one small build"
+			tasks: [{
+				id: "36792FA50B8B57D8"
+				title: "Build a sample using at least three Chipped material families"
+				type: "checkmark"
+			}]
+			title: "Build a Sample Wall"
+			x: -8.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["0261BFE4086CC6BE"]
+			description: [
+				"\"A workshop should have a place for each kind of equipment work, though I learned to be careful about what I expected a familiar-looking tool to do in Indura."
+				""
+				"Make a &aGrindstone&r from a slab of stone, two sticks and a pair of planks. Keep it alongside your other workstations. A grinding wheel may have its uses, but do not look to it to mend a worn pick or sharpen a blade that has lost its edge. Here, tools do not wear down with use."
+				""
+				"For enchantments and their removal, my notes on the &dRunic Attunement Table&r will serve you better than treating this as an ordinary repair bench.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:grindstone"
+			id: "77F5E623905395CD"
+			rewards: [
+				{
+					id: "6F2971F7D5EECF12"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "44C8B83B2749524C"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "41B37D43F8659409"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Make a Grindstone"
+			tasks: [{
+				icon: "minecraft:grindstone"
+				id: "066CA7744B32A70E"
+				item: "minecraft:grindstone"
+				title: "Make a Grindstone"
+				type: "item"
+			}]
+			title: "A Clean Edge"
+			x: 1.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["0261BFE4086CC6BE"]
+			description: [
+				"\"My first &aAnvil&r sat on a floor never meant to hold it. The boards bowed until I stopped pretending the problem would solve itself and rebuilt that corner in stone."
+				""
+				"It takes three &6Iron Blocks&r and four more &6Iron Ingots&r to make an anvil. Give it a place in the workshop where you can rename equipment and work with the appropriate runic materials. Do not mistake its weight for a reason to use it on every enchantment; the &dRunic Attunement Table&r has its own purpose.\""
+				""
+				"&bGameplay: In PotA, anvils can rename equipment and reforge configured &6Runic Tablets&r with matching or higher-potency &6Runic Dust&r. The Runic Attunement Table applies enchantments to gear; anvils do not combine enchanted books or repair durability.&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:anvil"
+			id: "328B7B2B8647A0B3"
+			rewards: [
+				{
+					id: "09C17ACE7FFBDADC"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "6F2C0BD43676363C"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6A7D3FE6887CBC83"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Make an Anvil"
+			tasks: [{
+				icon: "minecraft:anvil"
+				id: "5C06261172FC9C4B"
+				item: "minecraft:anvil"
+				title: "Make an Anvil"
+				type: "item"
+			}]
+			title: "The Weight of the Hammer"
+			x: 1.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["0261BFE4086CC6BE"]
+			description: [
+				"\"I keep the &aSmithing Table&r beside the anvil, though they serve different purposes. The first is for deliberate upgrades; the second is for naming and the work described in my runic notes."
+				""
+				"Set two &6Iron Ingots&r above four wooden &6Planks&r to make a &aSmithing Table&r. Later, when you have the right equipment, materials and patterns, this is where you will apply the upgrades. Build it before you need it; some work is better prepared for than improvised.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:smithing_table"
+			id: "691C896F93BF1C15"
+			rewards: [
+				{
+					id: "13B28DA9475D05D8"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "61F1C2CD8B948235"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "32066D6A899D9721"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Make a Smithing Table"
+			tasks: [{
+				icon: "minecraft:smithing_table"
+				id: "5C4C99CBD204001F"
+				item: "minecraft:smithing_table"
+				title: "Make a Smithing Table"
+				type: "item"
+			}]
+			title: "Where Metal Meets Purpose"
+			x: 1.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["49561ED0EF362FEA"]
+			description: [
+				"\"I gave my first house a flat roof because it was quick. From outside it looked less like a home than a box someone had forgotten to finish."
+				""
+				"Craft &e8 shaped roof pieces&r and try a slope, a ridge or an overhang on part of the building. Stand back and look at the outline before filling the rest in. A roof changes the whole silhouette; you notice it even from the far end of the road.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "mcwroofs:oak_roof"
+			id: "02343C36ABCC3B96"
+			rewards: [
+				{
+					id: "4CE63B9498DBECEF"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "4DF1209C066C1FE5"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1FAB3CABAB0847FD"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Make 8 Macaw's roof pieces"
+			tasks: [{
+				count: 8L
+				icon: "mcwroofs:oak_roof"
+				id: "0849F46F68BEEF0F"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "pota:macaws_roofs"
+					}
+				}
+				title: "Make 8 Macaw's roof pieces"
+				type: "item"
+			}]
+			title: "A Roof That Sheds Rain"
+			x: -2.0d
+			y: 15.5d
+		}
+		{
+			dependencies: ["02343C36ABCC3B96"]
+			description: [
+				"\"The roof looked simple on the ground until I tried joining two slopes over the doorway. Nothing quite met where I expected. Make a &eRoofing Hammer&r and try it on your shaped roof pieces. It lets you adjust how the parts meet without taking the whole section apart. Work along the ridge, then look from below before deciding the shape is right.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "mcwroofs:roofing_hammer"
+			id: "1639B23A34C16750"
+			optional: true
+			rewards: [
+				{
+					id: "7DA92B741FA17F04"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "597D77E69B50420C"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3EBB8D8F4578570B"
+					table_id: 2434854630311904583L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &aEasy&r | Make a Roofing Hammer"
+			tasks: [{
+				icon: "mcwroofs:roofing_hammer"
+				id: "0B6FB3C9B85D670E"
+				item: "mcwroofs:roofing_hammer"
+				title: "Make a Roofing Hammer"
+				type: "item"
+			}]
+			title: "The Pitch Matters"
+			x: -2.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["02343C36ABCC3B96"]
+			description: [
+				"\"Once I started giving roofs proper eaves, I could see where the rain would fall along the entrance and path. I wanted the edges to look finished instead of leaving every roofline abruptly cut off."
+				""
+				"Craft &e4 Rain Gutters&r and fit them along a section of eaves. They are a small piece of the building, but they give the roof a convincing edge. I should have made them before I spent an afternoon fussing over the doorway.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "mcwroofs:rain_gutter"
+			id: "0BE833E764454FF6"
+			optional: true
+			rewards: [
+				{
+					id: "3089D29B94A472B6"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "32C5D850F4D2AFEB"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "21381E1E97D026FC"
+					table_id: 2434854630311904583L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &aEasy&r | Make 4 Rain Gutters"
+			tasks: [{
+				count: 4L
+				icon: "mcwroofs:rain_gutter"
+				id: "349CA1F8795641DA"
+				item: "mcwroofs:rain_gutter"
+				title: "Make 4 Rain Gutters"
+				type: "item"
+			}]
+			title: "Give the Rain Somewhere to Go"
+			x: -2.0d
+			y: 17.5d
+		}
+		{
+			dependencies: ["49561ED0EF362FEA"]
+			description: [
+				"\"Carrying timber up ladders taught me to hate ladders with a depth that feels unreasonable. A proper stair finally let me move between floors while holding something in both hands and keeping all my teeth."
+				""
+				"Craft &e4 stair, railing, platform, or balcony pieces&r. Vertical space is easier to use when the route through it feels like part of the building instead of an obstacle added afterwards.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "mcwstairs:oak_balcony"
+			id: "028E34096F8CAD47"
+			rewards: [
+				{
+					id: "4331B41D19FE61C7"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "47022EB9C4A5B782"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5B9EE1295EE066DF"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Make 4 Macaw's stairs or balcony pieces"
+			tasks: [{
+				count: 4L
+				icon: "mcwstairs:oak_balcony"
+				id: "238E80310753C3E5"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "pota:macaws_stairs_balconies"
+					}
+				}
+				title: "Make 4 Macaw's stairs or balcony pieces"
+				type: "item"
+			}]
+			title: "One Floor Above"
+			x: -1.0d
+			y: 17.5d
+		}
+		{
+			dependencies: ["49561ED0EF362FEA"]
+			description: [
+				"\"There is a shallow river between my house and one of the old timber routes. I crossed it on stepping stones for months because building a bridge felt excessive. Then winter ice took my feet out from under me while I was carrying a crate of glass."
+				""
+				"Craft &e4 bridge pieces&r and make one crossing permanent. Rope, timber, stone, and rail designs all have their place. A bridge pays for itself every time you stop getting wet.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "mcwbridges:oak_log_bridge_middle"
+			id: "14D968EB5BFE6889"
+			rewards: [
+				{
+					id: "505BE9BC85021F86"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "3F638E2C9B9D2719"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4C4E03FC66D95090"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Make 4 Macaw's bridge pieces"
+			tasks: [{
+				count: 4L
+				icon: "mcwbridges:oak_log_bridge_middle"
+				id: "008F523350A42781"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "pota:macaws_bridges"
+					}
+				}
+				title: "Make 4 Macaw's bridge pieces"
+				type: "item"
+			}]
+			title: "Dry Feet Across the River"
+			x: 0.0d
+			y: 17.5d
+		}
+		{
+			dependencies: ["49561ED0EF362FEA"]
+			description: [
+				"\"After Barnaby arrived, the yard needed boundaries that did not make the farm look like a prison. Later, the mare made the same argument with considerably more weight behind it."
+				""
+				"Craft &e8 fence, gate, hedge, or wall pieces&r. Boundaries can guide animals, mark paths, protect crops, and frame a garden without becoming another defensive rampart.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "mcwfences:oak_picket_fence"
+			id: "57ED269C2F3DAF31"
+			rewards: [
+				{
+					id: "7BE0B9B5E4060318"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "1930170D29080BB5"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "69D5CAAF0662372A"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Make 8 Macaw's fences, gates, or walls"
+			tasks: [{
+				count: 8L
+				icon: "mcwfences:oak_picket_fence"
+				id: "468E6F5ABDFFD700"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "pota:macaws_fences"
+					}
+				}
+				title: "Make 8 Macaw's fences, gates, or walls"
+				type: "item"
+			}]
+			title: "A Boundary Without a Fortress"
+			x: -1.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["3AD1556547D05650"]
+			description: [
+				"\"Trapdoors ended up everywhere once I stopped thinking of them as tiny doors in the floor. Shutters, vents, cabinet faces, crawl spaces, and awkward little openings all benefit from something that folds out of the way."
+				""
+				"Craft &e2 patterned trapdoors&r and try them somewhere other than a ladder shaft. Their different patterns are useful pieces of detail even when no one ever climbs through them.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "mcwtrpdoors:oak_cottage_trapdoor"
+			id: "5FDE4C0A50B25D9D"
+			rewards: [
+				{
+					id: "13EAE00465EA6ED2"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "004441EBB15CBE3A"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6A33770039407F94"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Make 2 Macaw's trapdoors"
+			tasks: [{
+				count: 2L
+				icon: "mcwtrpdoors:oak_cottage_trapdoor"
+				id: "61C758D5EF470546"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "pota:macaws_trapdoors"
+					}
+				}
+				title: "Make 2 Macaw's trapdoors"
+				type: "item"
+			}]
+			title: "Small Openings, Useful Ones"
+			x: 0.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["49561ED0EF362FEA"]
+			description: [
+				"\"My earliest shelters had tiny holes for windows because every opening felt like another way for the night to get inside. Living in a dark box eventually became its own kind of punishment."
+				""
+				"Craft &e4 patterned windows&r and give a room enough light to tell morning from evening. Different frames, shutters, blinds, and shapes let the outside become part of the room without surrendering the wall.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "mcwwindows:oak_window"
+			id: "5B34D8765D80598B"
+			rewards: [
+				{
+					id: "01155B36E4782ADC"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "02EBB7637DB69996"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "155D88FBB6B7EF64"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Make 4 Macaw's windows"
+			tasks: [{
+				count: 4L
+				id: "2E50F587FBB7FB46"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "pota:macaws_windows"
+					}
+				}
+				title: "Make 4 Macaws Windows"
+				type: "item"
+			}]
+			title: "Let the Morning In"
+			x: -1.0d
+			y: 15.5d
+		}
+		{
+			dependencies: ["49561ED0EF362FEA"]
+			description: [
+				"\"I can still hear the crude oak door of my first cabin rattling in the wind. It kept the dead outside, which was all I asked of it. Years later I realised the entrance is the first part of a home I see after every journey."
+				""
+				"Craft any &eshaped door&r and choose one that suits the building around it. Barn doors, cottage doors, glass doors, and stranger designs all make the same practical promise: this is where outside ends.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "mcwdoors:oak_cottage_door"
+			id: "3AD1556547D05650"
+			rewards: [
+				{
+					id: "047945F875C4A99B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "5AFAC5D021D261F3"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "60FF40AB0CDE3179"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Make a Macaw's door"
+			tasks: [{
+				icon: "mcwdoors:oak_cottage_door"
+				id: "00896B1A1FCCFA48"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "pota:macaws_doors"
+					}
+				}
+				title: "Make a Macaw's door"
+				type: "item"
+			}]
+			title: "A Door Worth Coming Home To"
+			x: 0.0d
+			y: 15.5d
+		}
+		{
+			dependencies: ["171B2B05C197918B"]
+			description: [
+				"\"At first I thought any roof and any door were enough. Then I saw houses whose windows, stairways and crossings had been designed as carefully as their walls."
+				""
+				"Give the building a sensible way in and out. Frame the windows, finish the roofline and mark the boundaries without enclosing everything behind a fortress wall. You can make a place feel sheltered without pretending that every shaped block changes the weather.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "mcwroofs:oak_attic_roof"
+			id: "49561ED0EF362FEA"
+			rewards: [
+				{
+					id: "68B91C98C0E3644D"
+					type: "xp"
+					xp: 5
+				}
+				{
+					command: "/playerstats @s add experience 5"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "53F364A6B36D0DEB"
+					silent: true
+					title: "5 LevelZ Experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Roofs, openings, boundaries, and crossings"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "mcwroofs:oak_attic_roof"
+				id: "05733F7BB973313B"
+				title: "Roofs, openings, boundaries, and crossings"
+				type: "advancement"
+			}]
+			title: "Keep the Weather Out"
+			x: -1.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["078B45FBB4B17B3F"]
+			description: [
+				"\"I found a painting rolled inside a ruined manor, somehow spared the damp that had ruined everything around it. The scene was strange enough that I wondered whether it depicted an Echo, or merely something the painter imagined."
+				""
+				"Bind a piece of &6Wool&r inside a wooden frame made from sticks to craft a &ePainting&r. Find a bare stretch of wall and hang it there. A room deserves something worth looking at when your work is done.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:painting"
+			id: "2886A85022FA2726"
+			rewards: [
+				{
+					id: "72030FC4A92DA9EF"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "2D95B12BF85870ED"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7FA052751AD9259B"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Make a Painting"
+			tasks: [{
+				icon: "minecraft:painting"
+				id: "4A7F330AE927D271"
+				item: "minecraft:painting"
+				title: "Make a Painting"
+				type: "item"
+			}]
+			title: "Something on the Wall"
+			x: -4.0d
+			y: 17.5d
+		}
+		{
+			dependencies: ["078B45FBB4B17B3F"]
+			description: [
+				"\"The first sofa was pure indulgence. I knew it when I built it and did it anyway. Barnaby claimed one end before the cushions had settled, which at least proved the design had merit."
+				""
+				"Craft a &esofa&r in any colour. A home should contain at least one place where you can be tired without also being productive. I needed longer than I care to admit to learn that lesson.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "another_furniture:red_sofa"
+			id: "3C09C173DD1F6F3A"
+			rewards: [
+				{
+					id: "02E24B174DBB519B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "109F59097FF3351D"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "27353D6A5579E912"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Make any Another Furniture sofa"
+			tasks: [{
+				icon: "another_furniture:red_sofa"
+				id: "7DA4A3A5C28E80E9"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "pota:furniture_soft_seating"
+					}
+				}
+				title: "Make any Another Furniture sofa"
+				type: "item"
+			}]
+			title: "A Place to Be Tired"
+			x: -5.0d
+			y: 17.5d
+		}
+		{
+			dependencies: ["078B45FBB4B17B3F"]
+			description: [
+				"\"I used to think a window was finished once the glass stopped the rain. Then winter glare, summer heat, and one curious neighbour proved otherwise."
+				""
+				"Craft &eshutters, curtains, or an awning&r and finish one of your windows properly. They make a room feel deliberate, and they give you some control over what the outside world can see.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "another_furniture:oak_shutter"
+			id: "18F83E0D0C97B74A"
+			rewards: [
+				{
+					id: "133B8BE813943436"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "41C9C5B8706B9A97"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "55FFFDB64F1483D5"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Make a window treatment"
+			tasks: [{
+				icon: "another_furniture:oak_shutter"
+				id: "213A3BE70EB2EEC0"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "pota:furniture_window_treatments"
+					}
+				}
+				title: "Make shutters, curtains, or an awning"
+				type: "item"
+			}]
+			title: "Dress the Windows"
+			x: -6.0d
+			y: 17.5d
+		}
+		{
+			dependencies: ["078B45FBB4B17B3F"]
+			description: [
+				"\"Large storage solved the bulk materials. It did nothing for needles, chalk, spare hinges, bits of string, seals, keys, and all the little objects that migrate across a workroom when no drawer claims them."
+				""
+				"Craft a set of &edrawers&r. Small furniture storage is less impressive than a network terminal and far more convenient when the thing you need is a handspan away.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "another_furniture:oak_drawer"
+			id: "52EB99DF2535BF4A"
+			rewards: [
+				{
+					id: "754F5D7BBDE05316"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "12BD597B6808D22B"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7D5027EA55D13596"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Make any Another Furniture drawer"
+			tasks: [{
+				icon: "another_furniture:oak_drawer"
+				id: "278FE66E6D1994F3"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "pota:furniture_drawers"
+					}
+				}
+				title: "Make any Another Furniture drawer"
+				type: "item"
+			}]
+			title: "The Small Things Have Drawers Too"
+			x: -4.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["078B45FBB4B17B3F"]
+			description: [
+				"\"I have carried books out of flooded ruins, abandoned towers and villages where no one seemed to remember why the shelves mattered. Losing a page to damp hurt more than losing the timber around it."
+				""
+				"Make a &aShelf&r and find a dry wall for it. Whether you use it to display small keepsakes or simply give the study a more orderly shape, it belongs somewhere you can see it without stepping around it.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "another_furniture:oak_shelf"
+			id: "30A916546C1D71D6"
+			rewards: [
+				{
+					id: "4E632B64103FE15F"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "563D03F81ADB20E9"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3D35CF637E6E71A1"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Make any Another Furniture shelf"
+			tasks: [{
+				icon: "another_furniture:oak_shelf"
+				id: "3DBC1C68DEEA2FBA"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "pota:furniture_shelves"
+					}
+				}
+				title: "Make any Another Furniture shelf"
+				type: "item"
+			}]
+			title: "Keep the Pages Dry"
+			x: -5.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["078B45FBB4B17B3F"]
+			description: [
+				"\"The walls were finished before I noticed how much of the room still vanished into shadow after sunset. One lamp in the right place did more for the room than another chest ever could."
+				""
+				"Craft an &elamp&r and put it somewhere that actually needs light. A home feels different when the light is placed deliberately instead of wherever a torch happened to fit.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "another_furniture:yellow_lamp"
+			id: "700DD417F10F7763"
+			rewards: [
+				{
+					id: "06FF44F696C74F44"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "5A693A403DF264C6"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "637E00E013034075"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Make any Another Furniture lamp"
+			tasks: [{
+				icon: "another_furniture:yellow_lamp"
+				id: "58ADCAA3443ACFB2"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "pota:furniture_lamps"
+					}
+				}
+				title: "Make any Another Furniture lamp"
+				type: "item"
+			}]
+			title: "A Room Feels Lived In"
+			x: -6.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["078B45FBB4B17B3F"]
+			description: [
+				"\"For a long time I ate from a bowl balanced on my knee beside the fire. The first proper table felt absurdly formal until I realised I could eat, sort maps, repair straps, and talk to another person without moving three crates first."
+				""
+				"Craft a &eproper table&r and give it a real place in the room. A good table becomes the centre of more daily life than almost any grand piece of decoration.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "another_furniture:oak_table"
+			id: "3B6A448655E3D23F"
+			rewards: [
+				{
+					id: "6E9E51E591D2210D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "37A400951EAE4641"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "61A93E71DE2CD277"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Make any Another Furniture table"
+			tasks: [{
+				icon: "another_furniture:oak_table"
+				id: "4FAF1EC088341258"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "pota:furniture_tables"
+					}
+				}
+				title: "Make any Another Furniture table"
+				type: "item"
+			}]
+			title: "Eat at a Table"
+			x: -6.0d
+			y: 15.5d
+		}
+		{
+			dependencies: ["078B45FBB4B17B3F"]
+			description: [
+				"\"I once came home from the Battle Tower, took off half my armour, and sat on the floor because I had never bothered to build a chair. The floor was cold, my ribs hurt, and the stupidity of the situation became impossible to ignore."
+				""
+				"Craft a &echair, bench, stool, or tall stool&r. Put it somewhere you actually stop: by the hearth, beside a table, or near the workbench. Comfort is more useful when it is waiting where exhaustion finds you.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "another_furniture:oak_chair"
+			id: "1682D86E3AA6826F"
+			rewards: [
+				{
+					id: "0BD7F9673BF0D556"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "23A014B43B3FF443"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6B220C921777F27B"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Make any Another Furniture seat"
+			tasks: [{
+				icon: "another_furniture:oak_chair"
+				id: "7B047158C5621C1A"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "pota:furniture_seating"
+					}
+				}
+				title: "Make any Another Furniture seat"
+				type: "item"
+			}]
+			title: "Sit Down Before You Fall Down"
+			x: -5.0d
+			y: 15.5d
+		}
+		{
+			dependencies: ["078B45FBB4B17B3F"]
+			description: [
+				"\"The first flower box made the front window feel less like a firing slit. Craft a &eFlower Box&r, choose timber that suits the wall and set a few plants where you will see them on the way home. It is a small change, which is partly why I was surprised it made any difference.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "another_furniture:oak_flower_box"
+			id: "5E9A137EFD99A7E8"
+			rewards: [
+				{
+					id: "7B29C2D6EFF3A23D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "74B91C533FD32E79"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "403E10C909508487"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Make any Another Furniture flower box"
+			tasks: [{
+				icon: "another_furniture:oak_flower_box"
+				id: "14D20052C7417560"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "pota:furniture_flower_boxes"
+					}
+				}
+				title: "Make any Another Furniture flower box"
+				type: "item"
+			}]
+			title: "A Little Life at the Window"
+			x: -4.0d
+			y: 15.5d
+		}
+		{
+			dependencies: [
+				"3B6A448655E3D23F"
+				"1682D86E3AA6826F"
+				"5E9A137EFD99A7E8"
+				"700DD417F10F7763"
+				"30A916546C1D71D6"
+				"52EB99DF2535BF4A"
+				"18F83E0D0C97B74A"
+				"3C09C173DD1F6F3A"
+				"2886A85022FA2726"
+			]
+			description: [
+				"\"The first room I finished properly was the study. A table by the east window, shelves against the dry wall, a chair near the stove, and one painting whose colours I still cannot explain. I stood in the doorway longer than I expected."
+				""
+				"Choose one room and finish it with at least three kinds of furniture or decoration from these pages. You might work around the view, the light or the things you use most often. There is no prescribed arrangement. If you know what the room is for when you walk in, you are getting somewhere.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:diamond"
+			id: "61080AB855348DA1"
+			min_required_dependencies: 5
+			optional: true
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/tellraw @s {\"text\":\"*This is the first room here that feels like mine.*\",\"color\":\"green\",\"italic\":false}"
+					elevate_perms: true
+					id: "678C8F6CA273E276"
+					silent: true
+					type: "command"
+				}
+				{
+					id: "1B96B17078435456"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "21F8533BB7C2B970"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "44EA9F51F063DB73"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+				{
+					id: "64D5AF2D40B7C204"
+					table_id: 2465836362350824317L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "Furnish one room with several pieces you chose"
+			title: "Make One Room Yours"
+			x: -5.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["171B2B05C197918B"]
+			description: [
+				"\"There was a time when a crate beside the fire counted as a chair and the top of a chest as a dining table. It worked. So did sleeping in caves."
+				""
+				"A table, proper shelves and somewhere to sit made returning home different. I still had the same dangers waiting beyond the door, but I no longer felt as though I was only passing through.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "another_furniture:white_sofa"
+			id: "078B45FBB4B17B3F"
+			rewards: [
+				{
+					id: "6F55DD8B02790027"
+					type: "xp"
+					xp: 5
+				}
+				{
+					command: "/playerstats @s add experience 5"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "52816553F18E149E"
+					silent: true
+					title: "5 LevelZ Experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Furniture for the life that happens between journeys"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "another_furniture:white_sofa"
+				id: "1E146CDECE77D9FC"
+				title: "Furniture for the life that happens between journeys"
+				type: "advancement"
+			}]
+			title: "Make Yourself at Home"
+			x: -5.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["3ABAC331966ECB88"]
+			description: [
+				"\"Not every useful object belongs hidden in storage. I keep a few things where I can see them: a compass near the door, a battered tool above the bench, and one old trinket that reminds me how far the road has gone."
+				""
+				"Craft an &eItem Shelf or Pedestal&r and display something meaningful or simply useful. A room gains character quickly when the objects in it have a reason to be there.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "supplementaries:item_shelf"
+			id: "3C4DA21518E188CA"
+			optional: true
+			rewards: [
+				{
+					id: "72755F00B490F8DC"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "2A13A9C1C9FBA78F"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "17974841781264B0"
+					table_id: 2434854630311904583L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &aEasy&r | Make an Item Shelf or Pedestal"
+			tasks: [{
+				icon: "supplementaries:item_shelf"
+				id: "252C81DBDE197164"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "pota:display_details"
+					}
+				}
+				title: "Make an Item Shelf or Pedestal"
+				type: "item"
+			}]
+			title: "Put It Where You Can See It"
+			x: 1.5d
+			y: 15.5d
+		}
+		{
+			dependencies: ["3ABAC331966ECB88"]
+			description: [
+				"\"Torches kept ordinary darkness away, but they looked dreadful over my desk. I began replacing them indoors once I had lights that belonged in a room rather than a tunnel."
+				""
+				"Make a decorative &eCandle Holder&r and put it near the places you work or read. You can use hanging lights or wall fittings for awkward corners too. I still keep a torch by the door. It has earned its place.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "supplementaries:candle_holder"
+			id: "12C6CEFA4CBD79A3"
+			optional: true
+			rewards: [
+				{
+					id: "51936674A0BF6B63"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "26C253CA42131F7C"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7D94D247B7B18059"
+					table_id: 2434854630311904583L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &aEasy&r | Make a decorative Candle Holder"
+			tasks: [{
+				icon: "supplementaries:candle_holder"
+				id: "672635442791C163"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "pota:decorative_lighting"
+					}
+				}
+				title: "Make a decorative Candle Holder"
+				type: "item"
+			}]
+			title: "Light Where the Hand Needs It"
+			x: 1.5d
+			y: 16.5d
+		}
+		{
+			dependencies: ["3ABAC331966ECB88"]
+			description: [
+				"\"Exposing the beams in a wall taught me how much a building's shape depends on what the eye can follow. Craft a &eTimber Frame or Brace&r and set it against a plain section of wall, particularly near a corner or doorway. Frames and daub give the impression of a house built piece by piece, even when the blocks beneath are perfectly sound.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "supplementaries:timber_frame"
+			id: "24AE11ABB9CB2D4B"
+			optional: true
+			rewards: [
+				{
+					id: "19A74F05EE9B5B0F"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "1AD38C2F2EEEDCB3"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "55CF24D939822159"
+					table_id: 2434854630311904583L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &aEasy&r | Make a Timber Frame or Brace"
+			tasks: [{
+				icon: "supplementaries:timber_frame"
+				id: "3B85D47C1ABEE17E"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "pota:timber_details"
+					}
+				}
+				title: "Make a Timber Frame or Brace"
+				type: "item"
+			}]
+			title: "The Bones of the Wall"
+			x: 1.5d
+			y: 17.5d
+		}
+		{
+			dependencies: ["3ABAC331966ECB88"]
+			description: [
+				"\"I planted the first flower box after a long journey through ash and stone. Coming home to a strip of colour beneath the window affected me more than such a small thing had any right to."
+				""
+				"Craft a &eFlower Box or Planter&r and put something living near the house. Ordinary flower pots can also hang where a shelf would be clumsy. Green things soften a wall better than another layer of paint ever could.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "supplementaries:flower_box"
+			id: "6F5FE9C1D9E46015"
+			optional: true
+			rewards: [
+				{
+					id: "7C222E35EBCCC05B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "1BB7611A21D331F2"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "673B84D06682FB43"
+					table_id: 2434854630311904583L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &aEasy&r | Make a Flower Box or Planter"
+			tasks: [{
+				icon: "supplementaries:flower_box"
+				id: "6B6D4788D94AB9FA"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "pota:plant_details"
+					}
+				}
+				title: "Make a Flower Box or Planter"
+				type: "item"
+			}]
+			title: "Flowers Above the Mud"
+			x: 2.5d
+			y: 16.5d
+		}
+		{
+			dependencies: ["3ABAC331966ECB88"]
+			description: [
+				"\"Rope has held bridges, lanterns, bundles, scaffolds, and me. Chain has done the same jobs when I trusted metal more than fibre. Neither looks important until the thing hanging from it is heavy."
+				""
+				"Gather &eRope or Chain&r and use it as part of a build. Rope can be extended and arranged in ways that suit a working build, while connected chains make hanging details much easier to carry through a space.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "supplementaries:rope"
+			id: "3089BC4C4F2A9CE1"
+			optional: true
+			rewards: [
+				{
+					id: "4D712186F5AE4E53"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "0F5CADE1EC699BBB"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7409ECBFA6D6A9CE"
+					table_id: 2434854630311904583L
+					type: "random"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:crafting_table"
+					id: "3778D517F1BA302E"
+					stage: "pota_crafting_chain_rope"
+					team_reward: false
+					title: "Crafting Progress: Chain Rope"
+					type: "gamestage"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &aEasy&r | Gather Rope or Chain"
+			tasks: [{
+				icon: "supplementaries:rope"
+				id: "359B5F57D8A85243"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "pota:hanging_lines"
+					}
+				}
+				title: "Gather Rope or Chain"
+				type: "item"
+			}]
+			title: "Rope, Chain, and a Good Knot"
+			x: 3.5d
+			y: 16.5d
+		}
+		{
+			dependencies: ["3ABAC331966ECB88"]
+			description: [
+				"\"The globe on my shelf does absolutely nothing for survival. I keep it because I like turning it while I think. That fact would have infuriated the man who woke on the beach and counted every stick as potential firewood."
+				""
+				"Craft a &eGlobe, Blackboard, or Statue&r and keep it even if the room would function without it. A home made only from necessary things still feels like a camp waiting to be abandoned.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "supplementaries:globe"
+			id: "66A2B33158F34B23"
+			optional: true
+			rewards: [
+				{
+					id: "63DB8D6E461E7C3B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "7D3CABFBE3B24A41"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "57F3CA31947A3384"
+					table_id: 2434854630311904583L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &aEasy&r | Make a Globe, Blackboard, or Statue"
+			tasks: [{
+				icon: "supplementaries:globe"
+				id: "5250B98B1AE15565"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "pota:decorative_oddities"
+					}
+				}
+				title: "Make a Globe, Blackboard, or Statue"
+				type: "item"
+			}]
+			title: "Leave Something Useless on Purpose"
+			x: 3.5d
+			y: 17.5d
+		}
+		{
+			dependencies: ["3ABAC331966ECB88"]
+			description: [
+				"\"I used to remember where everything went. Then the storehouse expanded, and my private collection of little rules stopped being a system."
+				""
+				"Make a &eSign Post or Notice Board&r. Mark the road back to the workshop, label your storage or leave a clear instruction beside a machine that others may need to use. It is better to write a direction once than explain the same mistake twice.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "supplementaries:notice_board"
+			id: "01E9725654B00E00"
+			optional: true
+			rewards: [
+				{
+					id: "66258E11714AADF6"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "768B01021DFCA6B0"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4E1B73289741B1F3"
+					table_id: 2434854630311904583L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &aEasy&r | Make a Sign Post or Notice Board"
+			tasks: [{
+				icon: "supplementaries:notice_board"
+				id: "4A43ACA23791EA2F"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "pota:signage_details"
+					}
+				}
+				title: "Make a Sign Post or Notice Board"
+				type: "item"
+			}]
+			title: "Write It Where Everyone Can See"
+			x: 3.5d
+			y: 15.5d
+		}
+		{
+			dependencies: ["3ABAC331966ECB88"]
+			description: [
+				"\"Seeds, powders and odd little ingredients all have a talent for disappearing into the bottom of a chest. I spent too many evenings hunting for one pinch of something. Make a &eJar&r for a small supply you use often, and put it where the contents can be seen. It keeps a workbench tidy and saves you opening three boxes to find what was in front of you all along.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "supplementaries:jar"
+			id: "6965D1758FC013B8"
+			optional: true
+			rewards: [
+				{
+					id: "781F3E2DC64B8B2D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "7576DB689C200F38"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "27548AB6EE4FCDFD"
+					table_id: 2434854630311904583L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &aEasy&r | Make a Jar"
+			tasks: [{
+				icon: "supplementaries:jar"
+				id: "719A67F17FDD2562"
+				item: "supplementaries:jar"
+				title: "Make a Jar"
+				type: "item"
+			}]
+			title: "A Jar for Everything Small"
+			x: 2.5d
+			y: 15.5d
+		}
+		{
+			dependencies: ["171B2B05C197918B"]
+			description: [
+				"\"A building stands because of its walls and beams. It starts to feel lived in when there is a shelf by the door, a notice over the storehouse, flowers under the window and a lamp where you reach for it at night."
+				""
+				"I once thought all of those things were distractions. Now I miss them whenever the road keeps me away.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "supplementaries:pedestal"
+			id: "3ABAC331966ECB88"
+			rewards: [
+				{
+					id: "1223F2225E0FEBF8"
+					type: "xp"
+					xp: 5
+				}
+				{
+					command: "/playerstats @s add experience 5"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "4D1D1A178918A36E"
+					silent: true
+					title: "5 LevelZ Experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Shelves, signs, plants, lighting, and finishing touches"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "supplementaries:pedestal"
+				id: "41AF191605C24115"
+				title: "Shelves, signs, plants, lighting, and finishing touches"
+				type: "advancement"
+			}]
+			title: "The Little Things Matter"
+			x: 2.5d
+			y: 13.5d
+		}
+		{
+			dependencies: ["44D8D32C6E82B00A"]
+			description: [
+				"\"Most work stops once you travel far enough from home. The first &eChunk Loader&r I built was an attempt to keep one part of the workshop active while I was elsewhere."
+				""
+				"Make a &eBasic Chunk Loader&r and place it near the machines or storage that need to remain loaded. Check the area it covers before relying on it. A small working space is easier to manage than trying to keep the whole countryside busy.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "chunkloaders:basic_chunk_loader"
+			id: "25D75ABB18E1B955"
+			rewards: [
+				{
+					id: "14F48F39FA1F2A85"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "7B6C363A96BFE5E8"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1179DDE826272568"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Make a Basic Chunk Loader"
+			tasks: [{
+				id: "65B1BD36682621CC"
+				item: "chunkloaders:basic_chunk_loader"
+				title: "Make a Basic Chunk Loader"
+				type: "item"
+			}]
+			title: "Keep the Hearth Awake"
+			x: 4.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["25D75ABB18E1B955"]
+			description: [
+				"\"The first loader kept the workshop active. It did nothing for the machines just beyond its reach, so I eventually made a wider one. An &eAdvanced Chunk Loader&r is useful when several neighbouring chunks need attention while you travel. Check the boundaries rather than placing it wherever there is floor space. If you load more than you need, the extra work is still being done while you are away.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "chunkloaders:advanced_chunk_loader"
+			id: "4D25B56B76BD371B"
+			optional: true
+			rewards: [
+				{
+					id: "71FD378143282A65"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "7A3D59F2A872D8C8"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3FC747B3984A8AC9"
+					table_id: 4223013475937780200L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &6Challenging&r | Make an Advanced Chunk Loader"
+			tasks: [{
+				id: "3DEA08977C1A0ECA"
+				item: "chunkloaders:advanced_chunk_loader"
+				title: "Make an Advanced Chunk Loader"
+				type: "item"
+			}]
+			title: "A Wider Anchor"
+			x: 5.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["4D25B56B76BD371B"]
+			description: [
+				"\"I did not need the largest loader for one hut and a small field. I only considered it after the base had spread over several working areas."
+				""
+				"Make an &eUltimate Chunk Loader&r if those areas genuinely need to remain active together. It is a tool for a developed base, not a trophy to display. Keep only the chunks that serve a purpose loaded; the rest can wait until you return.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "chunkloaders:ultimate_chunk_loader"
+			id: "70ACF00D2B5C715B"
+			optional: true
+			rewards: [
+				{
+					id: "1D33AE67C75DF2CD"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "68D707E846A9F312"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0A9CF4F1276E62CF"
+					table_id: 1056226420862435123L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &cHard&r | Make an Ultimate Chunk Loader"
+			tasks: [{
+				id: "0A92DB8021AFC225"
+				item: "chunkloaders:ultimate_chunk_loader"
+				title: "Make an Ultimate Chunk Loader"
+				type: "item"
+			}]
+			title: "Hold Fast to the Land"
+			x: 6.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["44D8D32C6E82B00A"]
+			description: [
+				"\"The better my house became, the worse rough nights on the road felt. I finally stopped pretending a hole in a hillside was acceptable shelter and packed something designed to travel."
+				""
+				"Make a &eTent&r before the next long expedition. There are several sizes and shapes for camps that need more than a bed under open sky. A portable roof is a poor substitute for home. It still makes the distance between homes much kinder.\""
+				""
+				"&b&oThis quest only completes via crafting a tent, not finding one or getting one as a reward.&r&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "simplytents:tent"
+			id: "5BECE66DABCE3F6B"
+			rewards: [
+				{
+					id: "6C5B85B13B80ACBD"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "7431FC364C51C058"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "50F9A4A6B650D051"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Make a Tent"
+			tasks: [{
+				id: "230A7B7168E52A4E"
+				item: "simplytents:tent"
+				only_from_crafting: true
+				title: "Make a Tent"
+				type: "item"
+			}]
+			title: "A Roof You Can Carry"
+			x: 6.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["44D8D32C6E82B00A"]
+			description: [
+				"\"My workshop had a chest marked SORT LATER. It filled with spare blocks, failed experiments and things I was sure I would need again. I never sorted it later."
+				""
+				"Make an &eItem Trash Can&r for materials you really mean to discard. Keep it separate from ordinary storage and check what you are putting into it. You can retrieve something from a chest. I would not make the same assumption about the trash.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "trashcans:item_trash_can"
+			id: "59016B19F75D749F"
+			rewards: [
+				{
+					id: "2E921E441CFD12C4"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "439112DA93AE674A"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3D659290DDDDDCA0"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Make an Item Trash Can"
+			tasks: [{
+				id: "2FE192138C8EF5B8"
+				item: "trashcans:item_trash_can"
+				title: "Make an Item Trash Can"
+				type: "item"
+			}]
+			title: "Throw It Away Properly"
+			x: 4.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["171B2B05C197918B"]
+			description: [
+				"\"A large home develops chores. Stores fill, machines need supplies, and the rubbish from a day's work has to go somewhere."
+				""
+				"Use only the utilities your home actually needs, and test them before leaving for a long journey. The best contraption in my workshop is not the largest. It is the one that does its job without requiring me to stand beside it.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:redstone"
+			id: "44D8D32C6E82B00A"
+			rewards: [
+				{
+					id: "222C343BE9BD5095"
+					type: "xp"
+					xp: 5
+				}
+				{
+					command: "/playerstats @s add experience 5"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "16AFA7C25B6ADD7D"
+					silent: true
+					title: "5 LevelZ Experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Utilities for a base that works while you wander"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "minecraft:redstone"
+				id: "5D86281976550DA2"
+				title: "Utilities for a base that works while you wander"
+				type: "advancement"
+			}]
+			title: "Keep Things Running"
+			x: 5.0d
+			y: 3.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "36172954E8B19536"
+			invisible: true
+			optional: true
+			tasks: [{
+				id: "7F97F52DDB33000C"
+				type: "checkmark"
+			}]
+			title: "LEAVE BLANK> JUST FOR POSITIONING"
+			x: -12.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["0261BFE4086CC6BE"]
+			description: [
+				"\"I worked stone by hand long after I should have made a proper cutting bench. The results were serviceable, although I seldom managed the same shape twice."
+				""
+				"Set an &6Iron Ingot&r above a row of three &6Stone&r blocks to make a &aStonecutter&r. Feed it suitable stone or brick blocks and choose the finished shape you need, whether a stair, slab, wall or other available cut. It is useful when a building calls for many matching pieces.\""
+			]
+			entity_vis_size: 1.0f
+			id: "4DB89B2A092D4144"
+			rewards: [
+				{
+					id: "78A38BD2C1777985"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "60465E067A046A7E"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "558B83FF96350F69"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Make a Stonecutter"
+			tasks: [{
+				id: "052438C7EF3FDF08"
+				item: "minecraft:stonecutter"
+				type: "item"
+			}]
+			title: "Cut to Fit"
+			x: 1.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["0261BFE4086CC6BE"]
+			description: [
+				"\"The first proper &aAlloy Forge&r I assembled was larger than I expected. A furnace can process one batch at a time; a forge lets you handle metals and alloys that need a different kind of work."
+				""
+				"Begin with a &aBlast Furnace&r and surround it with the masonry for your chosen forge controller: &6Stone Bricks&r, ordinary &6Bricks&r or &6Deepslate Bricks&r. Use that controller with the matching building blocks. The controller belongs at the centre of the front of the forge, where you can reach it."
+				""
+				"Lay a three-by-three base of the chosen masonry. Above it, form the open chimney shape shown in the forge guide: the controller and the required matching blocks make up the next layer, with a final matching layer above. Leave the centre of the upper structure open; do not fill the entire cube solid. When the structure is recognised, fuel the controller and test it with a supported recipe."
+				""
+				"I kept a sketch of the shape beside the workshop. The masonry is easy enough to gather; placing it correctly is the part that saves another walk back to the quarry.\""
+				""
+				"&bMore information: Induran Codex - Alloy Forgery (forge construction diagram).&r"
+			]
+			entity_vis_size: 1.0f
+			id: "6A8416C66949F865"
+			rewards: [
+				{
+					id: "7FD5C94F6CA11AA3"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "2E418F1BDAB5E524"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "41809FDF480426DC"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Construct a Tier 1 Alloy Forge"
+			tasks: [
+				{
+					id: "73B84B3A8009250E"
+					item: "alloy_forgery:deepslate_bricks_forge_controller"
+					optional_task: true
+					title: "Craft a Deepslate Forge"
+					type: "item"
+				}
+				{
+					id: "7BA7BB2B3258899A"
+					item: "alloy_forgery:bricks_forge_controller"
+					optional_task: true
+					title: "Craft a Brick Forge"
+					type: "item"
+				}
+				{
+					id: "5238FDCF6827B074"
+					item: "alloy_forgery:stone_bricks_forge_controller"
+					optional_task: true
+					title: "Craft a Stone Forge"
+					type: "item"
+				}
+			]
+			title: "The First Ember"
+			x: 2.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["6A8416C66949F865"]
+			description: [
+				"\"The first forge served me well, but some alloys call for a different controller and stronger building materials. It was easier to rebuild the chamber than keep asking the older one to do work it could not manage."
+				""
+				"For the next forge, make either a &aPrismarine Bricks Forge Controller&r or a &aPolished Blackstone Forge Controller&r. Prismarine comes from the sea; polished blackstone begins with rock from the &3Nether&r. Use masonry that matches the controller you chose."
+				""
+				"As before, start with a three-by-three foundation. Place the controller on the front of the next layer, and build the open chimney above the base with matching blocks. Leave its required spaces clear rather than making a solid cube. Follow the forge diagram until the controller recognises the structure."
+				""
+				"This is the station to prepare before combining &6Netherite Scrap&r with &6Gold&r. Four of each make the ingot described in my Netherite notes. You need not destroy the earlier forge to build another; keep it if you still have work for it.\""
+				""
+				"&bMore information: Induran Codex - Alloy Forgery (forge construction diagram and Netherite alloy).&r"
+			]
+			entity_vis_size: 1.0f
+			id: "4B9BA599E5E513E0"
+			rewards: [
+				{
+					id: "536ADC92647424C0"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "7444B59D9E9211BB"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "39E496D0288BD8BC"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Construct a Tier 2 Alloy Forge"
+			tasks: [
+				{
+					id: "04716970D25DFCC1"
+					item: "alloy_forgery:prismarine_bricks_forge_controller"
+					optional_task: true
+					title: "Craft a Prismarine Forge"
+					type: "item"
+				}
+				{
+					id: "1D8ADEDE65A26E50"
+					item: "alloy_forgery:polished_blackstone_forge_controller"
+					optional_task: true
+					title: "Craft a Blackstone Forge"
+					type: "item"
+				}
+			]
+			title: "The Deep and the Dark"
+			x: 2.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["4B9BA599E5E513E0"]
+			description: [
+				"&bThis page is not in Kaelen's hand. The lines are geometric, precise, and appear only after the Dragon's fall.&r"
+				""
+				"\"Beyond the gate lies the stone from which the final controller is made. Take &6End Stone Bricks&r and encase a &aBlast Furnace&r to fashion an &aEnd Stone Bricks Forge Controller&r. This pattern does not belong to the earlier pages."
+				""
+				"Set a three-by-three base of matching &6End Stone Bricks&r. Build the open chimney above it, with the controller at the front of the next layer and the remaining masonry arranged as the forge diagram requires. Leave the inner spaces open. A solid block of stone is not a forge."
+				""
+				"When the controller recognises the finished chamber, supply the fuel and materials for the work it permits. Its recipes and speed differ from the forges you knew before. The stone has been waiting longer than you have.\""
+				""
+				"&bMore information: Induran Codex - Alloy Forgery (forge construction diagram).&r"
+			]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			id: "53018BA07A922E2A"
+			rewards: [
+				{
+					id: "4DB76F76690C325D"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "0A74A26CBB8F036F"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "748AF3E02D224BF4"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Construct a Tier 3 Alloy Forge"
+			tasks: [{
+				id: "04DF1DB0E090798C"
+				item: "alloy_forgery:end_stone_bricks_forge_controller"
+				title: "Craft an End Stone Forge"
+				type: "item"
+			}]
+			title: "The Hearth of the Ancients"
+			x: 2.0d
+			y: 9.5d
+		}
+	]
+	title: "Putting Down Roots"
+}

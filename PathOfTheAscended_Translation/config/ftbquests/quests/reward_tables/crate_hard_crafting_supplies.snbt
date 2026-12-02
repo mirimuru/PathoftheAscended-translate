@@ -1,0 +1,16 @@
+{
+	hide_tooltip: true
+	icon: "minecraft:string"
+	id: "2238691B64298B7D"
+	loot_size: 1
+	order_index: 50
+	rewards: [{
+		tags: [
+			"pota_dynamic_reward"
+			"pota_dynamic_hard_crafting_supplies"
+		]
+		type: "custom"
+	}]
+	title: "Hard Crafter's Supplies Crate"
+	use_title: true
+}

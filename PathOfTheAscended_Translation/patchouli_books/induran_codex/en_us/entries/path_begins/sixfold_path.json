@@ -1,0 +1,51 @@
+{
+  "name": "The Ascendant Path",
+  "icon": "minecraft:nether_star",
+  "category": "patchouli:path_begins",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(n)The Ascendant Path$() is PotA's custom Skill Tree, with more than 3,000 nodes for stats, Keystones, three Core Principles, and Ascendancies.$(br2)Press $(n)P$() to open it. Combat earns Skill Point progress separately from Minecraft XP and LevelZ XP. A completed character can spend up to $(n)250 points$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "The Three Principles",
+      "text": "At the centre of the Ascendant Path are three mutually exclusive $(n)Core Principles$().$(br2)$(n)Wisdom$(): Restoration and Magic$(br2)$(n)Might$(): Defense and Melee$(br2)$(n)Instinct$(): Ranged and Movement$(br2)Choosing one Principle grants its starting bonuses and locks the other two until the Ascendant Path is reset at the Waters of Lethe."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Normal Node Types",
+      "anchor": "normal_nodes",
+      "text": "$(n)Travel, Small, Medium, and Large Nodes$() grant conventional stat bonuses while moving your build through the tree.$(br2)Travel Nodes connect routes; Small, Medium, and Large Nodes provide progressively stronger investment. Read each tooltip for its exact effect."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Keystones",
+      "anchor": "keystones",
+      "text": "$(n)Keystones$() are 3-point nodes that change how your build plays through triggers, stacks, durations, cooldowns, and conditional effects.$(br2)They are more mechanical than ordinary stat nodes but less defining than an Ascendancy. Read the full tooltip before committing."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Ascendancies",
+      "anchor": "specialisations",
+      "text": "Ascendancies are your defining specialisations. Spend $(n)50 Skill Points$() to reach a Hub, then choose one of its six paths. The other Hubs lock once you commit.$(br2)Each Ascendancy has its own progression and ability upgrades."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Ascendancy Augments",
+      "text": "Each of the $(n)36 Ascendancies$() has two unique Augments, offering $(n)72 choices$() across the tree.$(br2)Augments build on your chosen ability with effects such as extra targets, stronger defenses or new interactions. They do not replace the base ability."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Choosing an Augment",
+      "text": "The two Augments for an Ascendancy are $(n)mutually exclusive$(). You can choose one, and each costs $(n)1 Ascendancy Point$().$(br2)Read the node tooltips for precise effects and pick the option that supports your playstyle."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Waters of Lethe",
+      "anchor": "resetting",
+      "text": "The central $(n)Waters of Lethe$() resets the entire Ascendant Path and refunds every spent Skill Point.$(br2)The reset clears your passive nodes, Core Principle, Keystones, Hub, and Ascendancy so you can rebuild. It briefly causes Nausea, so use it somewhere safe."
+    }
+  ]
+}

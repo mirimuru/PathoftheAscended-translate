@@ -1,0 +1,42 @@
+{
+  "name": "Structures & Dangerous Places",
+  "icon": "minecraft:lodestone",
+  "category": "patchouli:roads_indura",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Indura is filled with villages, ruins, towers, dungeons, monuments, ships, camps, arenas, and other points of interest.$(br2)Structures are major sources of progression, Runic Tablets, affixed gear, Gems, bosses, and unique resources."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A structure can be much more dangerous than the terrain around it. Some locations add their own scaling or spawn stronger procedural enemy profiles.$(br2)Treat an unfamiliar ruin, dungeon, or arena as a separate threat until you know what lives inside.",
+      "title": "Structure Danger"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Dangerous structures are important sources of Runic Tablets, affixed equipment, Gems, progression materials, and unique rewards.$(br2)Harder reward routes favour $(6)Resonant$() and $(d)Pristine$() Tablets, giving exploration valuable rewards throughout progression.",
+      "title": "Structure Rewards"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Bound spawners inside dangerous locations must be cleared through their combat waves before they can be dealt with normally. Trying to bypass the encounter by mining the spawner will fail and injure you.",
+      "title": "Spawner Trials"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Upgrade Templates",
+      "text": "Medium and difficult Overworld structures can contain $(n)Overworld Upgrade Templates$(). Stronger treasure chests offer better chances.$(br2)A Battle Tower's designated final reward chest guarantees one. Ordinary village houses do not contain them."
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "Related Chapters",
+      "entries": [
+        "patchouli:roads_indura/exploration_tools",
+        "patchouli:steel_sorcery/realm_difficulty",
+        "patchouli:relics_power/runic_attunement"
+      ],
+      "text": "Read these entries for details and related mechanics."
+    }
+  ]
+}

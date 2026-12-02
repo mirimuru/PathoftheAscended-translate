@@ -1,0 +1,43 @@
+{
+  "name": "Enemy Variants",
+  "icon": "minecraft:zombie_head",
+  "category": "patchouli:steel_sorcery",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Many hostile mobs receive a $(n)procedurally generated$() combat variant when they spawn. A creature may roll different equipment, a fighting style and a difficulty tier.$(br2)Two enemies of the same species may require very different tactics."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "minecraft:skeleton",
+      "name": "A Ranged Foe",
+      "scale": 0.9,
+      "text": "Ranged variants attack from a distance. Look for bows, crossbows and thrown weapons, and use cover or movement to break their line of sight."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Melee Variants",
+      "text": "Melee enemies close the distance with swords, axes, shields or other class weapons. Some are durable frontline fighters; others strike quickly.$(br2)Watch their gear and control the space between you."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Spellcasting Variants",
+      "text": "Some generated enemies wield Wands or Staves and cast spells. Their attacks depend on the combat role they roll.$(br2)Use cover, keep moving and be ready to change your approach."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Elite Enemies",
+      "text": "Enemy tiers range from $(n)Common$() through $(n)Uncommon$() and $(n)Rare$() to $(n)Elite$(). Higher tiers bring stronger equipment and more dangerous abilities.$(br2)Elites are exceptional generated enemies, separate from named bosses."
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "Related Chapters",
+      "entries": [
+        "patchouli:steel_sorcery/bosses_elites",
+        "patchouli:steel_sorcery/realm_difficulty"
+      ],
+      "text": "Learn how difficult encounters differ across Indura."
+    }
+  ]
+}

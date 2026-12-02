@@ -1,0 +1,37 @@
+{
+  "name": "Companions & Pets",
+  "icon": "minecraft:lead",
+  "category": "patchouli:life_indura",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Many creatures in Indura can become companions. Pets follow through portals, can recover from separation, retreat when badly hurt, and some can be protected with an Etheric Gem.$(br2)Take care of them as part of your expedition, not disposable equipment."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "respawnablepets:etheric_gem",
+      "title": "The Etheric Gem",
+      "link_recipe": true,
+      "text": "Use an $(n)Etheric Gem$() on a compatible pet you own. If that protected companion later dies, sleeping can return it at your bed.$(br2)Not every creature accepts the Gem, so treat it as pet insurance rather than universal resurrection."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Travelling Together",
+      "text": "Tamed companions are much harder to leave behind. Pets can follow you through teleports and portals, and leashed creatures can follow through portals as well.$(br2)Companions that become separated are encouraged to return to their owner rather than disappearing from the journey."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Safer Behaviour",
+      "text": "At very low health, companions try to retreat from combat. Portal handling helps them travel with you, and your own pets are protected from Sweeping Edge friendly fire.$(br2)Keep companions away from hazards they cannot safely escape."
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "Related Chapters",
+      "entries": [
+        "patchouli:roads_indura/transportation"
+      ],
+      "text": "Read these entries for details and related mechanics."
+    }
+  ]
+}

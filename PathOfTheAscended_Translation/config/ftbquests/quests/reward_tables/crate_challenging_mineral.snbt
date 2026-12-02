@@ -1,0 +1,16 @@
+{
+	hide_tooltip: true
+	icon: "minecraft:raw_iron"
+	id: "6AACA7AD34D23141"
+	loot_size: 1
+	order_index: 36
+	rewards: [{
+		tags: [
+			"pota_dynamic_reward"
+			"pota_dynamic_challenging_mineral"
+		]
+		type: "custom"
+	}]
+	title: "Challenging Mineral Crate"
+	use_title: true
+}

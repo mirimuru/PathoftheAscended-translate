@@ -1,0 +1,85 @@
+{
+	icon: "minecraft:nether_star"
+	id: "6B5202837DF69931"
+	loot_size: 1
+	order_index: 9
+	rewards: [
+		{
+			table_id: 5444501512140135310L
+			type: "random"
+			weight: 6.0f
+		}
+		{
+			table_id: 8210543998906462309L
+			type: "random"
+			weight: 6.0f
+		}
+		{
+			table_id: 3299025306434752265L
+			type: "random"
+			weight: 7.0f
+		}
+		{
+			table_id: 1398616689483361000L
+			type: "random"
+			weight: 6.0f
+		}
+		{
+			table_id: 6012576468621003504L
+			type: "random"
+			weight: 10.0f
+		}
+		{
+			table_id: 1953427664317951464L
+			type: "random"
+			weight: 8.0f
+		}
+		{
+			table_id: 3547683032820292952L
+			type: "random"
+			weight: 9.0f
+		}
+		{
+			table_id: 8620908940986293543L
+			type: "random"
+			weight: 7.0f
+		}
+		{
+			table_id: 7323332309220839131L
+			type: "random"
+			weight: 8.0f
+		}
+		{
+			table_id: 8223430071986390638L
+			type: "random"
+			weight: 9.0f
+		}
+		{
+			table_id: 5302388622207896416L
+			type: "random"
+			weight: 10.0f
+		}
+		{
+			table_id: 8086975778583218541L
+			type: "random"
+			weight: 10.0f
+		}
+		{
+			table_id: 3044763599651464543L
+			type: "random"
+			weight: 9.0f
+		}
+		{
+			table_id: 6303234044666846427L
+			type: "random"
+			weight: 2.0f
+		}
+		{
+			table_id: 7642608567647731717L
+			type: "random"
+			weight: 7.0f
+		}
+	]
+	title: "Very Hard Reward"
+	use_title: true
+}

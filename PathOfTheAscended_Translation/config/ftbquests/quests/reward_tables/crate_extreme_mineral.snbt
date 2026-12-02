@@ -1,0 +1,16 @@
+{
+	hide_tooltip: true
+	icon: "minecraft:raw_iron"
+	id: "535F3A0D5D2D7FA4"
+	loot_size: 1
+	order_index: 76
+	rewards: [{
+		tags: [
+			"pota_dynamic_reward"
+			"pota_dynamic_extreme_mineral"
+		]
+		type: "custom"
+	}]
+	title: "Extreme Mineral Crate"
+	use_title: true
+}

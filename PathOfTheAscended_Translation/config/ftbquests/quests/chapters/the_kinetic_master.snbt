@@ -1,0 +1,612 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "the_kinetic_master"
+	group: "37BB129C78134CD3"
+	icon: {
+		Count: 1
+		id: "forcemaster_rpg:iron_knuckle"
+		tag: {
+			Damage: 0
+		}
+	}
+	id: "75393B965F2F583F"
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3CCFA99DD8BCAFF0"]
+			description: [
+				"\"A Forcemaster fights at distances that would make me uncomfortable. Rather than relying on a long blade or a distant shot, this path shapes force through the hands and the body itself."
+				""
+				"Begin with suitable &earmour&r and a pair of &eKnuckles&r. A good strike needs balance as much as power; rush in without control and you will be the one left exposed."
+				""
+				"At such close range, a misplaced foot can cost you the opening. Keep your movements deliberate.\""
+				""
+				"&bThis class uses Mana to cast spells. You begin with 100 Mana, regenerate 4 Mana per second, and can improve your maximum Mana, regeneration, and spell efficiency through equipment, enchantments, and the Magic skill tree.&r"
+				""
+				"&bMore information: Induran Codex - Classes and Skill Sets, page 2 (The Eight Classes).&r"
+				"&bMore information: Induran Codex - Spellcasting, page 1.&r"
+			]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "forcemaster_rpg:iron_knuckle"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "04E128374B742FB3"
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "Choose the Way of the Forcemaster"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: {
+					Count: 1
+					id: "forcemaster_rpg:iron_knuckle"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "7DEF9A85D4F76B55"
+				title: "Choose the Way of the Forcemaster"
+				type: "advancement"
+			}]
+			title: "The Body as a Focus"
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["04E128374B742FB3"]
+			description: [
+				"\"Fighting with the hands demands more from &earmour&r than most understand. It must flex with every strike and still brace the body when the force returns."
+				""
+				"Craft a full set of &eForcemaster Armour&r. Fit the arms and chest carefully. If the cloth or plate catches when punching, it will rob the strike and punish the shoulder."
+				""
+				"Good &earmour&r should let the body move like a spring, not a locked gate.\""
+				""
+				"&cLevel 10 Resilience is required to wear this armour, alongside level 10 Smithing to craft it.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "439B0F82028D0B9F"
+			rewards: [
+				{
+					id: "1E021BEDB79EDE02"
+					item: {
+						Count: 1
+						id: "forcemaster_rpg:forcemaster_spell_book"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "4A54542FBB075559"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "7A31233D9359D30A"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "059290BD1CE798CF"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "forcemaster_rpg:oriene_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7B9B0F82028D0B9F"
+					stage: "pota_armory_439b0f82028d0b9f"
+					team_reward: false
+					title: "Unlocks Garments of Force in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Craft a Full Set of Forcemaster Armour"
+			tasks: [
+				{
+					id: "111929694FBBE391"
+					item: {
+						Count: 1
+						id: "forcemaster_rpg:oriene_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "366430698B8115FE"
+					item: {
+						Count: 1
+						id: "forcemaster_rpg:oriene_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1BD54345E902146A"
+					item: {
+						Count: 1
+						id: "forcemaster_rpg:oriene_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "05CED0CF502459F1"
+					item: {
+						Count: 1
+						id: "forcemaster_rpg:oriene_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Garments of Force"
+			x: 1.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["439B0F82028D0B9F"]
+			description: [
+				"\"Once you are comfortable fighting at close range, the &ePhasleb Armour&r gives you the next equipment set to work towards."
+				""
+				"Upgrade the four pieces of &eOriene Armour&r at the smithing table using an &eOverworld Upgrade Template&r and &6Cobblestone&r for each matching piece. Make the complete set before pushing on to harder opponents."
+				""
+				"Keep practising your spacing as you improve your gear. Stronger protection will not save a fighter who always steps too close.\""
+				"&bSmithing: &eOverworld Upgrade Template&r + one piece of &eOriene&r + &6Cobblestone&r = matching &ePhasleb Armour&r. Repeat for all four pieces.&r"
+				"&cLevel 30 Resilience is required to wear this armour, alongside level 30 Smithing to perform the upgrade.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "7AFFC9AB37615C79"
+			rewards: [
+				{
+					id: "13BCBA0B95500012"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "5D740421D8B73BE0"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6008ED745CD5B182"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "forcemaster_rpg:phasleb_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7BFFC9AB37615C79"
+					stage: "pota_armory_7affc9ab37615c79"
+					team_reward: false
+					title: "Unlocks Resonant Armour in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Craft a Full Set of Phasleb Armour"
+			tasks: [
+				{
+					id: "689B1824A80F0058"
+					item: {
+						Count: 1
+						id: "forcemaster_rpg:phasleb_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4D8FF89ED5F76EA7"
+					item: {
+						Count: 1
+						id: "forcemaster_rpg:phasleb_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "536385B151B96FCA"
+					item: {
+						Count: 1
+						id: "forcemaster_rpg:phasleb_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "328F097FA07175B2"
+					item: {
+						Count: 1
+						id: "forcemaster_rpg:phasleb_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Resonant Armour"
+			x: 1.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["7AFFC9AB37615C79"]
+			description: [
+				"\"&2Aken &earmour&r is made for stronger force than flesh should carry alone. It must hold the body together without smothering the motion that gives the strike life."
+				""
+				"Craft a full set of &eAken Armour&r. Set the heaviest reinforcement across the chest, shoulders, and forearms. Keep the waist clear enough to turn."
+				""
+				"If the &earmour&r makes every blow feel distant, it is too stiff. The force must still pass through you.\""
+				""
+				"&cLevel 50 Resilience is required to wear this armour, alongside level 50 Smithing to craft it.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "75B8376C5751C0F0"
+			rewards: [
+				{
+					id: "266B00E359B64251"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "6454BEDCA4E2E796"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4437D5B93C7C7745"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "forcemaster_rpg:aken_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7BB8376C5751C0F0"
+					stage: "pota_armory_75b8376c5751c0f0"
+					team_reward: false
+					title: "Unlocks Aken Armour Reinforced in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Craft a Full Set of Aken Armour"
+			tasks: [
+				{
+					id: "1ACFE06E9C607DDA"
+					item: {
+						Count: 1
+						id: "forcemaster_rpg:aken_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "514B8F301957C6FF"
+					item: {
+						Count: 1
+						id: "forcemaster_rpg:aken_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "77198B910B12B548"
+					item: {
+						Count: 1
+						id: "forcemaster_rpg:aken_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2A0C6B56DFBDBFCC"
+					item: {
+						Count: 1
+						id: "forcemaster_rpg:aken_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Aken Armour Reinforced"
+			x: 1.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["04E128374B742FB3"]
+			description: [
+				"\"&6Iron Knuckles&r give a close-range fighter a stronger answer to armour and hide. Craft a pair and practise with short, controlled blows. Keep your wrist aligned and your feet beneath you; poor footing is costly when the enemy is within arm's reach."
+				""
+				"Do not chase the heaviest swing. Be certain you can recover from it.\""
+			]
+			entity_vis_size: 1.0f
+			id: "17B3A7C157929F47"
+			rewards: [
+				{
+					id: "6002AF5B80E0531F"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "376DA56DB5E1C16E"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "66EDABB5E4872219"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "forcemaster_rpg:iron_knuckle"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7BB3A7C157929F47"
+					stage: "pota_armory_17b3a7c157929f47"
+					team_reward: false
+					title: "Unlocks Iron Conductors in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Craft Iron Knuckles"
+			tasks: [{
+				id: "2041C0B2CF5FD469"
+				item: {
+					Count: 1
+					id: "forcemaster_rpg:iron_knuckle"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Iron Conductors"
+			x: 1.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["17B3A7C157929F47"]
+			description: [
+				"\"When your &eIron Knuckles&r are no longer enough against better-protected enemies, use an &eOverworld Upgrade Template&r and a &6Diamond&r at the smithing table to make &eDiamond Knuckles&r."
+				""
+				"Watch the enemy's reach as carefully as your own. A good blow means very little if you have to take three on the way in.\""
+				""
+				"&bSmithing: Overworld Upgrade Template + Iron Knuckle + Diamond = Diamond Knuckle.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "1FFCAF5B3CB9A167"
+			rewards: [
+				{
+					id: "567D6720622594B3"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "573C158120F70A28"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "057AA37DDA9CD73F"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "forcemaster_rpg:diamond_knuckle"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7BFCAF5B3CB9A167"
+					stage: "pota_armory_1ffcaf5b3cb9a167"
+					team_reward: false
+					title: "Unlocks Diamond Impact in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Craft Diamond Knuckles"
+			tasks: [{
+				id: "0045441A0F19E114"
+				item: {
+					Count: 1
+					id: "forcemaster_rpg:diamond_knuckle"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Diamond Impact"
+			x: 1.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["1FFCAF5B3CB9A167"]
+			description: [
+				"\"&6Netherite&r adds weight that the hand must respect. Used well, it turns a strike into something that feels larger than the body behind it."
+				""
+				"Upgrade your &ediamond knuckles&r into &eNetherite Knuckles&r. Test them slowly. Let the arm learn the new weight before trying to strike with full force."
+				""
+				"Black metal makes the fist heavier. It does not make the wrist wiser.\""
+			]
+			entity_vis_size: 1.0f
+			id: "497C8A72B2557725"
+			rewards: [
+				{
+					id: "72FB3F74A7C00FE6"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "468D67345A4DA448"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "20EE0492B820F05D"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "forcemaster_rpg:netherite_knuckle"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7B7C8A72B2557725"
+					stage: "pota_armory_497c8a72b2557725"
+					team_reward: false
+					title: "Unlocks Netherite Impact in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Upgrade Your Knuckles to Netherite"
+			tasks: [{
+				id: "54D827E158A6D732"
+				item: {
+					Count: 1
+					id: "forcemaster_rpg:netherite_knuckle"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Netherite Impact"
+			x: 1.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["04E128374B742FB3"]
+			description: [
+				"\"Forcemaster spellwork shapes impact, motion, and pressure. It turns the body's own movement into something sharper than muscle alone."
+				""
+				"You will need to collect every &eForcemaster Spell&r and infuse them into the proper &ebook&r until all four unique spells are held within it. The &ebook&r keeps the forms ordered. The spells give those forms weight."
+				""
+				"Practise each working with control. A careless force returns home.\""
+			]
+			entity_vis_size: 1.0f
+			id: "60EFAC032B93BE66"
+			optional: true
+			rewards: [
+				{
+					id: "701E352E8797D5A7"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "7CCEF8B3884BD184"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "750AA739A4EC428B"
+					table_id: 7733246273925847345L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &5Very Hard&r | Collect Every Forcemaster Spell"
+			tasks: [{
+				advancement: "more_rpg_content:forcemaster_spells"
+				criterion: ""
+				id: "4D94171BC383FC46"
+				type: "advancement"
+			}]
+			title: "The Forcemaster's Pattern"
+			x: -1.5d
+			y: 0.0d
+		}
+	]
+	title: "The Kinetic Master"
+}

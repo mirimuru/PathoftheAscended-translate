@@ -1,0 +1,16 @@
+{
+	hide_tooltip: true
+	icon: "minecraft:bread"
+	id: "4B8EC14772309B8E"
+	loot_size: 1
+	order_index: 59
+	rewards: [{
+		tags: [
+			"pota_dynamic_reward"
+			"pota_dynamic_very_hard_food"
+		]
+		type: "custom"
+	}]
+	title: "Very Hard Chef's Crate"
+	use_title: true
+}

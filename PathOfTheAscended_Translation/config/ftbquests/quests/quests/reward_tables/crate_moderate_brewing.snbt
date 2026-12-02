@@ -1,0 +1,16 @@
+{
+	hide_tooltip: true
+	icon: "minecraft:brewing_stand"
+	id: "077D95987AD8471A"
+	loot_size: 1
+	order_index: 30
+	rewards: [{
+		tags: [
+			"pota_dynamic_reward"
+			"pota_dynamic_moderate_brewing"
+		]
+		type: "custom"
+	}]
+	title: "Moderate Alchemist's Crate"
+	use_title: true
+}

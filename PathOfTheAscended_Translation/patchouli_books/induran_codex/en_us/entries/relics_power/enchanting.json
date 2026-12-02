@@ -1,0 +1,49 @@
+{
+  "name": "Enchanting",
+  "icon": "minecraft:enchanting_table",
+  "category": "patchouli:relics_power",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The $(n)Enchanting Table$() opens $(n)Runic Attunement$(). Store reusable $(n)Runic Tablets$() in nearby Chiseled Bookshelves to make their enchantments available.$(br2)For the complete procedure and material costs, see $(l:patchouli:relics_power/runic_attunement)Runic Attunement$(/l)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:enchanting_table",
+      "title": "The Table",
+      "text": "The $(n)Enchanting Table$() uses $(n)Arcana 10$(). Its recipe includes a Book, Diamonds, an Amethyst Block and Polished Deepslate.$(br2)EMI shows the complete recipe; the Runic Attunement chapter explains how to use it."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "runic_attunement:runic_tablet_tier_1",
+      "title": "Runic Tablets",
+      "text": "A Runic Tablet carries one enchantment. Place it in a valid nearby $(n)Chiseled Bookshelf$() to make that option available to the table. Tablets remain after use.$(br2)Find more by exploring structures, especially dangerous locations."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Compatible Gear",
+      "text": "The interface only offers enchantments compatible with the item you insert. If an option is missing, check the Tablet in your library, the item's type and conflicts with enchantments it already holds."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Hunter",
+      "text": "$(n)Hunter$() increases looting power on kills made with bows and crossbows. Its benefit scales with the distance of the killing shot, rewarding deliberate long-range kills."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Gear Layers",
+      "text": "Affixes, Gem sockets and enchantments are three different layers of power. Use the Runic Table for enchantments, Zenith tables for affixes and Smithing for Gem sockets.$(br2)Each layer has its own cost and compatibility rules."
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "Related Chapters",
+      "entries": [
+        "patchouli:relics_power/runic_attunement",
+        "patchouli:reference/using_emi",
+        "patchouli:relics_power/rarities_affixes"
+      ],
+      "text": "Use these chapters for the full Runic process, item lookup, and the other layers of gear progression."
+    }
+  ]
+}

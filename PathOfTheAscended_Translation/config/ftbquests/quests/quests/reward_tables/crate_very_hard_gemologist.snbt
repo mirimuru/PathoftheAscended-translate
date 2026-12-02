@@ -1,0 +1,16 @@
+{
+	hide_tooltip: true
+	icon: "zenith:gem"
+	id: "2A412C5CAE43E55F"
+	loot_size: 1
+	order_index: 67
+	rewards: [{
+		tags: [
+			"pota_dynamic_reward"
+			"pota_dynamic_very_hard_gemologist"
+		]
+		type: "custom"
+	}]
+	title: "Very Hard Gemologist Crate"
+	use_title: true
+}

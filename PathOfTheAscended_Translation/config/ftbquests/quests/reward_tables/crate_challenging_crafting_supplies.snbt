@@ -1,0 +1,16 @@
+{
+	hide_tooltip: true
+	icon: "minecraft:string"
+	id: "0106ABA0CDE1A5E9"
+	loot_size: 1
+	order_index: 37
+	rewards: [{
+		tags: [
+			"pota_dynamic_reward"
+			"pota_dynamic_challenging_crafting_supplies"
+		]
+		type: "custom"
+	}]
+	title: "Challenging Crafter's Supplies Crate"
+	use_title: true
+}

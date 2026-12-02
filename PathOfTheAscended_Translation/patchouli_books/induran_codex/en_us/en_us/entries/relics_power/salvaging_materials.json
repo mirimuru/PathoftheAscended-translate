@@ -1,0 +1,42 @@
+{
+  "name": "Salvaging & Materials",
+  "icon": "zenith:salvaging_table",
+  "category": "patchouli:relics_power",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "zenith:salvaging_table",
+      "title": "Salvaging Table",
+      "text": "The Salvaging Table breaks unwanted affix equipment into $(n)Rarity Materials$() matching the item's rarity.$(br2)Bad rolls have value because they feed directly back into gear crafting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": [
+        {
+          "item": "zenith:common_material"
+        },
+        {
+          "item": "zenith:uncommon_material"
+        },
+        {
+          "item": "zenith:rare_material"
+        },
+        {
+          "item": "zenith:epic_material"
+        },
+        {
+          "item": "zenith:mythic_material"
+        }
+      ],
+      "title": "Rarity Materials",
+      "text": "Salvaging affixed equipment returns the Rarity Material that matches the item's tier.$(br2)Common, Uncommon, Rare, Epic, and Mythic materials are reused by Reforging, Gem Cutting, and other Adventure crafting systems."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "zenith:gem_dust",
+      "title": "Gem Dust",
+      "text": "Gems are turned into Gem Dust by crushing them beneath an $(n)Anvil$() in-world.$(br2)The Salvaging Table is for $(n)affixed equipment$(), not Gems. Gem Dust is then reused by Gem Cutting, jewellery transmutation, and other advanced gear recipes."
+    }
+  ]
+}

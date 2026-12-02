@@ -1,0 +1,16 @@
+{
+	hide_tooltip: true
+	icon: "minecraft:bread"
+	id: "58C8CC71073293D9"
+	loot_size: 1
+	order_index: 0
+	rewards: [{
+		tags: [
+			"pota_dynamic_reward"
+			"pota_dynamic_easy_food"
+		]
+		type: "custom"
+	}]
+	title: "Easy Chef's Crate"
+	use_title: true
+}

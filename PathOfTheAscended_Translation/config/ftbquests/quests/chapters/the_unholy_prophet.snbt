@@ -1,0 +1,1058 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "the_unholy_prophet"
+	group: "37BB129C78134CD3"
+	icon: {
+		Count: 1
+		id: "death_knights:blood_dk_ring"
+		tag: { }
+	}
+	id: "61D030AD3B7A2D47"
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3683A153A6E12CF2"]
+			description: [
+				"\"Of all the mantles I studied, the Death Knight's unsettled me most. Blood, frost, and unholy workings offer very real power, though I would be cautious of anyone who claimed to use them without consequence."
+				""
+				"This path calls for its own &earmour&r and rune-marked &eweapons&r. Begin with the basic equipment before attempting the more specialised rites, and learn how each school behaves rather than trusting the strength of a single blow."
+				""
+				"I will not tell you which road to choose. But do not mistake a dangerous power for one you understand.\""
+				""
+				"&bThis class uses Mana to cast spells. You begin with 100 Mana, regenerate 4 Mana per second, and can improve your maximum Mana, regeneration, and spell efficiency through equipment, enchantments, and the Magic skill tree.&r"
+				""
+				"&bMore information: Induran Codex - Classes and Skill Sets, page 2 (The Eight Classes).&r"
+			]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "death_knights:blood_dk_ring"
+				tag: { }
+			}
+			id: "40FC400CBBBD258C"
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "Choose the Way of the Death Knight"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "death_knights:blood_dk_ring"
+				id: "2DBC0F7BB1A2D02B"
+				title: "Choose the Way of the Death Knight"
+				type: "advancement"
+			}]
+			title: "The Forbidden Road"
+			x: 2.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["40FC400CBBBD258C"]
+			description: [
+				"\"If you intend to follow the Death Knight's path, begin with a full set of &eDeath's Call Armour&r. It is the basic equipment from which the later blood, blight, and frost sets can be developed."
+				""
+				"Craft the helm, chest, leggings, and boots before trying to move into the more demanding branches. You will need the appropriate &eSmithing&r and &eResilience&r training to make and wear the set."
+				""
+				"The more unfamiliar the magic, the less sense there is in entering a fight unprepared.\""
+				""
+				"&cLevel 10 Resilience is required to wear this armour, alongside level 10 Smithing to craft it.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "37BAC745643BE3C6"
+			rewards: [
+				{
+					id: "390636C98F7E01AE"
+					item: {
+						Count: 1
+						id: "death_knights:blood_spell_book"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "71C7C6F1298E7ECD"
+					item: {
+						Count: 1
+						id: "death_knights:unholy_spell_book"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "39B79189BFDF23E1"
+					item: {
+						Count: 1
+						id: "death_knights:frost_spell_book"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "560F4BCDB6A06C81"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "029C3558D3ABD017"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "67D8FF5FFD0A0E92"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "death_knights:initiate_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7BBAC745643BE3C6"
+					stage: "pota_armory_37bac745643be3c6"
+					team_reward: false
+					title: "Unlocks Armour for Dark Work in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Craft a Full Set of Death Knight Armour"
+			tasks: [
+				{
+					id: "29391390354FB859"
+					item: {
+						Count: 1
+						id: "death_knights:initiate_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "067683E33D252955"
+					item: {
+						Count: 1
+						id: "death_knights:initiate_armor_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5FDB6E954CE910E5"
+					item: {
+						Count: 1
+						id: "death_knights:initiate_armor_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "110C15827A7826E6"
+					item: {
+						Count: 1
+						id: "death_knights:initiate_armor_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Armour for Dark Work"
+			x: 2.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["37BAC745643BE3C6"]
+			description: [
+				"\"Decay must be contained before it can be directed. &2Plaguebringer &earmour&r is treated to endure rot, venom, and the foul workings that cling to the air."
+				""
+				"Smith a full set of &ePlaguebringer Armour&r. Seal the gloves and mask with care. The hands will handle the worst of the work, and the breath must be guarded from it."
+				""
+				"If the lining stings before power is drawn through it, remake the piece.\""
+				"&bSmithing: &eOverworld Upgrade Template&r + one piece of &eInitiate Armour&r + &6Spider Eye&r = matching &ePlaguebringer Armour&r. Repeat for all four pieces.&r"
+				"&cLevel 30 Resilience is required to wear this armour, alongside level 30 Smithing to perform the upgrade.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "032DF91FCE738F30"
+			rewards: [
+				{
+					id: "57766193FC3BC77F"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "338A738A9302DB47"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "13FB56A44C31C3B0"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "death_knights:plaguebringer_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7B2DF91FCE738F30"
+					stage: "pota_armory_032df91fce738f30"
+					team_reward: false
+					title: "Unlocks Plaguebringer Vestments in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Craft a Full Set of Plaguebringer Armour"
+			tasks: [
+				{
+					id: "0A3826DBD9AD77C8"
+					item: {
+						Count: 1
+						id: "death_knights:plaguebringer_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "75499E0592003367"
+					item: {
+						Count: 1
+						id: "death_knights:plaguebringer_armor_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2CDE5127F4223335"
+					item: {
+						Count: 1
+						id: "death_knights:plaguebringer_armor_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "27699C06853FFAF6"
+					item: {
+						Count: 1
+						id: "death_knights:plaguebringer_armor_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Plaguebringer Vestments"
+			x: 1.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["032DF91FCE738F30"]
+			description: [
+				"\"Those who continue with decay magic can advance from &ePlaguebringer Armour&r to the &eBlightbringer&r set. Upgrade all four pieces, and check that your &eSmithing&r and &eResilience&r meet the higher requirements."
+				""
+				"Do not neglect the ordinary dangers around you while watching for magical ones. A blade is still a blade.\""
+				""
+				"&cLevel 50 Resilience is required to wear this armour, alongside level 50 Smithing to craft it.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "2EA4164F648DA56D"
+			rewards: [
+				{
+					id: "4F67B5A619A25F3B"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "622DBB881603DEA2"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7941FF963E08CD9E"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "death_knights:blightbringer_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7BA4164F648DA56D"
+					stage: "pota_armory_2ea4164f648da56d"
+					team_reward: false
+					title: "Unlocks Blightbringer Armour in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | Upgrade Plaguebringer Armour to Blightbringer Armour"
+			tasks: [
+				{
+					id: "47F977008E948D91"
+					item: {
+						Count: 1
+						id: "death_knights:blightbringer_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "42F7A10159324D4F"
+					item: {
+						Count: 1
+						id: "death_knights:blightbringer_armor_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7512780AD03257F3"
+					item: {
+						Count: 1
+						id: "death_knights:blightbringer_armor_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "64B56476EBD82D4C"
+					item: {
+						Count: 1
+						id: "death_knights:blightbringer_armor_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Blightbringer Armour"
+			x: 1.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["37BAC745643BE3C6"]
+			description: [
+				"\"Blood workings are powerful because life is powerful. That also makes them dangerous. A poor vessel will drink too deeply and leave nothing behind."
+				""
+				"Smith a full set of &eCrimson Guard Armour&r. Fit the plates close and keep the inner lining sealed. The &earmour&r must guide blood power, not soak in it."
+				""
+				"If the &earmour&r feels warm after sitting untouched, treat that as a warning.\""
+				"&bSmithing: &eOverworld Upgrade Template&r + one piece of &eInitiate Armour&r + &6Redstone Dust&r = matching &eCrimson Guard Armour&r. Repeat for all four pieces.&r"
+				"&cLevel 30 Resilience is required to wear this armour, alongside level 30 Smithing to perform the upgrade.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "18E04083D42A3148"
+			rewards: [
+				{
+					id: "7CE0F8BA23EB1518"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "28EC82838C898F58"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4201FD23443886BC"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "death_knights:crimson_guard_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7BE04083D42A3148"
+					stage: "pota_armory_18e04083d42a3148"
+					team_reward: false
+					title: "Unlocks Crimson Guard Plate in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Craft a Full Set of Crimson Guard Armour"
+			tasks: [
+				{
+					id: "77301E35B9AECB65"
+					item: {
+						Count: 1
+						id: "death_knights:crimson_guard_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "19D072C5522C9EDE"
+					item: {
+						Count: 1
+						id: "death_knights:crimson_guard_armor_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7AAFB22B140E20B5"
+					item: {
+						Count: 1
+						id: "death_knights:crimson_guard_armor_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6F36BFA898470BBF"
+					item: {
+						Count: 1
+						id: "death_knights:crimson_guard_armor_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Crimson Guard Plate"
+			x: 2.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["18E04083D42A3148"]
+			description: [
+				"\"&2Crimson Guard &earmour&r can carry blood power, but only so far. Stronger rites need stronger metal and cleaner channels."
+				""
+				"Upgrade the &eCrimson Guard Armour&r into &eCrimson Knight Armour&r. Reinforce the chest and arms first. Blood workings often pull through the hands before the body is ready."
+				""
+				"Keep control of the flow. If the &earmour&r begins to feel hungry, stop.\""
+				""
+				"&cLevel 50 Resilience is required to wear this armour, alongside level 50 Smithing to craft it.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "65548760FCC93515"
+			rewards: [
+				{
+					id: "52B789150B30EF1D"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "6DBCC238864D3E3F"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0AC920291F80768C"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "death_knights:crimson_knight_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7B548760FCC93515"
+					stage: "pota_armory_65548760fcc93515"
+					team_reward: false
+					title: "Unlocks Crimson Knight Plate in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | Upgrade Crimson Guard Armour to Crimson Knight Armour"
+			tasks: [
+				{
+					id: "68D3428B02638C0E"
+					item: {
+						Count: 1
+						id: "death_knights:crimson_knight_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "02F71F517C121E17"
+					item: {
+						Count: 1
+						id: "death_knights:crimson_knight_armor_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0EFAD315786A2296"
+					item: {
+						Count: 1
+						id: "death_knights:crimson_knight_armor_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "00BA0201F913B0A3"
+					item: {
+						Count: 1
+						id: "death_knights:crimson_knight_armor_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Crimson Knight Plate"
+			x: 2.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["37BAC745643BE3C6"]
+			description: [
+				"\"Frost magic can deny an enemy the movement they need to press an attack. It also rewards careful timing; a slowing spell is wasted if the enemy is already upon you."
+				""
+				"Use an &eOverworld Upgrade Template&r, your &eInitiate Armour&r, and a &6Snowball&r for each piece of &eFrozen Champion Armour&r. Complete the set before taking on the stronger rites of this branch."
+				""
+				"Keep some distance while learning the spells. Ice is only useful if you know what to do with the time it gives you.\""
+				"&bSmithing: &eOverworld Upgrade Template&r + one piece of &eInitiate Armour&r + &6Snowball&r = matching &eFrozen Champion Armour&r. Repeat for all four pieces.&r"
+				"&cLevel 30 Resilience is required to wear this armour, alongside level 30 Smithing to perform the upgrade.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "70641C882ECA7034"
+			rewards: [
+				{
+					id: "17DBF0E4CA3E2C7D"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "5A230C6D27C1DDEC"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3C51B3AA08FD8611"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "death_knights:frozen_champion_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7B641C882ECA7034"
+					stage: "pota_armory_70641c882eca7034"
+					team_reward: false
+					title: "Unlocks Frozen Champion Plate in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Craft a Full Set of Frozen Champion Armour"
+			tasks: [
+				{
+					id: "42B63007538F5B5E"
+					item: {
+						Count: 1
+						id: "death_knights:frozen_champion_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7FF0670C9FE85F26"
+					item: {
+						Count: 1
+						id: "death_knights:frozen_champion_armor_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3BBDD01DC6B5083E"
+					item: {
+						Count: 1
+						id: "death_knights:frozen_champion_armor_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4D19160AB9334EC6"
+					item: {
+						Count: 1
+						id: "death_knights:frozen_champion_armor_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Frozen Champion Plate"
+			x: 3.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["70641C882ECA7034"]
+			description: [
+				"\"The &eIcebound Knight Armour&r follows the &eFrozen Champion&r set. Upgrade all four matching pieces for the next stage of the frost path, once you meet the crafting and equipment skill requirements shown below."
+				""
+				"The ability to slow an enemy does not make you untouchable. Keep watching the ones that are not caught by the spell.\""
+				""
+				"&cLevel 50 Resilience is required to wear this armour, alongside level 50 Smithing to craft it.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "66514C8B061C7901"
+			rewards: [
+				{
+					id: "7D9421A0CFF2EBBD"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "77373A34809EB02E"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "250B24C08F5A5584"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "death_knights:icebound_knight_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7B514C8B061C7901"
+					stage: "pota_armory_66514c8b061c7901"
+					team_reward: false
+					title: "Unlocks Icebound Knight Plate in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | Upgrade Frozen Champion Armour to Icebound Knight Armour"
+			tasks: [
+				{
+					id: "33A2557F75BEC465"
+					item: {
+						Count: 1
+						id: "death_knights:icebound_knight_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "22F40AF0071E73FC"
+					item: {
+						Count: 1
+						id: "death_knights:icebound_knight_armor_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "02337AA619462B07"
+					item: {
+						Count: 1
+						id: "death_knights:icebound_knight_armor_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "77AF01F03BB0445E"
+					item: {
+						Count: 1
+						id: "death_knights:icebound_knight_armor_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Icebound Knight Plate"
+			x: 3.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["40FC400CBBBD258C"]
+			description: [
+				"\"A death knight &eweapon&r is not only forged. It is marked. The &erune&r gives the power a place to gather before it is released through the strike."
+				""
+				"Craft an &eIron Rune Weapon&r. Cut the markings cleanly and do not rush the binding. A crooked &erune&r can pull power into the hand instead of the blade."
+				""
+				"Test the &eweapon&r with restraint. If it bites back, the &erune&r is wrong.\""
+				""
+				"&bThe Initiate Runeblade is now crafted in a crafting table using Iron Ingots, Runecarved Stone, a Stick and String; it no longer needs a smithing template.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "5564006D1608B218"
+			rewards: [
+				{
+					id: "2EE50452896980E9"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "159B67FAE7756AF4"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1A0449845016EA0C"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "death_knights:initiate_runeblade"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7B64006D1608B218"
+					stage: "pota_armory_5564006d1608b218"
+					team_reward: false
+					title: "Unlocks The First Rune Edge in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Craft an Iron Rune Weapon"
+			tasks: [
+				{
+					id: "7F468D5ABA821386"
+					item: {
+						Count: 1
+						id: "death_knights:initiate_runeblade"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "70D422B124F604BA"
+					item: {
+						Count: 1
+						id: "death_knights:great_iron_runeblade"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "6FBF94F7AD76022B"
+					item: {
+						Count: 1
+						id: "death_knights:great_iron_runeaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "The First Rune Edge"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5564006D1608B218"]
+			description: [
+				"\"The first rune weapons show how steel and spellwork can serve a single strike. When stronger enemies demand a better edge, smith the &6Diamond&r version of your existing &eRune Weapon&r, keeping the same weapon type and handling."
+				""
+				"Magic can change what a weapon does. It cannot choose your moment to strike.\""
+				""
+				"&bSmithing: Overworld Upgrade Template + Initiate Runeblade / Great Iron Runeblade / Great Iron Runeaxe + Diamond = the matching Diamond rune weapon.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "348FF1F9C4080509"
+			rewards: [
+				{
+					id: "619CFB902945F28F"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "2C80C7550B729BDD"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7E23B0566403587D"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "death_knights:diamond_runeblade"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7B8FF1F9C4080509"
+					stage: "pota_armory_348ff1f9c4080509"
+					team_reward: false
+					title: "Unlocks The Diamond Rune in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Craft a Diamond Rune Weapon"
+			tasks: [
+				{
+					id: "03EEE320ECE0FC69"
+					item: {
+						Count: 1
+						id: "death_knights:diamond_runeblade"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "416A96B0F5900D5C"
+					item: {
+						Count: 1
+						id: "death_knights:great_diamond_runeblade"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "4A814F8A9C2F1549"
+					item: {
+						Count: 1
+						id: "death_knights:great_diamond_runeaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "The Diamond Rune"
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["348FF1F9C4080509"]
+			description: [
+				"\"&6Netherite&r is the final material upgrade for the rune weapons described here. It gives a Death Knight a more capable edge for the threats ahead."
+				""
+				"Upgrade your &6diamond&r rune &eweapon&r to its matching netherite form. Choose from the versions shown in this quest rather than assuming every blade can be converted the same way."
+				""
+				"I have always thought the worst thing about an unfamiliar power is how quickly it can feel ordinary. Do not let that happen to you.\""
+			]
+			entity_vis_size: 1.0f
+			id: "65560FB9D30C7005"
+			rewards: [
+				{
+					id: "04868FB56B7F54BE"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "0E2537BAF77FE18D"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "409DEFCE967CDDC6"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "death_knights:netherite_runeblade"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7B560FB9D30C7005"
+					stage: "pota_armory_65560fb9d30c7005"
+					team_reward: false
+					title: "Unlocks The Grave Alloy in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Upgrade Your Rune Weapon to Netherite"
+			tasks: [
+				{
+					id: "788B7F942E76FC66"
+					item: {
+						Count: 1
+						id: "death_knights:netherite_runeblade"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "3FA5D835F6365473"
+					item: {
+						Count: 1
+						id: "death_knights:great_netherite_runeblade"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "3F4DA4A8B7101C09"
+					item: {
+						Count: 1
+						id: "death_knights:great_netherite_runeaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "The Grave Alloy"
+			x: 2.0d
+			y: 6.0d
+		}
+	]
+	title: "The Unholy Prophet"
+}

@@ -1,0 +1,1757 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "the_elite_marksman"
+	group: "37BB129C78134CD3"
+	icon: {
+		Count: 1
+		id: "minecraft:bow"
+		tag: {
+			Damage: 0
+		}
+	}
+	id: "0AB94E6DD193BF61"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5CA136C50517A164"]
+			description: [
+				"\"I chose the Archer's mantle because a few steps of distance often gave me the moment I needed to think. But distance is only useful when you can keep it. A poor &ebow&r or an unsteady draw will not help once an enemy is upon you."
+				""
+				"Begin with &earmour&r that allows a clean draw, keep a &espear&r or another close &eweapon&r for trouble, and learn to use uneven ground to your advantage."
+				""
+				"Do not trust distance alone. Make it, keep it, and know where you will go when it disappears.\""
+				""
+				"&bMore information: Induran Codex - Classes and Skill Sets, page 2 (The Eight Classes).&r"
+			]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "minecraft:bow"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "4553A247E3D17E96"
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "Choose the Way of the Archer"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: {
+					Count: 1
+					id: "minecraft:bow"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "12FA8ED965C8749A"
+				title: "Choose the Way of the Archer"
+				type: "advancement"
+			}]
+			title: "The Long Sight"
+			x: 0.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["4553A247E3D17E96"]
+			description: [
+				"\"An archer needs &earmour&r that does not fight the shoulders. If the chest binds or the sleeves catch, the &6string&r will punish every mistake."
+				""
+				"Craft a full set of &eArcher Armour&r. Keep the arms clear, the boots quiet, and the hood fitted so it does not fall across the eyes."
+				""
+				"This &earmour&r is not for standing still under punishment. It is for moving, aiming, and living long enough to loose again.\""
+				""
+				"&cLevel 10 Resilience is required to wear this armour, alongside level 10 Smithing to craft it.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "1597A4DBD6AC2868"
+			rewards: [
+				{
+					id: "6303B0E27B4DF5E4"
+					item: {
+						Count: 1
+						id: "archers:archer_spell_book"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "7016900A3463883F"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "2727F96F39D003AF"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "796B27A256B68764"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "archers:archer_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7B97A4DBD6AC2868"
+					stage: "pota_armory_1597a4dbd6ac2868"
+					team_reward: false
+					title: "Unlocks Armour for the Draw in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Craft a Full Set of Archer Armour"
+			tasks: [
+				{
+					id: "7E5D73EC0B72EED2"
+					item: {
+						Count: 1
+						id: "archers:archer_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "48FCCF271A07FC83"
+					item: {
+						Count: 1
+						id: "archers:archer_armor_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3DB74F72F4637569"
+					item: {
+						Count: 1
+						id: "archers:archer_armor_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "70D688AA9EAB18F8"
+					item: {
+						Count: 1
+						id: "archers:archer_armor_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Armour for the Draw"
+			x: 0.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["1597A4DBD6AC2868"]
+			description: [
+				"\"&2Ranger &earmour&r is made for long travel and clean shots from poor ground. It must carry weather, brush, and sudden movement without complaint."
+				""
+				"Smith a full set of &eRanger Armour&r. Fit it so the &ebow&r arm rises freely and the back does not catch when twisting."
+				""
+				"A good ranger keeps the path open, the &6string&r dry, and the eyes moving.\""
+				"&bSmithing: &eOverworld Upgrade Template&r + one piece of &eArcher Armour&r + &6Feather&r = matching &eRanger Armour&r. Repeat for all four pieces.&r"
+				"&cLevel 30 Resilience is required to wear this armour, alongside level 30 Smithing to perform the upgrade.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "1D4AAB687FD1BB59"
+			rewards: [
+				{
+					id: "685EEF8F2FE78607"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "32ADDE52E1B55E51"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "08FE4E09E05CD2E0"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "archers:ranger_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7B4AAB687FD1BB59"
+					stage: "pota_armory_1d4aab687fd1bb59"
+					team_reward: false
+					title: "Unlocks Ranger's Guise in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Craft a Full Set of Ranger Armour"
+			tasks: [
+				{
+					id: "2E5FE032688C1CEE"
+					item: {
+						Count: 1
+						id: "archers:ranger_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5449B464D1A459BF"
+					item: {
+						Count: 1
+						id: "archers:ranger_armor_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3BA9F76264FCDFFB"
+					item: {
+						Count: 1
+						id: "archers:ranger_armor_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "12A3C61B37130D4E"
+					item: {
+						Count: 1
+						id: "archers:ranger_armor_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Ranger's Guise"
+			x: -1.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["1D4AAB687FD1BB59"]
+			description: [
+				"\"&2Ranger &earmour&r cannot become too heavy, or it ceases to be &2ranger &earmour&r at all. &6Netherite&r must be used carefully."
+				""
+				"Upgrade the &eRanger Armour&r with &6netherite&r. Protect the chest and legs, but leave the shoulders free for the draw."
+				""
+				"If the &earmour&r slows the shot, remove weight until it obeys.\""
+				""
+				"&cLevel 50 Resilience is required to wear this armour, alongside level 50 Smithing to craft it.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "2A6B29FFB497C795"
+			rewards: [
+				{
+					id: "3D7E24CD8F0DE363"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "0BA88B5EAB533620"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3ECB7625E6F4D7A8"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "archers:netherite_ranger_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7B6B29FFB497C795"
+					stage: "pota_armory_2a6b29ffb497c795"
+					team_reward: false
+					title: "Unlocks Ranger Armour Reinforced in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | Upgrade Your Ranger Armour to Netherite"
+			tasks: [
+				{
+					id: "3F9946E8786F3510"
+					item: {
+						Count: 1
+						id: "archers:netherite_ranger_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7992ED697946944D"
+					item: {
+						Count: 1
+						id: "archers:netherite_ranger_armor_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4DC2303C26F20F9D"
+					item: {
+						Count: 1
+						id: "archers:netherite_ranger_armor_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4FC4860C2B2A7FE6"
+					item: {
+						Count: 1
+						id: "archers:netherite_ranger_armor_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Ranger Armour Reinforced"
+			x: -1.0d
+			y: -7.0d
+		}
+		{
+			dependencies: [
+				"6D4A137C77E64540"
+				"0BCA0FBB3EF7BF4B"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"\"An &eAuto-Fire Hook&r can help with repeated shots, though speed means very little if every second arrow misses. Craft one and try it somewhere open, where you can see how it handles before taking it into a fight."
+				""
+				"Keep enough arrows ready. A useful mechanism still needs an archer who knows what they are aiming at.\""
+			]
+			entity_vis_size: 1.0f
+			id: "052B20461D5129B5"
+			optional: true
+			rewards: [
+				{
+					id: "0CF03D612487334D"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "30D1297724726941"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "34E5F69AF73C7F8F"
+					table_id: 7953085469394052508L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &eModerate&r | Craft an Auto-Fire Hook"
+			tasks: [{
+				id: "5B0498F90E83E119"
+				item: "archers:auto_fire_hook"
+				type: "item"
+			}]
+			title: "The Repeating Hook"
+			x: 3.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4553A247E3D17E96"]
+			description: [
+				"\"A &ecrossbow&r is slower to ready than a &ebow&r, but it holds power without asking the arm to hold the draw."
+				""
+				"Craft a &eCrossbow&r, then smith a &eHeavy Crossbow&r or &eRapid Crossbow&r from it. Keep the mechanism clean and the &6string&r free of grit. If it catches once in practice, it will catch again in danger."
+				""
+				"Respect the weight of the shot. Mechanical force does not forgive careless fingers.\""
+				""
+				"&bSmithing: Overworld Upgrade Template + Crossbow + Redstone Dust = Rapid Crossbow; use a Diamond instead for Heavy Crossbow.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "0BCA0FBB3EF7BF4B"
+			rewards: [
+				{
+					id: "68DA81BE3E70F3E9"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "704A0E202405079B"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0FD0523A17ED2C9B"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "archers:rapid_crossbow"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7BCA0FBB3EF7BF4B"
+					stage: "pota_armory_0bca0fbb3ef7bf4b"
+					team_reward: false
+					title: "Unlocks The Mechanical Bow in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Craft a Crossbow"
+			tasks: [
+				{
+					id: "35374E367E236E91"
+					item: {
+						Count: 1
+						id: "minecraft:crossbow"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "46DAF8C20C43057C"
+					item: {
+						Count: 1
+						id: "archers:rapid_crossbow"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "4A1764D1083A556E"
+					item: {
+						Count: 1
+						id: "archers:heavy_crossbow"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "The Mechanical Bow"
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4553A247E3D17E96"]
+			description: [
+				"\"A simple &ebow&r will keep you alive at the start, but it will not carry an archer far once the road grows harsh."
+				""
+				"Smith a &eMechanical Shortbow&r or &eRoyal Longbow&r from its earlier form as your first proper archer's weapon. A shortbow favours speed and quick openings. A &elongbow&r favours reach, force, and steadier pressure at range."
+				""
+				"The simple bow teaches the hand. A better bow teaches the shot. Choose the one that fits the way you move, then keep the draw smooth.\""
+				""
+				"&bSmithing: Overworld Upgrade Template + Bow + Redstone Dust = Mechanical Shortbow. Composite Longbow + the same template + Gold Ingot = Royal Longbow.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "6D4A137C77E64540"
+			rewards: [
+				{
+					id: "770721DDE0342385"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "50227E845CC400D1"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5125DABC7777DBD4"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "archers:mechanic_shortbow"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7B4A137C77E64540"
+					stage: "pota_armory_6d4a137c77e64540"
+					team_reward: false
+					title: "Unlocks The Short Draw in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Craft Your First Proper Bow"
+			tasks: [
+				{
+					id: "49C0843647D2B49B"
+					item: {
+						Count: 1
+						id: "archers:mechanic_shortbow"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "5633898937A79CA9"
+					item: {
+						Count: 1
+						id: "archers:royal_longbow"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "The Short Draw"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0BCA0FBB3EF7BF4B"]
+			description: [
+				"\"A &ecrossbow&r gives you a strong shot held ready. When you need more from it, upgrade a &eHeavy Crossbow&r or &eRapid Crossbow&r to the matching &6Netherite&r version. Keep the handling you prefer rather than choosing solely because one looks more imposing."
+				""
+				"Practise the timing before relying on it somewhere dangerous.\""
+			]
+			entity_vis_size: 1.0f
+			id: "51E6E880AA2C7C8D"
+			rewards: [
+				{
+					id: "7455733CAA07D738"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "269B586514357EC6"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "46D74A380342F501"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "archers:netherite_rapid_crossbow"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7BE6E880AA2C7C8D"
+					stage: "pota_armory_51e6e880aa2c7c8d"
+					team_reward: false
+					title: "Unlocks Crossbow of Black Metal in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Upgrade Your Crossbow to Netherite"
+			tasks: [
+				{
+					id: "60645C68E10D2650"
+					item: {
+						Count: 1
+						id: "archers:netherite_rapid_crossbow"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "3C012FEE29DCD1BE"
+					item: {
+						Count: 1
+						id: "archers:netherite_heavy_crossbow"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "Crossbow of Black Metal"
+			x: 1.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6D4A137C77E64540"]
+			description: [
+				"\"A good &ebow&r is worth learning properly. When tougher enemies begin to shrug off your shots, upgrade a &eLongbow&r or &eShortbow&r to its matching &6Netherite&r form. Stay with the type you prefer."
+				""
+				"Try it at the distances where you normally fight. A stronger bow still depends on the eye behind it.\""
+			]
+			entity_vis_size: 1.0f
+			id: "6CF9237E36F49B09"
+			rewards: [
+				{
+					id: "328E5D3A5276DE1C"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "08F05FE56FA4EBFE"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5EE7E782B1CF87DF"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "archers:netherite_longbow"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7BF9237E36F49B09"
+					stage: "pota_armory_6cf9237e36f49b09"
+					team_reward: false
+					title: "Unlocks Bow of Black Metal in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Upgrade Your Longbow or Shortbow to Netherite"
+			tasks: [
+				{
+					id: "543E105351893B0C"
+					item: {
+						Count: 1
+						id: "archers:netherite_longbow"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "1A82E7BD37445EED"
+					item: {
+						Count: 1
+						id: "archers:netherite_shortbow"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "Bow of Black Metal"
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4553A247E3D17E96"]
+			description: [
+				"\"Archer spellwork turns distance into pressure. It sharpens the shot, steadies the hand, and makes an &earrow&r more than shaped wood and metal."
+				""
+				"You will need to collect every &eArcher Spell&r and infuse them into the proper &ebook&r until all four unique spells are held within it. The &ebook&r keeps the methods ordered. The spells give the shot its deeper bite."
+				""
+				"Learn them with patience. A rushed shot is still a missed shot.\""
+			]
+			entity_vis_size: 1.0f
+			id: "4EEE2C6138778A2F"
+			optional: true
+			rewards: [
+				{
+					id: "4B84FCB0D3846AD8"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "5078B5AD6AFDDC3E"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5606269FF490709F"
+					table_id: 7733246273925847345L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &5Very Hard&r | Collect Every Archer Spell"
+			tasks: [{
+				advancement: "rpg_series:spell_master_archer"
+				criterion: ""
+				id: "74BA314D207C847C"
+				type: "advancement"
+			}]
+			title: "The Archer's Pattern"
+			x: -2.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["4553A247E3D17E96"]
+			description: [
+				"\"Even the best archer should carry an answer for close distance. A &espear&r keeps teeth, claws, and blades from crowding the ribs."
+				""
+				"Craft an &eIron Spear&r. Keep the point sharp and the shaft straight. A bent &espear&r guides the hand poorly and wastes reach."
+				""
+				"Use it to make space, then return to the &ebow&r when distance is won.\""
+			]
+			entity_vis_size: 1.0f
+			id: "1AAF0A2A01C9807A"
+			rewards: [
+				{
+					id: "5B0F842FEA3FCB8E"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "2C5E3CEB030ACC59"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4854D02EC50FE64F"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "archers:iron_spear"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7BAF0A2A01C9807A"
+					stage: "pota_armory_1aaf0a2a01c9807a"
+					team_reward: false
+					title: "Unlocks Iron Reach in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Craft an Iron Spear"
+			tasks: [{
+				id: "3683E074A81D9FBC"
+				item: {
+					Count: 1
+					id: "archers:iron_spear"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Iron Reach"
+			x: -0.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1AAF0A2A01C9807A"]
+			description: [
+				"\"&6Iron&r will not always pierce what &3Indura&r places in the path. &6Diamond&r gives the &espear&r a cleaner bite."
+				""
+				"Smith a &eDiamond Spear&r. Set the head firmly and check the socket often. A loose spearhead turns reach into risk."
+				""
+				"Precision matters more than strength. Let the point do its work.\""
+				""
+				"&bSmithing: Overworld Upgrade Template + Iron Spear + Diamond = Diamond Spear.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "4AAD79AF38365CDD"
+			rewards: [
+				{
+					id: "6ACB882A5699AB50"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "5DBB2C2711C66C80"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "47F1CF6BF2E7A7C0"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "archers:diamond_spear"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7BAD79AF38365CDD"
+					stage: "pota_armory_4aad79af38365cdd"
+					team_reward: false
+					title: "Unlocks Diamond Reach in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Craft a Diamond Spear"
+			tasks: [{
+				id: "7B23941AB82011B1"
+				item: {
+					Count: 1
+					id: "archers:diamond_spear"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Diamond Reach"
+			x: -0.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4AAD79AF38365CDD"]
+			description: [
+				"\"&6Netherite&r makes a &espear&r heavier, but it also makes it far better able to drive through &earmour&r, hardened &6hide&r, and &6bone&r."
+				""
+				"Upgrade your &espear&r into a &eNetherite Spear&r. Balance it after the work is done. Too much weight at the head will slow the recovery after a thrust."
+				""
+				"A &espear&r that cannot return to guard is only half a &eweapon&r.\""
+			]
+			entity_vis_size: 1.0f
+			id: "6625B00207A3DFC6"
+			rewards: [
+				{
+					id: "125DF95C25B800B8"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "59F88210DE982BBC"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "35C77FDEDCCFFB10"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "archers:netherite_spear"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7B25B00207A3DFC6"
+					stage: "pota_armory_6625b00207a3dfc6"
+					team_reward: false
+					title: "Unlocks Black Spear in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Upgrade Your Spear to Netherite"
+			tasks: [{
+				id: "1DDC49C2D9A0DAF7"
+				item: {
+					Count: 1
+					id: "archers:netherite_spear"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Black Spear"
+			x: -0.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1597A4DBD6AC2868"]
+			description: [
+				"\"Cold hunts differently. It waits, slows, and makes every careless movement cost more than it should."
+				""
+				"Smith a full set of &eTundra Hunter Armour&r. Keep the joints warm and the draw arm free. The &earmour&r must help you endure the cold without dulling the shot."
+				""
+				"Do not let frost gather on the &6string&r or glove. Small ice makes large mistakes.\""
+				"&bSmithing: &eOverworld Upgrade Template&r + one piece of &eArcher Armour&r + &6Snowball&r = matching &eTundra Hunter Armour&r. Repeat for all four pieces.&r"
+				"&cLevel 30 Resilience is required to wear this armour, alongside level 30 Smithing to perform the upgrade.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "27DBD8A79C40DEB7"
+			rewards: [
+				{
+					id: "234F60D67C1A1101"
+					item: {
+						Count: 1
+						id: "archers_expansion:tundra_hunter_spell_book"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "3631CE15CF6771AC"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "3F8A25DFDD919DC6"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6F8331D2D3FF05C5"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "archers_expansion:tundra_hunter_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7BDBD8A79C40DEB7"
+					stage: "pota_armory_27dbd8a79c40deb7"
+					team_reward: false
+					title: "Unlocks Tundra Hunter's Guise in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Craft a Full Set of Tundra Hunter Armour"
+			tasks: [
+				{
+					id: "6ED85C29E7336084"
+					item: {
+						Count: 1
+						id: "archers_expansion:tundra_hunter_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4D27D3B063B88C9A"
+					item: {
+						Count: 1
+						id: "archers_expansion:tundra_hunter_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0AE502E34ACF604F"
+					item: {
+						Count: 1
+						id: "archers_expansion:tundra_hunter_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2DBE7BC5B30B32C8"
+					item: {
+						Count: 1
+						id: "archers_expansion:tundra_hunter_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Tundra Hunter's Guise"
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["27DBD8A79C40DEB7"]
+			description: [
+				"\"Tundra &earmour&r needs strength without losing warmth. &6Netherite&r can add that strength if it is placed with restraint."
+				""
+				"Upgrade the &eTundra Hunter Armour&r with &6netherite&r. Reinforce the chest and legs, but keep the hands and shoulders quick."
+				""
+				"Cold slows enough already. Do not let the &earmour&r do the same.\""
+				""
+				"&cLevel 50 Resilience is required to wear this armour, alongside level 50 Smithing to craft it.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "493C2D282D9D9377"
+			rewards: [
+				{
+					id: "50431437D5D71CD6"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "44F243D64F8E9F17"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "12C16F4298B5EF54"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "archers_expansion:netherite_tundra_hunter_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7B3C2D282D9D9377"
+					stage: "pota_armory_493c2d282d9d9377"
+					team_reward: false
+					title: "Unlocks Tundra Hunter Armour Reinforced in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | Upgrade Your Tundra Hunter Armour to Netherite"
+			tasks: [
+				{
+					id: "325B32ED6B380091"
+					item: {
+						Count: 1
+						id: "archers_expansion:netherite_tundra_hunter_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "34C96C2B4CF82B81"
+					item: {
+						Count: 1
+						id: "archers_expansion:netherite_tundra_hunter_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4A4C27F0DB794916"
+					item: {
+						Count: 1
+						id: "archers_expansion:netherite_tundra_hunter_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "172ECA5F747EAFFE"
+					item: {
+						Count: 1
+						id: "archers_expansion:netherite_tundra_hunter_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Tundra Hunter Armour Reinforced"
+			x: 0.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["1597A4DBD6AC2868"]
+			description: [
+				"\"Some archers fight from quiet brush. Others stand near the breaking line and loose into the crush. &2War &2archer &earmour&r is built for the second kind of work."
+				""
+				"Smith a full set of &eWar Archer Armour&r. The plates must guard the body without stopping the draw. Keep the chest strong and the shoulders clear."
+				""
+				"This &earmour&r is for holding ground while arrows leave the &6string&r.\""
+				"&bSmithing: &eOverworld Upgrade Template&r + one piece of &eArcher Armour&r + &6Chain&r = matching &eWar Archer Armour&r. Repeat for all four pieces.&r"
+				"&cLevel 30 Resilience is required to wear this armour, alongside level 30 Smithing to perform the upgrade.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "1CF3993BD3CBFBD4"
+			rewards: [
+				{
+					id: "684B757DDC46E14F"
+					item: {
+						Count: 1
+						id: "archers_expansion:war_archer_spell_book"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "0CCD72494DE9B70C"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "34300002AB2C7279"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "24B42B85E348E557"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "archers_expansion:war_archer_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7BF3993BD3CBFBD4"
+					stage: "pota_armory_1cf3993bd3cbfbd4"
+					team_reward: false
+					title: "Unlocks War Archer Plate in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Craft a Full Set of War Archer Armour"
+			tasks: [
+				{
+					id: "5AEE8CD3014A434B"
+					item: {
+						Count: 1
+						id: "archers_expansion:war_archer_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2577F30BC43EB15C"
+					item: {
+						Count: 1
+						id: "archers_expansion:war_archer_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "120D825D47EA595B"
+					item: {
+						Count: 1
+						id: "archers_expansion:war_archer_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "02C424C7D44E002E"
+					item: {
+						Count: 1
+						id: "archers_expansion:war_archer_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "War Archer Plate"
+			x: 1.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["1CF3993BD3CBFBD4"]
+			description: [
+				"\"The &eWar Archer Armour&r is made for archers who fight closer to the line, where a stray arrow or charging enemy can close the distance quickly."
+				""
+				"Upgrade all four pieces with &6netherite&r for the final form of this set. It should serve the same role as before: allowing ranged fighting with more protection when retreat is difficult."
+				""
+				"Do not take the extra protection as permission to forget an escape route.\""
+				""
+				"&cLevel 50 Resilience is required to wear this armour, alongside level 50 Smithing to craft it.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "5966788D3FB33CD8"
+			rewards: [
+				{
+					id: "149089ACE6C952D6"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "4D50AE8355051C85"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "72FCB2C61B7E2ED7"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "archers_expansion:netherite_war_archer_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7B66788D3FB33CD8"
+					stage: "pota_armory_5966788d3fb33cd8"
+					team_reward: false
+					title: "Unlocks War Archer Plate Reinforced in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | Upgrade Your War Archer Armour to Netherite"
+			tasks: [
+				{
+					id: "57D969EC5826CD9B"
+					item: {
+						Count: 1
+						id: "archers_expansion:netherite_war_archer_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "33145B5481F5BBA7"
+					item: {
+						Count: 1
+						id: "archers_expansion:netherite_war_archer_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "06F55560D8820F8E"
+					item: {
+						Count: 1
+						id: "archers_expansion:netherite_war_archer_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "35D7D3CEA80E8F33"
+					item: {
+						Count: 1
+						id: "archers_expansion:netherite_war_archer_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "War Archer Plate Reinforced"
+			x: 1.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["1597A4DBD6AC2868"]
+			description: [
+				"\"Poisons, powders, and treated arrows are useful only while handled carefully. One careless touch can turn the craft against its owner."
+				""
+				"Smith a full set of &eDeadeye Armour&r. Keep the gloves sealed and the pouches tight. The &earmour&r should carry toxins and tools without letting them spill into the skin."
+				""
+				"Wash the hands after every mixture. In &3Indura&r, even a small mistake can follow you into sleep.\""
+				"&bSmithing: &eOverworld Upgrade Template&r + one piece of &eArcher Armour&r + &6Glass Block&r = matching &eDeadeye Armour&r. Repeat for all four pieces.&r"
+				"&cLevel 30 Resilience is required to wear this armour, alongside level 30 Smithing to perform the upgrade.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "4127E786DADE4DAC"
+			rewards: [
+				{
+					id: "76F7D3067AB8176E"
+					item: {
+						Count: 1
+						id: "archers_expansion:deadeye_spell_book"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "22CBC90A1BFAA5DB"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "559883AC40C9332F"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6EE6DD7C49BC0CDE"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "archers_expansion:deadeye_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7B27E786DADE4DAC"
+					stage: "pota_armory_4127e786dade4dac"
+					team_reward: false
+					title: "Unlocks Deadeye Leathers in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Craft a Full Set of Deadeye Armour"
+			tasks: [
+				{
+					id: "16081C628E77ADB3"
+					item: {
+						Count: 1
+						id: "archers_expansion:deadeye_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "090F1665C2F802A7"
+					item: {
+						Count: 1
+						id: "archers_expansion:deadeye_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "766BD942146CDDDD"
+					item: {
+						Count: 1
+						id: "archers_expansion:deadeye_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5B3A4AFF07AF682A"
+					item: {
+						Count: 1
+						id: "archers_expansion:deadeye_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Deadeye Leathers"
+			x: 2.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["4127E786DADE4DAC"]
+			description: [
+				"\"The &eDeadeye Armour&r suits a careful hunter who carries prepared ammunition and waits for an opening. Upgrade each of its four pieces with &6netherite&r for a more protective set, while keeping your supplies and arrows organised."
+				""
+				"I would rather lose a shot than reach for the wrong arrow in a hurry.\""
+				""
+				"&cLevel 50 Resilience is required to wear this armour, alongside level 50 Smithing to craft it.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "2E476DD248F10173"
+			rewards: [
+				{
+					id: "4135D784DACEDEFC"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "4A04AF4CA4B77BC4"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "66C8B231445CE6BD"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "archers_expansion:netherite_deadeye_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7B476DD248F10173"
+					stage: "pota_armory_2e476dd248f10173"
+					team_reward: false
+					title: "Unlocks Deadeye Leathers Reinforced in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | Upgrade Your Deadeye Armour to Netherite"
+			tasks: [
+				{
+					id: "19268CB5BC4F5718"
+					item: {
+						Count: 1
+						id: "archers_expansion:netherite_deadeye_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1723E3A6F7584528"
+					item: {
+						Count: 1
+						id: "archers_expansion:netherite_deadeye_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "19D8B06E7D64887B"
+					item: {
+						Count: 1
+						id: "archers_expansion:netherite_deadeye_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "44AE48D94CF49206"
+					item: {
+						Count: 1
+						id: "archers_expansion:netherite_deadeye_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Deadeye Leathers Reinforced"
+			x: 2.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["4553A247E3D17E96"]
+			description: [
+				"\"Tundra hunter spellwork uses cold to slow the chase, punish pursuit, and turn distance into a freezing trap."
+				""
+				"You will need to collect every &eTundra Hunter Spell&r and infuse them into the proper &ebook&r until all four unique spells are held within it. The &ebook&r keeps the patterns in order. The spells make the cold answer."
+				""
+				"Keep the hands warm while studying them. Numb fingers make poor hunters.\""
+			]
+			entity_vis_size: 1.0f
+			id: "16673000E79526C5"
+			optional: true
+			rewards: [
+				{
+					id: "4FEBD386DA4C0368"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "1B48EA10CEED6194"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5A1CF6244B9A1F3C"
+					table_id: 7733246273925847345L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &5Very Hard&r | Collect Every Tundra Hunter Spell"
+			tasks: [{
+				advancement: "more_rpg_content:tundra_hunter_spells"
+				criterion: ""
+				id: "44A92675C4C94A9B"
+				type: "advancement"
+			}]
+			title: "The Tundra Hunter's Pattern"
+			x: -2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4553A247E3D17E96"]
+			description: [
+				"\"War archer spellwork is made for pressure. It supports heavy shots, steady volleys, and the kind of force needed when the enemy refuses to fall."
+				""
+				"You will need to collect every &eWar Archer Spell&r and infuse them into the proper &ebook&r until all four unique spells are held within it. The &ebook&r is the vessel. The spells are the weight behind the shot."
+				""
+				"Use them when distance must become command.\""
+			]
+			entity_vis_size: 1.0f
+			id: "1AC822C8FC0FE073"
+			optional: true
+			rewards: [
+				{
+					id: "3D21619950834193"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "5C504B8433C3817C"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7B6EE21A6D221FD3"
+					table_id: 7733246273925847345L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &5Very Hard&r | Collect Every War Archer Spell"
+			tasks: [{
+				advancement: "more_rpg_content:war_archer_spells"
+				criterion: ""
+				id: "0287684E7F9CA422"
+				type: "advancement"
+			}]
+			title: "The War Archer's Pattern"
+			x: 3.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4553A247E3D17E96"]
+			description: [
+				"\"Deadeye spellwork rewards patience, preparation, and a clean line to the target. It pairs well with poison, careful aim, and a willingness to wait."
+				""
+				"You will need to collect every &eDeadeye Spell&r and infuse them into the proper &ebook&r until all four unique spells are held within it. The &ebook&r keeps the methods from becoming a mess of half-remembered tricks."
+				""
+				"A deadeye survives by choosing the moment before the moment chooses them.\""
+			]
+			entity_vis_size: 1.0f
+			id: "23F0EA82B4B57ECC"
+			optional: true
+			rewards: [
+				{
+					id: "5A6764A84CF8CBC7"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "25F7743DBBA565CE"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2A96D76927902501"
+					table_id: 7733246273925847345L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &5Very Hard&r | Collect Every Deadeye Spell"
+			tasks: [{
+				advancement: "more_rpg_content:deadeye_spells"
+				criterion: ""
+				id: "0253107A7E4445EF"
+				type: "advancement"
+			}]
+			title: "The Deadeye's Pattern"
+			x: 3.0d
+			y: 0.5d
+		}
+	]
+	title: "The Elite Marksman"
+}

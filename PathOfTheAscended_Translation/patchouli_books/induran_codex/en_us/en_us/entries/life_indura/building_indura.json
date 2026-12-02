@@ -1,0 +1,42 @@
+{
+  "name": "Building in Indura",
+  "icon": "mcwwindows:hammer",
+  "category": "patchouli:life_indura",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Indura offers a large decorative palette and several tools for shaping bigger builds.$(br2)Use the Codex to learn the main building systems, and use EMI when you need an exact block, recipe, or material."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "chipped:benches/carpenters_table",
+      "title": "Chipped Workbenches",
+      "text": "$(n)Chipped Workbenches$() turn familiar materials into families of decorative blocks. The Carpenter's Table handles many wooden variants, while other specialised benches handle stone, glass, textiles and more.$(br2)Build the bench you need, place a compatible base material inside and browse the variants it can produce. Use EMI for the craft and workstation inputs."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mcwwindows:hammer",
+      "title": "Macaw's Building Suite",
+      "text": "The Macaw's building suite provides architectural pieces such as doors, windows, roofs, furniture, bridges, fences, lights, and related details.$(br2)Use these pieces to give structures more shape and function than solid block walls alone can provide."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Functional Builds",
+      "text": "Build around what your base needs: workshop, kitchen, forge, storage, farmyard, library, stable, or village hub.$(br2)PotA includes placement and building aids, so experiment with available tools instead of assuming every project must be built one block at a time."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Use EMI",
+      "text": "The decorative palette is too large for a useful Codex catalogue. Search a material or building family in $(n)EMI$(), inspect its recipes and uses, then return here when you need guidance on the wider system."
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "Related Chapters",
+      "entries": [
+        "patchouli:reference/using_emi"
+      ],
+      "text": "Read these entries for details and related mechanics."
+    }
+  ]
+}

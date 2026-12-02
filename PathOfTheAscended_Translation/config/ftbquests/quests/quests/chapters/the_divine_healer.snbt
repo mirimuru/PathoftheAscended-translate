@@ -1,0 +1,660 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "the_divine_healer"
+	group: "37BB129C78134CD3"
+	icon: {
+		Count: 1
+		id: "paladins:holy_wand"
+		tag: {
+			Damage: 0
+		}
+	}
+	id: "412715FE8D9DB082"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["370B845B8EAEECEB"]
+			description: [
+				"\"&3Indura&r is not kind to the wounded. Of the eight mantles, the Priest's may carry the most responsibility for other people. I learned enough about the work to know it asks for more than a few well-spoken prayers."
+				""
+				"The Priest's path centres on mending wounds, supporting allies, and keeping harm at bay. Begin with robes suited to the work and a proper focus for your spells. Learn where your companions are standing; no healing is much use if you cannot reach them."
+				""
+				"I cannot teach you everything a priest knows. But I can tell you this: a healer who survives the fight may save more than one life.\""
+				""
+				"&bThis class uses Mana to cast spells. You begin with 100 Mana, regenerate 4 Mana per second, and can improve your maximum Mana, regeneration, and spell efficiency through equipment, enchantments, and the Magic skill tree.&r"
+				""
+				"&bMore information: Induran Codex - Classes and Skill Sets, page 2 (The Eight Classes).&r"
+			]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "paladins:holy_wand"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "3AF2C8D8B45BA046"
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "Choose the Way of the Priest"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: {
+					Count: 1
+					id: "paladins:holy_wand"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "730D649D9C1D8478"
+				title: "Choose the Way of the Priest"
+				type: "advancement"
+			}]
+			title: "The Burden of Light"
+			x: 1.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["3AF2C8D8B45BA046"]
+			description: [
+				"\"&ePriest robes&r must stay clean, flexible, and ready for work done under pressure. A torn sleeve or dragging hem can ruin the moment when a wound must be closed quickly."
+				""
+				"Craft a full set of &ePriest Robes&r. Keep the cloth smooth around the wrists and chest, where most healing work begins. The fabric should not bind when kneeling, reaching, or lifting the wounded."
+				""
+				"Do not let the softness of the robe fool you. Keeping someone alive in &3Indura&r is hard work.\""
+				""
+				"&cLevel 10 Resilience is required to wear this armour, alongside level 10 Smithing to craft it.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "25164B1020A5C821"
+			rewards: [
+				{
+					id: "0DC9D2F2D72EE445"
+					item: {
+						Count: 1
+						id: "paladins:priest_spell_book"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "55CCBC143B1BE00F"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "162D0EC639F4208C"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "14E07DF15DD52725"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "paladins:priest_robe_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7B164B1020A5C821"
+					stage: "pota_armory_25164b1020a5c821"
+					team_reward: false
+					title: "Unlocks Robes for Mending in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Craft a Full Set of Priest Robes"
+			tasks: [
+				{
+					id: "57B28679D8687D4C"
+					item: {
+						Count: 1
+						id: "paladins:priest_robe_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "77B2766C562013D4"
+					item: {
+						Count: 1
+						id: "paladins:priest_robe_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "44C52FC8F73AB9F5"
+					item: {
+						Count: 1
+						id: "paladins:priest_robe_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6F8A6C8335E920F2"
+					item: {
+						Count: 1
+						id: "paladins:priest_robe_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Robes for Mending"
+			x: 1.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["25164B1020A5C821"]
+			description: [
+				"\"A healer soon learns that staying behind the line is not always possible. The &ePrior Robes&r are the next step beyond the basic priest set."
+				""
+				"Upgrade each piece of your &ePriest Robes&r at the smithing table with an &eOverworld Upgrade Template&r and &6Glow Ink Sac&r. Finish the hood, chest, leggings, and boots, and make sure your skills meet the new requirements."
+				""
+				"I would rather have a healer prepared for trouble than one who has to abandon a patient at the first sign of danger.\""
+				"&bSmithing: &eOverworld Upgrade Template&r + one piece of &ePriest Robe&r + &6Glow Ink Sac&r = matching &ePrior Robes&r. Repeat for all four pieces.&r"
+				"&cLevel 30 Resilience is required to wear this armour, alongside level 30 Smithing to perform the upgrade.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "24B569EE8E8BE906"
+			rewards: [
+				{
+					id: "3954E845DD7C43C8"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "361F8DBDCA640DBD"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7B0759D05D914E47"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "paladins:prior_robe_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7BB569EE8E8BE906"
+					stage: "pota_armory_24b569ee8e8be906"
+					team_reward: false
+					title: "Unlocks Vestments of the Prior in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Craft a Full Set of Prior Robes"
+			tasks: [
+				{
+					id: "5B2807FB0A74B183"
+					item: {
+						Count: 1
+						id: "paladins:prior_robe_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0E0D6FAD0A73CE0C"
+					item: {
+						Count: 1
+						id: "paladins:prior_robe_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2760E078A45B6735"
+					item: {
+						Count: 1
+						id: "paladins:prior_robe_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3C13ACE5C84A2AF1"
+					item: {
+						Count: 1
+						id: "paladins:prior_robe_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Vestments of the Prior"
+			x: 1.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["24B569EE8E8BE906"]
+			description: [
+				"\"There are wounds that do not wait for quiet rooms. &6Netherite&r can strengthen priestly vestments enough to stand near the front without losing the ability to mend."
+				""
+				"Upgrade the &ePrior Robes&r with &6netherite&r. Keep the plates thin and placed away from the joints. Heavy protection is useless if it stops the hands from reaching the wound."
+				""
+				"The robe should protect the healer, not make a statue of them.\""
+				""
+				"&cLevel 50 Resilience is required to wear this armour, alongside level 50 Smithing to craft it.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "3BB1D9DAFB0616D6"
+			rewards: [
+				{
+					id: "41019AF10780FDBD"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "073F17E4058C39A3"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "06DD90B83B4435DC"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "paladins:netherite_prior_robe_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7BB1D9DAFB0616D6"
+					stage: "pota_armory_3bb1d9dafb0616d6"
+					team_reward: false
+					title: "Unlocks Prior Robes Reinforced in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | Upgrade Your Prior Robes to Netherite"
+			tasks: [
+				{
+					id: "24FD59ABB1191407"
+					item: {
+						Count: 1
+						id: "paladins:netherite_prior_robe_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "01CFB50BEB1D8DE0"
+					item: {
+						Count: 1
+						id: "paladins:netherite_prior_robe_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5FD8EE47E0D193AC"
+					item: {
+						Count: 1
+						id: "paladins:netherite_prior_robe_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "723359DAC3EA1DF8"
+					item: {
+						Count: 1
+						id: "paladins:netherite_prior_robe_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Prior Robes Reinforced"
+			x: 1.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["3AF2C8D8B45BA046"]
+			description: [
+				"\"A beginner &ewand&r will teach you the feel of holy magic. From there, you can choose a &eHoly Wand&r for quicker work or a &eHoly Staff&r if you prefer a staff in hand."
+				""
+				"Use an &eOverworld Upgrade Template&r with an &eAcolyte Wand&r. Add a &6Gold Ingot&r for the Holy Wand, or a &6Gold Block&r for the Holy Staff. Either one completes this step; choose what suits your way of casting."
+				""
+				"The strength of a healer still lies in their judgement. Keep enough mana for the person who needs it most.\""
+				""
+				"&bSmithing: Overworld Upgrade Template + Acolyte Wand + Gold Ingot = Holy Wand; use a Gold Block instead for Holy Staff.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "6C6B149F2A51BC26"
+			rewards: [
+				{
+					id: "25F0E022A1ECE9E9"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "27959B66E5489B6B"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6132939E4CA71D8D"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "paladins:holy_staff"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7B6B149F2A51BC26"
+					stage: "pota_armory_6c6b149f2a51bc26"
+					team_reward: false
+					title: "Unlocks A Better Vessel in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Upgrade Your Beginner Wand"
+			tasks: [
+				{
+					id: "0B19638086A00E6E"
+					item: {
+						Count: 1
+						id: "paladins:holy_wand"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "7CD66A15EC0A95FC"
+					item: {
+						Count: 1
+						id: "paladins:holy_staff"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "A Better Vessel"
+			x: 1.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6C6B149F2A51BC26"]
+			description: [
+				"\"When your holy magic has grown beyond the first focus, you can improve it with &6diamond&r. It is an expensive upgrade, so choose the &eWand&r or &eStaff&r you intend to keep using."
+				""
+				"At the smithing table, combine an &eOverworld Upgrade Template&r, your &eHoly Wand&r or &eHoly Staff&r, and a &6Diamond&r to obtain the corresponding diamond focus."
+				""
+				"Practise with it before trouble arrives. Knowing how much mana a spell takes matters just as much as having the means to cast it.\""
+				""
+				"&bSmithing: Overworld Upgrade Template + Holy Wand or Holy Staff + Diamond = the matching Diamond Holy focus.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "1687799B826948B3"
+			rewards: [
+				{
+					id: "04B1ECC3D776FDF2"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "521D2C55DC1B2988"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "62E2DBE20C729017"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "paladins:diamond_holy_staff"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7B87799B826948B3"
+					stage: "pota_armory_1687799b826948b3"
+					team_reward: false
+					title: "Unlocks Diamond Clarity in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Upgrade Your Holy Wand or Staff"
+			tasks: [
+				{
+					id: "0EBCE20711608DAE"
+					item: {
+						Count: 1
+						id: "paladins:diamond_holy_wand"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "4831CDC75B40B10B"
+					item: {
+						Count: 1
+						id: "paladins:diamond_holy_staff"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "Diamond Clarity"
+			x: 1.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["1687799B826948B3"]
+			description: [
+				"\"A healer may have to keep casting while the battle grows worse around them. Upgrade your &6Diamond Holy Wand&r or &6Diamond Holy Staff&r into its matching &6Netherite&r form. Follow whichever focus you have already chosen; you only need one."
+				""
+				"It is powerful equipment, but it is still only a tool. Keep watching the people you came to protect.\""
+			]
+			entity_vis_size: 1.0f
+			id: "44D1D2B76EC1FA03"
+			rewards: [
+				{
+					id: "42E3CE9EB7341ADD"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "140059123E860F3F"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "400007F81CC5CA54"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "paladins:netherite_holy_staff"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7BD1D2B76EC1FA03"
+					stage: "pota_armory_44d1d2b76ec1fa03"
+					team_reward: false
+					title: "Unlocks The Netherite Reliquary in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Upgrade Your Diamond Holy Wand or Staff to Netherite"
+			tasks: [
+				{
+					id: "38B694FA540BA1A7"
+					item: {
+						Count: 1
+						id: "paladins:netherite_holy_wand"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "65AE89268D5C597A"
+					item: {
+						Count: 1
+						id: "paladins:netherite_holy_staff"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "The Netherite Reliquary"
+			x: 1.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["3AF2C8D8B45BA046"]
+			description: [
+				"\"Priest spellwork mends flesh, strengthens the living, and turns back harm when there is no time left for &ebandages&r."
+				""
+				"You will need to collect every &ePriest Spell&r and infuse them into the proper &ebook&r until all four unique spells are held within it. The &ebook&r keeps the prayers and patterns ordered. The spells do the work."
+				""
+				"Do not wait for a wound to become fatal before learning how to close it.\""
+			]
+			entity_vis_size: 1.0f
+			id: "778C74A683D0EFE8"
+			optional: true
+			rewards: [
+				{
+					id: "3D25908D33DC8858"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "23AD45AA78396B30"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0CCD628C001091C8"
+					table_id: 7733246273925847345L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &5Very Hard&r | Collect Every Priest Spell"
+			tasks: [{
+				advancement: "rpg_series:spell_master_priest"
+				criterion: ""
+				id: "16E2C7D960076FFF"
+				type: "advancement"
+			}]
+			title: "The Priest's Charge"
+			x: -1.5d
+			y: 0.5d
+		}
+	]
+	title: "The Divine Healer"
+}

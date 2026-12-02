@@ -1,0 +1,68 @@
+{
+  "name": "Frequently Asked Questions",
+  "icon": "minecraft:written_book",
+  "category": "patchouli:reference",
+  "sortnum": -15,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "How Should I Play?",
+      "text": "There is no required class, route or pace. Explore, settle down, pursue contracts or build a character around a favourite weapon. $(br2)$(l:patchouli:path_begins/journal_of_kaelen)Kaelen's Journal$(/l) offers direction when you want it. The long journey is to finish what Kaelen began; everything in between is yours to shape."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Why Can't I Use This?",
+      "text": "Your item may require a higher $(n)LevelZ discipline$() to equip, craft or upgrade. Those are separate requirements. Check the tooltip, then press $(n)K$() to inspect your disciplines. $(l:patchouli:path_begins/levelz_attributes)LevelZ Disciplines$(/l) explains the gates. Jewellery must also fit its designated slot."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where Are Enchanted Books?",
+      "text": "Enchantments come from reusable $(n)Runic Tablets$() found while exploring. Store them in Chiseled Bookshelves near an Enchanting Table, then choose an enchantment to apply.$(br2)Combine $(n)Tablet + Runic Dust$() at an Anvil to reroll Tablets. See $(l:patchouli:relics_power/runic_attunement)Runic Attunement$(/l) for the details."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Why Is This Item Coloured?",
+      "text": "Coloured equipment names usually indicate $(n)rarity$(). Rarer gear can roll more stat affixes, special effects and Gem sockets. A purple name is not a guarantee that its bonuses suit your build. Read the item tooltip and compare the actual rolls. $(l:patchouli:relics_power/rarities_affixes)Item Rolls & Rarities$(/l) explains each tier."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Why Does Jade Show ???",
+      "text": "Names of unfamiliar creatures and supported plants remain hidden until you document them. Use a $(n)Spyglass$() to scan the subject for your Field Guide. Jade can then reveal its name. Enemy health bars appear when creatures take damage. $(l:patchouli:roads_indura/field_guide)The Field Guide$(/l) explains scanning."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Why Can't I Craft Diamond Gear?",
+      "text": "Many advanced weapons and armour follow an upgrade path. Diamond tools and swords use their $(n)Iron$() versions, an $(n)Overworld Upgrade Template$() and a $(n)Diamond$() at the Smithing Table. Class armour may have its own material path. See $(l:patchouli:relics_power/equipment_upgrading)Equipment Upgrades$(/l) and check EMI."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Which Quests Do I Follow?",
+      "text": "$(l:patchouli:path_begins/journal_of_kaelen)Kaelen's Journal$(/l) gives guided story and Guild Jobs, but you can follow it at your own pace. Villagers and Quest Boards offer separate repeatable contracts, with their own reputation and payments. See $(l:patchouli:hearth_crown/bounties_trade)Villager Quests & Trade$(/l). Remember to claim completed rewards."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Why Are There Several XP Bars?",
+      "text": "$(n)Minecraft XP$() pays for enchanting and some gear work. $(n)LevelZ XP$() earns Stat Points. Combat also advances the $(n)Ascendant Path$(), which awards Skill Points. These systems do not spend one another's progress. See $(l:patchouli:path_begins/experience_progression)Experience & Progression$(/l)."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "How Do I Move Items Faster?",
+      "text": "$(n)Actually QuickStack$() can stack matching items into nearby storage or restock from it. Middle-click sorts supported inventories, and Ctrl-click transfers one item. Gold and red slot borders mark protected items. Full controls: $(l:patchouli:reference/inventory_quickstack)Inventory & QuickStack$(/l)."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Why Am I Not Healing?",
+      "text": "Eating fills Hunger but does not restore Health. Recover out of combat, rest near a Campfire, or use bandages, potions and healing abilities during danger. See $(l:patchouli:steel_sorcery/healing_recovery)Healing & Recovery$(/l). Diet bonuses are a separate benefit of varied food."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where Do I Find Recipes?",
+      "text": "Search the item in $(n)EMI$() to see its crafting recipe, smithing ingredients and uses. Some materials come from structures or specialised workstations instead of the crafting grid. For more help, read $(l:patchouli:reference/using_emi)Using EMI$(/l) or $(l:patchouli:roads_indura/structures)Structures & Dangerous Places$(/l)."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Can I Change My Build?",
+      "text": "Yes. Classes, LevelZ disciplines and the Ascendant Path are separate choices. A Strange Potion resets LevelZ; the Waters of Lethe resets the Ascendant Path. Neither is needed just to try another weapon. See $(l:patchouli:path_begins/classes)Classes & Skill Sets$(/l) and $(l:patchouli:path_begins/sixfold_path)The Ascendant Path$(/l)."
+    }
+  ]
+}

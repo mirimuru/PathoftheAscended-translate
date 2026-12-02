@@ -1,0 +1,16 @@
+{
+	hide_tooltip: true
+	icon: "minecraft:bone"
+	id: "1B1BF81C6A17ADE8"
+	loot_size: 1
+	order_index: 70
+	rewards: [{
+		tags: [
+			"pota_dynamic_reward"
+			"pota_dynamic_very_hard_hunter"
+		]
+		type: "custom"
+	}]
+	title: "Very Hard Hunter Crate"
+	use_title: true
+}

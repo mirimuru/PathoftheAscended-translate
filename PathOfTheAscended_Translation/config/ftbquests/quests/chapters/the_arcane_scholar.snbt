@@ -1,0 +1,2293 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "the_arcane_scholar"
+	group: "37BB129C78134CD3"
+	icon: {
+		Count: 1
+		id: "wizards:wand_arcane"
+		tag: {
+			Damage: 0
+		}
+	}
+	id: "329FF6C5E97B54D7"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["6676C870BD4BA4D8"]
+			description: [
+				"\"Steel, &6hide&r, and muscle can carry you far, but some threats in &3Indura&r are safer faced before they ever reach you. I never took the Wizard's mantle myself, though I spent enough time studying its workings to understand the value of a prepared spellcaster."
+				""
+				"Begin with suitable &erobes&r and a proper focus. A &eWand&r favours quicker, precise casting; a &eStaff&r is better suited to deliberate, heavier workings. Both demand practice. The finest focus is little use if you cannot keep your distance long enough to cast."
+				""
+				"I have recorded what I could learn from those who chose this road. Take your time with it. Magic has a habit of exposing an impatient hand.\""
+				""
+				"&bThis class uses Mana to cast spells. You begin with 100 Mana, regenerate 4 Mana per second, and can improve your maximum Mana, regeneration, and spell efficiency through equipment, enchantments, and the Magic skill tree.&r"
+				""
+				"&bMore information: Induran Codex - Classes and Skill Sets, page 2 (The Eight Classes).&r"
+			]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "wizards:wand_arcane"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "70E71BBFC6C6A3BB"
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "Choose the Way of the Wizard"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: {
+					Count: 1
+					id: "wizards:wand_arcane"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "25F1461DC0F5B64B"
+				title: "Choose the Way of the Wizard"
+				type: "advancement"
+			}]
+			title: "The Arcane Path"
+			x: -0.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["70E71BBFC6C6A3BB"]
+			description: [
+				"\"Spellcasters tend to dress differently from those who fight with sword and shield. A full set of &eWizard Robes&r is a sensible beginning, giving you equipment made for this kind of work rather than an ill-suited collection of scraps."
+				""
+				"Make the hood, chest, leggings, and boots before heading somewhere dangerous. Keep an eye on your &eResilience&r and &eSmithing&r training as well; knowing the workings does not mean you can yet make or wear the robes."
+				""
+				"They will not stop everything that comes your way. Keep enough ground between yourself and an enemy to use the spells you have learned.\""
+				""
+				"&cLevel 10 Resilience is required to wear this armour, alongside level 10 Smithing to craft it.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "2361E5E06DE1A33F"
+			rewards: [
+				{
+					id: "62B180C4CC4A3B2F"
+					item: {
+						Count: 1
+						id: "wizards:fire_spell_book"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "5FD1FAA8C2625299"
+					item: {
+						Count: 1
+						id: "wizards:arcane_spell_book"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "6679BF035EBDD7C3"
+					item: {
+						Count: 1
+						id: "wizards:frost_spell_book"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "3546B6669782A103"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "43E238852CD2E4CC"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "41A80D2F1D8376BF"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "wizards:wizard_robe_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7B61E5E06DE1A33F"
+					stage: "pota_armory_2361e5e06de1a33f"
+					team_reward: false
+					title: "Unlocks Robes for the First Working in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Craft a Full Set of Wizard Robes"
+			tasks: [
+				{
+					id: "7CD21A021B548D46"
+					item: {
+						Count: 1
+						id: "wizards:wizard_robe_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1AA77A5C00807061"
+					item: {
+						Count: 1
+						id: "wizards:wizard_robe_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "15217E18CFD60C74"
+					item: {
+						Count: 1
+						id: "wizards:wizard_robe_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6D400B63CBF2C1B9"
+					item: {
+						Count: 1
+						id: "wizards:wizard_robe_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Robes for the First Working"
+			x: -1.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["70E71BBFC6C6A3BB"]
+			description: [
+				"\"Fire, frost, and raw arcane force are only part of what can be studied. Water, wind, and earth each have their own disciplines, and the &eElemental Robes&r provide a starting set for those paths."
+				""
+				"Prepare all four pieces: hood, chest, leggings, and boots. Choose the spells you mean to practise and make room to move while casting. A wall or a riverbank makes a far better practice ground than the middle of a fight."
+				""
+				"I would begin with the gentler workings. It is much easier to learn what a spell does when nothing is trying to kill you.\""
+				""
+				"&cLevel 10 Resilience is required to wear this armour, alongside level 10 Smithing to craft it.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "690FF01C98DDB4AA"
+			rewards: [
+				{
+					id: "31B7C671417DAC52"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:aqua_spell_book"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "54D0EAF36E88C810"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:wind_spell_book"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "129846B23D370314"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:terra_spell_book"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "473227FD4897C4D9"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "0680F846DDDD1CAB"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "138E41A089EDF3DE"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "elemental_wizards_rpg:elemental_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7B0FF01C98DDB4AA"
+					stage: "pota_armory_690ff01c98ddb4aa"
+					team_reward: false
+					title: "Unlocks Robes of the Outer Elements in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Craft a Full Set of Elemental Robes"
+			tasks: [
+				{
+					id: "3569147BA468B9E3"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:elemental_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2D342E92E672CD6E"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:elemental_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "12AC2B35454AD304"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:elemental_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6BB526539AB5CA72"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:elemental_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Robes of the Outer Elements"
+			x: 0.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["2361E5E06DE1A33F"]
+			description: [
+				"\"Frost is easy to underestimate until the feeling has gone from your fingers. Those studying cold magic can upgrade their &eWizard Robes&r into a full set of &eFrost Robes&r."
+				""
+				"Use an &eOverworld Upgrade Template&r and &6Snowball&r with each matching robe piece at the smithing table. You will need the entire set, not just the hood and chest."
+				""
+				"Give yourself room to learn the spells. Cold can slow an opponent, but it can leave you dangerously confident if you forget what else is closing in.\""
+				"&bSmithing: &eOverworld Upgrade Template&r + one piece of &eWizard Robe&r + &6Snowball&r = matching &eFrost Robes&r. Repeat for all four pieces.&r"
+				"&cLevel 30 Resilience is required to wear this armour, alongside level 30 Smithing to perform the upgrade.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "338C871CF6C8820E"
+			rewards: [
+				{
+					id: "3FE6FAC28D1A819A"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "64AB3B19431A01DB"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6791ABE12863B402"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "wizards:frost_robe_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7B8C871CF6C8820E"
+					stage: "pota_armory_338c871cf6c8820e"
+					team_reward: false
+					title: "Unlocks Frostbound Vestments in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Craft a Full Set of Frost Robes"
+			tasks: [
+				{
+					id: "6E92B6C96985AEFA"
+					item: {
+						Count: 1
+						id: "wizards:frost_robe_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4C3AF05FF824FD65"
+					item: {
+						Count: 1
+						id: "wizards:frost_robe_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "59603E28EB725B56"
+					item: {
+						Count: 1
+						id: "wizards:frost_robe_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4284F37F68224338"
+					item: {
+						Count: 1
+						id: "wizards:frost_robe_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Frostbound Vestments"
+			x: -3.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["2361E5E06DE1A33F"]
+			description: [
+				"\"Arcane spellwork can be difficult to judge. It leaves fewer obvious signs than fire or frost, which is precisely why a novice ought to proceed carefully."
+				""
+				"Upgrade each piece of your &eWizard Robes&r into &eArcane Robes&r with an &eOverworld Upgrade Template&r and &6Amethyst Shard&r. The full set is the aim here. Keep practising your control as well as improving your equipment."
+				""
+				"If a working behaves differently from the way you expected, practise it somewhere safe until you know why.\""
+				"&bSmithing: &eOverworld Upgrade Template&r + one piece of &eWizard Robe&r + &6Amethyst Shard&r = matching &eArcane Robes&r. Repeat for all four pieces.&r"
+				"&cLevel 30 Resilience is required to wear this armour, alongside level 30 Smithing to perform the upgrade.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "2B0CB0E77F72FEBC"
+			rewards: [
+				{
+					id: "4296EF181F6CB846"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "7AC8941C4D910DEF"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "384E89B5904E020C"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "wizards:arcane_robe_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7B0CB0E77F72FEBC"
+					stage: "pota_armory_2b0cb0e77f72febc"
+					team_reward: false
+					title: "Unlocks Arcane Vestments in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Craft a Full Set of Arcane Robes"
+			tasks: [
+				{
+					id: "11FA5320A09DE65C"
+					item: {
+						Count: 1
+						id: "wizards:arcane_robe_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "653078B6C2A2A2D0"
+					item: {
+						Count: 1
+						id: "wizards:arcane_robe_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6F43D03EC4F23919"
+					item: {
+						Count: 1
+						id: "wizards:arcane_robe_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1BA983179B35E800"
+					item: {
+						Count: 1
+						id: "wizards:arcane_robe_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Arcane Vestments"
+			x: -2.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["2B0CB0E77F72FEBC"]
+			description: [
+				"\"There is a limit to how much protection ordinary &eArcane Robes&r can offer when the creatures ahead grow more dangerous. A &6Netherite&r upgrade is worth considering before the deeper journeys."
+				""
+				"Upgrade all four &eArcane Robe&r pieces into their netherite forms. You will need the corresponding robes, the required upgrade materials, and enough training in &eSmithing&r and &eResilience&r to make use of them."
+				""
+				"Better protection buys time. Spend that time choosing the right spell, rather than standing still to see how much punishment you can take.\""
+				""
+				"&cLevel 50 Resilience is required to wear this armour, alongside level 50 Smithing to craft it.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "73C1F1CBE419B49B"
+			rewards: [
+				{
+					id: "3C25D99D2078A7B6"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "49D0C8375DE4ABA8"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "54852D1F2AF554DE"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "wizards:netherite_arcane_robe_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7BC1F1CBE419B49B"
+					stage: "pota_armory_73c1f1cbe419b49b"
+					team_reward: false
+					title: "Unlocks Arcane Robes Reinforced in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | Upgrade Your Arcane Robes to Netherite"
+			tasks: [
+				{
+					id: "292CFE11FECC154A"
+					item: {
+						Count: 1
+						id: "wizards:netherite_arcane_robe_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5128914205CAF062"
+					item: {
+						Count: 1
+						id: "wizards:netherite_arcane_robe_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6BB5149F9FC69825"
+					item: {
+						Count: 1
+						id: "wizards:netherite_arcane_robe_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "11E3535EAFEDB2EC"
+					item: {
+						Count: 1
+						id: "wizards:netherite_arcane_robe_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Arcane Robes Reinforced"
+			x: -2.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["338C871CF6C8820E"]
+			description: [
+				"\"Frost magic is useful for keeping an enemy at bay, but sooner or later something will get close. Improve your protection before that happens. Upgrade each piece of your &eFrost Robes&r with &6netherite&r to make the full reinforced set."
+				""
+				"It will help you survive a mistake. It will not make the mistake harmless.\""
+				""
+				"&cLevel 50 Resilience is required to wear this armour, alongside level 50 Smithing to craft it.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "28E3C81725CDB3F8"
+			rewards: [
+				{
+					id: "7FC47DBEDDEAEC7A"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "44A8B479FC601166"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5CAC5434F18CEC8F"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "wizards:netherite_frost_robe_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7BE3C81725CDB3F8"
+					stage: "pota_armory_28e3c81725cdb3f8"
+					team_reward: false
+					title: "Unlocks Frost Robes Reinforced in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | Upgrade Your Frost Robes to Netherite"
+			tasks: [
+				{
+					id: "7A13F7E02BBEA7C4"
+					item: {
+						Count: 1
+						id: "wizards:netherite_frost_robe_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "78A61B05B3D525FD"
+					item: {
+						Count: 1
+						id: "wizards:netherite_frost_robe_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4598CCA122F1EA7C"
+					item: {
+						Count: 1
+						id: "wizards:netherite_frost_robe_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "21A959886FADF263"
+					item: {
+						Count: 1
+						id: "wizards:netherite_frost_robe_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Frost Robes Reinforced"
+			x: -3.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["5DDE70AC2A0A394C"]
+			description: [
+				"\"Fire attracts attention. When an enemy survives the first burst, it tends to come looking for the caster. Upgrade all four &eFire Robe&r pieces with &6netherite&r before taking on the harder foes."
+				""
+				"A stronger set of robes buys time to cast again. Keep somewhere to retreat to, even when the first spell lands cleanly.\""
+				""
+				"&cLevel 50 Resilience is required to wear this armour, alongside level 50 Smithing to craft it.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "2156B6C1F1FB9971"
+			rewards: [
+				{
+					id: "188151C669D7F1BF"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "3C858F8830A9B97E"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7DED85A4518C2998"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "wizards:netherite_fire_robe_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7B56B6C1F1FB9971"
+					stage: "pota_armory_2156b6c1f1fb9971"
+					team_reward: false
+					title: "Unlocks Fire Robes Reinforced in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | Upgrade Your Fire Robes to Netherite"
+			tasks: [
+				{
+					id: "2EDE69C5FA15F929"
+					item: {
+						Count: 1
+						id: "wizards:netherite_fire_robe_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "58CE25E86280D8C3"
+					item: {
+						Count: 1
+						id: "wizards:netherite_fire_robe_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "64F58DF5894555B1"
+					item: {
+						Count: 1
+						id: "wizards:netherite_fire_robe_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4FA51FC15260729F"
+					item: {
+						Count: 1
+						id: "wizards:netherite_fire_robe_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Fire Robes Reinforced"
+			x: -1.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["2361E5E06DE1A33F"]
+			description: [
+				"\"Fire is useful only while it has somewhere to go. Trap it poorly and it will turn on the hand that called it."
+				""
+				"Smith a full set of &eFire Robes&r before drawing too much heat through your focus. Treat the cloth so sparks slide away instead of catching. Pay close attention to the sleeves and chest, where stray embers tend to settle."
+				""
+				"Keep water, dirt, or &estone&r nearby while practising. A wise wizard plans for the flame that escapes.\""
+				"&bSmithing: &eOverworld Upgrade Template&r + one piece of &eWizard Robe&r + &6Block of Coal&r = matching &eFire Robes&r. Repeat for all four pieces.&r"
+				"&cLevel 30 Resilience is required to wear this armour, alongside level 30 Smithing to perform the upgrade.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "5DDE70AC2A0A394C"
+			rewards: [
+				{
+					id: "2FD8B8C8147AFC01"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "0646B593CB382C5E"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "33D5B6983650F110"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "wizards:fire_robe_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7BDE70AC2A0A394C"
+					stage: "pota_armory_5dde70ac2a0a394c"
+					team_reward: false
+					title: "Unlocks Flamebound Vestments in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Craft a Full Set of Fire Robes"
+			tasks: [
+				{
+					id: "3FA1DB214CCF1DFD"
+					item: {
+						Count: 1
+						id: "wizards:fire_robe_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5C838F0C12E99A10"
+					item: {
+						Count: 1
+						id: "wizards:fire_robe_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0B9EEC098F885845"
+					item: {
+						Count: 1
+						id: "wizards:fire_robe_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "18A36EF39B1C73B4"
+					item: {
+						Count: 1
+						id: "wizards:fire_robe_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Flamebound Vestments"
+			x: -1.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["690FF01C98DDB4AA"]
+			description: [
+				"\"Water looks gentle until it has weight behind it. It can close a wound, drag the breath from a chest, or crush a body against &estone&r."
+				""
+				"Smith a full set of &eAqua Robes&r before working deeply with water. The cloth should stay flexible and cool without becoming heavy. If it hangs like soaked &6hide&r, it will slow you when you need to move."
+				""
+				"Keep the seams tight. Water finds every gap, and in &3Indura&r, small gaps become large problems.\""
+				"&bSmithing: &eOverworld Upgrade Template&r + one piece of &eElemental&r + &6Kelp&r = matching &eKelp Armour&r. Repeat for all four pieces.&r"
+				"&cLevel 30 Resilience is required to wear this armour, alongside level 30 Smithing to perform the upgrade.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "0DEC925A0BCD8095"
+			rewards: [
+				{
+					id: "185682A1AB54A580"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "7EDDF7FBE48B0093"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6E4A11736FC5B925"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "elemental_wizards_rpg:kelp_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7BEC925A0BCD8095"
+					stage: "pota_armory_0dec925a0bcd8095"
+					team_reward: false
+					title: "Unlocks Tidebound Vestments in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Craft a Full Set of Aqua Robes"
+			tasks: [
+				{
+					id: "5CED277CD9D32060"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:kelp_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2DB907441891407F"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:kelp_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "18E572A6512090E3"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:kelp_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "09FA617FBA6EF15C"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:kelp_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Tidebound Vestments"
+			x: 0.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["690FF01C98DDB4AA"]
+			description: [
+				"\"&eStone&r does not hurry, and neither should anyone working with it. Terra spellwork depends on stance, weight, and patience."
+				""
+				"Smith a full set of &eTerra Robes&r. The fabric should sit firmly on the shoulders and legs, where the body carries most of its weight. Loose cloth makes poor grounding, and poor grounding can pull the working out from under you."
+				""
+				"Stand square when testing them. If the robe drags your balance to one side, fix it before you trust it.\""
+				"&bSmithing: &eOverworld Upgrade Template&r + one piece of &eElemental&r + &6Pointed Dripstone&r = matching &eDripstone Armour&r. Repeat for all four pieces.&r"
+				"&cLevel 30 Resilience is required to wear this armour, alongside level 30 Smithing to perform the upgrade.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "44D95493ADB50AD1"
+			rewards: [
+				{
+					id: "50E09AA2424038A0"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "55FB4EC648F94CAB"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5B001DA5FB8564E2"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "elemental_wizards_rpg:dripstone_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7BD95493ADB50AD1"
+					stage: "pota_armory_44d95493adb50ad1"
+					team_reward: false
+					title: "Unlocks Stonebound Vestments in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Craft a Full Set of Terra Robes"
+			tasks: [
+				{
+					id: "5FF35D5ADE64D784"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:dripstone_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "66117C7807E8A2A5"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:dripstone_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "03712A83D5C7AA69"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:dripstone_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "783AB586B0F9DE24"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:dripstone_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Stonebound Vestments"
+			x: 1.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["690FF01C98DDB4AA"]
+			description: [
+				"\"Wind will not be held by force. Try to trap it, and it tears free. Guide it instead, and it can carry you farther than tired legs ever will."
+				""
+				"Smith a full set of &eWind Robes&r. The cloth must be light, but not weak. Shake each piece in your hands before wearing it. If it hangs dead, it will not answer the air. If it snaps too sharply, it may tear when the gale rises."
+				""
+				"Wind rewards clean movement. Keep your arms free and your footing sure.\""
+				"&bSmithing: &eOverworld Upgrade Template&r + one piece of &eElemental&r + &6Phantom Membrane&r = matching &eWind Armour&r. Repeat for all four pieces.&r"
+				"&cLevel 30 Resilience is required to wear this armour, alongside level 30 Smithing to perform the upgrade.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "28A95C5F736FB704"
+			rewards: [
+				{
+					id: "1A542A174A8BB62C"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "0FD65B392B3E37DB"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2FE29615188628E0"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "elemental_wizards_rpg:wind_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7BA95C5F736FB704"
+					stage: "pota_armory_28a95c5f736fb704"
+					team_reward: false
+					title: "Unlocks Galebound Vestments in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Craft a Full Set of Wind Robes"
+			tasks: [
+				{
+					id: "4767AD7DAE2E1CFC"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:wind_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "13945E2F685FE632"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:wind_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "631A490BCC1E5411"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:wind_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6D630C07ECF28C21"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:wind_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Galebound Vestments"
+			x: 2.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["28A95C5F736FB704"]
+			description: [
+				"\"Wind mages have good reason to keep moving, though speed cannot answer every arrow or unexpected blow. Upgrade all four pieces of your &eWind Robes&r into their &6Netherite&r versions for stronger protection."
+				""
+				"Keep practising your footwork. There is little advantage to dodging one enemy if it takes you straight into another.\""
+				""
+				"&cLevel 50 Resilience is required to wear this armour, alongside level 50 Smithing to craft it.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "57AA0363681182E8"
+			rewards: [
+				{
+					id: "172034642F91476A"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "76AA21CDB2543D64"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2CFE0C48FA4E8E67"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "elemental_wizards_rpg:netherite_wind_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7BAA0363681182E8"
+					stage: "pota_armory_57aa0363681182e8"
+					team_reward: false
+					title: "Unlocks Wind Robes Reinforced in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | Upgrade Your Wind Robes to Netherite"
+			tasks: [
+				{
+					id: "67069CB83D0783DB"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:netherite_wind_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5B253FD61B96B80D"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:netherite_wind_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "45A8EE4148A859C1"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:netherite_wind_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2A1DA054DA2FD800"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:netherite_wind_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Wind Robes Reinforced"
+			x: 2.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["44D95493ADB50AD1"]
+			description: [
+				"\"Terra magic rewards patience. Hold your footing, judge the space around you, and make the ground work for you. Upgrade each piece of your &eTerra Robes&r with &6netherite&r when the threats become too dangerous for the earlier set."
+				""
+				"There is little point in standing your ground if you have chosen the wrong ground to stand on.\""
+				""
+				"&cLevel 50 Resilience is required to wear this armour, alongside level 50 Smithing to craft it.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "67299781DEA2DE30"
+			rewards: [
+				{
+					id: "55452DF9C660937E"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "112BA2742169F630"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "303CF1719BDC19FE"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "elemental_wizards_rpg:netherite_dripstone_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7B299781DEA2DE30"
+					stage: "pota_armory_67299781dea2de30"
+					team_reward: false
+					title: "Unlocks Terra Robes Reinforced in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | Upgrade Your Terra Robes to Netherite"
+			tasks: [
+				{
+					id: "5EB90092C1A85850"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:netherite_dripstone_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7FC1A54BB6F54301"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:netherite_dripstone_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "10FBE3C9BCD1AD09"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:netherite_dripstone_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "53A2105DB6B1E9A8"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:netherite_dripstone_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Terra Robes Reinforced"
+			x: 1.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["0DEC925A0BCD8095"]
+			description: [
+				"\"Water spells can control the space around a fight, but even a well-timed working may leave you exposed. Upgrade your full set of &eAqua Robes&r into &6Netherite Aqua Robes&r. Prepare all four matching pieces and meet the &eResilience&r and &eSmithing&r requirements shown below."
+				""
+				"The best protection is still knowing when to withdraw.\""
+				""
+				"&cLevel 50 Resilience is required to wear this armour, alongside level 50 Smithing to craft it.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "517982100C67729C"
+			rewards: [
+				{
+					id: "439948CB1F917BA2"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "74E5BF348903F02F"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "419130D6C9355151"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "elemental_wizards_rpg:netherite_kelp_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7B7982100C67729C"
+					stage: "pota_armory_517982100c67729c"
+					team_reward: false
+					title: "Unlocks Aqua Robes Reinforced in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | Upgrade Your Aqua Robes to Netherite"
+			tasks: [
+				{
+					id: "1E6BC798F7A8EBFE"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:netherite_kelp_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "53B473E7F5835744"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:netherite_kelp_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "47CC810B9DD983A7"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:netherite_kelp_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "18A9075C39F63AC0"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:netherite_kelp_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Aqua Robes Reinforced"
+			x: 0.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["70E71BBFC6C6A3BB"]
+			description: [
+				"\"A beginner &eWand&r is a good way to learn control, but a proper &eStaff&r gives you another choice as your spellwork grows."
+				""
+				"Craft either a &eWizard Staff&r or an &eElemental Staff&r. The first suits the wizard disciplines; the second belongs to the workings of water, wind, and earth. Pick the one that follows the magic you mean to use."
+				""
+				"Start with familiar spells. A different focus may change the way a working feels, and the middle of a battle is a poor place to find that out.\""
+				""
+				"&bWizard Staff crafting now uses an &6Amethyst Shard&r instead of Nether Quartz. The Elemental Staff recipe is unchanged.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "5EE7814E29AB84C8"
+			rewards: [
+				{
+					id: "13CB77DC9785FAC3"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "7601695EA4B94B32"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "56EDB96E779ED6B5"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "wizards:staff_wizard"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7BE7814E29AB84C8"
+					stage: "pota_armory_5ee7814e29ab84c8"
+					team_reward: false
+					title: "Unlocks The First Focus in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Craft Your First Proper Staff"
+			tasks: [
+				{
+					id: "7B7FBE5ACC6F3A6A"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:staff_elemental"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "7CE347DC781F7E75"
+					item: {
+						Count: 1
+						id: "wizards:staff_wizard"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "The First Focus"
+			x: -0.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5EE7814E29AB84C8"]
+			description: [
+				"\"When you have chosen the magic you want to practise, upgrade your beginner &eWand&r or &eStaff&r into a specialised focus. Each school calls for its own material, so the recipes differ."
+				""
+				"The smithing work uses an &eOverworld Upgrade Template&r, the beginner focus, and the proper reagent. The combinations below distinguish the wizard and elemental paths; you only need to make one of the available results."
+				""
+				"Keep your original focus until you have gathered everything needed for the upgrade. A spellcaster without a way to cast has taken an unnecessary risk.\""
+				""
+				"&bSmithing: use an &eOverworld Upgrade Template&r with your beginner focus and one addition:"
+				"&bNovice Wand + Amethyst Shard / Gunpowder / Snowball = Arcane / Fire / Frost Wand. Wizard Staff + Amethyst Shard / Block of Coal / Snow Block = Arcane / Fire / Frost Staff.&r"
+				"&bKelp / Clay / Feather Wand + Iron Ingot = Aqua / Terra / Wind Wand. Elemental Staff + Kelp / Clay Ball / Feather = Aqua / Terra / Wind Staff.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "6722BB5569300CF3"
+			rewards: [
+				{
+					id: "01557A4723EC707F"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "5C4D1BD7F4D1DA36"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0DC66312F690EBED"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "wizards:staff_arcane"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7B22BB5569300CF3"
+					stage: "pota_armory_6722bb5569300cf3"
+					team_reward: false
+					title: "Unlocks A Stronger Focus in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Upgrade Your Beginner Wand or Staff"
+			tasks: [
+				{
+					id: "22130CEE7794ABF8"
+					item: {
+						Count: 1
+						id: "wizards:staff_arcane"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "5857DD94A639831A"
+					item: {
+						Count: 1
+						id: "wizards:staff_fire"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "6042EA327065562B"
+					item: {
+						Count: 1
+						id: "wizards:staff_frost"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "79ACAC11F5FAEB3E"
+					item: {
+						Count: 1
+						id: "wizards:wand_arcane"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "2B4E63B806D3E1F0"
+					item: {
+						Count: 1
+						id: "wizards:wand_fire"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "4D47708CB127FAB5"
+					item: {
+						Count: 1
+						id: "wizards:wand_frost"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "0DF88E9FF7F34939"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:wand_aqua"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "6479AB2BE0BE37D5"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:wand_terra"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "6D18C9341B85C362"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:wand_wind"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "63CC98C890918A7D"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:staff_aqua"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "652813EE6E06C888"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:staff_wind"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "5E135EA1F6A18284"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:staff_terra"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "A Stronger Focus"
+			x: -0.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["6722BB5569300CF3"]
+			description: [
+				"\"Once the spells you are learning demand more from your chosen focus, upgrade your &eWand&r or &eStaff&r to its matching &6Netherite&r form. Keep the same school of magic and focus type as you advance."
+				""
+				"A more capable focus gives you options. It does not tell you when those options are worth using.\""
+			]
+			entity_vis_size: 1.0f
+			id: "33FAA80FC5A72E9F"
+			rewards: [
+				{
+					id: "1B13C5982D4D99F1"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "088355CCBC935D8A"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "74DC10CEB6A79277"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "wizards:staff_netherite_arcane"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7BFAA80FC5A72E9F"
+					stage: "pota_armory_33faa80fc5a72e9f"
+					team_reward: false
+					title: "Unlocks The Netherite Focus in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Upgrade Your Wand or Staff to Netherite"
+			tasks: [
+				{
+					id: "62CF881586AA09C2"
+					item: {
+						Count: 1
+						id: "wizards:staff_netherite_arcane"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "400FA047FE108D84"
+					item: {
+						Count: 1
+						id: "wizards:staff_netherite_fire"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "0D699A567C68CE72"
+					item: {
+						Count: 1
+						id: "wizards:staff_netherite_frost"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "3EA50EB9C0E57FA0"
+					item: {
+						Count: 1
+						id: "wizards:wand_netherite_arcane"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "24732D23A9549004"
+					item: {
+						Count: 1
+						id: "wizards:wand_netherite_fire"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "765592D457098B5D"
+					item: {
+						Count: 1
+						id: "wizards:wand_netherite_frost"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "5A8D4CFF16CA065F"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:staff_netherite_aqua"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "0FB58BABB4E6E813"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:staff_netherite_terra"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "684776035BAF7C2D"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:staff_netherite_wind"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "664ED61A217EB7B4"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:wand_netherite_aqua"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "2B3F429CD67FEC9B"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:wand_netherite_terra"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "5E6E62F9BA5E6A38"
+					item: {
+						Count: 1
+						id: "elemental_wizards_rpg:wand_netherite_wind"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "The Netherite Focus"
+			x: -0.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["70E71BBFC6C6A3BB"]
+			description: [
+				"\"Water spellwork is not only for mending. It can slow, &eshield&r, push, and crush when given the proper shape."
+				""
+				"You will need to collect every &eWater Spell&r and infuse them into the proper &ebook&r until all four unique spells are held within it. Do not treat the &ebook&r as the prize. The spells are what matter. The &ebook&r is only the vessel that keeps them ordered."
+				""
+				"Study each one slowly. Water answers best to a calm hand.\""
+			]
+			entity_vis_size: 1.0f
+			id: "78312F3CF3D9515E"
+			optional: true
+			rewards: [
+				{
+					id: "625C29C36343DD50"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "0B9EE52ED51DC321"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "78A135B637D71C8A"
+					table_id: 7733246273925847345L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &5Very Hard&r | Collect Every Water Spell"
+			tasks: [{
+				advancement: "more_rpg_content:water_spells"
+				criterion: ""
+				id: "573146BF6E20B604"
+				type: "advancement"
+			}]
+			title: "The Shape of Water"
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["70E71BBFC6C6A3BB"]
+			description: [
+				"\"Terra spellwork begins in the stance. If your feet are wrong, the &estone&r will answer wrong."
+				""
+				"You will need to collect every &eTerra Spell&r and infuse them into the proper &ebook&r until all four unique spells are held within it. Keep your footing firm while studying them. These workings rely on weight, patience, and a body that refuses to be moved."
+				""
+				"&eStone&r is slow to answer, but when it does, it answers with force.\""
+			]
+			entity_vis_size: 1.0f
+			id: "151108A8A4E6D959"
+			optional: true
+			rewards: [
+				{
+					id: "1C95ACA76CCF3562"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "66E8E1FAB1DABCF3"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2AE6FC1C34A19BB0"
+					table_id: 7733246273925847345L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &5Very Hard&r | Collect Every Terra Spell"
+			tasks: [{
+				advancement: "more_rpg_content:earth_spells"
+				criterion: ""
+				id: "6C18E50BA3414752"
+				type: "advancement"
+			}]
+			title: "The Shape of Stone"
+			x: -2.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["70E71BBFC6C6A3BB"]
+			description: [
+				"\"Wind spellwork needs motion. A stiff wrist and held breath will spoil it before the power leaves the focus."
+				""
+				"You will need to collect every &eWind Spell&r and infuse them into the proper &ebook&r until all four unique spells are held within it. Practise the smaller workings first. Stir dust, shift a loose &efeather&r, and learn how the air responds before calling for more."
+				""
+				"The gale is useful, but it is never tame.\""
+			]
+			entity_vis_size: 1.0f
+			id: "7A292A5345301E48"
+			optional: true
+			rewards: [
+				{
+					id: "55AED7D9AF410056"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "736F455D5FD5F053"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6AFE9A7B11F83CB0"
+					table_id: 7733246273925847345L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &5Very Hard&r | Collect Every Wind Spell"
+			tasks: [{
+				advancement: "more_rpg_content:air_spells"
+				criterion: ""
+				id: "4AECC241DBE646FC"
+				type: "advancement"
+			}]
+			title: "The Shape of Wind"
+			x: -2.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["70E71BBFC6C6A3BB"]
+			description: [
+				"\"Arcane spellwork is dangerous because it feels clean. It leaves no ash, no frost, and no wet cloth behind, but the strain still gathers in the mind and hands."
+				""
+				"You will need to collect every &eArcane Spell&r and infuse them into the proper &ebook&r until all four unique spells are held within it. Rest between studies. If the symbols seem to move after the page is closed, stop and let your thoughts settle."
+				""
+				"A tired mind makes poor measurements, and arcane power punishes poor measurements.\""
+			]
+			entity_vis_size: 1.0f
+			icon: {
+				Count: 1
+				id: "wizards:arcane_spell_book"
+				tag: { }
+			}
+			id: "082D4DF0DA897820"
+			optional: true
+			rewards: [
+				{
+					id: "040D9653BE1C620B"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "35D70CAF4C751618"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "56B337D2D59698AF"
+					table_id: 7733246273925847345L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &5Very Hard&r | Collect Every Arcane Spell"
+			tasks: [{
+				advancement: "rpg_series:spell_master_arcane"
+				criterion: ""
+				id: "4DF1597D7629DDA0"
+				type: "advancement"
+			}]
+			title: "The Shape of the Arcane"
+			x: 1.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["70E71BBFC6C6A3BB"]
+			description: [
+				"\"Fire answers quickly. That is why it is useful, and why it is dangerous. A careless spark can cost more than the fight it was meant to end."
+				""
+				"You will need to collect every &eFire Spell&r and infuse them into the proper &ebook&r until all four unique spells are held within it. Keep the working space clear when studying them. Dry grass, loose cloth, and wooden beams do not care whether the flame was intentional."
+				""
+				"Control the path before you call the heat.\""
+			]
+			entity_vis_size: 1.0f
+			icon: {
+				Count: 1
+				id: "wizards:fire_spell_book"
+				tag: { }
+			}
+			id: "230A24485762B60B"
+			optional: true
+			rewards: [
+				{
+					id: "64086F9C317348A8"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "0A6C07A1AA237462"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3252E3A7E13F8BB6"
+					table_id: 7733246273925847345L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &5Very Hard&r | Collect Every Fire Spell"
+			tasks: [{
+				advancement: "rpg_series:spell_master_fire"
+				criterion: ""
+				id: "3E8C227DAB22E4E6"
+				type: "advancement"
+			}]
+			title: "The Shape of Flame"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["70E71BBFC6C6A3BB"]
+			description: [
+				"\"Frost steals feeling before it steals flesh. That is what makes it easy to mishandle. A numb hand cannot judge pressure, angle, or grip."
+				""
+				"You will need to collect every &eFrost Spell&r and infuse them into the proper &ebook&r until all four unique spells are held within it. Warm your fingers between studies and keep the focus from icing over in the palm."
+				""
+				"Cold is patient. Do not let that patience fool you into carelessness.\""
+			]
+			entity_vis_size: 1.0f
+			icon: {
+				Count: 1
+				id: "wizards:frost_spell_book"
+				tag: { }
+			}
+			id: "1833E2A4FFC4B92B"
+			optional: true
+			rewards: [
+				{
+					id: "6D7EF4159DDA7894"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "1FB3ADB2679901D4"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "425DFCFB68C05CA9"
+					table_id: 7733246273925847345L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &5Very Hard&r | Collect Every Frost Spell"
+			tasks: [{
+				advancement: "rpg_series:spell_master_frost"
+				criterion: ""
+				id: "05DDF040C8789657"
+				type: "advancement"
+			}]
+			title: "The Shape of Frost"
+			x: 1.5d
+			y: 1.5d
+		}
+	]
+	title: "The Arcane Scholar"
+}

@@ -1,0 +1,29 @@
+{
+    "name": "Village Management & Ranks",
+    "icon": "mca:blueprint",
+    "category": "patchouli:hearth_crown",
+    "sortnum": 3,
+    "pages": [
+        {
+            "type": "patchouli:crafting",
+            "recipe": "mca:blueprint",
+            "title": "The Blueprint",
+            "text": "The Blueprint is the core village-management tool. Use it inside a village to view the building catalog and register completed structures."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Buildings must meet size and block requirements before they count toward the settlement. Stand inside a completed structure and use the Blueprint to add the building or room.$(br2)The Building Catalog shows special building requirements.",
+            "title": "Adding Buildings"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "As you add valid buildings and develop the settlement, the village becomes more advanced.$(br2)Village development is tied to your standing, allowing your rank to rise as the settlement grows.",
+            "title": "Village Growth"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Village standing progresses through $(n)Peasant → Merchant → Noble → Mayor → Monarch$(). $(n)Outlaw$() represents hostile standing.$(br2)Higher ranks reflect your growing authority and investment in the settlement.",
+            "title": "Ranks"
+        }
+    ]
+}

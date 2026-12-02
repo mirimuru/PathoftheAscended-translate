@@ -1,0 +1,16 @@
+{
+	hide_tooltip: true
+	icon: "artifacts:crystal_heart"
+	id: "40E70CC5F91AC672"
+	loot_size: 1
+	order_index: 87
+	rewards: [{
+		tags: [
+			"pota_dynamic_reward"
+			"pota_dynamic_extreme_artificer"
+		]
+		type: "custom"
+	}]
+	title: "Extreme Artificer Crate"
+	use_title: true
+}

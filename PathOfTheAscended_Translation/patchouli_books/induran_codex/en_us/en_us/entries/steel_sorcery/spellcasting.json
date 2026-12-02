@@ -1,0 +1,33 @@
+{
+  "name": "Spellcasting",
+  "icon": "wizards:arcane_spell_book",
+  "category": "patchouli:steel_sorcery",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Spellcasting uses equipped $(n)Spell Books$(), compatible weapons and Mana. A book determines which spells are available; your class equipment and progression affect how you cast them."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "wizards:arcane_spell_book",
+      "title": "Spell Books",
+      "text": "You may equip $(n)two Spell Books$() together. Check each book's tooltip to see its spells, and review your configured spell controls."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Combat Disciplines",
+      "text": "$(n)Arcana$() governs most caster Spell Books, $(n)Vigour$() supports martial class books, and $(n)Marksmanship$() supports archer books.$(br2)Mana and the associated combat resource affect what you can cast in a fight."
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "Related Chapters",
+      "entries": [
+        "patchouli:steel_sorcery/combat_resources",
+        "patchouli:path_begins/levelz_attributes",
+        "patchouli:reference/using_emi"
+      ],
+      "text": "Read these for resources, requirements and equipment."
+    }
+  ]
+}

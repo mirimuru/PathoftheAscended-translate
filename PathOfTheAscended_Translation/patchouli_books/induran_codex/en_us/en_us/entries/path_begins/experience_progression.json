@@ -1,0 +1,43 @@
+{
+  "name": "Experience & Progression",
+  "icon": "minecraft:experience_bottle",
+  "category": "patchouli:path_begins",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "PotA has three separate progression tracks.$(li)$(n)Minecraft XP$(): the green bar used by equipment systems$(li)$(n)LevelZ XP$(): earns LevelZ Stat Points$(li)$(n)Ascendant Path$(): combat progress toward Skill Points$(br2)They do not convert into or spend one another."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Minecraft XP",
+      "text": "Earn ordinary Minecraft XP through familiar play: combat, mining, smelting, farming, trading, quests, and exploration.$(br2)Spend it on systems such as Runic Attunement and Zenith Reforging. LevelZ does not consume the green XP bar."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "LevelZ XP",
+      "text": "LevelZ has its own XP bar. Combat, mining, smelting, fishing, breeding, trading, XP Bottles, compatible harvesting, and quest rewards can fill it.$(br2)Reaching the next threshold automatically awards a $(n)Stat Point$(). Press $(n)K$() to spend points on the disciplines that support your build."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Co-op Credit",
+      "text": "If several players recently damage the same enemy, each contributor receives the full LevelZ combat reward rather than a split share.$(br2)LevelZ can also credit recent contributors when that enemy dies to fire, falling, or another environmental source."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Banking XP",
+      "text": "XP Storage Books protect ordinary Minecraft XP. They do not store LevelZ XP or Ascendant Path progress.$(br2)Bank green XP before dangerous content if you plan to spend it on Runic Attunement, Zenith Reforging, or another XP-cost system."
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "Related Chapters",
+      "entries": [
+        "patchouli:path_begins/levelz_attributes",
+        "patchouli:path_begins/sixfold_path",
+        "patchouli:steel_sorcery/death_xp",
+        "patchouli:relics_power/runic_attunement"
+      ],
+      "text": "These chapters explain the three progression tracks and the major systems that spend Minecraft XP."
+    }
+  ]
+}

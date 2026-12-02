@@ -1,0 +1,64 @@
+{
+  "name": "Trinkets & Utility Gear",
+  "icon": "travelertoolbelt:belt",
+  "category": "patchouli:relics_power",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Trinkets let you wear rings, necklaces, Artifacts and practical travel gear alongside your usual weapons and armour.$(br2)Some improve combat; others add storage or mobility. Each accessory must be placed in the correct type of slot."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "travelertoolbelt:belt",
+      "title": "Toolbelt",
+      "text": "The Toolbelt keeps useful tools in dedicated storage and can be upgraded for additional tool slots, reducing pressure on the main inventory during long expeditions."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "inmis:frayed_backpack",
+      "title": "Backpacks",
+      "text": "Backpacks provide portable storage and can be upgraded through stronger tiers, allowing longer journeys before you need to return home."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "potionring:ring_of_haste",
+      "title": "Rings & Jewellery",
+      "text": "Jewellery can support melee, ranged, defensive and magical builds. Potion Rings and Artifact Rings occupy a different slot family from ordinary jewellery and Mana Rings.$(br2)Choose effects that suit the way you play, rather than filling every slot with the first item you find."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Dedicated Slots",
+      "text": "There are $(n)four ring slots$(): $(n)two Potion Ring$() positions for Potion/Artifact Rings, and $(n)two Jewellery Ring$() positions for Jewellery and Mana Rings.$(br2)Necklaces have separate $(n)Jewellery Necklace$() and $(n)Artifact Necklace$() slots. One category cannot be worn in the other's position."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "If an accessory refuses to equip, check its $(n)slot type$() first. A Jewellery Ring will not fit a Potion Ring slot.$(br2)Then inspect any equipment-level or item-specific requirements. This is different from the Smithing discipline needed to craft or upgrade some accessories.",
+      "title": "When Gear Will Not Equip"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Jewellery Progression",
+      "text": "Jewellery families have their own recipes. Some start with simple crafted rings, while more advanced versions use Smithing upgrades.$(br2)Search the exact item in $(n)EMI$(). Not every ring or necklace follows the same chain, and finding an item is not always the same as being able to craft it."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "zenith:gem_dust",
+      "title": "Gemstone Transmutation",
+      "text": "Jewellery gemstones can be transmuted through recipes that combine $(n)Gem Dust$() with the appropriate catalyst.$(br2)This gives unwanted Gems another route into build progression."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "LevelZ & Trinkets",
+      "text": "An accessory's slot type, use requirements and crafting requirements are separate things. Always check its tooltip and EMI entry before planning an upgrade.$(br2)For general gear restrictions, read $(l:patchouli:path_begins/levelz_attributes)LevelZ Disciplines$(/l)."
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "Related Chapters",
+      "entries": [
+        "patchouli:relics_power/salvaging_materials"
+      ],
+      "text": "Read these entries for details and related mechanics."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "name": "Inventory & QuickStack",
+  "icon": "minecraft:chest",
+  "category": "patchouli:reference",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Moving Items",
+      "text": "$(n)Actually QuickStack$() helps manage storage without constant dragging. You can move matching items into nearby containers, refill supplies, sort inventories and protect important slots.$(br2)Use the on-screen controls where available, or assign shortcuts in Minecraft's Controls menu."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Stack & Restock",
+      "text": "$(n)Stack$() sends items you carry to supported nearby storage that already contains a match. $(n)Restock$() brings matching supplies back.$(br2)The normal search range is $(n)8 blocks$() with line of sight. Transfers only happen when requested; unsupported or blocked containers are skipped."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Sorting & Shortcuts",
+      "text": "$(li)$(n)Middle-click$(): sort a supported inventory$(li)$(n)Ctrl-click$(): quick-move one item$(li)$(n)Ctrl + Shift-click$(): move all matching stacks$(li)$(n)Hold Shift and sweep$(): quick-move items without clicking each one$(br2)Check Controls for current bindings and whether each action is enabled."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Protecting Slots",
+      "text": "Cycle a slot's lock mode when you need to keep an item in place.$(li)$(n)Gold border$(): exclude the slot from Stack$(li)$(n)Red border$(): exclude it from both Stack and Restock$(br2)Locked slots stay fixed during sorting and resist supported quick-move actions. Cycle again to clear the lock."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Backpacks & Storage",
+      "text": "QuickStack supports compatible $(n)Inmis backpacks$() and selected storage blocks. Open containers may provide buttons for moving supplies in either direction.$(br2)Vanilla chests and barrels are supported; other modded containers may need to be enabled in the storage allowlist.",
+      "item": "inmis:frayed_backpack"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "When Nothing Moves",
+      "text": "Check whether the destination already holds a matching item, the container is in range and visible, and the slot is unlocked.$(br2)Settings also control hotbar handling, storage selection, particles, sounds and notifications. If a shortcut behaves differently, inspect its keybind rather than assuming an item vanished."
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "More Equipment",
+      "text": "For wearable storage, the Toolbelt and accessory slots, read $(l:patchouli:relics_power/trinkets_equipment)Trinkets & Utility Gear$(/l). For recipes, use $(l:patchouli:reference/using_emi)EMI$(/l).",
+      "entries": [
+        "patchouli:relics_power/trinkets_equipment",
+        "patchouli:reference/using_emi"
+      ]
+    }
+  ]
+}

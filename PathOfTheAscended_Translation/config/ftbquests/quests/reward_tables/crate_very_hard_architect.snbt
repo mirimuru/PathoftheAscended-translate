@@ -1,0 +1,16 @@
+{
+	hide_tooltip: true
+	icon: "minecraft:bricks"
+	id: "2DC87E0987114F09"
+	loot_size: 1
+	order_index: 61
+	rewards: [{
+		tags: [
+			"pota_dynamic_reward"
+			"pota_dynamic_very_hard_architect"
+		]
+		type: "custom"
+	}]
+	title: "Very Hard Architect Crate"
+	use_title: true
+}

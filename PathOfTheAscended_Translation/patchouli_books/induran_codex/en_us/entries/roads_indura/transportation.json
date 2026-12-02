@@ -1,0 +1,173 @@
+{
+    "name": "Transportation",
+    "icon": "smallships:oak_cog",
+    "category": "patchouli:roads_indura",
+    "sortnum": 2,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Indura offers several transportation options for moving resources, crossing difficult terrain, and preparing for longer expeditions."
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": [
+                {
+                    "item": "smallships:oak_cog"
+                },
+                {
+                    "item": "smallships:oak_galley"
+                },
+                {
+                    "item": "smallships:oak_drakkar"
+                },
+                {
+                    "item": "smallships:oak_dhow"
+                },
+                {
+                    "item": "smallships:oak_caravel"
+                },
+                {
+                    "item": "smallships:oak_brigg"
+                },
+                {
+                    "item": "smallships:oak_galleon"
+                }
+            ],
+            "text": "Seven major ship classes cover travel, cargo, passengers, and combat. Cogs are good first ships; Dhows favour cargo; Caravels handle awkward winds; Briggs suit long voyages; Galleons are the largest hulls. Galleys and Drakkars mix sail and oars.$(br2)Each handles differently.",
+            "title": "Ships"
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "smallships:dockyard",
+            "text": "Build larger ships at a $(n)Dockyard$() beside deep open water. Choose the ship and wood type, supply the listed materials, then wait for construction.$(br2)Dockyards also repair nearby ships, fit cannons and upgrades, and change selected appearance parts.",
+            "title": "The Dockyard"
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": [
+                {
+                    "item": "smallships:iron_scantlings"
+                },
+                {
+                    "item": "smallships:copper_plating"
+                },
+                {
+                    "item": "smallships:cotton_sails"
+                }
+            ],
+            "text": "Specialise ships at a nearby Dockyard.$(li)$(n)Iron Scantlings$(): more hull durability$(li)$(n)Copper Plating$(): better manoeuvrability$(li)$(n)Cotton Sails$(): higher maximum speed$(br2)Removing an upgrade destroys it and returns only part of its material cost.",
+            "title": "Ship Upgrades"
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": [
+                {
+                    "item": "smallships:cannon"
+                },
+                {
+                    "item": "smallships:cannon_ball"
+                },
+                {
+                    "item": "smallships:chained_shot"
+                },
+                {
+                    "item": "smallships:grape_shot"
+                }
+            ],
+            "text": "Many ships can mount broadside cannons. Cannon Balls are standard shot; Chained Shot trades range and impact for heavy sail damage; Grape Shot is short-ranged and dangerous to exposed crews.$(br2)Wind direction and strength also affect sailing performance, and each hull responds differently.",
+            "title": "Cannons & Wind"
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": [
+                {
+                    "item": "niftycarts:oak_supply_cart"
+                },
+                {
+                    "item": "niftycarts:oak_reaper"
+                },
+                {
+                    "item": "niftycarts:oak_plow"
+                }
+            ],
+            "text": "PotA uses $(n)NiftyCarts$() for horse-drawn hauling and field work. Supply Carts move bulk supplies, while Plows and Reapers help with larger farms.$(br2)Better Horses' own Cart and Wheel are disabled, so NiftyCarts is the pack's cart system.",
+            "title": "Horse-Drawn Carts"
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": [
+                {
+                    "item": "minecraft:saddle"
+                },
+                {
+                    "item": "icys-better-horses:upgraded_saddle"
+                }
+            ],
+            "text": "Fully tame a horse to make it an $(n)owned mount$() and bring it into Better Horses' systems. Horses have breeds, gender, Bond, commands, a roster, and improved travel behaviour.$(br2)Two players can share a horse, and mounted horses handle water, rough ground, and forests more comfortably. Existing vanilla horses are converted into the breed system when loaded.",
+            "title": "Better Horses"
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": [
+                {
+                    "item": "minecraft:name_tag"
+                },
+                {
+                    "item": "minecraft:brush"
+                },
+                {
+                    "item": "minecraft:golden_carrot"
+                }
+            ],
+            "text": "$(n)Bond$() runs from 0 to 100. Every 20 points improves the horse's speed and jump. Bond rises slowly while you stay near your horse, and can also be raised with Name Tags, Golden Apples, or brushing.$(br2)PotA uses $(n)Golden Carrots$() for breeding. Horses have gender, and foals inherit a parent's breed and coat pool alongside health, speed, and jump with some variation.",
+            "title": "Bonding & Breeding"
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": [
+                {
+                    "item": "icys-better-horses:upgraded_saddle"
+                },
+                {
+                    "item": "icys-better-horses:horse_hooves_gear"
+                },
+                {
+                    "item": "icys-better-horses:horse_medkit_gear"
+                },
+                {
+                    "item": "icys-better-horses:horse_stabilizer_gear"
+                }
+            ],
+            "text": "The $(n)Upgraded Saddle$() opens dedicated Chest, Horseshoe, Medkit, and Glidewing gear slots. A Chest adds storage; Horseshoes improve rough-weather travel and reduce fall damage; the Medkit can rescue an injured horse; and the Glidewing Harness slows dangerous falls.$(br2)Better Horses' separate horse-combat and horse-revival systems are disabled in PotA.",
+            "title": "Horse Equipment"
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": [
+                {
+                    "item": "yo_hooks:gold_grappling_hook"
+                },
+                {
+                    "item": "yo_hooks:diamond_grappling_hook"
+                },
+                {
+                    "item": "yo_hooks:netherite_grappling_hook"
+                }
+            ],
+            "text": "Grappling Hooks are upgradable and enchantable traversal tools for mountains, caves, and steep terrain.$(br2)They can swing across gaps, pull you toward ledges, or lower you from cliffs. Fragile blocks are poor anchor points, so choose attachment surfaces carefully.",
+            "title": "Grappling Hooks"
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "hangglider:hang_glider",
+            "text": "Hang Gliders provide early airborne travel. Unlike Elytra they do not propel the player, but they can turn high ground into long-distance movement.$(br2)Grappling Hooks pair naturally with Gliders by helping you gain elevation before beginning a glide.",
+            "title": "Gliders"
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "waystones:waystone",
+            "title": "Waystones",
+            "text": "Waystones let you travel between discovered points. Find them in villages and some locations, or craft your own network across Indura.$(br2)Naturally generated Waystones cannot be mined or moved, so build your routes around them."
+        }
+    ]
+}

@@ -1,0 +1,16 @@
+{
+	hide_tooltip: true
+	icon: "minecraft:bone"
+	id: "6BF51361235BAA6F"
+	loot_size: 1
+	order_index: 18
+	rewards: [{
+		tags: [
+			"pota_dynamic_reward"
+			"pota_dynamic_easy_hunter"
+		]
+		type: "custom"
+	}]
+	title: "Easy Hunter Crate"
+	use_title: true
+}

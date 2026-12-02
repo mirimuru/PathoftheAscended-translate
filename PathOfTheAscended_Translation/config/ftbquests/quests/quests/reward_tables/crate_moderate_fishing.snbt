@@ -1,0 +1,22 @@
+{
+	hide_tooltip: true
+	icon: {
+		Count: 1
+		id: "minecraft:fishing_rod"
+		tag: {
+			Damage: 0
+		}
+	}
+	id: "480EDF1C8531D14D"
+	loot_size: 1
+	order_index: 25
+	rewards: [{
+		tags: [
+			"pota_dynamic_reward"
+			"pota_dynamic_moderate_fishing"
+		]
+		type: "custom"
+	}]
+	title: "Moderate Fishing Crate"
+	use_title: true
+}

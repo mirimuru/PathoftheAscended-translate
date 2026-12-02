@@ -1,0 +1,28 @@
+{
+    "name": "Infection & Curing",
+    "icon": "minecraft:golden_apple",
+    "category": "patchouli:hearth_crown",
+    "sortnum": 5,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Villagers can become infected. Early symptoms include gradual colour changes, illness, and difficulty speaking before the villager eventually deteriorates into a zombie villager.",
+            "title": "The Infection"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "A villager who is infected but has not fully transformed can be cured by giving them a Golden Apple. Early treatment restores them immediately.",
+            "title": "Early Treatment"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Once fully transformed, first apply Weakness and then use a Golden Apple. The cure takes several minutes to complete.$(br2)Ordinary zombies that were never villagers are too far gone and cannot be restored through this system.",
+            "title": "Zombie Villagers"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Villagers are highly vulnerable to infection. Building an $(n)Infirmary$() reduces the risk and is an important part of protecting a settlement you intend to keep for the long term.",
+            "title": "Prevention"
+        }
+    ]
+}

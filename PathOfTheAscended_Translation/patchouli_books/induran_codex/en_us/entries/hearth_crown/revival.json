@@ -1,0 +1,30 @@
+{
+    "name": "Villager Death & Revival",
+    "icon": "mca:staff_of_life",
+    "category": "patchouli:hearth_crown",
+    "sortnum": 6,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "When a villager dies, their remains can be placed in the nearest available grave. Maintaining space in a graveyard gives you a chance to recover important residents instead of losing them permanently.",
+            "title": "Graves"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "There is a dangerous route to resurrection through the Grim Reaper. Its ritual uses three Obsidian columns at least two blocks high around an Emerald Block. At night, light the columns and then ignite the centre sacrifice to begin the encounter.",
+            "title": "The Grim Reaper"
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "mca:scythe",
+            "title": "The Scythe",
+            "text": "Defeating the Grim Reaper can provide its Scythe. The Scythe is charged with a villager soul and can transfer that soul to a gravestone to revive the deceased.$(br2)A villager restored this way returns infected and must be cured afterward."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "mca:staff_of_life",
+            "title": "Staff of Life",
+            "text": "The Staff of Life uses the concentrated power of Nether Stars to revive a villager from a grave without leaving them infected."
+        }
+    ]
+}

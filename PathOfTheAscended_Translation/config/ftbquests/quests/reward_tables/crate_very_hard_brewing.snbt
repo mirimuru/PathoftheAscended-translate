@@ -1,0 +1,16 @@
+{
+	hide_tooltip: true
+	icon: "minecraft:brewing_stand"
+	id: "721F7E14B403866E"
+	loot_size: 1
+	order_index: 69
+	rewards: [{
+		tags: [
+			"pota_dynamic_reward"
+			"pota_dynamic_very_hard_brewing"
+		]
+		type: "custom"
+	}]
+	title: "Very Hard Alchemist's Crate"
+	use_title: true
+}

@@ -1,0 +1,22 @@
+{
+	hide_tooltip: true
+	icon: {
+		Count: 1
+		id: "paladins:paladin_armor_chest"
+		tag: {
+			Damage: 0
+		}
+	}
+	id: "6A10000000000004"
+	loot_size: 1
+	order_index: 90
+	rewards: [{
+		tags: [
+			"pota_dynamic_reward"
+			"pota_dynamic_hard_armory"
+		]
+		type: "custom"
+	}]
+	title: "Hard Armory Crate"
+	use_title: true
+}

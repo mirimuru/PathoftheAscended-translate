@@ -1,0 +1,41 @@
+{
+  "name": "Bosses & Elite Threats",
+  "icon": "minecraft:dragon_head",
+  "category": "patchouli:steel_sorcery",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Bosses are full combat encounters built to punish careless movement, weak preparation, and underdeveloped builds.$(br2)Victory comes from timing, positioning, resource management, recovery planning, and a build suited to the encounter."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Boss Ultimatum",
+      "text": "Major PotA bosses recover health after defeating an adventurer, and applicable encounters can end after repeated failed attempts.$(br2)These rules discourage brute-force death loops and make preparation part of the fight."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "World Bosses",
+      "text": "Powerful affixed World Bosses can rarely invade the surface where ordinary hostile mobs are able to spawn.$(br2)Their arrival is announced by a distinctive sound, a status message, and a temporary beacon marking the area where they appeared."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "World Boss Rewards",
+      "text": "Each invading World Boss carries one guaranteed affix item. Its rarity odds are better than ordinary affix loot, making these fights a reliable source of valuable gear.$(br2)The dropped item also carries the defeated boss's name."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Elite Enemies",
+      "text": "Elite enemies are the strongest normal profiles produced by the procedural variant system.$(br2)Their strength is shaped by tier, equipment, dimension, and structure context."
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "Related Chapters",
+      "entries": [
+        "patchouli:steel_sorcery/realm_difficulty",
+        "patchouli:steel_sorcery/enemy_variants"
+      ],
+      "text": "Read these entries for details and related mechanics."
+    }
+  ]
+}

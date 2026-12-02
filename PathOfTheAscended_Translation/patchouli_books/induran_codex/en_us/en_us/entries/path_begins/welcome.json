@@ -1,0 +1,24 @@
+{
+  "name": "Welcome to Indura",
+  "icon": "minecraft:book",
+  "category": "patchouli:path_begins",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Welcome to Indura",
+      "text": "You have a great deal of freedom here. Follow the story, establish a home, travel the roads or specialise in a craft. $(br2)The mystery at the heart of PotA is to finish what Kaelen started. The journey belongs to you, and there is no single correct way to undertake it."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "A Good First Day",
+      "text": "If you want a starting route, read $(l:patchouli:path_begins/first_steps)First Steps$(/l) and open $(l:patchouli:path_begins/journal_of_kaelen)Kaelen's Journal$(/l). Gather flint and fibre, make your first tools, find shelter and learn the local dangers. If something seems unfamiliar, this Codex explains the system; EMI shows the item recipes."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to Look Next",
+      "text": "Start with $(l:patchouli:reference/common_questions)Frequently Asked Questions$(/l) for quick answers. $(l:patchouli:path_begins/levelz_attributes)LevelZ Disciplines$(/l) explains equipment restrictions; $(l:patchouli:relics_power/runic_attunement)Runic Attunement$(/l) covers enchanting; $(l:patchouli:roads_indura/field_guide)The Field Guide$(/l) explains discovery."
+    }
+  ],
+  "priority": true
+}

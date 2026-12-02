@@ -1,0 +1,80 @@
+{
+	icon: "minecraft:diamond"
+	id: "3A9B2861C2F581E8"
+	loot_size: 1
+	order_index: 4
+	rewards: [
+		{
+			table_id: 1351056496041519122L
+			type: "random"
+			weight: 8.0f
+		}
+		{
+			table_id: 8824431713152643185L
+			type: "random"
+			weight: 8.0f
+		}
+		{
+			table_id: 2022175551604179977L
+			type: "random"
+			weight: 8.0f
+		}
+		{
+			table_id: 73935151035426281L
+			type: "random"
+			weight: 8.0f
+		}
+		{
+			table_id: 7686703026371965249L
+			type: "random"
+			weight: 10.0f
+		}
+		{
+			table_id: 8695864087891759146L
+			type: "random"
+			weight: 8.0f
+		}
+		{
+			table_id: 5772280592151242444L
+			type: "random"
+			weight: 8.0f
+		}
+		{
+			table_id: 7989853365661969911L
+			type: "random"
+			weight: 7.0f
+		}
+		{
+			table_id: 584569527054425232L
+			type: "random"
+			weight: 8.0f
+		}
+		{
+			table_id: 1212464787498146380L
+			type: "random"
+			weight: 8.0f
+		}
+		{
+			table_id: 3612023879057785688L
+			type: "random"
+			weight: 8.0f
+		}
+		{
+			table_id: 662320288462425471L
+			type: "random"
+			weight: 7.0f
+		}
+		{
+			table_id: 117746317810638884L
+			type: "random"
+			weight: 6.0f
+		}
+		{
+			table_id: 7642608567647731715L
+			type: "random"
+			weight: 5.0f
+		}
+	]
+	title: "Challenging Reward"
+	use_title: true
+}

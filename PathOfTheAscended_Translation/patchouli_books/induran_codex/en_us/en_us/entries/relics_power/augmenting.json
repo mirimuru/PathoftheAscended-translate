@@ -1,0 +1,34 @@
+{
+    "name": "Augmenting",
+    "icon": "zenith:augmenting_table",
+    "category": "patchouli:relics_power",
+    "sortnum": 5,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "The $(n)Augmenting Table$() is the precision end-game gear station. Instead of rerolling the entire item, it lets you work on a selected individual affix while leaving the rest of the item intact."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "zenith:augmenting_table",
+            "title": "Augmenting Table",
+            "text": "The Augmenting Table is intended for valuable late-game equipment where several rolls are already worth keeping."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "zenith:sigil_of_enhancement",
+            "title": "Sigils of Enhancement",
+            "text": "Sigils of Enhancement fuel Augmenting. Insert the affixed item, provide the required Sigils, then choose the affix you want to modify from the interface."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Upgrading spends two Sigils of Enhancement and increases the internal strength of the selected affix by 25%. The visible benefit depends on how that specific affix scales.",
+            "title": "Upgrade an Affix"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Rerolling spends one Sigil of Enhancement and replaces the selected affix with another affix of the same type. Alternative outcomes are shown by the table.$(br2)This is the key tool for refining one weak roll without destroying the rest of a strong item.",
+            "title": "Reroll an Affix"
+        }
+    ]
+}

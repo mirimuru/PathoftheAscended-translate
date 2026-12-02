@@ -1,0 +1,40 @@
+{
+    "name": "Relationships & Marriage",
+    "icon": "mca:wedding_ring",
+    "category": "patchouli:hearth_crown",
+    "sortnum": 1,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Every villager has a personality. Personality influences which interactions they are likely to appreciate and may also affect behaviour or personal traits.$(br2)Hover over a villager's personality in the interaction interface for useful hints.",
+            "title": "Personalities"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Villagers also have moods that can change over time. Mood affects how receptive they are to interactions.$(br2)Deaths and taxation can worsen village mood, while successful interactions and appropriate gifts can improve it.",
+            "title": "Moods"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Choose interactions based on both personality and current mood. Repeating conversations too aggressively causes social fatigue and can make further interactions fail until the villager has had time to recover.",
+            "title": "Interacting"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Gifts are another way to build relationships, but villagers do not value every item equally. Occupation, personality, status, and personal preference can affect how a gift is received.",
+            "title": "Gifts"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "mca:wedding_ring",
+            "title": "Marriage",
+            "text": "Once a relationship reaches its highest level, gift a Wedding Ring to the villager to propose marriage."
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "mca:divorce_papers",
+            "title": "Divorce",
+            "text": "Divorce Papers can be obtained through a Cleric and used to end a marriage more cleanly. A marriage can also be ended without papers, but doing so has harsher social consequences."
+        }
+    ]
+}

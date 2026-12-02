@@ -1,0 +1,22 @@
+{
+	hide_tooltip: true
+	icon: {
+		Count: 1
+		id: "paladins:paladin_armor_chest"
+		tag: {
+			Damage: 0
+		}
+	}
+	id: "6A10000000000003"
+	loot_size: 1
+	order_index: 89
+	rewards: [{
+		tags: [
+			"pota_dynamic_reward"
+			"pota_dynamic_challenging_armory"
+		]
+		type: "custom"
+	}]
+	title: "Challenging Armory Crate"
+	use_title: true
+}

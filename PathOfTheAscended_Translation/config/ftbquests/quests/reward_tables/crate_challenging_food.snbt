@@ -1,0 +1,16 @@
+{
+	hide_tooltip: true
+	icon: "minecraft:bread"
+	id: "12BFEAB99609E812"
+	loot_size: 1
+	order_index: 33
+	rewards: [{
+		tags: [
+			"pota_dynamic_reward"
+			"pota_dynamic_challenging_food"
+		]
+		type: "custom"
+	}]
+	title: "Challenging Chef's Crate"
+	use_title: true
+}

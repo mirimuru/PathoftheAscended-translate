@@ -1,0 +1,1619 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "gear_enhancement"
+	group: "6E78539B2E3F3FEC"
+	hide_quest_until_deps_visible: true
+	icon: {
+		Count: 1
+		id: "zenith:gem"
+		tag: {
+			affix_data: {
+				rarity: "zenith:ancient"
+			}
+			gem: "zenith:overworld/royalty"
+		}
+	}
+	id: "327A7D6E475F4AAA"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"52E8271C1C620625"
+				"5BC51974163631A1"
+			]
+			description: [
+				"\"The first swords I trusted were honest things: iron, edge, weight, and whatever skill I could put behind them. Then I began finding weapons in ruined halls that did not behave like the metal I knew. One bit deeper than its shape should allow. Another left my feet lighter after a kill. Armour taken from the same places could turn a blow strangely, or make a wound feel smaller than it had any right to be."
+				""
+				"Smiths who understood more than I did treated those strange qualities as marks left by an older craft. They are not fixed to one pattern, and that makes found gear worth examining before it is thrown aside. The same old craft left sockets in some equipment, places where a &6gem&r can be seated so the stone lends its own property to the item."
+				""
+				"Luck finds such gear. Craft teaches what to do with it afterward. A poor piece can be salvaged. A promising piece can be reforged. A nearly perfect piece can be altered with far greater care. These notes are about learning when to keep what fortune gives you, when to break it down, and when to make the forge argue with fate itself.\""
+				""
+				"&bRead the \"Basic Survival\" introduction to open the Gear Enhancement notes.&r"
+				""
+				""
+				"&bMore information: Induran Codex - Item Rolls and Rarities, page 1 (Affixes).&r"
+				"&bMore information: Induran Codex - Reforging, page 1.&r"
+				"&bMore information: Induran Codex - Gems, Sockets and Cutting, page 1 (Gems).&r"
+			]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "zenith:gem"
+				tag: {
+					affix_data: {
+						rarity: "zenith:ancient"
+					}
+					gem: "zenith:overworld/royalty"
+				}
+			}
+			id: "43F149E299B541AB"
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "Gear Enhancement Quests"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: {
+					Count: 1
+					id: "zenith:gem"
+					tag: {
+						affix_data: {
+							rarity: "zenith:ancient"
+						}
+						gem: "zenith:overworld/royalty"
+					}
+				}
+				id: "04CB6CBD4E1C83FA"
+				title: "Gear Enhancement Quests Unlocked"
+				type: "advancement"
+			}]
+			title: "Marks in the Metal"
+			x: 1.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["50FB643C8FB9B888"]
+			description: [
+				"\"I once carried a blade for days because everything about it was right except one miserable trait. At the time I thought the choice was simple: endure the flaw, or throw away the weapon. A &aSimple Reforging Table&r taught me there was a third answer."
+				""
+				"Build the table on a base of &63 Cobblestone&r. Set a &6Redstone Block&r between &62 Gem Dust&r above that base, then cap the mechanism with an &6Iron Ingot&r. It is a rough-looking station for surprisingly delicate work."
+				""
+				"The table can give valid equipment an entirely new set of traits, even if the item had none before. It does not destroy the weapon, but it will replace the qualities you already have. Begin with a piece whose present traits you can afford to lose, and think twice before gambling away a particularly good roll.\""
+				""
+				"&bMore information: Induran Codex - Reforging, page 2 (Simple Reforging Table).&r"
+			]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			id: "2CC70E2D071C6E5F"
+			rewards: [
+				{
+					id: "2728E6433320A2F6"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "01B95CB7F9D9492A"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0F5F47F7A3F9B2BE"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Craft a simple reforging table"
+			tasks: [{
+				id: "70D400B16E07B525"
+				item: "zenith:simple_reforging_table"
+				title: "Construct a Simple Reforging Table"
+				type: "item"
+			}]
+			title: "The Student's Anvil"
+			x: -3.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["2CC70E2D071C6E5F"]
+			description: [
+				"\"The simple table has limits. I learned that before I learned patience, and the noise it made under a stronger piece of gear was enough to teach both lessons at once."
+				""
+				"Upgrade the station into a proper &aReforging Table&r. The work calls for &6Netherite&r, &5Arcane Sands&r, Nether brick, and the table you already built. Those materials are not decoration; stronger reforging puts far more strain on the craft and consumes better salvage to match."
+				""
+				"Once the stronger table is ready, valuable gear no longer has to remain chained to a poor set of traits. Just remember that a fresh roll can be worse than the old one. Know what you are willing to lose before you ask the forge to begin again.\""
+				""
+				"&bMore information: Induran Codex - Reforging, page 4 (Reforging Table).&r"
+			]
+			entity_vis_size: 1.0f
+			id: "3C7B7D5DF33CD2FD"
+			rewards: [
+				{
+					id: "2ECCC9D5D83BBAC8"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "08BE1AD539F96F8D"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5605818020F96C91"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Craft an upgraded reforging table"
+			tasks: [{
+				id: "6C16DFE2B51ED61C"
+				item: "zenith:reforging_table"
+				title: "Upgrade to a Reforging Table"
+				type: "item"
+			}]
+			title: "The Master's Resonance"
+			x: -3.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["5F4FCB1B96DF05B5"]
+			description: [
+				"\"A bad relic is not the same thing as useless metal. I filled half a chest before I understood that distinction."
+				""
+				"For the &aSalvaging Table&r, lay &63 Copper Ingots&r across the top. Put an &6Iron Pickaxe&r and &6Iron Axe&r on either side of a &aSmithing Table&r, then set a &aGrindstone&r between &62 Gem Dust&r beneath them. The result is less a forge than a machine for finding value in what the forge got wrong."
+				""
+				"Feed unwanted marked equipment into it and the table tears the item down into whatever useful material the old craft left behind. Do not salvage by colour alone. A strange piece with one excellent trait may be worth more intact than the material inside it.\""
+				""
+				"&bMore information: Induran Codex - Salvaging and Materials, page 1 (Salvaging Table).&r"
+			]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: false
+			hide_until_deps_visible: true
+			id: "530DB21F3D1104AE"
+			rewards: [
+				{
+					id: "5A5B9A019F081897"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "0F129CDF31E18FAE"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "186DAC8E89C93F3D"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Craft a Salvaging Table"
+			tasks: [{
+				id: "3156FD230A75B335"
+				item: "zenith:salvaging_table"
+				title: "Construct a Salvaging Table"
+				type: "item"
+			}]
+			title: "Stripping the Spoils"
+			x: 4.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["32ABE2E5E8EA4DE1"]
+			description: [
+				"\"The first marked weapon I found looked ordinary until I held it. The balance was wrong in a way that made the blade better, not worse."
+				""
+				"Find any piece of &eaffixed gear&r and read it carefully. Its name, the colour of its mark, its sockets, and its traits tell a story the base item does not. Two swords of the same metal can become very different tools once the old craft has marked them."
+				""
+				"Do not ask only whether an item is stronger than what you carry. Ask whether its particular strengths solve a problem you actually have.\""
+				""
+				"&bMore information: Induran Codex - Item Rolls and Rarities, page 1 (Affixes).&r"
+			]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "minecraft:iron_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "091D6B93B6EAD9C6"
+			rewards: [
+				{
+					id: "16C4858FADE92851"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "6EA0923354D4D163"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6A694F44B48A672F"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:anvil"
+					id: "38DF0223349FD4B1"
+					stage: "pota_reforge_affixed_gear"
+					team_reward: false
+					title: "Reforging Progress: Affixed Gear"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Find any piece of marked gear"
+			tasks: [{
+				advancement: "pota:ascension/affix_first"
+				criterion: ""
+				id: "7BAE61F36A31AF08"
+				title: "Find a piece of marked gear"
+				type: "advancement"
+			}]
+			title: "Artifacts of the Fallen"
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["091D6B93B6EAD9C6"]
+			description: [
+				"\"Some found gear carries only a faint touch of the old craft. &9Rare&r equipment is where I first began treating the traits themselves as part of the weapon rather than a curiosity attached to it."
+				""
+				"Recover a piece of &9Rare marked gear&r and compare it with the weaker finds already in your pack. The qualities bound into it should be more substantial, and the item is valuable even when the particular combination is not useful to you; the &aSalvaging Table&r can reclaim what the piece is made from."
+				""
+				"A stronger mark does not automatically make a good item. Fortune still chooses the mixture. The useful skill is learning which mixtures deserve to survive.\""
+				""
+				"&bMore information: Induran Codex - Item Rolls and Rarities, page 1 (Affixes).&r"
+			]
+			entity_vis_size: 1.0f
+			id: "3CB8346E65B068CF"
+			optional: true
+			rewards: [
+				{
+					id: "285614CB79D1BC8B"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "02C601D487BA4F8F"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "05ACC84D18D38E09"
+					table_id: 4223013475937780200L
+					type: "random"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:anvil"
+					id: "03897C1A1C498D9F"
+					stage: "pota_reforge_seen_rare"
+					team_reward: false
+					title: "Reforging Progress: Seen Rare"
+					type: "gamestage"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &6Challenging&r | Find a piece of Rare gear"
+			tasks: [{
+				advancement: "zenith:affix/rare"
+				criterion: ""
+				id: "5310ACDFCAB65621"
+				title: "Find a piece of Rare gear"
+				type: "advancement"
+			}]
+			title: "Traces of the Extraordinary"
+			x: 2.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["3CB8346E65B068CF"]
+			description: [
+				"\"The Down-Below has a habit of making everything harsher, including the things left behind there. That was where I began finding &5Epic&r gear often enough to believe the colour was not a trick of the fire."
+				""
+				"Recover an &5Epic marked item&r and study the traits before deciding its fate. At this strength, a good combination can shape an entire fighting style, while a bad one still contains enough value to be worth salvaging for &5Arcane Sands&r."
+				""
+				"The hotter roads offer better prizes because they charge more for reaching them. Make sure the item earns the danger you spent to claim it.\""
+				""
+				"&bMore information: Induran Codex - Item Rolls and Rarities, page 1 (Affixes).&r"
+			]
+			entity_vis_size: 1.0f
+			id: "478A341AB7BEEB93"
+			optional: true
+			rewards: [
+				{
+					id: "32D32BDF6806CC7E"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "13472D73FA315624"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "10A3C5F76B74BCF4"
+					table_id: 1056226420862435123L
+					type: "random"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:anvil"
+					id: "7FD9D50222E8D203"
+					stage: "pota_reforge_seen_epic"
+					team_reward: false
+					title: "Reforging Progress: Seen Epic"
+					type: "gamestage"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &cHard&r | Find a piece of Epic gear"
+			tasks: [{
+				advancement: "zenith:affix/epic"
+				criterion: ""
+				id: "6AFF70D0C8505A4E"
+				title: "Find a piece of Epic gear"
+				type: "advancement"
+			}]
+			title: "Relics of the Inferno"
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"478A341AB7BEEB93"
+				"48B2EA319637A24D"
+			]
+			description: [
+				"&bThis page is not in Kaelen's hand. The script is later and matches the records attributed to The Architect.&r"
+				""
+				"\"Acquisition target: one &6Mythic marked item&r. Primary recovery zone: the End, particularly high-value city stores and equivalent late-stage sources. Mythic equipment represents the highest normal affix tier suitable for salvage and deliberate refinement."
+				""
+				"Evaluate the combination of traits before dismantling the item. A poor Mythic piece can be reduced to a &6Godforged Pearl&r; a strong one may be more valuable intact than any material recovered from it.\""
+				""
+				"&bMore information: Induran Codex - Item Rolls and Rarities, page 1 (Affixes).&r"
+			]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			id: "5AC7B8C377921CA9"
+			optional: true
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/tellraw @s {\"text\":\"*Kaelen never walked this road. The later pages did.*\",\"color\":\"green\",\"italic\":false}"
+					elevate_perms: true
+					id: "4AAA3A07303595C4"
+					silent: true
+					type: "command"
+				}
+				{
+					id: "16DA94642E874ABF"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "60DB9F1437200157"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6D526169823DA8E9"
+					table_id: 7733246273925847345L
+					type: "random"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:anvil"
+					id: "372A01F6B406AD80"
+					stage: "pota_reforge_seen_mythic"
+					team_reward: false
+					title: "Reforging Progress: Seen Mythic"
+					type: "gamestage"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &5Very Hard&r | Find a piece of Mythic gear"
+			tasks: [{
+				advancement: "zenith:affix/mythic"
+				criterion: ""
+				id: "47FF3DA3EFACB69D"
+				title: "Find a piece of Mythic gear"
+				type: "advancement"
+			}]
+			title: "Myth and Manifestation"
+			x: 2.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["32ABE2E5E8EA4DE1"]
+			description: [
+				"\"The first gem I found was small enough to dismiss as decoration. I kept it anyway, and was glad of that when I learned what the stones could do."
+				""
+				"When you find a &6Gem&r, examine it before choosing where it belongs. Each family carries different properties, and those properties can change depending on the equipment that holds the stone. It needs a compatible item with an open socket before any of that power is useful."
+				""
+				"Keep the stone safe until you have gear that suits it. A good gem is worth more in the right socket than in the first empty one you happen across.\""
+				""
+				"&bMore information: Induran Codex - Gems, Sockets and Cutting, page 3 (Socketing).&r"
+			]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			id: "4C46EFD1C26AFCFB"
+			rewards: [
+				{
+					id: "70033C934E1D369E"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "23C6A4691E262400"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0E27666487B54221"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "zenith:gem"
+					id: "6440DA498FB3F9EE"
+					stage: "pota_zenith_gems"
+					team_reward: false
+					title: "Gemcraft Progress: Gems"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Obtain any Gem"
+			tasks: [{
+				advancement: "zenith:affix/gem"
+				criterion: ""
+				id: "09613C77207B428C"
+				title: "Obtain any Zenith Gem"
+				type: "advancement"
+			}]
+			title: "The Geometric Spark"
+			x: 1.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["32ABE2E5E8EA4DE1"]
+			description: [
+				"\"Finding a better gemstone by chance is slow work. The old jewellers had a less patient answer."
+				""
+				"Build a &aGem Cutting Table&r from planks, smooth stone, shears, and &6Gem Dust&r. It can combine two matching stones of the same family and quality, using more dust and salvage of the proper grade to refine the result one step."
+				""
+				"The cost grows with the stone. Save the best materials for gems whose effect you actually intend to use; polishing a useless property into perfection only makes the mistake shinier.\""
+				""
+				"&bMore information: Induran Codex - Gems, Sockets and Cutting, page 6 (Gem Cutting Table).&r"
+			]
+			entity_vis_size: 1.0f
+			hide_until_deps_visible: true
+			id: "6EC25C838FCC6030"
+			rewards: [
+				{
+					id: "0578FD4B5FDFCD67"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "7D45DBE5C0B851FE"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "06F8F9EA3A57A0BC"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Craft a gem cutting table"
+			tasks: [{
+				id: "0FF7FBD8232FCDCE"
+				item: "zenith:gem_cutting_table"
+				title: "Construct a Gem Cutting Table"
+				type: "item"
+			}]
+			title: "A Jeweler's Hand"
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["4C46EFD1C26AFCFB"]
+			description: [
+				"\"The word &eFlawed&r sounds like an insult until you have compared the stone with the chipped gems that come before it."
+				""
+				"Obtain a &eFlawed Gem&r, either from the world or by cutting weaker matching stones upward. Its fractures remain visible, but there is enough structure around them for the gem to carry a much stronger effect than the lowest grades."
+				""
+				"Perfection is not required before a stone becomes useful. Sometimes the first meaningful improvement is learning which flaws are worth keeping.\""
+				""
+				"&bMore information: Induran Codex - Gems, Sockets and Cutting, page 6 (Gem Cutting Table).&r"
+			]
+			entity_vis_size: 1.0f
+			id: "6E45F9ACF229FDEC"
+			optional: true
+			rewards: [
+				{
+					id: "33DBC6C37042EB7A"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "323E59ED5CD78E7F"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "13CE8158282DCF3E"
+					table_id: 4223013475937780200L
+					type: "random"
+				}
+				{
+					auto: "no_toast"
+					icon: "zenith:gem"
+					id: "7C45F9ACF229FDEC"
+					stage: "pota_zenith_gem_rare"
+					team_reward: false
+					title: "Unlocks Rare Gems in Gemologist Crates"
+					type: "gamestage"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &6Challenging&r | Obtain a Flawed Gem"
+			tasks: [{
+				advancement: "zenith:affix/rare_gem"
+				criterion: ""
+				id: "211D5F649577D61B"
+				title: "Obtain a Flawed Gem"
+				type: "advancement"
+			}]
+			title: "Flaws Within the Facets"
+			x: 1.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["6E45F9ACF229FDEC"]
+			description: [
+				"\"A &eFlawless Gem&r looks almost too clean to have come from the same world as the cracked fragments found in ordinary ruins."
+				""
+				"Obtain one and compare it with the Flawed stone before it. Flawless gems are exceptionally fine stones in their own right, commonly tied to the harsher parts of the journey, and they are also the last natural step before the cutting table can make something better than the world usually provides."
+				""
+				"A stone this good deserves a planned socket. Do not let its brilliance make the decision for you; the effect still has to suit the gear.\""
+				""
+				"&bMore information: Induran Codex - Gems, Sockets and Cutting, page 6 (Gem Cutting Table).&r"
+			]
+			entity_vis_size: 1.0f
+			id: "278DDEDCC5F74579"
+			optional: true
+			rewards: [
+				{
+					id: "6F27D9A68BE342D5"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "4F137F0F26A76384"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "746C203240A0E288"
+					table_id: 7733246273925847345L
+					type: "random"
+				}
+				{
+					auto: "no_toast"
+					icon: "zenith:gem"
+					id: "7C8DDEDCC5F74579"
+					stage: "pota_zenith_gem_mythic"
+					team_reward: false
+					title: "Unlocks Mythic Gems in Gemologist Crates"
+					type: "gamestage"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &5Very Hard&r | Obtain a Flawless Gem"
+			tasks: [{
+				advancement: "zenith:affix/mythic_gem"
+				criterion: ""
+				id: "3BE699BF806C8A5E"
+				title: "Obtain a Flawless Gem"
+				type: "advancement"
+			}]
+			title: "The Flawless Standard"
+			x: 1.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["278DDEDCC5F74579"]
+			description: [
+				"&bThis page is not in Kaelen's hand. The script is later and matches the records attributed to The Architect.&r"
+				""
+				"\"Production target: one &6Perfect Gemstone&r. Perfect-grade cutting lies beyond the limits of Kaelen's recorded journey and requires the highest end of the Gem Cutting process: matching high-rarity stones, Gem Dust, and the appropriate Rarity Material."
+				""
+				"Do not spend the final materials simply because they are available. A Perfect Gem should complete a deliberate equipment plan; its family, socket, and intended item should already be chosen before the cut is made.\""
+				""
+				"&bMore information: Induran Codex - Gems, Sockets and Cutting, page 6 (Gem Cutting Table).&r"
+			]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			id: "5A09253ECD42D026"
+			optional: true
+			rewards: [
+				{
+					id: "5E825ED430490348"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "4E2A57AA6B3B62DB"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2829B994869527F1"
+					table_id: 7733246273925847345L
+					type: "random"
+				}
+				{
+					auto: "no_toast"
+					icon: "zenith:gem"
+					id: "7C09253ECD42D026"
+					stage: "pota_zenith_gem_ancient"
+					team_reward: false
+					title: "Unlocks the Ancient Gem Jackpot in Gemologist Crates"
+					type: "gamestage"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &5Very Hard&r | Use the Gem Cutting Table to create a Perfect Gemstone"
+			tasks: [{
+				advancement: "zenith:affix/ancient_gem"
+				criterion: ""
+				id: "0ECBE7FC583D4A69"
+				title: "Create a Perfect Gemstone"
+				type: "advancement"
+			}]
+			title: "Beyond Flawless"
+			x: 1.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["4C46EFD1C26AFCFB"]
+			description: [
+				"\"A gem in a pouch is only a promise. The first time I seated one into a weapon, the change was immediate enough that I checked the blade twice to make sure I had not imagined it."
+				""
+				"Take a &6gem&r and compatible gear with an open &esocket&r to a &aSmithing Table&r. Set the stone into the item to gain its listed effect. Read the gem carefully first: the same stone can serve different kinds of equipment in different ways."
+				""
+				"A socket is a choice made permanent until the right tools exist to undo it. Make the choice worth remembering.\""
+				""
+				"&bMore information: Induran Codex - Gems, Sockets and Cutting, page 3 (Socketing).&r"
+			]
+			entity_vis_size: 1.0f
+			id: "66243811E4B97547"
+			optional: true
+			rewards: [
+				{
+					id: "626E9EBFED62AD7B"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "7236048AB5C37BE5"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2073DB014DABD03B"
+					table_id: 7953085469394052508L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &eModerate&r | Socket a Zenith Gem into Compatible Gear"
+			tasks: [{
+				advancement: "zenith:affix/socket"
+				criterion: ""
+				icon: "zenith:gem"
+				id: "39673EE39EAD3093"
+				title: "Socket a Zenith Gem"
+				type: "advancement"
+			}]
+			title: "A Stone Given Purpose"
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["43F149E299B541AB"]
+			description: [
+				"\"Not every empowered creature is a dragon or some named horror from an old story. Sometimes the same strange force that marks equipment settles into a living thing and turns an ordinary enemy into something far worse."
+				""
+				"Seek out one of these &cmarked bosses&r and defeat it. Such enemies are stronger and better equipped than the creatures they resemble. Their loot may include exceptional marked gear worth inspecting before anything is salvaged."
+				""
+				"Do not chase the glow blindly. A powerful enemy remains powerful even when the prize in its hands happens to be exactly what you wanted.\""
+			]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			id: "40254DFBF27425BF"
+			optional: true
+			rewards: [
+				{
+					id: "3ECF0DEE3D086A95"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "60196F033D9DF893"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7F113C70EA34BE60"
+					table_id: 1056226420862435123L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &cHard&r | Slay any Zenith Boss and claim their loot"
+			tasks: [{
+				advancement: "zenith:affix/boss"
+				criterion: ""
+				icon: {
+					Count: 1
+					id: "minecraft:netherite_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "0EA2DBC759BADC58"
+				title: "Slay any Zenith Boss and claim their loot"
+				type: "advancement"
+			}]
+			title: "Tyrants of the Wilds"
+			x: 1.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["50FB643C8FB9B888"]
+			description: [
+				"\"Whole reforging is a blunt answer to one bad trait. I learned that after sacrificing several good traits just to escape the one I hated. The &aAugmenting Table&r is finer work: choose the trait that needs attention and leave the rest of the item alone."
+				""
+				"Build it on &63 Polished Blackstone&r. Brace a &6Redstone Block&r between &62 Netherite Ingots&r, then set a full &6Diamond Block&r above the heart of the mechanism. It is expensive, but the cost is still kinder than destroying an exceptional piece of gear because one property came out wrong."
+				""
+				"The table uses &eSigils of Enhancement&r to work on a selected trait. That precision is the reason to build it. Save augmentation for equipment whose other traits are already worth protecting.\""
+				""
+				"&bMore information: Induran Codex - Augmenting, page 2 (Augmenting Table).&r"
+			]
+			entity_vis_size: 1.0f
+			id: "19FA47688D5D1717"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/tellraw @s {\"text\":\"*I can change the flaw without burning away everything that was right.*\",\"color\":\"green\",\"italic\":false}"
+					elevate_perms: true
+					id: "475BD80FF5D9656B"
+					silent: true
+					type: "command"
+				}
+				{
+					id: "0051E4996FDEA7F7"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "7E8DA41B4CDB8153"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5E0DBB2945640A5B"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Craft an Augmenting Table"
+			tasks: [{
+				id: "5788B761E45F654B"
+				item: "zenith:augmenting_table"
+				title: "Construct the Augmenting Table"
+				type: "item"
+			}]
+			title: "The Art of Perfection"
+			x: -4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["2DAC8ECA7DB46CC9"]
+			description: [
+				"\"A gem that does not suit your gear is not dead weight. It is simply a different kind of material."
+				""
+				"Drop an unwanted &6gem&r on the ground and let an &aAnvil&r fall onto it. The stone will not survive, but the impact leaves &6Gem Dust&r behind. That powder is used in gem cutting, several workshop blocks, and the sigils that reshape equipment."
+				""
+				"Crush deliberately. A gem can become dust in an instant; turning dust back into that same gem is another matter entirely.\""
+				""
+				"&bMore information: Induran Codex - Salvaging and Materials, page 1 (Salvaging Table).&r"
+			]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			id: "5F4FCB1B96DF05B5"
+			rewards: [
+				{
+					id: "3EF3FC732BA580DC"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "41DF537849B50937"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4F660DBC9FF702F3"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "zenith:gem"
+					id: "7FAA7D22D64A7655"
+					stage: "pota_zenith_gem_dust"
+					team_reward: false
+					title: "Gemcraft Progress: Gem Dust"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Crush a Gem beneath an Anvil to produce Gem Dust"
+			tasks: [{
+				id: "2A7FE26C6D1BF96D"
+				item: "zenith:gem_dust"
+				title: "Crush a Gem beneath an Anvil to produce Gem Dust"
+				type: "item"
+			}]
+			title: "What the Anvil Leaves"
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["2DAC8ECA7DB46CC9"]
+			description: [
+				"\"Common marked gear is often the first thing thrown away, and the first thing a careful smith learns not to waste."
+				""
+				"Salvage a Common piece at the &aSalvaging Table&r and recover &7Mysterious Scrap Metal&r. It is ugly material, but it still carries enough of the old craft to fuel early reforging and assist other gear work."
+				""
+				"A weak item may be disappointing as equipment and perfectly useful as raw material. The forge does not care about pride.\""
+				""
+				"&bMore information: Induran Codex - Salvaging and Materials, page 1 (Salvaging Table).&r"
+			]
+			entity_vis_size: 1.0f
+			id: "3C9F4CC6D6D5F578"
+			rewards: [
+				{
+					id: "63AC34F0EA4F45BD"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "234FB6961DC41CDC"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4069C00C4347982C"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:anvil"
+					id: "0378296FE4FCBBC2"
+					stage: "pota_reforge_material_common"
+					team_reward: false
+					title: "Reforging Progress: Material Common"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Salvage Common gear to obtain &7Mysterious Scrap Metal&r"
+			tasks: [{
+				id: "2759E7E37BE392C6"
+				item: "zenith:common_material"
+				title: "Obtain &7Mysterious Scrap Metal&r"
+				type: "item"
+			}]
+			title: "The First Scraps"
+			x: 5.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3C9F4CC6D6D5F578"]
+			description: [
+				"\"Uncommon gear gives up stranger remains. Straps, wrappings, linings, and bindings come away with more power in them than the metal alone would suggest."
+				""
+				"Salvage an Uncommon marked item and recover &2Timeworn Fabric&r. The name is accurate; the cloth often looks exhausted. Do not mistake worn appearance for uselessness. It is the proper salvage for work of this grade."
+				""
+				"Keep each salvage grade separate. Nothing wastes time like reaching for the right material and discovering you mixed it into a chest of prettier rubbish.\""
+				""
+				"&bMore information: Induran Codex - Salvaging and Materials, page 1 (Salvaging Table).&r"
+			]
+			entity_vis_size: 1.0f
+			id: "1D9DCF83467D2A77"
+			rewards: [
+				{
+					id: "516F61DDEB2FACD6"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "31D82C58AA0E4B31"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5DABB6B97683C27F"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:anvil"
+					id: "2E5D5F5461E9FD80"
+					stage: "pota_reforge_material_uncommon"
+					team_reward: false
+					title: "Reforging Progress: Material Uncommon"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Salvage Uncommon gear to obtain &2Timeworn Fabric&r"
+			tasks: [{
+				id: "392B2E7912C51F32"
+				item: "zenith:uncommon_material"
+				title: "Obtain &2Timeworn Fabric&r"
+				type: "item"
+			}]
+			title: "Cloth with Old Memory"
+			x: 5.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["1D9DCF83467D2A77"]
+			description: [
+				"\"Rare equipment does not come apart cleanly. Beneath the plates and bindings I have found small bright fragments that still hold the light of the item they came from."
+				""
+				"Salvage &9Rare marked gear&r to obtain a &9Luminous Crystal Shard&r. These shards are used where Rare-grade reforging and gem work demand material strong enough to survive the process."
+				""
+				"If the gear is mediocre, the shard may be the better prize. If the gear is excellent, leave the hammer alone.\""
+				""
+				"&bMore information: Induran Codex - Salvaging and Materials, page 1 (Salvaging Table).&r"
+			]
+			entity_vis_size: 1.0f
+			id: "6A38E5D3A7B0963F"
+			rewards: [
+				{
+					id: "0D18AA5F9A22F252"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "0D96420C4257FB24"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5E2A5FD50D3678DB"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:anvil"
+					id: "203806F3D0C2564B"
+					stage: "pota_reforge_material_rare"
+					team_reward: false
+					title: "Reforging Progress: Material Rare"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Salvage Rare gear to obtain &9Luminous Crystal Shard&r"
+			tasks: [{
+				id: "46410F2DD9B0C927"
+				item: "zenith:rare_material"
+				title: "Obtain &9Luminous Crystal Shard&r"
+				type: "item"
+			}]
+			title: "Shards Beneath the Shine"
+			x: 5.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["350173F5ABBA6620"]
+			description: [
+				"&bThis page is written in The Architect's later hand.&r"
+				""
+				"\"Material designation: &6Godforged Pearl&r. Source: salvage of &6Mythic affixed equipment&r at a &aSalvaging Table&r."
+				""
+				"The pearl is a &6Mythic Rarity Material&r, useful for the highest reaches of gem cutting and other Mythic-grade work. Keep it for those refinements. An &aAugmenting Table&r uses &eSigils of Enhancement&r instead; a pearl is not a substitute.\""
+				""
+				"&bMore information: Induran Codex - Salvaging and Materials, page 1 (Salvaging Table).&r"
+			]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			id: "3D5273D1F205BB1D"
+			rewards: [
+				{
+					id: "2838BA51D5655979"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "78D69234D6F7A8D9"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6F91619BAF1E50FE"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:anvil"
+					id: "6C14A2C836936BF8"
+					stage: "pota_reforge_material_mythic"
+					team_reward: false
+					title: "Reforging Progress: Material Mythic"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | Salvage Mythic gear to obtain &6Godforged Pearl&r"
+			tasks: [{
+				id: "5F5D65DAD926BD49"
+				item: "zenith:mythic_material"
+				title: "Obtain &6Godforged Pearl&r"
+				type: "item"
+			}]
+			title: "Pearls of the Godforge"
+			x: 5.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["6A38E5D3A7B0963F"]
+			description: [
+				"\"Epic equipment leaves behind a material that looks like sand and behaves as though it remembers being something much harder."
+				""
+				"Salvage an &5Epic marked item&r to recover &5Arcane Sands&r. This is the material the stronger &aReforging Table&r expects for Epic work, and it also has value in higher gem cutting and workshop construction."
+				""
+				"I learned to keep Arcane Sands in a sealed box. Not because they escape, but because watching valuable power blow across a floor once was enough.\""
+				""
+				"&bMore information: Induran Codex - Salvaging and Materials, page 1 (Salvaging Table).&r"
+			]
+			entity_vis_size: 1.0f
+			id: "350173F5ABBA6620"
+			rewards: [
+				{
+					id: "6360180888C0DA22"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "066FE4B4ADC9B1E5"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "73D166446313914D"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:anvil"
+					id: "7EE7260377C4D5EE"
+					stage: "pota_reforge_material_epic"
+					team_reward: false
+					title: "Reforging Progress: Material Epic"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Salvage Epic gear to obtain &5Arcane Sands&r"
+			tasks: [{
+				id: "2A5EEA67852AD22B"
+				item: "zenith:epic_material"
+				title: "Obtain &5Arcane Sands&r"
+				type: "item"
+			}]
+			title: "Sand from Broken Wonders"
+			x: 5.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["50FB643C8FB9B888"]
+			description: [
+				"\"A &aReforging Table&r needs more than salvage and experience once the work begins. It needs a focus strong enough to tell the item that its old traits are allowed to die."
+				""
+				"Place an &6Emerald&r at the centre of the pattern, set &64 Gem-Fused Slate&r at the corners, and fill the spaces between them with &64 Gem Dust&r. One craft produces &e4 Sigils of Rebirth&r."
+				""
+				"Feed them to the &aReforging Table&r when a piece needs an entirely new set of traits. Rebirth is a fitting name: the old traits do not improve, they are replaced. Use the sigil only when you are prepared to lose what is already there.\""
+				""
+				"&bMore information: Induran Codex - Reforging, page 4 (Reforging Table).&r"
+			]
+			entity_vis_size: 1.0f
+			id: "442DC6E08F18C75F"
+			rewards: [
+				{
+					id: "5A26B868FB6BF718"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "59CC66E7E54C95AB"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "41BC3660BF804EDE"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:anvil"
+					id: "11018D17E5698500"
+					stage: "pota_reforge_sigil_rebirth"
+					team_reward: false
+					title: "Reforging Progress: Sigil Rebirth"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Craft a &eSigil of Rebirth&r"
+			tasks: [{
+				id: "0E4554F08B4CAF84"
+				item: "zenith:sigil_of_rebirth"
+				title: "Craft a &eSigil of Rebirth&r"
+				type: "item"
+			}]
+			title: "The Shape Remade"
+			x: -2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["19FA47688D5D1717"]
+			description: [
+				"\"The &aAugmenting Table&r can spare the good parts of an item, but only if it is given a finer sort of fuel. That is what the &eSigil of Enhancement&r is for."
+				""
+				"Set &6Lapis Lazuli&r at the centre, place &64 Gem-Fused Slate&r at the corners, and fill the four gaps with &64 Gem Dust&r. The pattern yields &e4 Sigils of Enhancement&r, enough for several careful adjustments rather than one desperate attempt."
+				""
+				"Use them at the &aAugmenting Table&r to work on one selected trait while preserving the rest. This is the tool for gear that is already too good to gamble on a full reforge.\""
+				""
+				"&bMore information: Induran Codex - Reforging, page 4 (Reforging Table).&r"
+				"&bMore information: Induran Codex - Augmenting, page 2 (Augmenting Table).&r"
+			]
+			entity_vis_size: 1.0f
+			id: "19D13A5564EA76C4"
+			rewards: [
+				{
+					id: "28B34A3EE5C5E4CD"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "71915690F33E152D"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4665BF83D1C7285B"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:anvil"
+					id: "186D0497C31AFE96"
+					stage: "pota_reforge_sigil_enhancement"
+					team_reward: false
+					title: "Reforging Progress: Sigil Enhancement"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Craft a &eSigil of Enhancement&r"
+			tasks: [{
+				id: "3544B5D97BDEC390"
+				item: "zenith:sigil_of_enhancement"
+				title: "Craft a &eSigil of Enhancement&r"
+				type: "item"
+			}]
+			title: "The Flaw Made Small"
+			x: -4.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["50FB643C8FB9B888"]
+			description: [
+				"\"A good gem is useless to equipment that has nowhere to hold it."
+				""
+				"Set an &6Amethyst Shard&r in the centre, &64 Gem-Fused Slate&r at the corners, and &64 Gem Dust&r between them. The pattern makes &e4 Sigils of Socketing&r. Use one to open another socket in compatible gear, then take the item and the chosen gem to a &aSmithing Table&r."
+				""
+				"An empty socket is potential, not power. The real decision is still which stone deserves to live there.\""
+				""
+				"&bMore information: Induran Codex - Gems, Sockets and Cutting, page 3 (Socketing).&r"
+			]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			id: "487DCA4010EBF378"
+			rewards: [
+				{
+					id: "335C97A0B0AE2039"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "1547B0BCDA39EED7"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "63B8D5092E798AEC"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:anvil"
+					id: "0C14FBDD292A742F"
+					stage: "pota_reforge_sigil_socketing"
+					team_reward: false
+					title: "Reforging Progress: Sigil Socketing"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Craft a &eSigil of Socketing&r"
+			tasks: [{
+				id: "130C0C50CFF7960E"
+				item: "zenith:sigil_of_socketing"
+				title: "Craft a &eSigil of Socketing&r"
+				type: "item"
+			}]
+			title: "A Hollow for Power"
+			x: -2.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["50FB643C8FB9B888"]
+			description: [
+				"\"A socketed gem is not a prison sentence. Sometimes a good stone simply ended up in yesterday's equipment."
+				""
+				"Set &6Redstone Dust&r in the centre of the pattern, with &64 Gem-Fused Slate&r at the corners and &64 Gem Dust&r in the spaces between. One craft produces &e4 Sigils of Withdrawal&r. Combine a sigil with socketed gear at a &aSmithing Table&r to recover its gems without destroying them; the equipment is returned as well."
+				""
+				"Use it before retiring gear whose gems are still worth carrying forward. There is no sense burying a good stone with a piece you have already outgrown.\""
+				""
+				"&bMore information: Induran Codex - Gems, Sockets and Cutting, page 3 (Socketing).&r"
+			]
+			entity_vis_size: 1.0f
+			id: "3032A133A82E019E"
+			optional: true
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/tellraw @s {\"text\":\"*The gems are free to outlive the gear that carried them.*\",\"color\":\"aqua\",\"italic\":false}"
+					elevate_perms: true
+					id: "287599EA727A90CD"
+					silent: true
+					type: "command"
+				}
+				{
+					id: "255084BDCCC95933"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "2DF190D76D0CD467"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "28D5F3993A5EAE41"
+					table_id: 4223013475937780200L
+					type: "random"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:anvil"
+					id: "13C5F27DB73EE54C"
+					stage: "pota_reforge_sigil_withdrawal"
+					team_reward: false
+					title: "Reforging Progress: Sigil Withdrawal"
+					type: "gamestage"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &6Challenging&r | Craft a &eSigil of Withdrawal&r"
+			tasks: [{
+				id: "6BE888EA68753BBC"
+				item: "zenith:sigil_of_withdrawal"
+				title: "Craft a &eSigil of Withdrawal&r"
+				type: "item"
+			}]
+			title: "The Gems Set Free"
+			x: -2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["43F149E299B541AB"]
+			description: [
+				"\"Before the forge can improve anything, the eye has to learn what it is looking at. Marked gear, sockets, and gemstones all carry power in different ways, and the colour of a mark only tells part of the story."
+				""
+				"Start by learning the pattern: found traits on equipment, stronger marks in harder places, and gems that can be refined when chance refuses to provide the stone you need."
+				""
+				"The best item is not always the one with the brightest mark. It is the piece whose traits and sockets actually serve the road ahead.\""
+				""
+				"&bMore information: Induran Codex - Item Rolls and Rarities, page 1 (Affixes).&r"
+				"&bMore information: Induran Codex - Augmenting, page 2 (Augmenting Table).&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "zenith:gem"
+			id: "32ABE2E5E8EA4DE1"
+			rewards: [
+				{
+					id: "6D2D7C9AAE3C7787"
+					type: "xp"
+					xp: 5
+				}
+				{
+					command: "/playerstats @s add experience 5"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "6146923954B803D0"
+					silent: true
+					title: "5 LevelZ Experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Affixed Gear, Gems, and Sockets"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: {
+					Count: 1
+					id: "zenith:gem"
+					tag: {
+						affix_data: {
+							rarity: "zenith:ancient"
+						}
+						gem: "zenith:overworld/royalty"
+					}
+				}
+				id: "34D976DD6DE1E3D5"
+				title: "Affixed Gear, Gems, and Sockets"
+				type: "advancement"
+			}]
+			title: "The Shape of Power"
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["43F149E299B541AB"]
+			description: [
+				"\"Finding good gear relies on fortune. Keeping a good piece while changing what is wrong with it relies on crafting and knowledge of the arcane."
+				""
+				"These notes cover the tables and sigils used to reforge whole sets of traits, alter one chosen trait, open sockets, and recover gems without throwing away everything that was already right."
+				""
+				"Every improvement consumes something valuable. Decide what the finished item is meant to become before the forge starts eating materials.\""
+				""
+				"&bMore information: Induran Codex - Item Rolls and Rarities, page 1 (Affixes).&r"
+				"&bMore information: Induran Codex - Reforging, page 4 (Reforging Table).&r"
+				"&bMore information: Induran Codex - Augmenting, page 2 (Augmenting Table).&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "zenith:reforging_table"
+			id: "50FB643C8FB9B888"
+			rewards: [
+				{
+					id: "3EA5ADE5EFF318CF"
+					type: "xp"
+					xp: 5
+				}
+				{
+					command: "/playerstats @s add experience 5"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "194B53361BA01E1E"
+					silent: true
+					title: "5 LevelZ Experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Reforging, Augmenting, and Sigils"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "zenith:simple_reforging_table"
+				id: "5CFACDC351276C5B"
+				title: "Reforging, Augmenting, and Sigils"
+				type: "advancement"
+			}]
+			title: "Fortune Made Deliberate"
+			x: -3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["43F149E299B541AB"]
+			description: [
+				"\"A chest full of bad relics is either clutter or a supply room. The difference is whether you know how to take them apart."
+				""
+				"Crushed gems become &6Gem Dust&r. Salvaged marked gear yields different materials according to the strength of its mark. Those two streams feed nearly every serious piece of reforging and gem work that follows."
+				""
+				"Keep useful gear. Break the rest with purpose. Waste is often just material whose next job has not been chosen yet.\""
+				""
+				"&bMore information: Induran Codex - Salvaging and Materials, page 1 (Salvaging Table).&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "zenith:salvaging_table"
+			id: "2DAC8ECA7DB46CC9"
+			rewards: [
+				{
+					id: "68B50311BB7ACF9D"
+					type: "xp"
+					xp: 5
+				}
+				{
+					command: "/playerstats @s add experience 5"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "77C863C859875970"
+					silent: true
+					title: "5 LevelZ Experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Gem Dust, Salvaging, and Rarity Materials"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "zenith:salvaging_table"
+				id: "3305D4C4D24D9F5E"
+				title: "Gem Dust, Salvaging, and Rarity Materials"
+				type: "advancement"
+			}]
+			title: "Nothing Truly Wasted"
+			x: 4.5d
+			y: 2.0d
+		}
+	]
+	title: "Gear Enhancement"
+}

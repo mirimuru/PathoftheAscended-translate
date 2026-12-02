@@ -1,0 +1,57 @@
+{
+  "name": "Realm Difficulty",
+  "icon": "minecraft:netherite_sword",
+  "category": "patchouli:steel_sorcery",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Indura becomes more dangerous in later realms and harder locations. Dimension, structure, procedural variant, equipment, and enemy tier can all change a fight.$(br2)$(o)A familiar silhouette is not always a familiar threat.$()"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Dimensional Scaling",
+      "anchor": "dimensional_scaling",
+      "text": "The $(n)Overworld$() establishes the baseline. The $(n)Nether$() applies a major increase in hostile power and reward, and the $(n)End$() pushes that scaling further into end-game territory.$(br2)Later dimensions also make dangerous procedural variants and Elite profiles more common."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Structure Scaling",
+      "anchor": "structure_scaling",
+      "text": "Structures can add their own danger on top of dimensional scaling. A hostile mob inside a high-risk dungeon, stronghold, or other dangerous location may be substantially stronger than the same broad mob family encountered in open terrain."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "minecraft:zombie{HandItems:[{id:'minecraft:iron_sword',Count:1b,tag:{Enchantments:[{id:'minecraft:sharpness',lvl:1s}]}},{}],ArmorItems:[{id:'minecraft:iron_boots',Count:1b},{id:'minecraft:chainmail_leggings',Count:1b},{id:'minecraft:iron_chestplate',Count:1b},{id:'minecraft:golden_helmet',Count:1b}]}",
+      "name": "Procedural Variants",
+      "scale": 0.85,
+      "text": "Enemy variants are assembled procedurally from combinations of mob family, equipment, tier, attributes, combat role, dimension, and structure context.$(br2)The model above is only an example. Real encounters can appear with very different equipment, including enchanted gear."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Enemy Tiers",
+      "anchor": "enemy_tiers",
+      "text": "Procedural enemies broadly progress through $(n)Common, Uncommon, Rare, and Elite$() profiles.$(br2)Higher tiers can bring stronger statistics, better equipment, heavier offensive pressure, and greater durability. The exact result depends on the creature and where it spawned."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Elite Variants",
+      "anchor": "elite_variants",
+      "text": "$(n)Elite$() variants sit at the top of normal procedural enemy generation. They demand far more attention than ordinary ambient enemies.$(br2)Elite frequency rises in later dimensions and high-danger content. Bosses and invading World Bosses are separate threats."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Dimensional Populations",
+      "text": "Enemy variety also increases with progression. The Nether mixes its native threats with suitable invaders, while the End draws from a wider high-tier pool.$(br2)Later realms therefore challenge you with both stronger enemies and more varied combat problems."
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "Related Chapters",
+      "entries": [
+        "patchouli:roads_indura/structures",
+        "patchouli:steel_sorcery/bosses_elites"
+      ],
+      "text": "Read these entries for details and related mechanics."
+    }
+  ]
+}

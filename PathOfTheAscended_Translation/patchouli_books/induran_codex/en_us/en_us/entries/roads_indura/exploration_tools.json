@@ -1,0 +1,33 @@
+{
+  "name": "Exploration Tools",
+  "icon": "naturescompass:naturescompass",
+  "category": "patchouli:roads_indura",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Two specialised compasses help turn a broad search into a destination.$(br2)$(n)Nature's Compass$() locates biomes, while the $(n)Explorer's Compass$() locates structures.$(br2)Use either compass to choose a target, let it search, then follow its direction toward the result. Rare destinations may be very far away."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "naturescompass:naturescompass",
+      "title": "Nature's Compass",
+      "text": "Use Nature's Compass to open the biome selection list and choose the biome you want to find.$(br2)Once a result is located, the compass points toward it and provides search information while you travel.$(br2)Use EMI for its recipe."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "explorerscompass:explorerscompass",
+      "title": "Explorer's Compass",
+      "text": "Use the Explorer's Compass to choose a structure and search for a matching location.$(br2)Once found, follow the compass toward the structure. This is especially useful when a quest or resource points you toward a location you have not discovered naturally."
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "Related Chapters",
+      "entries": [
+        "patchouli:roads_indura/navigation",
+        "patchouli:roads_indura/structures"
+      ],
+      "text": "Read these entries for details and related mechanics."
+    }
+  ]
+}

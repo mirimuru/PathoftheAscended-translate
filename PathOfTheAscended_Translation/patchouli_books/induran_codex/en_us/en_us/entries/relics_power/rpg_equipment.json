@@ -1,0 +1,32 @@
+{
+  "name": "RPG Equipment",
+  "icon": "zenith:gem",
+  "category": "patchouli:relics_power",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Some loot has coloured rarity names, extra attributes, special effects and Gem sockets. Those properties come from $(n)Zenith's affix system$(), not from ordinary enchantments.$(br2)A high-tier item can be valuable, but the best roll is the one that supports your build."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Equipment durability is disabled in PotA, so a good weapon or armour piece can stay useful for a long time. Upgrade and refine equipment you enjoy rather than replacing it simply because it has seen combat.",
+      "title": "Long-Term Equipment"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Keep gear with useful bonuses. Salvage unwanted affixed equipment for materials, use Reforging to seek new rolls, socket Gems for more effects and Augmenting to fine-tune a chosen affix.$(br2)Runic Attunement adds enchantments separately.",
+      "title": "The Gear Loop"
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "Keep Your Gear",
+      "entries": [
+        "patchouli:relics_power/equipment_upgrading",
+        "patchouli:relics_power/rarities_affixes"
+      ],
+      "text": "Learn how to upgrade valued equipment and keep improving its affixes."
+    }
+  ],
+  "priority": true
+}

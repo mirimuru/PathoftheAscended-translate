@@ -1,0 +1,3342 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "arcane_and_alchemy"
+	group: "706DF1FE14564DF6"
+	hide_quest_until_deps_visible: true
+	icon: "minecraft:brewing_stand"
+	id: "6803C3C5B87E32F1"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: true
+			dependencies: [
+				"64E424976FC8E10B"
+				"58F69A42E097D6B9"
+			]
+			description: [
+				"\"Some lessons stay with you longer than they should. A choice made early can leave you committed to a discipline that no longer suits the road ahead."
+				""
+				"Offer &632 Emeralds&r in exchange for a &eStrange Potion&r if you need to reconsider that training. I distrust any draught that meddles with hard-earned experience, but I can see why a traveller might need one."
+				""
+				"Decide what you intend to change before drinking it. Regret is a poor reason to swallow the first mysterious bottle you find.\""
+			]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			id: "1536DCFBF3A4FCB4"
+			optional: true
+			rewards: [{
+				id: "27873BD4C26B546B"
+				item: "levelz:strange_potion"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "&7Difficulty: &eModerate&r | Ship 32 Emeralds for a Strange Potion"
+			tasks: [{
+				consume_items: true
+				count: 32L
+				id: "1EDC7ECA78B5E575"
+				item: { Count: 32, id: "minecraft:emerald" }
+				title: "Submit 32 Emeralds"
+				type: "item"
+			}]
+			title: "Strange Potions"
+			x: -3.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"34DEE4A4247961D3"
+				"52E8271C1C620625"
+			]
+			description: [
+				"\"I once believed that danger had to be close enough to touch. I was wrong. &3Indura&r carries hidden properties in roots, dust, flame, venom, breath, and water. With the right vessel, those properties can be caught and turned to use."
+				""
+				"Alchemy is the craft of bottling what the wilds already hold. A single vial can lend speed, breath, sight, healing, or strength. A poor mixture can do the opposite. Stir carelessly and a helpful draught becomes poison in the &6glass&r."
+				""
+				"The notes that follow cover brewing, reagents, &ebandages&r, and the safer handling of mixtures meant to save a life or end a fight. Keep a clear bench, clean bottles, and a steadier hand than fear would like to allow.\""
+				""
+				"&cMany magical tools described in these notes demand training in the Arcana discipline. Do not rely on a working your hands are not yet trained to use.&r"
+				""
+				"&bComplete \"The Predator\" in \"The Art of Survival\" to open these Alchemy notes&r"
+				""
+				"&bMore information: Induran Codex - LevelZ Disciplines, page 8 (Agriculture & Arcana).&r"
+			]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			icon: "minecraft:brewing_stand"
+			id: "05752AD90C598B3C"
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "Unlock Alchemy Quests"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "minecraft:brewing_stand"
+				id: "775CF9B41157DE2F"
+				title: "Unlock Alchemy Quests"
+				type: "advancement"
+			}]
+			title: "Arcane and Alchemy"
+			x: -0.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["58F69A42E097D6B9"]
+			description: [
+				"\"A cooking fire will heat water well enough, but alchemy needs a different sort of hearth."
+				""
+				"Set a &6Blaze Rod&r above a base of &6Cobblestone&r to assemble a &aBrewing Stand&r. You will need to venture into the Down-Below for the rod, so do not mistake this for an ordinary camp tool."
+				""
+				"Give the stand a place of its own. When a mixture goes wrong, I prefer not to have supper beside it.\""
+				""
+				"&cDifferent potion ingredients require different Arcana levels in order to brew with them.&r"
+				""
+				"&bMore information: Induran Codex - LevelZ Disciplines, page 8 (Agriculture & Arcana).&r"
+			]
+			entity_vis_size: 1.0f
+			id: "65953CFBEAFE25CB"
+			rewards: [
+				{
+					id: "756826A69D0F878B"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "6BCC834371235639"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "429E80DCF7FAACA1"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Construct a Brewing Stand"
+			tasks: [{
+				id: "5D060D971230AE82"
+				item: "minecraft:brewing_stand"
+				title: "Craft a Brewing Stand"
+				type: "item"
+			}]
+			title: "The Foundation"
+			x: -2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["65953CFBEAFE25CB"]
+			description: [
+				"\"I first found &6Nether Wart&r growing in &6Soul Sand&r within the ruined fortresses of the Down-Below. It looked like something better left alone. I gathered it anyway."
+				""
+				"Bring back at least &616 Nether Wart&r and keep some for future batches. Brew it into water bottles to prepare an &eAwkward Potion&r, the base from which most useful draughts begin."
+				""
+				"The wart does not heal or strengthen anyone on its own. Its value is in what it allows you to add next.\""
+				""
+				"&bMore information: Induran Codex - LevelZ Disciplines, page 8 (Agriculture & Arcana).&r"
+			]
+			entity_vis_size: 1.0f
+			id: "4A8DDEEC91A9D17E"
+			rewards: [
+				{
+					id: "14672FBCBCB7D557"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "40B87DFC56F66045"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0D06A271B52E01F7"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:potion"
+					id: "4D045D82197ACED9"
+					stage: "pota_brew_nether_wart"
+					team_reward: false
+					title: "Unlocks New Dynamic Crate Rewards"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Find Some Nether Wart"
+			tasks: [{
+				count: 16L
+				id: "11C37385DDA919FC"
+				item: "minecraft:nether_wart"
+				title: "Gather 16 Nether Wart"
+				type: "item"
+			}]
+			title: "The Catalyst"
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["65953CFBEAFE25CB"]
+			description: [
+				"\"It is strange how much can depend on a small piece of glass. I once saw a healer accomplish more with a bottle than I had managed with a stack of bandages."
+				""
+				"Smelt &6Sand&r into &6Glass&r and shape it into &6Glass Bottles&r. Make at least three to begin with; a brewing stand can work with three at once."
+				""
+				"Keep a few empties in reserve. It is a poor time to discover you have no vessel when the mixture is finally ready.\""
+				""
+				"&bMore information: Induran Codex - LevelZ Disciplines, page 8 (Agriculture & Arcana).&r"
+			]
+			entity_vis_size: 1.0f
+			id: "25D1D82AE00A4BD8"
+			rewards: [
+				{
+					id: "1170893DBBCA8B4E"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "120DEE08A1487D6C"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "43B302ECE98DB4A4"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Craft or Obtain Glass Bottles"
+			tasks: [{
+				count: 3L
+				id: "3BA9C52BF9383366"
+				item: "minecraft:glass_bottle"
+				title: "Craft 3 Glass Bottles"
+				type: "item"
+			}]
+			title: "Vials and Volatiles"
+			x: -3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["65953CFBEAFE25CB"]
+			description: [
+				"\"A &6Blaze Rod&r is useful in more than one form. Work it into &6Blaze Powder&r and you have the fuel needed to keep a brewing stand working."
+				""
+				"Gather at least &68 Blaze Powder&r before you settle into serious brewing. The stand consumes its fuel as you work, and discovering this halfway through a batch is irritating."
+				""
+				"Keep the powder somewhere dry and easy to find. You will be returning to it often.\""
+			]
+			entity_vis_size: 1.0f
+			id: "6576D1AEEEBBB1DB"
+			rewards: [
+				{
+					id: "3DAE8FF3F1357CF3"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "270D3F841CAE587D"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1F89CEEB62400642"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:potion"
+					id: "52751AC3A808A080"
+					stage: "pota_brew_blaze_powder"
+					team_reward: false
+					title: "Unlocks New Dynamic Crate Rewards"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Obtain Blaze Powder"
+			tasks: [{
+				count: 8L
+				id: "5C7E91DDA6720404"
+				item: "minecraft:blaze_powder"
+				title: "Gather 8 Blaze Powder"
+				type: "item"
+			}]
+			title: "Embers and Energy"
+			x: -1.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["65953CFBEAFE25CB"]
+			description: [
+				"\"Not every alchemical task calls for a delicate glass bottle. A heavy &aCauldron&r is useful for the less graceful work."
+				""
+				"Craft an &aCauldron&r from &6Iron Ingots&r and set it somewhere within reach. Fill it with water when you need a reserve at the bench; the basin can also help clean dye from leather equipment."
+				""
+				"It is not an elegant thing, but I have grown fond of equipment that asks very little of me.\""
+			]
+			entity_vis_size: 1.0f
+			id: "4F0CAEBD4EAD6CB0"
+			optional: true
+			rewards: [
+				{
+					id: "37A88F3E4A64E586"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "532F2D08E39C6187"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "19BBDCD5B578CEFC"
+					table_id: 7953085469394052508L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &eModerate&r | Craft a Cauldron"
+			tasks: [{
+				id: "7C36A70C0BB61C6B"
+				item: "minecraft:cauldron"
+				title: "Craft a Cauldron"
+				type: "item"
+			}]
+			title: "The Vessel of Transformation"
+			x: -1.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["32402F24A3D6CC44"]
+			description: [
+				"\"Simple cloth fails when the blood comes fast. &6Wool&r drinks more, presses harder, and keeps warmth against the wound while the body tries to mend."
+				""
+				"Craft a &eWool Bandage&r and keep it dry until needed. Wrap it firmly, but not so tight that the limb grows cold. Good pressure saves blood. Bad pressure steals feeling."
+				""
+				"It is heavier than plain cloth, but in a hard fight, that extra thickness can keep a body standing long enough to survive.\""
+			]
+			entity_vis_size: 1.0f
+			id: "316B9160A7383FEE"
+			rewards: [
+				{
+					id: "38124C0A9E5D6783"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "18CB1F2EC91B394A"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "21487696247528C4"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:golden_apple"
+					id: "27D350490635E95F"
+					stage: "pota_healing_wool_bandage"
+					team_reward: false
+					title: "Unlocks Wool Bandage Rewards in Healing Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Craft a Wool Bandage"
+			tasks: [{
+				id: "4DBD0542453AAA27"
+				item: "passiveregen_bandages:wool_bandage"
+				title: "Craft a Wool Bandage"
+				type: "item"
+			}]
+			title: "The Weaver’s Remedy"
+			x: -8.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["316B9160A7383FEE"]
+			description: [
+				"\"The hive holds more than sweetness. &6Honey&r soothes, seals, and draws foulness from wounds better than many bitter medicines."
+				""
+				"Craft a &eHoney Bandage&r by soaking clean dressing with raw &6honey&r. It is sticky work, difficult when the hands shake, but it can calm poison's burn and help strength return faster."
+				""
+				"Keep the &ebandage&r wrapped and clean until needed. &6Dirt&r in &6honey&r is still &6dirt&r.\""
+			]
+			entity_vis_size: 1.0f
+			id: "04F08F5824270CDB"
+			rewards: [
+				{
+					id: "6E17357F81BB8F0E"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "26E4BE56A76F2B5B"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1DB208E5503E8B3B"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:golden_apple"
+					id: "78C97BCE0990A2E0"
+					stage: "pota_healing_honey_bandage"
+					team_reward: false
+					title: "Unlocks Honey Bandage Rewards in Healing Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Craft a Honey Bandage"
+			tasks: [{
+				id: "526E39EC41C61007"
+				item: "passiveregen_bandages:honey_bandage"
+				title: "Craft a Honey Bandage"
+				type: "item"
+			}]
+			title: "The Amber Salve"
+			x: -8.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["04F08F5824270CDB"]
+			description: [
+				"\"Some blights do more than cut flesh. Withering touch, poison, and foul decay can crawl through the veins and mock ordinary medicine."
+				""
+				"Craft a &eGolden Bandage&r by working refined &6gold&r into the finest dressing. The &6gold&r carries vitality through the cloth and helps purge what should not remain in the blood."
+				""
+				"Carry these where the sun feels far away and the dead do not stay quiet. They are too costly for small scratches, but worth their weight when the body begins to rot from within.\""
+			]
+			entity_vis_size: 1.0f
+			id: "267DF35EA90934FC"
+			rewards: [
+				{
+					id: "3A5353070F57E0F2"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "6A66B33720EB8507"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2ADF0DBAC6086F7C"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:golden_apple"
+					id: "0F6D61EDB4CDF0BF"
+					stage: "pota_healing_golden_bandage"
+					team_reward: false
+					title: "Unlocks Golden Bandage Rewards in Healing Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Craft a Golden Bandage"
+			tasks: [{
+				id: "79E20EB09DEB94EF"
+				item: "passiveregen_bandages:golden_bandage"
+				title: "Craft a Golden Bandage"
+				type: "item"
+			}]
+			title: "The Alchemist’s Wrap"
+			x: -8.5d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "50D19246187226F5"
+			invisible: true
+			optional: true
+			tasks: [{
+				id: "678066DB3BED9FB0"
+				type: "checkmark"
+			}]
+			title: "LEAVE BLANK> JUST FOR POSITIONING"
+			x: -13.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["05752AD90C598B3C"]
+			description: [
+				"\"A brewing stand is only a tool. The real craft is learning what each stage of a mixture allows the next ingredient to become."
+				""
+				"Begin with prepared water and &eAwkward Potions&r, then learn the difference between a base draught, an extended mixture, a concentrated dose, a thrown bottle, and a lingering cloud. The same mixture can serve very different purposes once its form changes."
+				""
+				"Master the simple bottles first. Complicated alchemy becomes much safer when the mixture beneath it is already familiar.\""
+				""
+				"&bMore information: Induran Codex - LevelZ Disciplines, page 8 (Agriculture and Arcana).&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:brewing_stand"
+			id: "58F69A42E097D6B9"
+			rewards: [
+				{
+					id: "5B0B7F9462035427"
+					type: "xp"
+					xp: 5
+				}
+				{
+					command: "/playerstats @s add experience 5"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "13F6895CD4576099"
+					silent: true
+					title: "5 LevelZ Experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Learn the Craft of Potions"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "minecraft:brewing_stand"
+				id: "77A58096FB6AA5F8"
+				title: "Learn the Craft of Potions"
+				type: "advancement"
+			}]
+			title: "The Brewer’s Bench"
+			x: -0.5d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"4A8DDEEC91A9D17E"
+				"6576D1AEEEBBB1DB"
+				"25D1D82AE00A4BD8"
+			]
+			description: [
+				"\"An unfinished mixture is not a failed one. Sometimes the most useful thing in the bottle is the space left for what comes next."
+				""
+				"Brew an &eAwkward Potion&r from water and &6Nether Wart&r. It carries no useful effect by itself; its purpose is to prepare the liquid so later ingredients can take hold without collapsing into useless sludge."
+				""
+				"Learn this step until it is boring. Nearly every serious potion begins here.\""
+			]
+			entity_vis_size: 1.0f
+			id: "26E75C8EA0212C7E"
+			rewards: [
+				{
+					id: "335D35D24A9F38F4"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "27971C65B465BAC3"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "587E1EC81E177CE4"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Brew an Awkward Potion"
+			tasks: [{
+				id: "45CA05ECD09AA4CA"
+				item: {
+					Count: 1
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:awkward"
+					}
+				}
+				title: "Brew an Awkward Potion"
+				type: "item"
+			}]
+			title: "The Empty Promise"
+			x: -2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["05752AD90C598B3C"]
+			description: [
+				"\"A potion keeps its work in liquid. A spell needs another sort of vessel: a pattern that can be studied and called upon when needed."
+				""
+				"Begin with &ebooks&r and a proper &aSpell Binding Table&r. Use it to prepare spellbooks and learn which workings are worth carrying. Enchantments have their own craft, and I have left separate notes on those runes."
+				""
+				"Do not feel obliged to learn every spell at once. A small collection you understand is worth more than a crowded shelf you cannot use.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:enchanting_table"
+			id: "7F60685403571AD7"
+			rewards: [
+				{
+					id: "003F16455813D9B3"
+					type: "xp"
+					xp: 5
+				}
+				{
+					command: "/playerstats @s add experience 5"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "655AC5AE33A1BE19"
+					silent: true
+					title: "5 LevelZ Experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Bind Spells and Preserve Enchantments"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "minecraft:enchanting_table"
+				id: "755CE5FFB7B4BAFD"
+				title: "Bind Spells and Preserve Enchantments"
+				type: "advancement"
+			}]
+			title: "The Written Arcane"
+			x: 7.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7F60685403571AD7"]
+			description: [
+				"\"Loose magic is difficult to trust. A spell needs structure strong enough to survive being called more than once."
+				""
+				"Craft a &aSpell Binding Table&r. It is the workbench used to create spell books and bind learned spells into a form that can be carried, prepared, and called again."
+				""
+				"Treat it like an anvil for thought. Stronger workings demand a better place to study them.\""
+			]
+			entity_vis_size: 1.0f
+			id: "2B3F044BED645260"
+			rewards: [
+				{
+					id: "512060415A9CBB46"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "3B297A4D3309E7D3"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "63006742FBF3A430"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Craft a Spell Binding Table"
+			tasks: [{
+				id: "224B8FF9C665781F"
+				item: "spell_engine:spell_binding"
+				title: "Craft a Spell Binding Table"
+				type: "item"
+			}]
+			title: "The Binding Table"
+			x: 5.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["2B3F044BED645260"]
+			description: [
+				"\"A binding table is only part of a spellworker’s study. The books around it matter too."
+				""
+				"Craft a &aBookshelf&r and place it near the &aSpell Binding Table&r. As your bindings grow more demanding, build out the library so the table has the support it needs."
+				""
+				"I recommend leaving room for more shelves. A study always seems large enough until you begin filling it.\""
+			]
+			entity_vis_size: 1.0f
+			id: "00537229840465CD"
+			rewards: [
+				{
+					id: "1C3584499584A287"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "4717E47C2D37BB0A"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "03D791797E73DD51"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:bookshelf"
+					id: "7C537229840465CD"
+					stage: "pota_scholar_bookshelf"
+					team_reward: false
+					title: "Unlocks Bookshelves in Scholar Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Build a Library for Spell Binding"
+			tasks: [{
+				id: "0BBE62844CB2A62D"
+				item: "minecraft:bookshelf"
+				title: "Craft a Bookshelf"
+				type: "item"
+			}]
+			title: "The Supporting Texts"
+			x: 5.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["32402F24A3D6CC44"]
+			description: [
+				"\"A fresh wound does not usually close on command. The right potion makes an exception."
+				""
+				"Prepare an &eAwkward Potion&r, then brew in a &6Glistering Melon Slice&r to make a &ePotion of Healing&r. It restores health immediately rather than over time, so keep one where you can reach it quickly."
+				""
+				"A remedy buried at the bottom of a pack is little comfort when both hands are occupied.\""
+			]
+			entity_vis_size: 1.0f
+			id: "66CFD39FA6812FEC"
+			rewards: [
+				{
+					id: "5B372C2CE6962CE4"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "52081B93A4F29659"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4262C3576030F641"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:potion"
+					id: "5C980AF763BFC978"
+					stage: "pota_brew_effect_healing"
+					team_reward: false
+					title: "Brewing Progress: Healing"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Brew a Potion of Healing"
+			tasks: [{
+				id: "388857E3069AB574"
+				item: {
+					Count: 1
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:healing"
+					}
+				}
+				title: "Brew a Potion of Healing"
+				type: "item"
+			}]
+			title: "Red in Reverse"
+			x: -6.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["32402F24A3D6CC44"]
+			description: [
+				"\"Some fights leave you enough time to recover, provided the enemy does not take that time away again."
+				""
+				"Brew a &6Ghast Tear&r into an &eAwkward Potion&r to make a &ePotion of Regeneration&r. Unlike instant healing, it restores health gradually while the effect lasts."
+				""
+				"I prefer it when I expect a long struggle and can stay alive long enough for the medicine to do its work.\""
+			]
+			entity_vis_size: 1.0f
+			id: "38746ACE666526A4"
+			rewards: [
+				{
+					id: "52DF964553D5D2D1"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "12940099E0B03F68"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2F40D1FF15D6D14F"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:potion"
+					id: "6BE8DCD13448A98B"
+					stage: "pota_brew_effect_regeneration"
+					team_reward: false
+					title: "Brewing Progress: Regeneration"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Brew a Potion of Regeneration"
+			tasks: [{
+				id: "3E1580A03B120EE6"
+				item: {
+					Count: 1
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:regeneration"
+					}
+				}
+				title: "Brew a Potion of Regeneration"
+				type: "item"
+			}]
+			title: "The Wound Remembers"
+			x: -7.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["32402F24A3D6CC44"]
+			description: [
+				"\"Some medicine is meant for after the danger. A &eGolden Apple&r is for the moment when the danger has not finished yet."
+				""
+				"Obtain one and keep it with emergency supplies. Its strange mixture of food and gold can restore the body while lending enough temporary protection to survive the next few blows."
+				""
+				"Do not spend it because the pack feels heavy. Carry it for the fight where ordinary food would be too slow.\""
+			]
+			entity_vis_size: 1.0f
+			id: "76970E6BFF6A9149"
+			rewards: [
+				{
+					id: "394BDAD50B1B73F6"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "2A489E693D2CE624"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "45C373C7BED589F7"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:golden_apple"
+					id: "4297EDD080DB1A79"
+					stage: "pota_healing_golden_apple"
+					team_reward: false
+					title: "Healing Progress: Golden Apple"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Obtain a Golden Apple"
+			tasks: [{
+				id: "110D677875E05910"
+				item: "minecraft:golden_apple"
+				title: "Obtain a Golden Apple"
+				type: "item"
+			}]
+			title: "The Gilded Remedy"
+			x: -9.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["76970E6BFF6A9149"]
+			description: [
+				"\"I have seen ordinary gold worked into medicine. This is something else. The &eEnchanted Golden Apple&r feels less crafted than preserved from an older age that expected people to survive impossible things."
+				""
+				"Find one and keep it as an emergency reserve. Its protection and recovery are far beyond an ordinary meal, but its scarcity makes every use a decision that should matter."
+				""
+				"If a battle is dangerous enough to justify eating one, survive long enough to make the cost worthwhile.\""
+			]
+			entity_vis_size: 1.0f
+			id: "175E313F4A95D285"
+			optional: true
+			rewards: [
+				{
+					id: "55EF72A2D5FB1B26"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "60473A24F82F1BA3"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1AC62028153B93B2"
+					table_id: 7733246273925847345L
+					type: "random"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:golden_apple"
+					id: "49CD71A31E148778"
+					stage: "pota_healing_enchanted_golden_apple"
+					team_reward: false
+					title: "Healing Progress: Enchanted Golden Apple"
+					type: "gamestage"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &5Very Hard&r | Find an Enchanted Golden Apple"
+			tasks: [{
+				id: "559A4612A370B360"
+				item: "minecraft:enchanted_golden_apple"
+				title: "Find an Enchanted Golden Apple"
+				type: "item"
+			}]
+			title: "Gold That Refuses Death"
+			x: -9.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["05752AD90C598B3C"]
+			description: [
+				"\"Victory means little if the walk home ends from a wound that should have been treated. Survival after combat deserves as much preparation as survival during it."
+				""
+				"Learn the recovery tools available here: Healing and &eRegeneration Potions&r for alchemical medicine, &eGolden Apples&r for desperate moments, and &ebandages&r for wounds that need hands-on treatment."
+				""
+				"Carry more than one answer. A body does not always have time to heal in the same way twice.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "artifacts:crystal_heart"
+			id: "32402F24A3D6CC44"
+			rewards: [
+				{
+					id: "7BB227707BAF7FE0"
+					type: "xp"
+					xp: 5
+				}
+				{
+					command: "/playerstats @s add experience 5"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "37834029888F5130"
+					silent: true
+					title: "5 LevelZ Experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Learn Potions, Food, and Bandages for Recovery"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "artifacts:crystal_heart"
+				id: "7DF58E27F9874218"
+				title: "Learn Potions, Food, and Bandages for Recovery"
+				type: "advancement"
+			}]
+			title: "Keeping the Blood Inside"
+			x: -8.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["32402F24A3D6CC44"]
+			description: [
+				"\"An ordinary regeneration draught can end before the danger does."
+				""
+				"Add &6Redstone Dust&r to a &ePotion of Regeneration&r to extend the effect. It does not make each pulse of healing stronger; it gives the body longer to recover."
+				""
+				"This is the bottle I would keep for a hard march or a fight that refuses to end quickly.\""
+			]
+			entity_vis_size: 1.0f
+			id: "5B1AC13B6DC90174"
+			optional: true
+			rewards: [
+				{
+					id: "172B481A4FFF930B"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "188A91C391B09141"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6DDF8DEF669C96FC"
+					table_id: 4223013475937780200L
+					type: "random"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:potion"
+					id: "6EC64EB790C7C1C9"
+					stage: "pota_brew_effect_regeneration"
+					team_reward: false
+					title: "Brewing Progress: Regeneration"
+					type: "gamestage"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:brewing_stand"
+					id: "4EE9B9A127A3BE25"
+					stage: "pota_brew_tech_extended"
+					team_reward: false
+					title: "Brewing Progress: Extended Potions"
+					type: "gamestage"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &6Challenging&r | Brew an Extended Potion of Regeneration"
+			tasks: [{
+				id: "2B29797035B1A48C"
+				item: {
+					Count: 1
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:long_regeneration"
+					}
+				}
+				title: "Brew an Extended Potion of Regeneration"
+				type: "item"
+			}]
+			title: "The Wound Remembers, Prolonged"
+			x: -7.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["32402F24A3D6CC44"]
+			description: [
+				"\"There are wounds that cannot wait for a slow remedy. Add &6Glowstone Dust&r to a &ePotion of Regeneration&r for a faster, stronger effect, though it will not last as long."
+				""
+				"I would save that dose for when the next few moments matter more than the rest of the march.\""
+			]
+			entity_vis_size: 1.0f
+			id: "7AB5EB7E2E241CDA"
+			optional: true
+			rewards: [
+				{
+					id: "3F3CA7E477C8F52F"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "7C6F558EF77A2F8F"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "41C171B3B0FC1754"
+					table_id: 4223013475937780200L
+					type: "random"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:potion"
+					id: "6212941B024D6EB7"
+					stage: "pota_brew_effect_regeneration"
+					team_reward: false
+					title: "Brewing Progress: Regeneration"
+					type: "gamestage"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:brewing_stand"
+					id: "30C7F512482FEE19"
+					stage: "pota_brew_tech_strong"
+					team_reward: false
+					title: "Brewing Progress: Enhanced Potions"
+					type: "gamestage"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &6Challenging&r | Brew a Strong Potion of Regeneration"
+			tasks: [{
+				id: "1F319DA7CC8F3F85"
+				item: {
+					Count: 1
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:strong_regeneration"
+					}
+				}
+				title: "Brew a Strong Potion of Regeneration"
+				type: "item"
+			}]
+			title: "The Wound Remembers, Concentrated"
+			x: -7.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["32402F24A3D6CC44"]
+			description: [
+				"\"A fallen companion cannot always reach for their own bottle. You may have to send the medicine to them."
+				""
+				"Add &6Gunpowder&r to a &ePotion of Regeneration&r to make a splash version. Throw it near the person who needs it, but watch who else is standing close enough to receive the same effect."
+				""
+				"There is little satisfaction in helping your enemy recover alongside your friends.\""
+			]
+			entity_vis_size: 1.0f
+			id: "262A5F4C14526EDD"
+			optional: true
+			rewards: [
+				{
+					id: "0446CE4097993212"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "006528105B89C1B2"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "236CA1C0E02016D5"
+					table_id: 4223013475937780200L
+					type: "random"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:potion"
+					id: "46D5443ACC2FFB85"
+					stage: "pota_brew_effect_regeneration"
+					team_reward: false
+					title: "Brewing Progress: Regeneration"
+					type: "gamestage"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:brewing_stand"
+					id: "30C8EFECD7CCD07F"
+					stage: "pota_brew_tech_splash"
+					team_reward: false
+					title: "Brewing Progress: Splash Potions"
+					type: "gamestage"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &6Challenging&r | Brew a Splash Potion of Regeneration"
+			tasks: [{
+				id: "50466C284DD15D48"
+				item: {
+					Count: 1
+					id: "minecraft:splash_potion"
+					tag: {
+						Potion: "minecraft:regeneration"
+					}
+				}
+				title: "Brew a Splash Potion of Regeneration"
+				type: "item"
+			}]
+			title: "Regeneration at a Distance"
+			x: -7.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["32402F24A3D6CC44"]
+			description: [
+				"\"Before a dangerous crossing, I would rather throw help towards my companions than wait to drag them out afterward."
+				""
+				"Add &6Gunpowder&r to an &eExtended Potion of Regeneration&r to make it throwable. Those caught by the splash receive the longer recovery effect. Aim for the people who need it.\""
+			]
+			entity_vis_size: 1.0f
+			id: "6F98BF741AE459C7"
+			optional: true
+			rewards: [
+				{
+					id: "6D4DCED038E1FADA"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "11471F8FACEEEB57"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2834B362295ED50D"
+					table_id: 4223013475937780200L
+					type: "random"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:potion"
+					id: "10F43EF38151EEFB"
+					stage: "pota_brew_effect_regeneration"
+					team_reward: false
+					title: "Brewing Progress: Regeneration"
+					type: "gamestage"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:brewing_stand"
+					id: "30F0DB76B3F22AFC"
+					stage: "pota_brew_tech_extended"
+					team_reward: false
+					title: "Brewing Progress: Extended Potions"
+					type: "gamestage"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:brewing_stand"
+					id: "5F04991E11742229"
+					stage: "pota_brew_tech_splash"
+					team_reward: false
+					title: "Brewing Progress: Splash Potions"
+					type: "gamestage"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &6Challenging&r | Brew an Extended Splash Potion of Regeneration"
+			tasks: [{
+				id: "79D7F23EF911F48A"
+				item: {
+					Count: 1
+					id: "minecraft:splash_potion"
+					tag: {
+						Potion: "minecraft:long_regeneration"
+					}
+				}
+				title: "Brew an Extended Splash Potion of Regeneration"
+				type: "item"
+			}]
+			title: "Lasting Regeneration at a Distance"
+			x: -7.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["32402F24A3D6CC44"]
+			description: [
+				"\"Add &6Gunpowder&r to a &eStrong Potion of Regeneration&r and you can send the faster, shorter-lasting recovery to a companion without stopping beside them."
+				""
+				"Land it near your allies, not the creature that hurt them. A thrown remedy makes no distinction between the two.\""
+			]
+			entity_vis_size: 1.0f
+			id: "338654044E8B87D8"
+			optional: true
+			rewards: [
+				{
+					id: "573BB44CA8B4ECEF"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "580A29D1C713CC72"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "36AF2CA7EB31C65B"
+					table_id: 4223013475937780200L
+					type: "random"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:potion"
+					id: "7300900C6EA313E9"
+					stage: "pota_brew_effect_regeneration"
+					team_reward: false
+					title: "Brewing Progress: Regeneration"
+					type: "gamestage"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:brewing_stand"
+					id: "13249269F9B784DF"
+					stage: "pota_brew_tech_strong"
+					team_reward: false
+					title: "Brewing Progress: Enhanced Potions"
+					type: "gamestage"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:brewing_stand"
+					id: "319D0BB5C655C414"
+					stage: "pota_brew_tech_splash"
+					team_reward: false
+					title: "Brewing Progress: Splash Potions"
+					type: "gamestage"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &6Challenging&r | Brew a Strong Splash Potion of Regeneration"
+			tasks: [{
+				id: "3D78B14F10B3074D"
+				item: {
+					Count: 1
+					id: "minecraft:splash_potion"
+					tag: {
+						Potion: "minecraft:strong_regeneration"
+					}
+				}
+				title: "Brew a Strong Splash Potion of Regeneration"
+				type: "item"
+			}]
+			title: "Concentrated Regeneration at a Distance"
+			x: -7.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["32402F24A3D6CC44"]
+			description: [
+				"\"I have read of a form of brewing that leaves its medicine hanging over the ground. The missing ingredient, &6Dragon’s Breath&r, lies beyond a gate I have not crossed."
+				""
+				"The method is to brew &6Dragon’s Breath&r into a splash &ePotion of Regeneration&r, making a lingering bottle. When it breaks, the cloud can grant regeneration to those who pass through it."
+				""
+				"Mind the ground you choose. A cloud meant for your companions may be just as useful to an enemy.\""
+			]
+			entity_vis_size: 1.0f
+			id: "02E62C0A03312960"
+			optional: true
+			rewards: [
+				{
+					id: "6361720E585244FB"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "4329D518A570ACF3"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "574B07AEF4A5EFEB"
+					table_id: 1056226420862435123L
+					type: "random"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:potion"
+					id: "2DC416FCB0E38D64"
+					stage: "pota_brew_effect_regeneration"
+					team_reward: false
+					title: "Brewing Progress: Regeneration"
+					type: "gamestage"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:brewing_stand"
+					id: "44D7E10A1593B570"
+					stage: "pota_brew_tech_lingering"
+					team_reward: false
+					title: "Brewing Progress: Lingering Potions"
+					type: "gamestage"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &cHard&r | Brew a Lingering Potion of Regeneration"
+			tasks: [{
+				id: "04AAB7E35E0FCA32"
+				item: {
+					Count: 1
+					id: "minecraft:lingering_potion"
+					tag: {
+						Potion: "minecraft:regeneration"
+					}
+				}
+				title: "Brew a Lingering Potion of Regeneration"
+				type: "item"
+			}]
+			title: "Regeneration in the Air"
+			x: -7.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["32402F24A3D6CC44"]
+			description: [
+				"\"If the old accounts are right, a lingering cloud can offer more than a moment of recovery."
+				""
+				"Use &6Dragon’s Breath&r with an extended splash &ePotion of Regeneration&r. The cloud itself is brief, but those who pass through carry the longer regeneration effect away."
+				""
+				"Place it where your companions can reach it without giving the same advantage to everything pursuing them.\""
+			]
+			entity_vis_size: 1.0f
+			id: "611BB999B3FEED14"
+			optional: true
+			rewards: [
+				{
+					id: "2C24788E0B776A98"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "1ED640D0603EA5D2"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "47FFCD63DC614D93"
+					table_id: 1056226420862435123L
+					type: "random"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:potion"
+					id: "4DF866E47E6B0055"
+					stage: "pota_brew_effect_regeneration"
+					team_reward: false
+					title: "Brewing Progress: Regeneration"
+					type: "gamestage"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:potion"
+					id: "111535340B67838B"
+					stage: "pota_brew_tech_extended"
+					team_reward: false
+					title: "Unlocks Extended Potion Rewards"
+					type: "gamestage"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:brewing_stand"
+					id: "75E4C4BDA306DC03"
+					stage: "pota_brew_tech_lingering"
+					team_reward: false
+					title: "Brewing Progress: Lingering Potions"
+					type: "gamestage"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &cHard&r | Brew an Extended Lingering Potion of Regeneration"
+			tasks: [{
+				id: "7C09FEE49ECEC080"
+				item: {
+					Count: 1
+					id: "minecraft:lingering_potion"
+					tag: {
+						Potion: "minecraft:long_regeneration"
+					}
+				}
+				title: "Brew an Extended Lingering Potion of Regeneration"
+				type: "item"
+			}]
+			title: "Lasting Regeneration in the Air"
+			x: -7.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["32402F24A3D6CC44"]
+			description: [
+				"\"The records describe one more use for &6Dragon’s Breath&r: mixing it with a strong splash &ePotion of Regeneration&r to leave a cloud offering faster, shorter-lived recovery."
+				""
+				"The cloud cannot tell friend from foe. Choose where it falls.\""
+			]
+			entity_vis_size: 1.0f
+			id: "46619CD59F816BA2"
+			optional: true
+			rewards: [
+				{
+					id: "7136871B79A56227"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "39D8CA686F36418A"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "13A14F6DE85A3910"
+					table_id: 1056226420862435123L
+					type: "random"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:potion"
+					id: "143E348CD6EBFE03"
+					stage: "pota_brew_effect_regeneration"
+					team_reward: false
+					title: "Unlocks Regeneration Potions in Alchemist's Crates"
+					type: "gamestage"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:brewing_stand"
+					id: "1258CA5334923FE2"
+					stage: "pota_brew_tech_strong"
+					team_reward: false
+					title: "Brewing Progress: Enhanced Potions"
+					type: "gamestage"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:brewing_stand"
+					id: "779433761BB48B7B"
+					stage: "pota_brew_tech_lingering"
+					team_reward: false
+					title: "Brewing Progress: Lingering Potions"
+					type: "gamestage"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &cHard&r | Brew a Strong Lingering Potion of Regeneration"
+			tasks: [{
+				id: "01F56B109E190BF9"
+				item: {
+					Count: 1
+					id: "minecraft:lingering_potion"
+					tag: {
+						Potion: "minecraft:strong_regeneration"
+					}
+				}
+				title: "Brew a Strong Lingering Potion of Regeneration"
+				type: "item"
+			}]
+			title: "Concentrated Regeneration in the Air"
+			x: -7.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["32402F24A3D6CC44"]
+			description: [
+				"\"Ordinary healing can leave a fighter standing but still far from safe. Add &6Glowstone Dust&r to a &ePotion of Healing&r for a larger burst of immediate recovery. There is no duration to extend or shorten; the effect happens at once."
+				""
+				"The challenge is having that stronger bottle within reach before the next blow arrives.\""
+			]
+			entity_vis_size: 1.0f
+			id: "1340BD863C0F2AB4"
+			optional: true
+			rewards: [
+				{
+					id: "775508DF34F732C0"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "555C4BE2E73F7F3B"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3896FD0B76119F9F"
+					table_id: 7953085469394052508L
+					type: "random"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:potion"
+					id: "1F7FE8FE33E6355A"
+					stage: "pota_brew_effect_healing"
+					team_reward: false
+					title: "Brewing Progress: Healing"
+					type: "gamestage"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:brewing_stand"
+					id: "420F9C394D1FFF45"
+					stage: "pota_brew_tech_strong"
+					team_reward: false
+					title: "Brewing Progress: Enhanced Potions"
+					type: "gamestage"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &eModerate&r | Brew a Strong Potion of Healing"
+			tasks: [{
+				id: "31F2015E9CA215D5"
+				item: {
+					Count: 1
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:strong_healing"
+					}
+				}
+				title: "Brew a Strong Potion of Healing"
+				type: "item"
+			}]
+			title: "Red in Reverse, Concentrated"
+			x: -6.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["32402F24A3D6CC44"]
+			description: [
+				"\"There are moments when the person who needs the medicine cannot stop to drink it."
+				""
+				"Add &6Gunpowder&r to a &ePotion of Healing&r to make a splash version. A careful throw can restore health immediately to those close to where the bottle breaks."
+				""
+				"Aim well. An enemy standing beside your friend may be helped by the same throw.\""
+			]
+			entity_vis_size: 1.0f
+			id: "08C30C8DF73912D8"
+			optional: true
+			rewards: [
+				{
+					id: "4981F11959F48369"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "5DF3B9DCC8CCCD8F"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "59FB1349C146DD84"
+					table_id: 7953085469394052508L
+					type: "random"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:potion"
+					id: "473CE47B0442778D"
+					stage: "pota_brew_effect_healing"
+					team_reward: false
+					title: "Brewing Progress: Healing"
+					type: "gamestage"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:brewing_stand"
+					id: "268010745990F046"
+					stage: "pota_brew_tech_splash"
+					team_reward: false
+					title: "Brewing Progress: Splash Potions"
+					type: "gamestage"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &eModerate&r | Brew a Splash Potion of Healing"
+			tasks: [{
+				id: "1BCB340183738E8C"
+				item: {
+					Count: 1
+					id: "minecraft:splash_potion"
+					tag: {
+						Potion: "minecraft:healing"
+					}
+				}
+				title: "Brew a Splash Potion of Healing"
+				type: "item"
+			}]
+			title: "Healing at a Distance"
+			x: -6.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["32402F24A3D6CC44"]
+			description: [
+				"\"Add &6Gunpowder&r to a &eStrong Potion of Healing&r to make its greater burst of immediate recovery throwable. Unlike regeneration, healing does not have a duration to trade away."
+				""
+				"A well-placed bottle may save someone you cannot reach in time with a bandage.\""
+			]
+			entity_vis_size: 1.0f
+			id: "2C41853A87847A05"
+			optional: true
+			rewards: [
+				{
+					id: "56988A7EC4579EC8"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "11A5459730178A28"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1E77EC0FE0C1C28B"
+					table_id: 7953085469394052508L
+					type: "random"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:potion"
+					id: "4DD2D32124AE7C7F"
+					stage: "pota_brew_effect_healing"
+					team_reward: false
+					title: "Brewing Progress: Healing"
+					type: "gamestage"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:brewing_stand"
+					id: "54497EF2398291AF"
+					stage: "pota_brew_tech_strong"
+					team_reward: false
+					title: "Brewing Progress: Enhanced Potions"
+					type: "gamestage"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:potion"
+					id: "22DE9FA09BD570EE"
+					stage: "pota_brew_tech_splash"
+					team_reward: false
+					title: "Unlocks Splash Potion Rewards"
+					type: "gamestage"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &eModerate&r | Brew a Strong Splash Potion of Healing"
+			tasks: [{
+				id: "2ED837919474189D"
+				item: {
+					Count: 1
+					id: "minecraft:splash_potion"
+					tag: {
+						Potion: "minecraft:strong_healing"
+					}
+				}
+				title: "Brew a Strong Splash Potion of Healing"
+				type: "item"
+			}]
+			title: "Concentrated Healing at a Distance"
+			x: -6.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["32402F24A3D6CC44"]
+			description: [
+				"\"The accounts of &6Dragon’s Breath&r describe more than one use for it. A healing cloud is the one that interests me most."
+				""
+				"Brew it into a splash &ePotion of Healing&r to make a lingering bottle. The cloud remains briefly, giving a pulse of healing to those who enter it rather than slowly regenerating them."
+				""
+				"It needs careful placement. Anyone crossing that patch of ground may receive the same help.\""
+			]
+			entity_vis_size: 1.0f
+			id: "4418ED7BA3411095"
+			optional: true
+			rewards: [
+				{
+					id: "09B07A4B4DE42BF1"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "170370E31445240F"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "135DAD61FACFEE23"
+					table_id: 1056226420862435123L
+					type: "random"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:potion"
+					id: "79C71517F5618A91"
+					stage: "pota_brew_effect_healing"
+					team_reward: false
+					title: "Brewing Progress: Healing"
+					type: "gamestage"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:brewing_stand"
+					id: "254454AAAFF7FD9E"
+					stage: "pota_brew_tech_lingering"
+					team_reward: false
+					title: "Brewing Progress: Lingering Potions"
+					type: "gamestage"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &cHard&r | Brew a Lingering Potion of Healing"
+			tasks: [{
+				id: "3CF1F7812B3FB64B"
+				item: {
+					Count: 1
+					id: "minecraft:lingering_potion"
+					tag: {
+						Potion: "minecraft:healing"
+					}
+				}
+				title: "Brew a Lingering Potion of Healing"
+				type: "item"
+			}]
+			title: "Healing in the Air"
+			x: -6.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["32402F24A3D6CC44"]
+			description: [
+				"\"The old instructions also describe mixing &6Dragon’s Breath&r with a strong splash &ePotion of Healing&r. Its lingering cloud grants a larger burst of immediate healing to those who enter."
+				""
+				"I would use it where companions must hold their ground, and where an enemy cannot claim the same remedy.\""
+			]
+			entity_vis_size: 1.0f
+			id: "14C8222E371EDE8E"
+			optional: true
+			rewards: [
+				{
+					id: "476B6B35DB8E5CEA"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "3FEDB47998C4E27B"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6DB335D8BDE8EA5B"
+					table_id: 1056226420862435123L
+					type: "random"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:potion"
+					id: "00CAC8247AF2ECDE"
+					stage: "pota_brew_effect_healing"
+					team_reward: false
+					title: "Unlocks Healing Potions in Alchemist's Crates"
+					type: "gamestage"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:potion"
+					id: "0D15A942023E3C7E"
+					stage: "pota_brew_tech_strong"
+					team_reward: false
+					title: "Unlocks Strong Potion Rewards"
+					type: "gamestage"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:potion"
+					id: "65F1501221E0A470"
+					stage: "pota_brew_tech_lingering"
+					team_reward: false
+					title: "Unlocks Lingering Potion Rewards"
+					type: "gamestage"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &cHard&r | Brew a Strong Lingering Potion of Healing"
+			tasks: [{
+				id: "234F6C0F7B4E408A"
+				item: {
+					Count: 1
+					id: "minecraft:lingering_potion"
+					tag: {
+						Potion: "minecraft:strong_healing"
+					}
+				}
+				title: "Brew a Strong Lingering Potion of Healing"
+				type: "item"
+			}]
+			title: "Concentrated Healing in the Air"
+			x: -6.5d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"7A292A5345301E48"
+				"29BB1C6235630D39"
+				"151108A8A4E6D959"
+				"78312F3CF3D9515E"
+				"230A24485762B60B"
+				"23F0EA82B4B57ECC"
+				"5A9D85045F5FCC88"
+				"411909941C28FDCA"
+				"778C74A683D0EFE8"
+				"082D4DF0DA897820"
+				"16673000E79526C5"
+				"4EEE2C6138778A2F"
+				"1833E2A4FFC4B92B"
+				"60EFAC032B93BE66"
+				"1AC822C8FC0FE073"
+				"6E40683D7D29E709"
+				"2B3F044BED645260"
+			]
+			description: [
+				"\"Knowing one spell is useful. Knowing how every listed working is bound turns a shelf of scattered techniques into a true magical repertoire."
+				""
+				"Bind every required spell and learn what each school asks of its caster. The goal is not to cast everything at once, but to understand enough patterns that a different problem does not require starting from ignorance."
+				""
+				"A grimoire becomes valuable when its pages offer choices. Fill yours.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:diamond"
+			id: "28AD00A9C4473443"
+			rewards: [
+				{
+					id: "09B3B270F788C920"
+					type: "xp"
+					xp: 500
+				}
+				{
+					command: "/playerstats @s add experience 500"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "3D7111CEB11B26B4"
+					silent: true
+					title: "500 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5310D37EC95C7AFC"
+					table_id: 4837476676751910490L
+					type: "choice"
+				}
+				{
+					id: "11EEC2C70F8BC61B"
+					table_id: 5302388622207896416L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "&7Difficulty: &4Extreme&r | Bind Every Spell"
+			title: "The Bound Grimoire"
+			x: 5.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7F60685403571AD7"]
+			description: [
+				"\"Death in &3Indura&r takes more than blood. Each return can thin the Spark and scatter some of what you learned along the way. I became tired of trusting every hard-won lesson to the mercy of the Stasis."
+				""
+				"A bound experience book gives those memories somewhere else to rest. Make the first one with parchment, &6Diamond&r, and &6Lapis&r, then move some of your gathered experience into it before a dangerous journey."
+				""
+				"Keep the book somewhere safe. I have lost equipment to death. Losing the knowledge needed to replace it was always worse.\""
+			]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			id: "18341E021F4B45F5"
+			optional: true
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/tellraw @s {\"text\":\"*Storing experience is wiser than carrying it into danger.*\",\"color\":\"aqua\",\"italic\":false}"
+					elevate_perms: true
+					id: "5ABA0514021ABCD3"
+					silent: true
+					type: "command"
+				}
+				{
+					id: "5DF9E788D4FB7790"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "7CB7644FD2A64660"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "79B7020E6C519286"
+					table_id: 7953085469394052508L
+					type: "random"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:bookshelf"
+					id: "1AC6691E7CA8E07C"
+					stage: "pota_scholar_xp_bottles"
+					team_reward: false
+					title: "Scholar Progress: XP Bottles"
+					type: "gamestage"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &eModerate&r | Craft an upgradable XP Book"
+			tasks: [{
+				id: "66D9099F73335E39"
+				item: "xp_storage:xp_book"
+				title: "Craft a Tier 1 XP Book"
+				type: "item"
+			}]
+			title: "Vessels of Knowledge"
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["18341E021F4B45F5"]
+			description: [
+				"\"The first experience book fills sooner than you expect once the road becomes dangerous. Reinforce it rather than carrying several weaker volumes."
+				""
+				"Work a &6Netherite Ingot&r into the binding and set &6Lapis&r through the cover. The stronger frame can hold far more of the experience you choose to store, which makes it much more useful before long expeditions."
+				""
+				"Treat it like any other valuable record. A book that protects your memories is only useful if you remember where you left it.\""
+			]
+			entity_vis_size: 1.0f
+			id: "1B5140265A822576"
+			optional: true
+			rewards: [
+				{
+					id: "6DB4A6ADB2A16D59"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "2AC37BE9586E5A34"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4A62A0305578ED03"
+					table_id: 4223013475937780200L
+					type: "random"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:bookshelf"
+					id: "4CFB715D52DE2F57"
+					stage: "pota_scholar_crystallized_lapis"
+					team_reward: false
+					title: "Scholar Progress: Crystallized Lapis"
+					type: "gamestage"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &6Challenging&r | Upgrade to a Tier 2 XP Book"
+			tasks: [{
+				id: "74B84E1706E073AA"
+				item: "xp_storage:xp_book2"
+				title: "Upgrade to a Tier 2 XP Book"
+				type: "item"
+			}]
+			title: "Deepening the Ledger of the Soul"
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1B5140265A822576"]
+			description: [
+				"\"There is one final form of the experience book, though making it asks for something far less ordinary than &6leather&r or metal."
+				""
+				"Bind a &6Nether Star&r into the reinforced volume. The star gives the book a capacity I never managed to exhaust, even after long stretches of deliberately feeding it everything I had learned."
+				""
+				"Keep such a thing secure. By the time you can make it, the experience inside may represent months of work, several deaths, and more memories than I would care to lose twice.\""
+			]
+			entity_vis_size: 1.0f
+			id: "46738E358C012667"
+			optional: true
+			rewards: [
+				{
+					id: "141C582AE61A9323"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "7C4DFF63F079A17B"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7020466644149285"
+					table_id: 1056226420862435123L
+					type: "random"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:bookshelf"
+					id: "774B18B91196F193"
+					stage: "pota_scholar_xp_mastery"
+					team_reward: false
+					title: "Scholar Progress: XP Mastery"
+					type: "gamestage"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &cHard&r | Upgrade to a Tier 3 XP Book"
+			tasks: [{
+				id: "1BBCE240FC860AFC"
+				item: "xp_storage:xp_book3"
+				title: "Upgrade to a Tier 3 XP Book"
+				type: "item"
+			}]
+			title: "The Infinite Ledger"
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7F60685403571AD7"]
+			description: [
+				"\"The old magic is not a wheel of chance here. With the right knowledge, you can focus it with a &eRunic Attunement Table&r: a place where an enchantment can be chosen and strengthened deliberately."
+				""
+				"The table asks for practised hands at the forge and a mind acquainted with arcane workings. It is only the focus; the real knowledge comes from &6Runic Tablets&r kept in nearby &eChiseled Bookshelves&r."
+				""
+				"Build the table first. The library around it comes next.\""
+				""
+				"&cRequirements: Smithing 10 to craft the table; Arcana 10 to use it.&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:enchanting_table"
+			id: "5DB986B78ED192AD"
+			rewards: [
+				{
+					id: "2EE20DFF4FFA5775"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "2580DED16D8A09F8"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Craft a Runic Attunement Table"
+			tasks: [{
+				id: "4DC1A35D7F56BBFF"
+				item: "minecraft:enchanting_table"
+				title: "Craft a Runic Attunement Table"
+				type: "item"
+			}]
+			title: "A Table for Deliberate Magic"
+			x: 8.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5DB986B78ED192AD"]
+			description: [
+				"\"The &eRunic Attunement Table&r cannot read a Tablet hidden in your pack. The runes must be placed where the table can see them."
+				""
+				"Arrange &eChiseled Bookshelves&r around the table as you would ordinary enchanting shelves, leaving the usual clear gap. Slot a &6Runic Tablet&r into a shelf, then open the table to read the enchantments it offers."
+				""
+				"Each Tablet contributes its own inscription. Add to the shelves as your library grows, and choose the workings you actually need.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:chiseled_bookshelf"
+			id: "4608ACB70A083EE3"
+			rewards: [
+				{
+					id: "7D56C2D27316355F"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "006D5EC2C13948A6"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Shelve a Runic Tablet and open the table"
+			tasks: [
+				{
+					id: "5C430335A41F5FAD"
+					item: "minecraft:chiseled_bookshelf"
+					title: "Craft a Chiseled Bookshelf"
+					type: "item"
+				}
+				{
+					advancement: "pota:industry/runic_shelve_tablet"
+					criterion: ""
+					id: "1C445F6CACA30D5D"
+					title: "Shelve a Runic Tablet, then open the table"
+					type: "advancement"
+				}
+			]
+			title: "Runes on the Shelf"
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4608ACB70A083EE3"]
+			description: [
+				"\"Once the shelves can be read, you can finally put the runes to work."
+				""
+				"Place compatible gear in the &eRunic Attunement Table&r and choose an offered enchantment from the list. Read the costs before attuning: each step requires materials, &6Lapis Lazuli&r, and ordinary experience. The &6Runic Tablet&r stays on its shelf."
+				""
+				"Begin with something you expect to keep. A well-chosen enchantment earns its place each time the weapon is drawn.\""
+				""
+				"&bGameplay: Attunement spends Minecraft Experience (green bar), not LevelZ Experience. Costs vary with the enchantment level.&r"
+			]
+			entity_vis_size: 1.0f
+			icon: {
+				Count: 1
+				id: "minecraft:iron_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "7C3BFE886BD4E013"
+			rewards: [
+				{
+					id: "2EC542C7C00987DF"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "6525ACF4CDAE06BB"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:enchanting_table"
+					id: "19C609ED0D1896BF"
+					stage: "pota_runic_first_attunement"
+					team_reward: false
+					title: "Runic Progress: First Attunement"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Complete your first Attunement"
+			tasks: [{
+				advancement: "pota:industry/runic_first_attunement"
+				criterion: ""
+				id: "35E10154F51F085F"
+				title: "Attune an enchantment onto a piece of gear"
+				type: "advancement"
+			}]
+			title: "First Attunement"
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5DB986B78ED192AD"]
+			description: [
+				"\"Not every Tablet you find will carry an enchantment you need. That does not make it worthless."
+				""
+				"Put an unwanted &6Runic Tablet&r through a &eGrindstone&r to recover &6Runic Dust&r of the same potency. The original inscription is lost in the process, but the Dust can be used to reforge another Tablet."
+				""
+				"Keep your useful runes on their shelves and turn the surplus into something you can work with.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:grindstone"
+			id: "7D7B1B3C3F7F54D2"
+			rewards: [
+				{
+					id: "481A05452D183ECC"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "0039742421F9D675"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					auto: "no_toast"
+					icon: "runic_attunement:runic_tablet_tier_1"
+					id: "2D988731CA572DA1"
+					stage: "pota_runic_dust"
+					team_reward: false
+					title: "Improves Runic Rewards in Scholar Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Grind a Runic Tablet into matching Dust"
+			tasks: [{
+				advancement: "pota:industry/runic_grind_tablet"
+				criterion: ""
+				id: "62A1380AA28EF375"
+				title: "Grind a Runic Tablet into Runic Dust"
+				type: "advancement"
+			}]
+			title: "Back to Dust"
+			x: 7.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7D7B1B3C3F7F54D2"]
+			description: [
+				"\"I have never liked throwing away a Tablet merely because the inscription was the wrong one."
+				""
+				"Take a &6Runic Tablet&r and suitable &6Runic Dust&r to an &eAnvil&r. Matching-potency Dust can change the rune within that potency; stronger Dust may improve the Tablet’s potency as part of the reforge."
+				""
+				"Check the result before taking it from the Anvil. Sometimes the right inscription is worth more than a higher rank.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:anvil"
+			id: "76896F8F25412283"
+			rewards: [
+				{
+					id: "760B810BC1F16E3F"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "591BE34CF02BBB86"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:enchanting_table"
+					id: "73013E6B3624B764"
+					stage: "pota_runic_reforged"
+					team_reward: false
+					title: "Runic Progress: Reforged"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Reforge a Runic Tablet at an Anvil"
+			tasks: [{
+				advancement: "pota:industry/runic_reforge_tablet"
+				criterion: ""
+				id: "2F4715883EC1795E"
+				title: "Reforge a Runic Tablet with Runic Dust"
+				type: "advancement"
+			}]
+			title: "Reforged"
+			x: 7.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5905E4AF71BEA62D"]
+			description: [
+				"\"A &6Latent Tablet&r carries the first stirrings of a rune. It is the most common potency and the natural beginning of a Runic library."
+				""
+				"Do not dismiss it because stronger Tablets exist. Many useful enchantments begin here, and unwanted Latent Tablets can always be reclaimed into matching Dust for reforging.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "runic_attunement:runic_tablet_tier_1"
+			id: "3EB9B45963DCD6DC"
+			rewards: [
+				{
+					id: "7A84A04DAD7E61E5"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "5D7F30D51C5A81BF"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					auto: "no_toast"
+					icon: "runic_attunement:runic_tablet_tier_1"
+					id: "10B7D5C4CAE428B8"
+					stage: "pota_runic_latent"
+					team_reward: false
+					title: "Improves Runic Rewards in Scholar Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Find a Latent Runic Tablet"
+			tasks: [{
+				id: "02DBC515B0EE40CE"
+				item: "runic_attunement:runic_tablet_tier_1"
+				title: "Find a Latent Runic Tablet"
+				type: "item"
+			}]
+			title: "Latent Power"
+			x: 9.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5905E4AF71BEA62D"]
+			description: [
+				"\"A &6Resonant Tablet&r carries a stronger inscription. It opens deeper Runic Attunements where the enchantment definition supports them."
+				""
+				"These Tablets are less common than Latent ones, but exploration and successful reforging can both move your library toward stronger work.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "runic_attunement:runic_tablet_tier_2"
+			id: "779E9E4BFC8F1680"
+			rewards: [
+				{
+					id: "590A00A01C5B6D38"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "7724E5A0736EBB25"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					auto: "no_toast"
+					icon: "runic_attunement:runic_tablet_tier_1"
+					id: "621EA2EBBFF3FBF3"
+					stage: "pota_runic_resonant"
+					team_reward: false
+					title: "Improves Runic Rewards in Scholar Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Find a Resonant Runic Tablet"
+			tasks: [{
+				id: "5BBA622CD6FE6C14"
+				item: "runic_attunement:runic_tablet_tier_2"
+				title: "Find a Resonant Runic Tablet"
+				type: "item"
+			}]
+			title: "In Resonance"
+			x: 9.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5905E4AF71BEA62D"]
+			description: [
+				"\"A &6Pristine Tablet&r is a fully refined inscription: rare, powerful, and suited to the strongest Runic work."
+				""
+				"Finding one is valuable even when its enchantment is not immediately useful. It can expand the top end of your library, or become Pristine Dust for a future reforge.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "runic_attunement:runic_tablet_tier_3"
+			id: "035FC113AF5BFA27"
+			rewards: [
+				{
+					id: "5C93504685A34FDE"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "54E6671CFA2C60C7"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					auto: "no_toast"
+					icon: "runic_attunement:runic_tablet_tier_1"
+					id: "277DB3F0A18EF8ED"
+					stage: "pota_runic_pristine"
+					team_reward: false
+					title: "Improves Runic Rewards in Scholar Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Find a Pristine Runic Tablet"
+			tasks: [{
+				id: "402CED1119E6453A"
+				item: "runic_attunement:runic_tablet_tier_3"
+				title: "Find a Pristine Runic Tablet"
+				type: "item"
+			}]
+			title: "Pristine Inscription"
+			x: 9.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["5DB986B78ED192AD"]
+			description: [
+				"\"A &6Runic Tablet&r carries an enchantment in a form that a properly prepared table can read. Each inscription also has its own potency."
+				""
+				"You will find Tablets as you explore and through other rewards. A Tablet is not spent when you use it for Attunement, so even an ordinary one can serve you through many upgrades."
+				""
+				"Find your first and keep it safe. One inscription is a beginning; the shelves will grow with you.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "runic_attunement:runic_tablet_tier_1"
+			id: "5905E4AF71BEA62D"
+			rewards: [
+				{
+					id: "2F54302EC858C4F1"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "2C93EF718783734E"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:enchanting_table"
+					id: "12F58C7109A4B574"
+					stage: "pota_runic_branch"
+					team_reward: false
+					title: "Runic Progress: Branch"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Find your first Runic Tablet"
+			tasks: [{
+				advancement: "pota:industry/runic_first_tablet"
+				criterion: ""
+				id: "166732B186F1E3A8"
+				title: "Find any configured Runic Tablet"
+				type: "advancement"
+			}]
+			title: "Written in Runes"
+			x: 9.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7C3BFE886BD4E013"]
+			description: [
+				"\"Sooner or later you may find better gear carrying none of the enchantments you worked so hard to obtain."
+				""
+				"Open the &eTransmutation&r tab of the &eRunic Attunement Table&r. Place the enchanted source and a compatible target, then choose which supported enchantments to move. The others remain on the source item, and the transfer has its own material and &aMinecraft Experience&r cost."
+				""
+				"Do not discard a good old weapon before checking what can still be carried over to the new one.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:amethyst_shard"
+			id: "111A794D574A5E82"
+			optional: true
+			rewards: [
+				{
+					id: "269CE168023CC23C"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "690012FB2C6DB6D7"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:enchanting_table"
+					id: "3B70976519F104EC"
+					stage: "pota_runic_transmutation"
+					team_reward: false
+					title: "Runic Progress: Transmutation"
+					type: "gamestage"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &cHard&r | Transmute an enchantment onto new gear"
+			tasks: [{
+				advancement: "pota:industry/runic_first_transmutation"
+				criterion: ""
+				id: "06F5AA713A51D692"
+				title: "Complete your first Runic Transmutation"
+				type: "advancement"
+			}]
+			title: "Arcane Transference"
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7C3BFE886BD4E013"]
+			description: [
+				"\"Attunement is built step by step. A first level proves the method; a maximum level proves you have carried the same rune as far as the system supports it."
+				""
+				"Keep improving one enchantment until it reaches its highest supported level. Stronger steps may require a stronger Tablet potency, more materials, more &6Lapis&r, and more raw &aMinecraft Experience&r."
+				""
+				"Perfect resonance is not a lucky roll. It is the result of finishing the work.\""
+			]
+			entity_vis_size: 1.0f
+			icon: {
+				Count: 1
+				id: "minecraft:netherite_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "65AB3867A8364E8A"
+			optional: true
+			rewards: [
+				{
+					id: "73B0B43773EB6080"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "2BE9A8187D5D3EB2"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:enchanting_table"
+					id: "1B5098E119ECBE8F"
+					stage: "pota_runic_mastery"
+					team_reward: false
+					title: "Runic Progress: Mastery"
+					type: "gamestage"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &cHard&r | Maximise one supported enchantment"
+			tasks: [{
+				advancement: "pota:industry/runic_max_attunement"
+				criterion: ""
+				id: "42E73B0027A7A598"
+				title: "Attune an enchantment to its maximum supported level"
+				type: "advancement"
+			}]
+			title: "Perfect Resonance"
+			x: 8.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["26E75C8EA0212C7E"]
+			description: [
+				"\"An &eAwkward Potion&r is only a beginning. The work becomes useful when an ingredient gives the water a purpose."
+				""
+				"Finish an ordinary &ePotion&r with a beneficial or harmful effect. The precise recipe is yours to choose. The strength of a draught may vary, but an extended formula or a thrown bottle is a different lesson."
+				""
+				"You may brew the potion or recover one from the wilds. Study what the liquid does before trusting it in a fight.\""
+				""
+				"&bAny qualifying regular effect potion counts; strong variants are accepted.&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:potion"
+			id: "101EE22A2A636ACC"
+			rewards: [
+				{
+					id: "7008A9D2406F78CE"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "03E5ACA00519298F"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "27BF4A79805BC97E"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Obtain a regular effect potion"
+			tasks: [{
+				advancement: "pota:brewing/regular"
+				criterion: ""
+				icon: "minecraft:potion"
+				id: "4C723CEAD103DD4D"
+				title: "Obtain any regular effect potion"
+				type: "advancement"
+			}]
+			title: "The First True Draught"
+			x: -2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["101EE22A2A636ACC"]
+			description: [
+				"\"When the road stretches farther than your strength, a moment of magic is rarely enough."
+				""
+				"Use &6Redstone Dust&r to draw a suitable potion’s effect out across more time. Not every formula admits the same improvement, and a longer draught is not necessarily a stronger one."
+				""
+				"Find or prepare an &eExtended Potion&r. Drinkable, splash, and lingering versions all count when their formula truly lasts longer.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:redstone"
+			id: "784FB6A592D80FD8"
+			optional: true
+			rewards: [
+				{
+					id: "06A68DDD98F51C5D"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "6EEAAF3AFABB9491"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2B86D07E501A09E2"
+					table_id: 7953085469394052508L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &eModerate&r | Obtain an extended-duration potion"
+			tasks: [{
+				advancement: "pota:brewing/extended"
+				criterion: ""
+				icon: "minecraft:redstone"
+				id: "4B7EA30423AB5179"
+				title: "Obtain an extended potion"
+				type: "advancement"
+			}]
+			title: "A Longer Measure"
+			x: -3.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["101EE22A2A636ACC"]
+			description: [
+				"\"A bottle kept in the hand helps only the one who can swallow it. Break the glass, and the mixture belongs to everyone within its reach."
+				""
+				"Introduce &6Gunpowder&r to a finished potion to prepare a &eSplash Potion&r. It can save an ally, punish an enemy, or harm both when thrown without care."
+				""
+				"Obtain any splash potion carrying a genuine effect. Its exact ingredients and duration are yours to decide.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:splash_potion"
+			id: "30FD9E528FE89918"
+			rewards: [
+				{
+					id: "2ED4A19896B16E88"
+					type: "xp"
+					xp: 75
+				}
+				{
+					command: "/playerstats @s add experience 75"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "53D2E99D10FB9C83"
+					silent: true
+					title: "75 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "154BE348F9859297"
+					table_id: 7953085469394052508L
+					type: "random"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Obtain a splash potion"
+			tasks: [{
+				advancement: "pota:brewing/splash"
+				criterion: ""
+				icon: "minecraft:splash_potion"
+				id: "7C8E8B63670E67C2"
+				title: "Obtain any splash effect potion"
+				type: "advancement"
+			}]
+			title: "Medicine at a Distance"
+			x: -2.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["30FD9E528FE89918"]
+			description: [
+				"\"Some spells are best left behind. A patch of ground, a doorway, a narrow crossing: the place itself can become part of the remedy or the trap."
+				""
+				"Combine a splash mixture with &6Dragon’s Breath&r to prepare a &eLingering Potion&r. Its cloud endures for those who cross it, friend and foe alike."
+				""
+				"Obtain any lingering potion with an active effect. A single well-placed cloud may matter more than a dozen careless throws.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:lingering_potion"
+			id: "5A31C4C7285CB164"
+			optional: true
+			rewards: [
+				{
+					id: "2E18A7791A9806DE"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "11B0057BA1F211CF"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7A6E2F960FF18AF4"
+					table_id: 1056226420862435123L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &cHard&r | Obtain a lingering potion"
+			tasks: [{
+				advancement: "pota:brewing/lingering"
+				criterion: ""
+				icon: "minecraft:lingering_potion"
+				id: "7B71CB7C702F67AF"
+				title: "Obtain any lingering effect potion"
+				type: "advancement"
+			}]
+			title: "What Remains in the Air"
+			x: -1.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["58F69A42E097D6B9"]
+			description: [
+				"\"A &aBrewing Stand&r follows known formulas. A &aGlass Cauldron&r lets you discover what different ingredients do when they are brought together."
+				""
+				"Craft or find the cauldron, set it above a suitable heat source, and fill it with water. Let the water boil before adding eligible reagents, then collect the finished mixture in a bottle. This is &dDynamic Brewing&r: the ingredients decide the outcome."
+				""
+				"Start with small experiments and write down what works. I have found that memory becomes unreliable after a few unsuccessful mixtures.\""
+				""
+				"&cCrafting requires Smithing 20; interacting with the Glass Cauldron requires Alchemy 20.&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "elixirum:glass_cauldron"
+			id: "5D0E334DADAB6448"
+			rewards: [
+				{
+					id: "737ED22D5C8DE515"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "4974BA6ECE00CF01"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "100174D8548FD83E"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Obtain a Glass Cauldron"
+			tasks: [{
+				advancement: "pota:brewing/glass_vessel"
+				criterion: ""
+				icon: "elixirum:glass_cauldron"
+				id: "6F6175DF5D794AF8"
+				title: "Obtain a Glass Cauldron"
+				type: "advancement"
+			}]
+			title: "The Glass Vessel"
+			x: 1.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5D0E334DADAB6448"]
+			description: [
+				"\"Some see a bottle and name only its colour. A trained alchemist looks closer, until the hidden composition begins to make sense."
+				""
+				"Obtain an &eAlchemist’s Eye&r and equip it as headgear when examining alchemical mixtures. It helps reveal the properties that an ordinary glance would miss."
+				""
+				"The Eye is a useful instrument, not a substitute for experimentation. A patient hand can still make a fine elixir without it.\""
+				""
+				"&cCrafting requires Smithing 20; wearing and using it requires Alchemy 20.&r"
+			]
+			entity_vis_size: 1.0f
+			icon: {
+				Count: 1
+				id: "elixirum:alchemist_eye"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "3961DE81BFEDF02F"
+			optional: true
+			rewards: [
+				{
+					id: "0710B69D2D81E8F7"
+					type: "xp"
+					xp: 75
+				}
+				{
+					command: "/playerstats @s add experience 75"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "38E54FEA188A6C1B"
+					silent: true
+					title: "75 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6DF92AAF66D809C6"
+					table_id: 7953085469394052508L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &6Challenging&r | Obtain an Alchemist’s Eye"
+			tasks: [{
+				advancement: "pota:brewing/alchemist_eye"
+				criterion: ""
+				icon: {
+					Count: 1
+					id: "elixirum:alchemist_eye"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "76380FCD40F5FE94"
+				title: "Obtain an Alchemist’s Eye"
+				type: "advancement"
+			}]
+			title: "An Alchemist’s Eye"
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5D0E334DADAB6448"]
+			description: [
+				"\"No two handfuls of ingredients need make quite the same draught. That is both the appeal and the trouble with the glass cauldron."
+				""
+				"Bring its water to a boil, add suitable reagents, and collect the finished mixture with a &6Glass Bottle&r. The &dElixir&r takes its properties from the ingredients you used."
+				""
+				"Obtain one finished elixir to begin with. You can worry about stronger and safer formulas once you know how to recognise what you made.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "elixirum:elixir"
+			id: "379446BFCB3EE0F1"
+			rewards: [
+				{
+					id: "19E98D97490CBA36"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "0635C516D46627DD"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0012BDEAA70D8701"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Obtain a custom elixir"
+			tasks: [{
+				advancement: "pota:brewing/first_elixir"
+				criterion: ""
+				icon: "elixirum:elixir"
+				id: "5F620F08D377E8AA"
+				title: "Obtain any Ars Elixirum elixir"
+				type: "advancement"
+			}]
+			title: "The First Elixir"
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5D0E334DADAB6448"]
+			description: [
+				"\"Some ingredients have useful properties that are easier to study apart from the rest of a mixture."
+				""
+				"Prepare &eHoney Solvent&r from &6Glass Bottles&r and &6Honeycomb&r. Place the solvent in an ordinary &aBrewing Stand&r with an eligible reagent to draw its properties into an &eExtract&r."
+				""
+				"Use natural and magical ingredients for this work. A sword, a tool, or a building block is not a substitute for a proper reagent.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "elixirum:honey_solvent"
+			id: "3BE77BB7EB4175BF"
+			optional: true
+			rewards: [
+				{
+					id: "7C74B8403296A097"
+					type: "xp"
+					xp: 25
+				}
+				{
+					command: "/playerstats @s add experience 25"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "0D1DC441A42C8502"
+					silent: true
+					title: "25 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2AE1A711CCEFB126"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &aEasy&r | Prepare Honey Solvent"
+			tasks: [{
+				advancement: "pota:brewing/honey_solvent"
+				criterion: ""
+				icon: "elixirum:honey_solvent"
+				id: "49D58F1135874D08"
+				title: "Obtain Honey Solvent"
+				type: "advancement"
+			}]
+			title: "Nature’s Hidden Properties"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["379446BFCB3EE0F1"]
+			description: [
+				"\"A formula written on paper promises very little. A draught taken into the body tells the truth."
+				""
+				"Drink a &dPotable Elixir&r and observe its effects. Ars Elixirum mixtures can differ in potency, risk, and composition; a pleasant colour does not promise a harmless result."
+				""
+				"Make this first test in a safe place, far from creatures and steep drops. Knowledge is better earned when its maker survives to record it.\""
+				""
+				"&bThis milestone requires drinking an elixir, not simply carrying one.&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "elixirum:elixir"
+			id: "4FC862F95A311ADA"
+			rewards: [
+				{
+					id: "65C4A7C858B57620"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "5C5E8664453920F0"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Drink a custom elixir"
+			tasks: [{
+				advancement: "pota:brewing/taste_discovery"
+				criterion: ""
+				icon: "elixirum:elixir"
+				id: "3C075CB7601A23E2"
+				title: "Drink any potable Ars Elixirum elixir"
+				type: "advancement"
+			}]
+			title: "A Taste of Discovery"
+			x: 1.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3BE77BB7EB4175BF"]
+			description: [
+				"\"The cauldron combines properties. The stand can also separate them, drawing a reagent’s hidden nature into a smaller vessel."
+				""
+				"Place &eHoney Solvent&r in the bottle slot of a &aBrewing Stand&r and add a supported ingredient. The process yields an &eExtract&r carrying essences of that reagent."
+				""
+				"An Extract can be used in further alchemical work, including neutralising selected properties in finished elixirs. Learn what you remove before you remove it.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "elixirum:extract"
+			id: "24824AB59F959A71"
+			optional: true
+			rewards: [
+				{
+					id: "4EF00C80AED1C7EE"
+					type: "xp"
+					xp: 75
+				}
+				{
+					command: "/playerstats @s add experience 75"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "1B382AF6E253B051"
+					silent: true
+					title: "75 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5464F5948455451A"
+					table_id: 7953085469394052508L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &eModerate&r | Obtain an alchemical Extract"
+			tasks: [{
+				advancement: "pota:brewing/essence_extraction"
+				criterion: ""
+				icon: "elixirum:extract"
+				id: "3354A128EA00997E"
+				title: "Obtain an alchemical Extract"
+				type: "advancement"
+			}]
+			title: "Essence Extraction"
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["379446BFCB3EE0F1"]
+			description: [
+				"\"A &6Totem of Undying&r already carries one impossible promise: that a final moment can be refused."
+				""
+				"Combine a finished &dElixir&r with a Totem of Undying to make a &eWitch Totem&r. The elixir’s composition is preserved, lending its own effects to the moment of survival."
+				""
+				"Keep it in the main hand or offhand. It cannot be worn in a Trinkets slot in Indura, and a totem is wasted in untrained hands.\""
+				""
+				"&cWitch Totems require Luck 20 to activate. All quality variants follow the same rule.&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "elixirum:witch_totem_of_undying"
+			id: "196DF86EF433291C"
+			optional: true
+			rewards: [
+				{
+					id: "0F3C818DE9675EC4"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "73A67E90A791A2F9"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "07B9FE894EA3A5A1"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &6Challenging&r | Obtain a Witch Totem"
+			tasks: [{
+				advancement: "pota:brewing/witch_totem"
+				criterion: ""
+				icon: "elixirum:witch_totem_of_undying"
+				id: "7A366D0E0D64843E"
+				title: "Obtain an Ars Elixirum Witch Totem"
+				type: "advancement"
+			}]
+			title: "Death, Distilled"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["196DF86EF433291C"]
+			description: [
+				"\"There is no rehearsal for the moment a life ends. There is only the last decision already made."
+				""
+				"When a fatal blow falls, a properly held &eWitch Totem&r may shatter in your place, restoring breath and releasing the elixir sealed inside. The mixture you chose determines what accompanies your return."
+				""
+				"Survive once through a Witch Totem. Remember that some damage cannot be bargained with, and that a careless test can cost more than the totem.\""
+				""
+				"&cLuck 20 required. Activation is detected automatically; merely possessing the item does not count.&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "elixirum:witch_totem_of_undying"
+			id: "6F6FF0F3D3BF8D15"
+			optional: true
+			rewards: [
+				{
+					id: "72141177C3BB70C7"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "0E4DB5FC001CC5C5"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0EF240C5438BD6EA"
+					table_id: 1056226420862435123L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &cHard&r | Survive death using a Witch Totem"
+			tasks: [{
+				advancement: "pota:brewing/death_defied"
+				criterion: ""
+				icon: "elixirum:witch_totem_of_undying"
+				id: "44B381BA403553A1"
+				title: "Activate a Witch Totem to survive fatal damage"
+				type: "advancement"
+			}]
+			title: "Death Defied"
+			x: 2.0d
+			y: 3.0d
+		}
+	]
+	title: "Arcane and Alchemy"
+}

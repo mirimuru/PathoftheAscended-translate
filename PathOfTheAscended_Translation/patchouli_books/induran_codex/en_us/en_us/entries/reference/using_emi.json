@@ -1,0 +1,36 @@
+{
+  "name": "Using EMI",
+  "icon": "minecraft:book",
+  "category": "patchouli:reference",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(n)EMI$() is your recipe index. Search for an item to see how it is crafted, what it is used for and which stations it belongs to.$(br2)If an expected crafting recipe is missing, look for a Smithing, cooking or other specialised process before assuming the item is unavailable."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Smithing Recipes",
+      "text": "Smithing recipes show a $(n)template$(), $(n)base item$() and $(n)addition$(). For example, diamond tools and swords require their Iron versions and an Overworld Upgrade Template.$(br2)The Equipment Upgrades entry explains why PotA uses these paths."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "If a Quest Book task shows an item, try selecting it to inspect its EMI recipe and uses. This is often the quickest way to find the correct materials.$(br2)Some quest items are obtained from exploring or defeating enemies rather than crafting.",
+      "title": "Quest Item Help"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Runic Attunement",
+      "text": "Runic Attunement is performed at the Enchanting Table, not in a crafting grid. EMI can help locate its materials, but the Attunement interface shows the actual enchantment cost and compatibility.$(br2)See $(l:patchouli:relics_power/runic_attunement)Runic Attunement$(/l)."
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "Related Chapter",
+      "entries": [
+        "patchouli:relics_power/runic_attunement"
+      ],
+      "text": "Use this chapter for the complete Runic Attunement workflow."
+    }
+  ],
+  "priority": true
+}

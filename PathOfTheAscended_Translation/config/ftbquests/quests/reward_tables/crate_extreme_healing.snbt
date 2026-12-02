@@ -1,0 +1,16 @@
+{
+	hide_tooltip: true
+	icon: "passiveregen_bandages:cloth_bandage"
+	id: "37CF17A5DA0FD9F9"
+	loot_size: 1
+	order_index: 79
+	rewards: [{
+		tags: [
+			"pota_dynamic_reward"
+			"pota_dynamic_extreme_healing"
+		]
+		type: "custom"
+	}]
+	title: "Extreme Healing Crate"
+	use_title: true
+}

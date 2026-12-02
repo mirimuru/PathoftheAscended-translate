@@ -1,0 +1,16 @@
+{
+	hide_tooltip: true
+	icon: "minecraft:string"
+	id: "08C6F45A25B8EA43"
+	loot_size: 1
+	order_index: 8
+	rewards: [{
+		tags: [
+			"pota_dynamic_reward"
+			"pota_dynamic_easy_crafting_supplies"
+		]
+		type: "custom"
+	}]
+	title: "Easy Crafter's Supplies Crate"
+	use_title: true
+}

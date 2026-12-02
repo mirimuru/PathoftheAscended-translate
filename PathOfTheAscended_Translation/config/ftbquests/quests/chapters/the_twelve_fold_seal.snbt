@@ -1,0 +1,2872 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "hexagon"
+	filename: "the_twelve_fold_seal"
+	group: "1A7DE79858E225C2"
+	hide_quest_until_deps_complete: true
+	icon: "minecraft:ender_eye"
+	id: "05B7E62A9720813F"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["54157D54CC633E77"]
+			description: [
+				"\"By the time I found the gate, I understood why it refused a simple key. The frame was waiting for proof that whoever stood before it had touched every hard lesson &3Indura&r could offer."
+				""
+				"There are twelve eyes, each shaped by a different trial. Soil and &6stone&r. Sea and harvest. Beast and blade. Brewing, mining, building, treasure, fire, blood, and the stronger horrors that rule the dark corners of this land. None can be forged cheaply. Each ritual demands material, labour, danger, and proof. Some require offerings to be surrendered; others require feats that no workbench can perform."
+				""
+				"Old records speak of the &3End&r, the &3Void&r, and the dragon waiting beyond the threshold. I cannot swear what lies there. I only know the road forward begins with the Twelve-Fold Seal. Complete the rituals and claim their eyes. Reach the gate with steady hands, or do not reach it at all.\""
+				""
+			]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			hide_until_deps_visible: false
+			icon: "minecraft:end_portal_frame"
+			id: "4821F56E03B4EDD1"
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "Twelve rituals. Twelve eyes. One final gate."
+			tasks: [{
+				id: "2219151B3BF388B5"
+				title: "End Remastered!"
+				type: "checkmark"
+			}]
+			title: "The Twelve-Fold Seal"
+			x: -2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["4821F56E03B4EDD1"]
+			description: [
+				"\"The Seal did not ask me for a pile of blocks. It asked for proof that raw matter could be given purpose: &6timber&r cut true, &6stone&r set square, &6clay&r fired hard, and &6glass&r fitted where light was needed."
+				""
+				"To forge the &eMason’s Eye&r, the ritual must be answered with the labour of builders. Raise, shape, carve, place, and finish the materials that turn a bare shelter into a lasting domain. Wood, &6stone&r, &6brick&r, &6glass&r, and the smaller fittings of a home all carry weight here."
+				""
+				"A wall built in panic keeps out one night. A wall built with care tells &3Indura&r that the hand holding the &ekey&r understands how to make something endure.\""
+			]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			icon: "minecraft:bricks"
+			id: "02965BD8F0F282CF"
+			rewards: [
+				{
+					id: "1B27F600433529DD"
+					item: "endrem:cold_eye"
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound minecraft:block.beacon.power_select master @p ~ ~ ~ 0.8 1.2"
+					elevate_perms: true
+					id: "7B7FDAE07952C857"
+					silent: true
+					type: "command"
+				}
+				{
+					id: "62F4E495F643742A"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "363EB797FBD1D961"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4FE934FA3DAE5454"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:nether_star"
+					id: "51D31B7FA797C4C3"
+					stage: "pota_mastery_architect"
+					team_reward: false
+					title: "Mastery Unlocked: Architect"
+					type: "gamestage"
+				}
+			]
+			size: 1.25d
+			subtitle: "&7Difficulty: &5Very Hard&r | Forge the Mason’s Eye by proving mastery over building, carpentry, and construction."
+			tasks: [
+				{
+					consume_items: true
+					count: 256L
+					id: "5033D44064B68E65"
+					item: "minecraft:brick"
+					title: "Gather and Sacrifice 256 Bricks"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "6BD4DF29779D583B"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "minecraft:doors"
+						}
+					}
+					title: "Craft and Sacrifice 64 of any Doors"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 256L
+					id: "1376DD2C0BF2D428"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "minecraft:stone_bricks"
+						}
+					}
+					title: "Craft and Sacrifice 256 Stone Bricks"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 128L
+					id: "2981D8DBC38D3199"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "c:fences"
+						}
+					}
+					title: "Craft and Sacrifice 128 Fences"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "2F9F7FBDB0AF5191"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "c:fence_gates"
+						}
+					}
+					title: "Craft and Sacrifice 64 Fence Gates"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 128L
+					id: "5B7407590CA4257C"
+					item: "minecraft:scaffolding"
+					title: "Craft and Sacrifice 128 Scaffolding"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 256L
+					id: "207783091AA6E5E8"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "pota:sandstone_blocks"
+						}
+					}
+					title: "Gather and Sacrifice 256 Sandstone Blocks"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 256L
+					id: "5CC25F6F8206CD3F"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "c:glass"
+						}
+					}
+					title: "Smelt and Sacrifice 256 Glass Blocks"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 256L
+					id: "7F2E173D9383289B"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "c:stones"
+						}
+					}
+					title: "Gather and Sacrifice 256 Stone Blocks"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 128L
+					id: "0F2A64CFB0125243"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "supplementaries:concrete_powders"
+						}
+					}
+					title: "Any #supplementaries:concrete_powders"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "07C55212CD373BE8"
+					item: "minecraft:chest"
+					title: "Craft and Sacrifice 64 Chests"
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "5CDC8E18C9ABDE5E"
+					item: "chunkloaders:ultimate_chunk_loader"
+					title: "Craft and Sacrifice an Ultimate Chunk Loader"
+					type: "item"
+				}
+			]
+			title: "Ritual of Mortar and Beam"
+			x: -2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4821F56E03B4EDD1"]
+			description: [
+				"\"&3The Nether&r does not welcome feet. It burns, collapses, screams, and watches from behind smoke. Every step there must be earned before the next one is trusted."
+				""
+				"To forge the &eCinder Eye&r, the ritual must be answered with the materials and victories of that furnace-realm. &6Blackstone&r, &6blaze&r heat, crimson growth, warped growth, ash, &6soul-sand&r, fortress spoil, and whatever else survives the fire all have their place."
+				""
+				"&3The Nether&r taught me that heat is not only flame. It is pressure, hunger, and the will to keep moving while the air itself tries to turn courage into panic.\""
+				""
+				"&bMore information: Induran Codex - Alloy Forgery, page 1.&r"
+			]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			icon: "minecraft:netherrack"
+			id: "50C5FFFE594A228D"
+			rewards: [
+				{
+					id: "7298BFB87022C116"
+					item: "endrem:nether_eye"
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound minecraft:block.beacon.power_select master @p ~ ~ ~ 0.8 1.2"
+					elevate_perms: true
+					id: "38C7BF5551D6C775"
+					silent: true
+					type: "command"
+				}
+				{
+					id: "5B04128C15B991A8"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "72EA59032F2E3689"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "648487A0DBF7A311"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:nether_star"
+					id: "4AD72774E8E7F499"
+					stage: "pota_mastery_nether"
+					team_reward: false
+					title: "Mastery Unlocked: Nether"
+					type: "gamestage"
+				}
+			]
+			size: 1.25d
+			subtitle: "&7Difficulty: &5Very Hard&r | Forge the Cinder Eye by proving mastery over the Nether."
+			tasks: [
+				{
+					consume_items: true
+					count: 1024L
+					id: "088093AA0F0E06E1"
+					item: "minecraft:netherrack"
+					title: "Gather and Sacrifice 1024 Netherrack"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 256L
+					id: "13B9CA28EFBDAECF"
+					item: "minecraft:blackstone"
+					title: "Gather and Sacrifice 256 Blackstone"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 256L
+					id: "2196D0403F1361BB"
+					item: "minecraft:basalt"
+					title: "Gather and Sacrifice 256 Basalt"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 256L
+					id: "4FE0433D6331CE42"
+					item: "minecraft:soul_sand"
+					title: "Gather and Sacrifice Soul Sand"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1024L
+					id: "6A3BF3F59EC70838"
+					item: "minecraft:quartz"
+					title: "Gather and Sacrifice 1024 Nether Quartz"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 256L
+					id: "7BAB8C95491DB7FD"
+					item: "minecraft:glowstone_dust"
+					title: "Gather and Sacrifice 256 Glowstone Dust"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 128L
+					id: "1691ED5DE3303954"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "minecraft:crimson_stems"
+						}
+					}
+					title: "Gather and Sacrifice 128 Crimson Stems"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 128L
+					id: "17413A4ED0950AFB"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "minecraft:warped_stems"
+						}
+					}
+					title: "Gather and Sacrifice 128 Warped Stems"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 32L
+					id: "2AF4794E046A8D29"
+					item: { Count: 32, id: "minecraft:ghast_tear" }
+					title: "Gather and Sacrifice 32 Ghast Tears"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "63A1BC895D8E82C8"
+					item: { Count: 64, id: "minecraft:magma_cream" }
+					title: "Gather and Sacrifice 64 Magma Cream"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 32L
+					id: "4633235698F901D0"
+					item: { Count: 32, id: "minecraft:ancient_debris" }
+					title: "Gather and Sacrifice 32 Ancient Debris"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 8L
+					id: "0374C7473A8B26EC"
+					item: { Count: 8, id: "minecraft:wither_skeleton_skull" }
+					title: "Gather and Sacrifice 8 Wither Skeleton Skulls"
+					type: "item"
+				}
+			]
+			title: "Ritual of Ash and Cinder"
+			x: 1.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["4821F56E03B4EDD1"]
+			description: [
+				"\"The sea hides its trials beneath a smooth face. A calm surface can cover drowned halls, hungry currents, ruined ships, and creatures that move where lungs cannot follow."
+				""
+				"To forge the &eAbyssal Eye&r, the ritual must be answered with the work of water. Fish the depths, gather from the shore and seabed, brave drowned ruins, harvest ocean materials, and learn what the tide gives only to patient hands."
+				""
+				"This eye is heavy with salt and silence. It does not honour those who merely cross water. It honours those who learn to live beside it, dive beneath it, and return with breath still in the chest.\""
+			]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			icon: "minecraft:sea_lantern"
+			id: "742D2D774BC5CD18"
+			rewards: [
+				{
+					id: "69C92C727A066ADC"
+					item: "endrem:exotic_eye"
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound minecraft:block.beacon.power_select master @p ~ ~ ~ 0.8 1.2"
+					elevate_perms: true
+					id: "31C433AF20898334"
+					silent: true
+					type: "command"
+				}
+				{
+					id: "3B5BE52BA3A4476E"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "18979B8C3AB773CB"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "182496F2B4866B94"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:nether_star"
+					id: "7FFE5613BDF25804"
+					stage: "pota_mastery_fishing"
+					team_reward: false
+					title: "Mastery Unlocked: Fishing"
+					type: "gamestage"
+				}
+			]
+			size: 1.25d
+			subtitle: "&7Difficulty: &5Very Hard&r | Forge the Abyssal Eye by proving mastery over oceans, fishing, and the sea."
+			tasks: [
+				{
+					consume_items: true
+					count: 1024L
+					id: "33FD9AAC237DEBAC"
+					item: "minecraft:kelp"
+					title: "Gather and Sacrifice 1024 Kelp"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 256L
+					id: "22314B541C42A818"
+					item: "minecraft:prismarine"
+					title: "Gather and Sacrifice 256 Prismarine Blocks"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "13707260A9C84468"
+					item: { Count: 64, id: "minecraft:sea_lantern" }
+					title: "Gather and Sacrifice 64 Sea Lanterns"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 128L
+					id: "1AA9C9E0D0266671"
+					item: "minecraft:prismarine_shard"
+					title: "Gather and Sacrifice 128 Prismarine Shards"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 128L
+					id: "3F06078DB6D434F7"
+					item: "minecraft:prismarine_crystals"
+					title: "Gather and Sacrifice 128 Prismarine Crystals"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "1A5150DF83B131A7"
+					item: { Count: 64, id: "minecraft:sponge" }
+					title: "Gather and Sacrifice 64 Sponges"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4L
+					id: "474B4CC9253E0E8F"
+					item: { Count: 4, id: "minecraft:heart_of_the_sea" }
+					title: "Gather and Sacrifice 4 Hearts of the Sea"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 32L
+					id: "5AB0AD2E9EA6E5F3"
+					item: { Count: 32, id: "minecraft:nautilus_shell" }
+					title: "Gather and Sacrifice 32 Nautilus Shells"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 256L
+					id: "607235C2C32BEA92"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "tide:fish"
+						}
+					}
+					title: "Catch and Sacrifice 256 of any Fish"
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "1E7631EF5FFAFFC5"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "tide:legendary_fish"
+						}
+					}
+					title: "Catch and Sacrifice any Legendary Fish"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4L
+					id: "684F9249CAF93EB6"
+					item: {
+						Count: 4
+						id: "minecraft:trident"
+						tag: {
+							Damage: 0
+						}
+					}
+					title: "Craft and Sacrifice 4 Tridents"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "34EA0A52113CDEB2"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "more_rpg_classes:coral_blocks"
+						}
+					}
+					title: "Gather and Sacrifice 64 Coral Blocks"
+					type: "item"
+				}
+			]
+			title: "Ritual of the Tide"
+			x: 0.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["4821F56E03B4EDD1"]
+			description: [
+				"\"I once thought timber was timber, wherever it grew. Then I travelled beyond the first forest and found trees that drank swamp water, trees that endured snow, and trunks so broad I could scarcely see around them. Every wood has its place, and the Seal expects me to know the difference."
+				""
+				"To forge the &eTerran Eye&r, the Seal asks for timber from many different trees and a wealth of saplings. Seek unfamiliar forests, learn which woods grow where, and gather enough of each to make the offering. It is a longer undertaking than cutting down the nearest grove."
+				""
+				"This eye is not born from one material. It is born from knowing that the land is never only land. It is &6root&r, bark, leaf, frost, &6clay&r, &6stone&r, and the patience to read each region by touch.\""
+			]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			icon: "minecraft:grass_block"
+			id: "02CB668EBFDC13FB"
+			rewards: [
+				{
+					id: "3065D17DFF6612E4"
+					item: "endrem:corrupted_eye"
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound minecraft:block.beacon.power_select master @p ~ ~ ~ 0.8 1.2"
+					elevate_perms: true
+					id: "207282EB1F5FFB50"
+					silent: true
+					type: "command"
+				}
+				{
+					id: "0C4F41A9A8CA7085"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "62461AC66CF2E38B"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3476C0C6A76BEADC"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:nether_star"
+					id: "33313E75D615DFC7"
+					stage: "pota_mastery_farming"
+					team_reward: false
+					title: "Mastery Unlocked: Farming"
+					type: "gamestage"
+				}
+			]
+			size: 1.25d
+			subtitle: "&7Difficulty: &5Very Hard&r | Forge the Terran Eye by proving mastery over the living surface of Indura."
+			tasks: [
+				{
+					consume_items: true
+					count: 256L
+					id: "3E6FF55BC487F973"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "minecraft:oak_logs"
+						}
+					}
+					title: "Gather and Sacrifice 256 Oak Logs"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 256L
+					id: "63CF219BE2C3E55C"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "minecraft:birch_logs"
+						}
+					}
+					title: "Gather and Sacrifice 256 Birch Logs"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 256L
+					id: "496CA770C440B647"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "minecraft:jungle_logs"
+						}
+					}
+					title: "Gather and Sacrifice 256 Jungle Logs"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 256L
+					id: "2020A1A8A14528D1"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "minecraft:mangrove_logs"
+						}
+					}
+					title: "Gather and Sacrifice 256 Mangrove Logs"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 256L
+					id: "2A0E8E539C174D6C"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "minecraft:acacia_logs"
+						}
+					}
+					title: "Gather and Sacrifice 256 Acacia Logs"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 256L
+					id: "39BAA5C2BA2F8331"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "minecraft:cherry_logs"
+						}
+					}
+					title: "Gather and Sacrifice 256 Cherry Logs"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 256L
+					id: "30F0E16BD5B58D51"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "regions_unexplored:willow_logs"
+						}
+					}
+					title: "Gather and Sacrifice 256 Willow Logs"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 256L
+					id: "4B9D788C562A14CA"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "regions_unexplored:baobab_logs"
+						}
+					}
+					title: "Gather and Sacrifice 256 Baobab Logs"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 256L
+					id: "0AC6CD2D30F90DA0"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "regions_unexplored:palm_logs"
+						}
+					}
+					title: "Gather and Sacrifice 256 Palm Logs"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 256L
+					id: "5A520D5EE5190AD1"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "regions_unexplored:redwood_logs"
+						}
+					}
+					title: "Gather and Sacrifice 256 Redwood Logs"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 256L
+					id: "57A8D8018EAA0774"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "regions_unexplored:maple_logs"
+						}
+					}
+					title: "Gather and Sacrifice 256 Maple Logs"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 256L
+					id: "3E5D9C48CDE54D37"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "regions_unexplored:pine_logs"
+						}
+					}
+					title: "Gather and Sacrifice 256 Pine Logs"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 256L
+					id: "31360799E0979FDC"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "minecraft:saplings"
+						}
+					}
+					title: "Gather and Sacrifice 256 Saplings"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 256L
+					id: "0DBF44E982DBD7C3"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "minecraft:flowers"
+						}
+					}
+					title: "Gather and Sacrifice 256 Flowers"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 256L
+					id: "04F83DF453390A0F"
+					item: "minecraft:moss_block"
+					title: "Gather and Sacrifice 256 Moss Blocks"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 256L
+					id: "752C5C950AD1B1AB"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "minecraft:leaves"
+						}
+					}
+					title: "Gather and Sacrifice 256 Leaves"
+					type: "item"
+				}
+			]
+			title: "Ritual of Root and Stone"
+			x: -0.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4821F56E03B4EDD1"]
+			description: [
+				"\"Alchemy is not guesswork poured into a bottle. It is heat, timing, clean &6glass&r, measured dust, crushed &6root&r, venom tamed, and the sense to stop before a useful draught becomes poison."
+				""
+				"To forge the &eAlchemical Eye&r, the ritual must be answered with brewed mixtures, reagents, catalysts, &ebandages&r, and the &etools&r of careful preparation. Strength, sight, healing, speed, breath, and stranger effects all leave traces the Seal can read."
+				""
+				"A blade solves what stands close. A bottle solves what the blade cannot reach in time. This ritual asks whether the hand knows the difference.\""
+			]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			icon: "minecraft:brewing_stand"
+			id: "1885DE55AC1FBB33"
+			rewards: [
+				{
+					id: "3470E8FAB00D8256"
+					item: "endrem:evil_eye"
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound minecraft:block.beacon.power_select master @p ~ ~ ~ 0.8 1.2"
+					elevate_perms: true
+					id: "51E7B16A8AFF287D"
+					silent: true
+					type: "command"
+				}
+				{
+					id: "4D7736070645A82B"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "6B142CAA3DBD4AA2"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "71DDBC8675A92789"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:nether_star"
+					id: "752C7358D1674BDF"
+					stage: "pota_mastery_brewing"
+					team_reward: false
+					title: "Mastery Unlocked: Brewing"
+					type: "gamestage"
+				}
+			]
+			size: 1.25d
+			subtitle: "&7Difficulty: &5Very Hard&r | Forge the Alchemical Eye by proving mastery over brewing and volatile mixtures."
+			tasks: [
+				{
+					consume_items: true
+					count: 256L
+					icon: "minecraft:blaze_powder"
+					id: "5C628D5C590EDBDF"
+					item: "minecraft:blaze_powder"
+					title: "Gather and Sacrifice 256 Blaze Powder"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 256L
+					id: "6BFF8ED051AAB512"
+					item: "minecraft:nether_wart"
+					title: "Harvest and Sacrifice 256 Nether Wart"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16L
+					id: "4DAC43359CD0C3B4"
+					item: {
+						Count: 16
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:strong_swiftness"
+						}
+					}
+					title: "Brew and Sacrifice 16 Potions of Swiftness II"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16L
+					id: "0AB5886A841EA484"
+					item: {
+						Count: 16
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:long_water_breathing"
+						}
+					}
+					title: "Brew and Sacrifice 16 Potions of Water Breathing"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16L
+					id: "3447F361BBDA69FF"
+					item: {
+						Count: 16
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:long_invisibility"
+						}
+					}
+					title: "Brew and Sacrifice 16 Potions of Invisibility"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16L
+					id: "09CA81A902624F6B"
+					item: {
+						Count: 16
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:strong_healing"
+						}
+					}
+					title: "Brew and Sacrifice 16 Potions of Healing II"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16L
+					id: "0851C570A1DB27E9"
+					item: {
+						Count: 16
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:strong_regeneration"
+						}
+					}
+					title: "Brew and Sacrifice 16 Potions of Regeneration II"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16L
+					id: "7340BDA3C85F9D9D"
+					item: {
+						Count: 16
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:strong_strength"
+						}
+					}
+					title: "Brew and Sacrifice 16 Potions of Strength II"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "32E529AA8296A385"
+					item: { Count: 64, id: "passiveregen_bandages:golden_bandage" }
+					title: "Craft and Sacrifice 64 Golden Bandages"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16L
+					id: "0977E71AD3E74DC0"
+					item: { Count: 16, id: "minecraft:cauldron" }
+					title: "Craft and Sacrifice 16 Cauldrons"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 8L
+					id: "51F392D9099391FF"
+					item: { Count: 8, id: "minecraft:brewing_stand" }
+					title: "Craft and Sacrifice 8 Brewing Stands"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 256L
+					id: "7E19D5DA03231092"
+					item: "minecraft:glass_bottle"
+					title: "Craft and Sacrifice 256 Glass Bottles"
+					type: "item"
+				}
+			]
+			title: "Ritual of Reagent"
+			x: -0.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4821F56E03B4EDD1"]
+			description: [
+				"\"The lesser trials teach skill. The tyrants teach cost. Each great foe I faced had already bent part of &3Indura&r around itself: rot, flame, void, frost, chaos, hunger, and old command turned cruel."
+				""
+				"To forge the &eTyrannical Eye&r, defeat the lords and heralds named in the trial, then offer the souls and relics it requires. Each encounter is its own danger. The souls of fallen champions, the thorns of the Void Blossom, and the Blazing Eye are all offerings to the same ritual. None will open a socket in that gate by itself."
+				""
+				"This eye carries the weight of every throne brought low. Hold it carefully. Victory over a tyrant can still leave blood on the hand.\""
+			]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			icon: {
+				Count: 1
+				id: "soulsweapons:chaos_crown"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "2339499D4F15D8A3"
+			rewards: [
+				{
+					id: "11F71FE2DDA3B515"
+					item: "endrem:cursed_eye"
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound minecraft:block.beacon.power_select master @p ~ ~ ~ 0.8 1.2"
+					elevate_perms: true
+					id: "63D7B916AF7D8342"
+					silent: true
+					type: "command"
+				}
+				{
+					id: "55FE294191DCB4A7"
+					type: "xp"
+					xp: 500
+				}
+				{
+					command: "/playerstats @s add experience 500"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "575E9C615083EC43"
+					silent: true
+					title: "500 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "318287199A4E0039"
+					table_id: 4837476676751910490L
+					type: "choice"
+				}
+			]
+			size: 1.25d
+			subtitle: "&7Difficulty: &4Extreme&r | Forge the Tyrannical Eye by proving mastery over Indura’s greatest heralds."
+			tasks: [
+				{
+					consume_items: true
+					id: "6D80DA94AAEABF83"
+					item: "soulsweapons:lord_soul_red"
+					title: "Defeat the Decaying King and Sacrifice its Soul"
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "7828D62FC92B7FE7"
+					item: "soulsweapons:lord_soul_dark"
+					title: "Defeat the Old Champion and his Shade and Sacrifice its Soul"
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "341CA5EDFE1A293E"
+					item: "soulsweapons:lord_soul_white"
+					title: "Defeat the Fallen Icon and Sacrifice its Soul"
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "7584B56CE08B0618"
+					item: "soulsweapons:lord_soul_day_stalker"
+					title: "Defeat the Day Stalker and Sacrifice its Soul"
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "57A0229516BB44C8"
+					item: "soulsweapons:lord_soul_night_prowler"
+					title: "Defeat the Night Prowler and Sacrifice its Soul"
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "685F8A253DF4EAF7"
+					item: "soulsweapons:lord_soul_void"
+					title: "Defeat the Wither and Sacrifice its Soul"
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "59C22B62F6026D1C"
+					item: "soulsweapons:lord_soul_rose"
+					title: "Defeat the Returning Knight and Sacrifice its Soul"
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "21FC2D0100216651"
+					item: "bosses_of_mass_destruction:void_thorn"
+					title: "Defeat the Void Blossom and Sacrifice a Void Thorn"
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "64C982E97A342C3D"
+					item: "bosses_of_mass_destruction:blazing_eye"
+					title: "Defeat the Nether Gauntlet and Sacrifice the Blazing Eye"
+					type: "item"
+				}
+				{
+					entity: "minecraft:warden"
+					entity_use_tag: false
+					entity_vis_cycle_seconds: 0.0f
+					entity_vis_enabled: false
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_slim_arms: false
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_tag_cycle_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					icon: "minecraft:sculk"
+					id: "5DD2754A5860E8ED"
+					title: "Defeat the Warden of the Deep Dark"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "Ritual of Fallen Crowns"
+			x: 0.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["4821F56E03B4EDD1"]
+			description: [
+				"\"The ground keeps its wealth behind weight, darkness, and danger. Ore does not come willingly. It must be found by sound, shape, colour, and the stubborn swing of a &etool&r strong enough to bite into the rock."
+				""
+				"To forge the &eSubterranean Eye&r, the ritual must be answered with metals, ores, &6stone&r, &6gems&r, and the labour of the mine. Dig deep. Bring light. Learn which veins are worth following and which tunnels should be sealed behind the back."
+				""
+				"The eye forms only after the dark has been worked honestly. Not robbed in haste, but carved, smelted, sorted, and understood.\""
+				""
+				"&bMore information: Induran Codex - LevelZ Disciplines, page 7 (Smithing & Mining).&r"
+			]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			icon: "minecraft:cobblestone"
+			id: "5F26AC79739F7B25"
+			rewards: [
+				{
+					id: "0AEE8D305F246CF6"
+					item: "endrem:lost_eye"
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound minecraft:block.beacon.power_select master @p ~ ~ ~ 0.8 1.2"
+					elevate_perms: true
+					id: "77322729CCDD4390"
+					silent: true
+					type: "command"
+				}
+				{
+					id: "3ADCF842874EE562"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "6F2AEB1734A5ACFE"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0DDB9AF90D538D01"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:nether_star"
+					id: "20CA6500800BD0C3"
+					stage: "pota_mastery_mineral"
+					team_reward: false
+					title: "Mastery Unlocked: Mineral"
+					type: "gamestage"
+				}
+			]
+			size: 1.25d
+			subtitle: "&7Difficulty: &5Very Hard&r | Forge the Subterranean Eye by proving mastery over mining and the dark below."
+			tasks: [
+				{
+					consume_items: true
+					count: 1024L
+					id: "090447758ADE8922"
+					item: "minecraft:coal"
+					title: "Mine and Sacrifice 1024 Coal"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1024L
+					id: "1D05784C992E93DA"
+					item: "minecraft:raw_iron"
+					title: "Mine and Sacrifice 1024 Raw Iron"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1024L
+					id: "554ADE37EBE19B85"
+					item: "minecraft:raw_copper"
+					title: "Mine and Sacrifice 1024 Raw Copper"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 512L
+					id: "25FECAA54449A904"
+					item: "minecraft:raw_gold"
+					title: "Mine and Sacrifice 512 Raw Gold"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1024L
+					id: "196BA6EF04F56AC3"
+					item: "minecraft:redstone"
+					title: "Mine and Sacrifice 1024 Redstone Dust"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 512L
+					id: "4FD15188C69F52C7"
+					item: "minecraft:cobblestone"
+					title: "Mine and Sacrifice 512 Cobblestone"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 512L
+					id: "7DDC3FAFCAC8FC11"
+					item: "minecraft:deepslate"
+					title: "Mine and Sacrifice 512 Deepslate"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 512L
+					id: "41D12FEA5A6C4472"
+					item: "minecraft:tuff"
+					title: "Mine and Sacrifice 512 Tuff"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 512L
+					id: "590ADB86B61D15AA"
+					item: "minecraft:gravel"
+					title: "Mine and Sacrifice 512 Gravel"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "56E14B9D1569D563"
+					item: { Count: 64, id: "minecraft:obsidian" }
+					title: "Mine and Sacrifice 64 Obsidian"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 256L
+					id: "59360E1A548753AF"
+					item: "minecraft:diorite"
+					title: "Mine and Sacrifice 256 Diorite"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 256L
+					id: "35951812B2321733"
+					item: "minecraft:granite"
+					title: "Mine and Sacrifice 256 Granite"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 256L
+					id: "27D4568BBC6EF1A7"
+					item: "minecraft:andesite"
+					title: "Mine and Sacrifice 256 Andesite"
+					type: "item"
+				}
+			]
+			title: "Ritual of the Deep Vein"
+			x: -4.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["4821F56E03B4EDD1"]
+			description: [
+				"\"Not every creature is an enemy. Some flee. Some graze. Some watch from the trees and decide whether the hand offered means food, danger, or friendship."
+				""
+				"To forge the &eBestial Eye&r, the ritual must be answered with the work of beasts. Tame what can be tamed, discover what shares the wilds, gather &6hide&r, &6feather&r, &6wool&r, &6milk&r, &6eggs&r, and other gifts, and learn which creatures should be hunted and which should be kept alive."
+				""
+				"This eye is warm when it forms. It remembers breath, fur, hoof, claw, wing, and the old bargain between survival and the animals that make it possible.\""
+				""
+				"&bMore information: Induran Codex - Animal Materials, page 2 (Raw Hide).&r"
+			]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			icon: "minecraft:leather"
+			id: "33E8578FD39C5808"
+			rewards: [
+				{
+					id: "2157D0F76CAC2034"
+					item: "endrem:guardian_eye"
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound minecraft:block.beacon.power_select master @p ~ ~ ~ 0.8 1.2"
+					elevate_perms: true
+					id: "3A9CD92A0A050A32"
+					silent: true
+					type: "command"
+				}
+				{
+					id: "33C01FE1783A871E"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "57047B2054102209"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "61F394FF96C4BB2F"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:nether_star"
+					id: "7D97ADE4F4695B55"
+					stage: "pota_mastery_crafting"
+					team_reward: false
+					title: "Mastery Unlocked: Crafting"
+					type: "gamestage"
+				}
+			]
+			size: 1.25d
+			subtitle: "&7Difficulty: &5Very Hard&r | Forge the Bestial Eye by proving mastery over the beasts of Indura."
+			tasks: [
+				{
+					consume_items: true
+					count: 512L
+					id: "46952F49BEC5913C"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "c:foods/raw_meat"
+						}
+					}
+					title: "Gather and Sacrifice 512 Raw Meat"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 128L
+					id: "0B957FD7483EB20B"
+					item: "minecraft:feather"
+					title: "Gather and Sacrifice 128 Feathers"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "31D6594A220528F5"
+					item: { Count: 64, id: "minecraft:rabbit_hide" }
+					title: "Gather and Sacrifice 64 Rabbit Hide"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 256L
+					id: "31E9BD69AE121AA1"
+					item: "minecraft:leather"
+					title: "Gather and Sacrifice 256 Leather"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 256L
+					id: "469138C1411A3961"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "minecraft:wool"
+						}
+					}
+					title: "Gather and Sacrifice 256 Wool"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "066FCCC26E64F3E2"
+					item: { Count: 64, id: "minecraft:lead" }
+					title: "Craft and Sacrifice 64 Leads"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16L
+					id: "3CE2548C0F1CDAC3"
+					item: { Count: 16, id: "minecraft:saddle" }
+					title: "Craft and Sacrifice 16 Saddles"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 128L
+					id: "6B999136F1875967"
+					item: "minecraft:ink_sac"
+					title: "Gather and Sacrifice 128 Ink Sacs"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "6C626A7DCC6B29FA"
+					item: { Count: 64, id: "minecraft:scute" }
+					title: "Gather and Sacrifice 64 Scute"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16L
+					id: "3C8D5C6478D8685F"
+					item: { Count: 16, id: "minecraft:rabbit_foot" }
+					title: "Gather and Sacrifice 16 Rabbit's Feet"
+					type: "item"
+				}
+				{
+					advancement: "minecraft:husbandry/tame_an_animal"
+					criterion: ""
+					icon: "artifacts:crystal_heart"
+					id: "1FF1568C83307D88"
+					title: "Tame a Wild Animal"
+					type: "advancement"
+				}
+				{
+					advancement: "minecraft:husbandry/breed_an_animal"
+					criterion: ""
+					icon: "minecraft:wheat"
+					id: "33532C39F946A085"
+					title: "Breed two Animals"
+					type: "advancement"
+				}
+			]
+			title: "Ritual of Hide and Breath"
+			x: -2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4821F56E03B4EDD1"]
+			description: [
+				"\"A &6gem&r is not only wealth. It is pressure made visible, colour trapped in &6stone&r, a hard memory of what the deep has endured."
+				""
+				"To forge the &eJeweller’s Eye&r, the ritual must be answered with rare &6stones&r, precious metals, valuable fragments, and materials too fine to be treated like common rubble. Find them in the deep, gather what the trial demands, and prove they were earned rather than merely hoarded."
+				""
+				"The Seal does not care for greed. It cares for discernment. A fool sees shine and clutches. A wiser hand learns what each precious thing can become.\""
+			]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			icon: "minecraft:diamond"
+			id: "5FAD82C682D9C7E2"
+			rewards: [
+				{
+					id: "1726BDFB7F86DD66"
+					item: "endrem:magical_eye"
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound minecraft:block.beacon.power_select master @p ~ ~ ~ 0.8 1.2"
+					elevate_perms: true
+					id: "001F9AE59E4526D7"
+					silent: true
+					type: "command"
+				}
+				{
+					id: "0250FEF2B837A353"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "606ACFC36A8EAD8E"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1EC7297770C7D6B8"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:nether_star"
+					id: "1CC02CA7CD5C8745"
+					stage: "pota_mastery_gemologist"
+					team_reward: false
+					title: "Mastery Unlocked: Gemologist"
+					type: "gamestage"
+				}
+			]
+			size: 1.25d
+			subtitle: "&7Difficulty: &5Very Hard&r | Forge the Jeweller’s Eye by proving mastery over gems, valuables, and rare materials."
+			tasks: [
+				{
+					consume_items: true
+					count: 128L
+					id: "47E8A4036EDC2F51"
+					item: "minecraft:diamond"
+					title: "Mine and Sacrifice 128 Diamonds"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 128L
+					id: "49C43589B6CEB931"
+					item: "minecraft:emerald"
+					title: "Mine and Sacrifice 128 Emeralds"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 128L
+					id: "67305C2B1C013655"
+					item: "minecraft:amethyst_shard"
+					title: "Mine and Sacrifice 128 Amethyst Shards"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "43EA19937A61C5AB"
+					item: "minecraft:lapis_block"
+					title: "Craft and Sacrifice 64 Lapis Blocks"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "6D793C094D45AEB6"
+					item: { Count: 64, id: "soulsweapons:moonstone" }
+					title: "Mine and Sacrifice 64 Moonstone"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "689772BD354B9DA2"
+					item: { Count: 64, id: "soulsweapons:verglas" }
+					title: "Mine and Sacrifice 64 Verglas"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16L
+					id: "0511B89664E03E5A"
+					item: { Count: 16, id: "jewelry:ruby" }
+					title: "Mine and Sacrifice 16 Rubies"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16L
+					id: "42B6BF6CB151D007"
+					item: { Count: 16, id: "jewelry:topaz" }
+					title: "Mine and Sacrifice 16 Topaz"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16L
+					id: "5B60E025F91B4AAD"
+					item: { Count: 16, id: "jewelry:citrine" }
+					title: "Mine and Sacrifice 16 Citrine"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16L
+					id: "015CBB5264138100"
+					item: { Count: 16, id: "jewelry:jade" }
+					title: "Mine and Sacrifice 16 Jade"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16L
+					id: "5BB7F067794AD12A"
+					item: { Count: 16, id: "jewelry:sapphire" }
+					title: "Mine and Sacrifice 16 Sapphire"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16L
+					id: "7FD405310912BF93"
+					item: { Count: 16, id: "jewelry:tanzanite" }
+					title: "Mine and Sacrifice 16 Tanzanite"
+					type: "item"
+				}
+			]
+			title: "Ritual of Cut Light"
+			x: -3.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4821F56E03B4EDD1"]
+			description: [
+				"\"There is a kind of knowledge that only lives in the wrist, the shoulders, the breath, and the bruise left after a hard strike lands. Books can describe battle. They cannot survive it for you."
+				""
+				"To forge the &eMartial Eye&r, the Seal demands proof earned in combat. Face the dead, the spiders, the raiders, the guardians of the sea, and the more dangerous creatures that gather in the dark. This is no test of how many weapons you own. It measures how many fights you have survived."
+				""
+				"This eye is not a reward for cruelty. It is proof of discipline: knowing when to strike, when to guard, when to retreat, and when to stand even after the body begs to fall.\""
+			]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "0B2B5B4CD500AD8B"
+			rewards: [
+				{
+					id: "3CAF2BFFE6F721F4"
+					item: "endrem:wither_eye"
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound minecraft:block.beacon.power_select master @p ~ ~ ~ 0.8 1.2"
+					elevate_perms: true
+					id: "1594611F0B725DB2"
+					silent: true
+					type: "command"
+				}
+				{
+					id: "18CC158E3CAE79DC"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "6CBB6C584DBF6749"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6AA866F23C863E87"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:nether_star"
+					id: "360FCA44C17D1A97"
+					stage: "pota_mastery_reforger"
+					team_reward: false
+					title: "Mastery Unlocked: Reforger"
+					type: "gamestage"
+				}
+			]
+			size: 1.25d
+			subtitle: "&7Difficulty: &5Very Hard&r | Forge the Martial Eye by proving mastery over combat, weapons, and armour."
+			tasks: [
+				{
+					entity: "minecraft:zombie"
+					entity_use_tag: false
+					entity_vis_cycle_seconds: 0.0f
+					entity_vis_enabled: true
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_slim_arms: false
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_tag_cycle_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: true
+					entity_vis_walk_mode: "USE_GLOBAL"
+					id: "2E02C70B7188DE67"
+					title: "Slay 300 Zombies"
+					type: "kill"
+					value: 300L
+				}
+				{
+					entity: "minecraft:skeleton"
+					entity_use_tag: false
+					entity_vis_cycle_seconds: 0.0f
+					entity_vis_enabled: true
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_slim_arms: false
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_tag_cycle_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					id: "27CC89C421CE7807"
+					title: "Slay 300 Skeletons"
+					type: "kill"
+					value: 300L
+				}
+				{
+					entity: "minecraft:creeper"
+					entity_use_tag: false
+					entity_vis_cycle_seconds: 0.0f
+					entity_vis_enabled: true
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_slim_arms: false
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_tag_cycle_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					id: "00FC1E83AE4AE0D2"
+					title: "Slay 300 Creepers"
+					type: "kill"
+					value: 300L
+				}
+				{
+					entity: "minecraft:spider"
+					entity_use_tag: false
+					entity_vis_cycle_seconds: 0.0f
+					entity_vis_enabled: true
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_slim_arms: false
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_tag_cycle_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					id: "317E9D49C2FBB476"
+					title: "Slay 300 Spiders"
+					type: "kill"
+					value: 300L
+				}
+				{
+					entity: "minecraft:cave_spider"
+					entity_use_tag: false
+					entity_vis_cycle_seconds: 0.0f
+					entity_vis_enabled: true
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_slim_arms: false
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_tag_cycle_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					id: "443285C00C328049"
+					title: "Slay 300 Cave Spiders"
+					type: "kill"
+					value: 300L
+				}
+				{
+					entity: "minecraft:pillager"
+					entity_use_tag: false
+					entity_vis_cycle_seconds: 0.0f
+					entity_vis_enabled: true
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_slim_arms: false
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_tag_cycle_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					id: "763EDBA19E6E1161"
+					title: "Slay 200 Pillagers"
+					type: "kill"
+					value: 200L
+				}
+				{
+					entity: "minecraft:zombified_piglin"
+					entity_use_tag: false
+					entity_vis_cycle_seconds: 0.0f
+					entity_vis_enabled: true
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_slim_arms: false
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_tag_cycle_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					id: "4070067C037CA606"
+					title: "Slay 200 Zombie Piglins"
+					type: "kill"
+					value: 200L
+				}
+				{
+					entity: "minecraft:slime"
+					entity_use_tag: false
+					entity_vis_cycle_seconds: 0.0f
+					entity_vis_enabled: true
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_slim_arms: false
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_tag_cycle_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					id: "69B8E615BE086293"
+					title: "Slay 100 Slimes"
+					type: "kill"
+					value: 100L
+				}
+				{
+					entity: "minecraft:guardian"
+					entity_use_tag: false
+					entity_vis_cycle_seconds: 0.0f
+					entity_vis_enabled: true
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_slim_arms: false
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_tag_cycle_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					id: "6EEB4946AD69F5BC"
+					title: "Slay 100 Guardians"
+					type: "kill"
+					value: 100L
+				}
+				{
+					entity: "minecraft:magma_cube"
+					entity_use_tag: false
+					entity_vis_cycle_seconds: 0.0f
+					entity_vis_enabled: true
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_slim_arms: false
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_tag_cycle_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					id: "0470FB2DD41A354F"
+					title: "Slay 100 Magma Cubes"
+					type: "kill"
+					value: 100L
+				}
+				{
+					entity: "minecraft:wither_skeleton"
+					entity_use_tag: false
+					entity_vis_cycle_seconds: 0.0f
+					entity_vis_enabled: true
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_slim_arms: false
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_tag_cycle_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					id: "7C0373520C33F77D"
+					title: "Slay 100 Wither Skeletons"
+					type: "kill"
+					value: 100L
+				}
+				{
+					entity: "soulsweapons:evil_forlorn"
+					entity_use_tag: false
+					entity_vis_cycle_seconds: 0.0f
+					entity_vis_enabled: true
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_slim_arms: false
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_tag_cycle_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					id: "22780BE1556B1D59"
+					title: "Slay 100 Invading Forlorn"
+					type: "kill"
+					value: 100L
+				}
+				{
+					entity: "minecraft:drowned"
+					entity_use_tag: false
+					entity_vis_cycle_seconds: 0.0f
+					entity_vis_enabled: true
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_slim_arms: false
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_tag_cycle_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					id: "41CFAFDD028C8290"
+					title: "Slay 50 Drowned"
+					type: "kill"
+					value: 50L
+				}
+				{
+					entity: "minecraft:enderman"
+					entity_use_tag: false
+					entity_vis_cycle_seconds: 0.0f
+					entity_vis_enabled: true
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_slim_arms: false
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_tag_cycle_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					id: "53F0C0D2B89CEE19"
+					title: "Slay 50 Endermen"
+					type: "kill"
+					value: 50L
+				}
+				{
+					entity: "minecraft:ghast"
+					entity_use_tag: false
+					entity_vis_cycle_seconds: 0.0f
+					entity_vis_enabled: true
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_slim_arms: false
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_tag_cycle_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					id: "08387CF2277DE152"
+					title: "Slay 25 Ghasts"
+					type: "kill"
+					value: 25L
+				}
+				{
+					entity: "soulsweapons:withered_demon"
+					entity_use_tag: false
+					entity_vis_cycle_seconds: 0.0f
+					entity_vis_enabled: true
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_slim_arms: false
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_tag_cycle_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					id: "54A8FFE58B569865"
+					title: "Slay 25 Withered Demons"
+					type: "kill"
+					value: 25L
+				}
+			]
+			title: "Ritual of Steel and Blood"
+			x: -4.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["4821F56E03B4EDD1"]
+			description: [
+				"\"Some things in &3Indura&r do not share the wilds. They stalk, swarm, ambush, poison, burn, and tear because that is the shape their hunger takes."
+				""
+				"To forge the &eWarped Eye&r, gather what hostile creatures leave behind: bones, rotten flesh, string, eyes, and rarer remains from the dark. Some offerings will be easy to gather in quantity. Others will send you far from home. Follow the list carefully and keep what you need for the ritual."
+				""
+				"The eye twists as it forms, as if it remembers every dark shape that tried to stop the hand from reaching it.\""
+			]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			icon: "minecraft:rotten_flesh"
+			id: "42AC3CB7A455D68F"
+			rewards: [
+				{
+					id: "6AA56CEBC832A678"
+					item: "endrem:undead_eye"
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound minecraft:block.beacon.power_select master @p ~ ~ ~ 0.8 1.2"
+					elevate_perms: true
+					id: "1EDB790D4DD5FFC3"
+					silent: true
+					type: "command"
+				}
+				{
+					id: "582C5F68F4C56843"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "103F2B4835E4A556"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "35DBD65317D99625"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:nether_star"
+					id: "6A35E32D98DFD5C4"
+					stage: "pota_mastery_hunter"
+					team_reward: false
+					title: "Mastery Unlocked: Hunter"
+					type: "gamestage"
+				}
+			]
+			size: 1.25d
+			subtitle: "&7Difficulty: &5Very Hard&r | Forge the Warped Eye by proving mastery over hostile creatures and their strongholds."
+			tasks: [
+				{
+					consume_items: true
+					count: 256L
+					id: "7AFD1AA7DF9638BE"
+					item: "minecraft:rotten_flesh"
+					title: "Gather and Sacrifice 256 Rotten Flesh"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 256L
+					id: "1BCCB118493BB520"
+					item: "minecraft:bone"
+					title: "Gather and Sacrifice 256 Bones"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 256L
+					id: "58DFC4654C5A4759"
+					item: "minecraft:spider_eye"
+					title: "Gather and Sacrifice 256 Spider Eyes"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 256L
+					id: "1A1F7B89D0A842D2"
+					item: "minecraft:string"
+					title: "Gather and Sacrifice 256 String"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "6BB0AA8A6ABCB6FF"
+					item: { Count: 64, id: "minecraft:ender_pearl" }
+					title: "Gather and Sacrifice 64 Ender Pearls"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "393500406FF728D9"
+					item: { Count: 64, id: "minecraft:phantom_membrane" }
+					title: "Gather and Sacrifice 64 Phantom Membranes"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "09E393EEFD853AE1"
+					item: { Count: 64, id: "soulsweapons:lost_soul" }
+					title: "Gather and Sacrifice 64 Lost Souls"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "30AF4E57AC817417"
+					item: { Count: 64, id: "minecraft:slime_ball" }
+					title: "Gather and Sacrifice 64 Slime Balls"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 20L
+					id: "42D82FA37225BECC"
+					item: { Count: 20, id: "bosses_of_mass_destruction:soul_star" }
+					title: "Gather and Sacrifice 20 Soul Stars"
+					type: "item"
+				}
+			]
+			title: "Ritual of the Hunted Dark"
+			x: -5.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["4821F56E03B4EDD1"]
+			description: [
+				"\"The Seal valued the quiet work as much as the bloody work. I hated that at first. Then hunger taught me that a full cellar can save more lives than a sharpened sword."
+				""
+				"To forge the &eAgrarian Eye&r, the ritual must be answered with crops, cooked meals, animal care, gathered produce, &6milk&r, &6eggs&r, &6honey&r, and the steady labour of a home that feeds itself. Plant, breed, harvest, cook, store, and waste nothing useful."
+				""
+				"This eye forms from patience. &6Seed&r into soil. Flame under pot. Fence around herd. &6Bread&r in hand. It is proof that survival can become more than running from the dark.\""
+				""
+				"&bMore information: Induran Codex - Farming and Seasons, page 1 (Farming in Indura).&r"
+			]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			icon: "minecraft:wheat"
+			id: "227F33B1B8C59DC8"
+			rewards: [
+				{
+					id: "7D896779A5E1250C"
+					item: "endrem:cryptic_eye"
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "/playsound minecraft:block.beacon.power_select master @p ~ ~ ~ 0.8 1.2"
+					elevate_perms: true
+					id: "1B2E01420F24E376"
+					silent: true
+					type: "command"
+				}
+				{
+					id: "53552A4F33F6FF87"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "0D0FB3113F46FD1B"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1C0DFBFD35442789"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:nether_star"
+					id: "66CEF56E06BC1D3B"
+					stage: "pota_mastery_food_seal"
+					team_reward: false
+					title: "Mastery Unlocked: Food Seal"
+					type: "gamestage"
+				}
+			]
+			size: 1.25d
+			subtitle: "&7Difficulty: &5Very Hard&r | Forge the Agrarian Eye by proving mastery over farming, food, and homesteading."
+			tasks: [
+				{
+					consume_items: true
+					count: 1024L
+					id: "653D7F1930172A0C"
+					item: "minecraft:wheat"
+					title: "Harvest and Sacrifice 1024 Wheat"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1024L
+					id: "0BABA4AE352FC49E"
+					item: "minecraft:carrot"
+					title: "Harvest and Sacrifice 1024 Carrots"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1024L
+					id: "55903CF70CC6195D"
+					item: "minecraft:potato"
+					title: "Harvest and Sacrifice 1024 Potatoes"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1024L
+					id: "5E9E6F7B6F0F4DB4"
+					item: "minecraft:beetroot"
+					title: "Harvest and Sacrifice 1024 Beetroot"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1024L
+					id: "04A0C24F2428B05D"
+					item: "farmersdelight:tomato"
+					title: "Harvest and Sacrifice 1024 Tomatoes"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1024L
+					id: "0AEFA70AE10A31FF"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "c:crops/cabbage"
+						}
+					}
+					title: "Harvest and Sacrifice 1024 Cabbage"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1024L
+					id: "2536AD1E1683D49F"
+					item: "farmersdelight:rice"
+					title: "Harvest and Sacrifice 1024 Rice"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 1024L
+					id: "75087D64DFC70B0B"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "c:vegetables/onion"
+						}
+					}
+					title: "Harvest and Sacrifice 1024 Onions"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 256L
+					id: "73788DE791B7C399"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "c:seeds"
+						}
+					}
+					title: "Gather and Sacrifice 256 Seeds"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 256L
+					id: "78E7D2F1862D2878"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "c:eggs"
+						}
+					}
+					title: "Gather and Sacrifice 256 Eggs"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 256L
+					id: "61CE58749E72D0E3"
+					item: "minecraft:honeycomb"
+					title: "Gather and Sacrifice 256 Honeycomb"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "4C915CBCF737B259"
+					item: { Count: 64, id: "farmersdelight:rich_soil" }
+					title: "Gather and Sacrifice 64 Rich Soil"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 128L
+					id: "18F6D66A061F9EBE"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "c:mushrooms"
+						}
+					}
+					title: "Harvest and Sacrifice 128 Mushrooms"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "3FF993BE7D8E899A"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "farmersdelight:feasts"
+						}
+					}
+					title: "Cook and Sacrifice 64 of any Feast"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "3543744D6E44124C"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "farmersdelight:meals"
+						}
+					}
+					title: "Cook and Sacrifice 64 Light Meals"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "57EB8F95ACECCFEF"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "dumplings_delight:dumpling"
+						}
+					}
+					title: "Cook and Sacrifice 64 Dumplings"
+					type: "item"
+				}
+			]
+			title: "Ritual of Hearth and Harvest"
+			x: -3.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"42AC3CB7A455D68F"
+				"02CB668EBFDC13FB"
+				"227F33B1B8C59DC8"
+				"5F26AC79739F7B25"
+				"742D2D774BC5CD18"
+				"0B2B5B4CD500AD8B"
+				"5FAD82C682D9C7E2"
+				"2339499D4F15D8A3"
+				"02965BD8F0F282CF"
+				"33E8578FD39C5808"
+				"50C5FFFE594A228D"
+				"1885DE55AC1FBB33"
+				"4821F56E03B4EDD1"
+			]
+			description: [
+				"\"This is it."
+				""
+				"I found the &3Stronghold&r, and within it the gateway to the &3End&r. Twelve eyes. Twelve rituals. Twelve pieces of &3Indura&r torn loose, shaped, carried, and placed where the old &6stone&r demanded them."
+				""
+				"If this page has opened to you, then you found it too."
+				""
+				"I have prepared as much as I can. My weapons are ready. My wounds are bound. My pack is heavy with food, bottles, arrows, blocks, and every &echarm&r I could bear to carry. Still, my hands will not stop shaking."
+				""
+				"I have heard many tales of what lies beyond that ink-black gate."
+				""
+				"I do not know if they are true."
+				""
+				"I only know the gate is open."
+				""
+				"If this is my... if this is my last entry, then know that I failed. I was not strong enough."
+				""
+				"You must be."
+				""
+				"Do it for everyone who came before, and for any who may come after."
+				""
+				"My name was..."
+				""
+				"My name is Kaelen."
+				""
+				"Remember it.\""
+			]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			icon: "minecraft:stone_bricks"
+			id: "58B5428106D5DA79"
+			min_required_dependencies: 13
+			rewards: [
+				{
+					id: "7AB431E7A8C62EA6"
+					type: "xp"
+					xp: 500
+				}
+				{
+					command: "/playerstats @s add experience 500"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "55E44291FE973BC2"
+					silent: true
+					title: "500 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "74A36857227F3FCE"
+					table_id: 4837476676751910490L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:ender_eye"
+					id: "65D41B2E8F0C9A73"
+					stage: "pota_progress_end"
+					team_reward: false
+					title: "Progression Unlocked: End"
+					type: "gamestage"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "&7Difficulty: &4Extreme&r | Where the stars go to die"
+			tasks: [
+				{
+					icon: "minecraft:stone_bricks"
+					id: "04C06DF447ED5527"
+					structure: "minecraft:stronghold"
+					title: "Locate the Stronghold"
+					type: "structure"
+				}
+				{
+					dimension: "minecraft:the_end"
+					icon: "minecraft:end_portal_frame"
+					id: "4E7A29D0C3B8F116"
+					title: "Enter the End"
+					type: "dimension"
+				}
+			]
+			title: "The Final Descent"
+			x: 3.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["58B5428106D5DA79"]
+			description: [
+				"&bThis page is new. The parchment is clean, the ink fresh and warm, as though the words were written only moments ago. It reads:&r"
+				""
+				"\"You did it."
+				""
+				"I am writing these words with a clarity I have not felt since the sky first broke. The moment that beast fell, the cold chains around &3Indura&r, and around what remained of my soul, simply came apart."
+				""
+				"I am no longer a ghost tethered to these tattered pages. I am no longer a failed man haunting the ruins of a land he could not save."
+				""
+				"Because of you, the cycle is broken."
+				""
+				"Because of you..."
+				""
+				"I am free."
+				""
+				"Free to remember."
+				""
+				"For so long, the grief of losing Barnaby and the weight of the netherite I wore buried the things that mattered most. I remembered war. I remembered hunger. I remembered blood on my hands and ash in my mouth. But as the darkness of the &3Void&r recedes, the fog in my mind is lifting."
+				""
+				"I remember her now."
+				""
+				"My wife. Elara."
+				""
+				"I can see her clearly, planting bluebells in the garden while I tempered steel at the forge. I remember the smell of summer rain on the wind. I remember the sound of her voice through the open window."
+				""
+				"And Miri..."
+				""
+				"My little girl."
+				""
+				"She had my fire in her eyes, and her mother's calm in her soul. I spent so long fighting to reclaim a life already stolen from me that I forgot the faces of the ones I was fighting for."
+				""
+				"Centuries have passed since I last held them. I had forgotten the warmth of a hearth built for living, rather than survival. I had forgotten what it felt like to come home without checking the door, the window, the shadows beneath the bed."
+				""
+				"But now the path is open."
+				""
+				"I can see a light beyond this ink-black dark, beyond the reach of the stars. I can hear them calling my name from a place where the shadows never grow long."
+				""
+				"You have done what I could not. You carried the weight of my mistakes. You crossed the molten fires of the King's throne. You walked the silent, pulsing cities of the deep. You gathered the eyes, opened the gate, faced the dragon, and freed &3Indura&r from the grasp of the &3Void&r."
+				""
+				"This land is yours now. Not to rule. Not to conquer. To mend."
+				""
+				"Build it well. Make it a place where someone can plant bluebells again without fear of the dark. Make it a place where a loyal hound can sleep beside the fire in peace. Make it a place where a child can laugh beneath an open sky and never know the weight that you carried."
+				""
+				"My pen is heavy, but my heart is light for the first time in longer than memory can hold."
+				""
+				"My family is waiting."
+				""
+				"Thank you for giving an old, tired man his soul back. Thank you for being the hope I was too broken to become. Thank you for finishing the journey I could only begin."
+				""
+				"Walk in the light."
+				""
+				"And when the sun rises over &3Indura&r, know that I am finally at rest."
+				""
+				"Your mentor, and your friend,"
+				""
+				"Kaelen.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:dragon_head"
+			id: "48B2EA319637A24D"
+			invisible: true
+			rewards: [
+				{
+					auto: "invisible"
+					command: "title @p title {\"text\":\"Kaelen: \\\"You did it, \",\"color\":\"gold\",\"extra\":[{\"selector\":\"@p\"},{\"text\":\".\\\"\"}]}"
+					elevate_perms: true
+					id: "24D071B31C93CAE1"
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "title @p subtitle {\"text\":\"\\\"The cycle is broken. Thank you for finishing what I started.\\\"\",\"italic\":false,\"color\":\"yellow\"}"
+					elevate_perms: true
+					id: "6C6A45E0B378DEC9"
+					silent: true
+					type: "command"
+				}
+				{
+					icon: "mcwwindows:hammer"
+					id: "7B95E37F5E1916AF"
+					title: "Unlocks Extreme Repeatable Jobs"
+					type: "custom"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "019BCE091FEDD86A"
+					table_id: 4837476676751910490L
+					type: "all_table"
+				}
+				{
+					id: "7B76143B57C1AAEB"
+					type: "xp"
+					xp: 2000
+				}
+				{
+					command: "/playerstats @s add experience 2000"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "039EF85F8ECA291B"
+					silent: true
+					title: "2000 LevelZ Experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 2.5d
+			subtitle: "&7Difficulty: &4Extreme&r | A letter to the one who followed"
+			tasks: [
+				{
+					advancement: "minecraft:end/kill_dragon"
+					criterion: ""
+					id: "1A2EE71A47F71FCE"
+					optional_task: true
+					title: "Dragon Killed"
+					type: "advancement"
+				}
+				{
+					advancement: "darkbosses:dragon_boss"
+					criterion: ""
+					id: "7E13E0AC3632DD55"
+					optional_task: true
+					title: "End Freed"
+					type: "advancement"
+				}
+			]
+			title: "Beyond the Veil"
+			x: 6.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["48B2EA319637A24D"]
+			description: [
+				"&bThis page is also new. The parchment is clean, the ink fresh and warm, as though the words were written only moments ago. It reads:&r"
+				""
+				"\"I thought the last chain broke when the dragon fell."
+				""
+				"For a little while, I believed it completely. The weight left my chest. The noise in my head went still. I could see Elara and Miri beyond the dark, clear as the morning I first lost them."
+				""
+				"But I could not reach them."
+				""
+				"Something remained behind me. One thin thread, stretched through the &3Void&r and tied to a shape I no longer recognised as my own."
+				""
+				"You found it."
+				""
+				"I do not know how long that body wandered there. Time has no kindness in that place. Perhaps it was years. Perhaps centuries. Perhaps the moment I fell never ended at all."
+				""
+				"What you fought was not me. Not truly. It was a husk wearing the lessons I had carved into myself: the draw of the bow, the turn of a blade, the instinct to run, to strike, to survive. The &3Void&r found an empty shell and filled the spaces where a man used to be."
+				""
+				"That is the cruellest part. Even after everything was over, some ruined piece of me was still fighting because it had forgotten how to do anything else."
+				""
+				"And then you stopped it."
+				""
+				"When your final blow fell, I felt the thread snap."
+				""
+				"No pain. No darkness. Just silence."
+				""
+				"Real silence."
+				""
+				"For the first time since this nightmare began, there is nothing behind me. No unfinished path. No body waiting in the dark. No part of me still trapped beneath a black sky, repeating the same desperate fight."
+				""
+				"I can go home now."
+				""
+				"Elara was the first to reach me. I had imagined that moment so many times that I thought nothing real could survive the weight of it. I was wrong. She held me exactly as she used to, before the fear, before the blood, before I became a man who measured every room by its exits."
+				""
+				"Miri is taller than I remember. Of course she is. She laughed when I told her that."
+				""
+				"And Barnaby..."
+				""
+				"The stupid old hound nearly knocked me off my feet."
+				""
+				"I had forgotten what it felt like to laugh without something inside me hurting."
+				""
+				"You did more than defeat what the &3Void&r left of me. You gave me back the ending I was denied."
+				""
+				"So I owe you one final promise."
+				""
+				"There is a table here. Elara has already complained that I built it too large. Miri says that is because I always expect one more traveller to come through the door."
+				""
+				"I have saved you a seat beside us."
+				""
+				"Not soon. I hope not for a very, very long time. Live first. Build something worth leaving behind. Love people badly and honestly. Make mistakes. Grow old. Let someone else carry the sword when your hands are finally tired."
+				""
+				"And when your road does end, whenever that may be, there will be a place for you here."
+				""
+				"Barnaby cannot wait to see you."
+				""
+				"Thank you. Not for killing what was left of me."
+				""
+				"Thank you for finally letting me die."
+				""
+				"Your mentor. Your friend."
+				""
+				"At last, simply,"
+				""
+				"Kaelen.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "tide:fishy_note"
+			id: "6A27C989A20E2D28"
+			invisible: true
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "142B7D3967F085DA"
+					table_id: 4837476676751910490L
+					type: "all_table"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0751BF4BBF187899"
+					table_id: 4837476676751910490L
+					type: "all_table"
+				}
+				{
+					id: "49E902B3FC300C73"
+					type: "xp"
+					xp: 5000
+				}
+				{
+					command: "/playerstats @s add experience 5000"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "7DD8C940589C9236"
+					silent: true
+					title: "5000 LevelZ Experience"
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 2.0d
+			subtitle: "&7Difficulty: &4Extreme&r | One final letter from Kaelen"
+			tasks: [{
+				advancement: "pota:combat/ghost_of_kaelen"
+				criterion: ""
+				icon: "philipsruins:broken_bone"
+				id: "5F09B4C810981DC5"
+				title: "Lay the Ghost of Kaelen to Rest"
+				type: "advancement"
+			}]
+			title: "The Last Thread"
+			x: 10.0d
+			y: 1.0d
+		}
+	]
+	title: "The Twelve-Fold Seal"
+}

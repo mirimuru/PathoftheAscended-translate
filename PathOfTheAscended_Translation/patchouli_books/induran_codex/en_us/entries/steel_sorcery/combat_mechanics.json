@@ -1,0 +1,74 @@
+{
+  "name": "Combat Mechanics",
+  "icon": "minecraft:iron_sword",
+  "category": "patchouli:steel_sorcery",
+  "sortnum": 0,
+  "priority": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Combat in Path of the Ascended is built around timing, spacing, weapon identity, defenses, and resource management.$(br2)This chapter covers combat rules. Stamina and Mana are explained separately."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Weapon Handling",
+      "text": "Weapons have distinct attack animations, reach, attack speed, and combo behaviour.$(br2)Heavy weapons trade speed for power and reach, while lighter weapons favour faster pressure and mobility.$(br2)Learn the rhythm of the weapon in your hands rather than treating every melee weapon the same way."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Dodging & Positioning",
+      "text": "Combat Rolling provides a fast evasive movement option for avoiding attacks or closing distance. Roll count, distance, and recharge can be modified by progression.$(br2)Not every attack needs to be rolled. Range control and movement are often safer than trading damage."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "paladins:iron_kite_shield,paladins:diamond_kite_shield,paladins:netherite_kite_shield",
+      "title": "Blocking & Parrying",
+      "text": "Shields are active defensive tools. Timed blocks can parry melee attacks, reflect projectiles, and create openings. Attacking while guarding performs a shield bash against valid targets.$(br2)Blocking consumes Stamina."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Critical Hits",
+      "anchor": "critical_hits",
+      "text": "Jumping or falling does $(n)not$() guarantee a critical hit.$(br2)Weapon criticals are rolled from $(n)Crit Chance$(), while $(n)Crit Damage$() determines how hard a successful critical strike hits.$(br2)Gear, Gems, and the Skill Tree can modify these stats. Spell criticals use their own spell-critical attributes."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Armor & Toughness",
+      "text": "$(n)Armour$() reduces physical damage, while Protection adds another defensive layer. Both use diminishing returns.$(br2)$(n)Armour Toughness$() resists hostile Armour Pierce and Shred: each point cuts their effectiveness by 2%, up to 60%."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Armor Shred & Pierce",
+      "text": "$(n)Armor Shred$() ignores a percentage of the target's Armor and is applied first.$(br2)$(n)Armor Pierce$() then ignores a flat amount of the remaining Armor. Excess Armor Pierce can push effective Armor below zero."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Protection Shred & Pierce",
+      "text": "$(n)Protection Shred$() ignores a percentage of Protection points and is applied first.$(br2)$(n)Protection Pierce$() then ignores a flat amount of the Protection that remains. Protection Pierce cannot reduce Protection below zero."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Ranged Combat",
+      "text": "Ranged builds use attributes such as $(n)Arrow Damage$() and $(n)Draw Speed$() to improve direct bow performance.$(br2)Drawing and firing compatible bows also interacts with Stamina, so sustained archery requires resource management."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Third-Person Combat",
+      "text": "Attacks stay aligned with the direction you are aiming, including while moving backward in third person.$(br2)This allows deliberate retreating attacks and ranged aiming without your character turning away from the camera direction."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Reading an Enemy",
+      "text": "The combat HUD provides immediate information about the target in front of you, including health and defensive information such as Armor when available.$(br2)Use that information to decide whether raw damage, Pierce, Shred, control, or disengagement is the better answer."
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "Related Chapters",
+      "entries": [
+        "patchouli:steel_sorcery/combat_resources",
+        "patchouli:relics_power/runic_attunement"
+      ],
+      "text": "Read these entries for details and related mechanics."
+    }
+  ]
+}

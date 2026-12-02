@@ -1,0 +1,80 @@
+{
+	icon: "minecraft:flint"
+	id: "21CA5762C774C547"
+	loot_size: 1
+	order_index: 1
+	rewards: [
+		{
+			table_id: 6397588056503915481L
+			type: "random"
+			weight: 10.0f
+		}
+		{
+			table_id: 5386982690818590649L
+			type: "random"
+			weight: 10.0f
+		}
+		{
+			table_id: 4576032250407575871L
+			type: "random"
+			weight: 10.0f
+		}
+		{
+			table_id: 632461465709242947L
+			type: "random"
+			weight: 9.0f
+		}
+		{
+			table_id: 5264737223207502951L
+			type: "random"
+			weight: 8.0f
+		}
+		{
+			table_id: 7779145239278365295L
+			type: "random"
+			weight: 8.0f
+		}
+		{
+			table_id: 2634771693305906278L
+			type: "random"
+			weight: 7.0f
+		}
+		{
+			table_id: 349980195430777971L
+			type: "random"
+			weight: 7.0f
+		}
+		{
+			table_id: 7774595632055516908L
+			type: "random"
+			weight: 6.0f
+		}
+		{
+			table_id: 4382369209928180185L
+			type: "random"
+			weight: 5.0f
+		}
+		{
+			table_id: 6200881590020280214L
+			type: "random"
+			weight: 5.0f
+		}
+		{
+			table_id: 1690167993778020772L
+			type: "random"
+			weight: 4.0f
+		}
+		{
+			table_id: 5272441621159571846L
+			type: "random"
+			weight: 3.0f
+		}
+		{
+			table_id: 7642608567647731713L
+			type: "random"
+			weight: 3.0f
+		}
+	]
+	title: "Easy Reward"
+	use_title: true
+}

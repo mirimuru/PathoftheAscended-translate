@@ -1,0 +1,16 @@
+{
+	hide_tooltip: true
+	icon: "minecraft:book"
+	id: "560DF4F3D36B0F96"
+	loot_size: 1
+	order_index: 16
+	rewards: [{
+		tags: [
+			"pota_dynamic_reward"
+			"pota_dynamic_easy_scholar"
+		]
+		type: "custom"
+	}]
+	title: "Easy Scholar Crate"
+	use_title: true
+}

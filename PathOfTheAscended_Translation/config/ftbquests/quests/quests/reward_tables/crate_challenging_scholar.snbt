@@ -1,0 +1,16 @@
+{
+	hide_tooltip: true
+	icon: "minecraft:book"
+	id: "32207C94A777C358"
+	loot_size: 1
+	order_index: 42
+	rewards: [{
+		tags: [
+			"pota_dynamic_reward"
+			"pota_dynamic_challenging_scholar"
+		]
+		type: "custom"
+	}]
+	title: "Challenging Scholar Crate"
+	use_title: true
+}

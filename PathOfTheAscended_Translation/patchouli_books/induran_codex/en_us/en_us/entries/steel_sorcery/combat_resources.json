@@ -1,0 +1,48 @@
+{
+  "name": "Combat Resources",
+  "icon": "wizards:arcane_spell_book",
+  "category": "patchouli:steel_sorcery",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "PotA uses two primary combat resources.$(br2)$(n)Stamina$() fuels demanding physical actions such as attacking, blocking, and ranged weapon use.$(br2)$(n)Mana$() fuels spells and magical abilities.$(br2)Strong builds increase their chosen resource, improve recovery, and avoid spending everything at once."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Stamina",
+      "anchor": "stamina",
+      "text": "Melee attacks, shield use, compatible bows, and other strenuous combat actions can consume $(n)Stamina$().$(br2)$(n)Maximum Stamina$() increases the size of the resource pool. $(n)Stamina Regeneration$() restores it faster, while $(n)Stamina Cost Reduction$() makes supported actions cheaper."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Managing Stamina",
+      "text": "Repeated attacks or prolonged guarding can empty Stamina and leave you unable to maintain the same pressure.$(br2)Create recovery windows instead of holding every defensive or offensive action continuously. Weapons, shields, equipment, and Skill Tree choices can all change how demanding a physical build feels."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Mana",
+      "anchor": "mana",
+      "text": "Every spell consumes a defined amount of $(n)Mana$(). If you cannot pay the cost, the spell cannot be cast.$(br2)$(n)Maximum Mana$() increases the pool, $(n)Mana Regeneration$() restores it faster, and Mana-cost modifiers change how expensive supported spells are."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "wizards:arcane_spell_book",
+      "title": "Spell Books",
+      "text": "PotA supports casting from $(n)two equipped Spell Books at once$(), allowing broader spell access without constantly swapping books.$(br2)Compatible weapons can cast the spells provided by your equipped books, so martial and magical equipment can be combined into hybrid builds."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "LevelZ Resource Growth",
+      "text": "LevelZ directly expands both combat resources.$(br2)Each $(n)Endurance$() level grants $(n)+1 Maximum Stamina$() and $(n)+0.05 Stamina Regeneration$().$(br2)Each $(n)Arcana$() level grants $(n)+1 Maximum Mana$() and $(n)+0.04 Mana Regeneration$().$(br2)Endurance also improves Food Effectiveness by 0.5% per level."
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "Related Chapters",
+      "entries": [
+        "patchouli:path_begins/levelz_attributes"
+      ],
+      "text": "Read these entries for details and related mechanics."
+    }
+  ]
+}

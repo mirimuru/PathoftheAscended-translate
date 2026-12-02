@@ -1,0 +1,16 @@
+{
+	hide_tooltip: true
+	icon: "minecraft:bone"
+	id: "78ADEA50B5DD502A"
+	loot_size: 1
+	order_index: 44
+	rewards: [{
+		tags: [
+			"pota_dynamic_reward"
+			"pota_dynamic_challenging_hunter"
+		]
+		type: "custom"
+	}]
+	title: "Challenging Hunter Crate"
+	use_title: true
+}

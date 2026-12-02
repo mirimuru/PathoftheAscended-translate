@@ -1,0 +1,34 @@
+{
+  "name": "Family & Generations",
+  "icon": "mca:family_tree",
+  "category": "patchouli:hearth_crown",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Married players can start a family with their spouse. Babies require time to grow and can be carried by the player or cared for by their spouse until they are ready to become children.",
+      "title": "Starting a Family"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Children mature gradually. Golden Apples can accelerate a child's growth if you do not want to wait for the full natural progression.",
+      "title": "Growing Up"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Children can be assigned useful chores such as farming, woodcutting, hunting, and fishing. Give them the appropriate tools for the job; they stop working if those tools run out.",
+      "title": "Chores"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Children eventually become adults and stop performing child chores for you. Adult descendants can marry naturally or be matched using a Matchmaker's Ring.",
+      "title": "Adulthood"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "mca:family_tree",
+      "title": "Family Tree",
+      "text": "The Family Tree records lineage across generations and lets you review family relationships, including descendants and deceased relatives."
+    }
+  ]
+}

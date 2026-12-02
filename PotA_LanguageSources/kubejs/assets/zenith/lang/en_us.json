@@ -1,0 +1,13 @@
+{
+  "misc.zenith.explosion": "Explosion",
+  "affix.zenith:damage_reduction.desc": "%s Damage Taken: -%s%%",
+  "pota.gem.guardian.defense": "%s and %s [BASE]",
+  "pota.gem.solar.offense": "%s and %s [BASE]",
+  "pota.gem.endersurge.offense": "%s and %s [BASE]",
+  "gem_class.core_armor_and_shield": "Core Armor & Shields",
+  "gem_class.all_armor": "Armor",
+  "gem_class.head_and_feet": "Helmets & Boots",
+  "pota.gem.base.single": "%s [BASE]",
+  "pota.gem.base.double": "%s and %s [BASE]",
+  "pota.gem.base.triple": "%s, %s and %s [BASE]"
+}

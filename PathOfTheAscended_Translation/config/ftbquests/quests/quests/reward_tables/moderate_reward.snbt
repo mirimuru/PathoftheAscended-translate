@@ -1,0 +1,80 @@
+{
+	icon: "minecraft:iron_ingot"
+	id: "6E5F0918DF8DA59C"
+	loot_size: 1
+	order_index: 3
+	rewards: [
+		{
+			table_id: 6728212431296155653L
+			type: "random"
+			weight: 9.0f
+		}
+		{
+			table_id: 4310705541505467664L
+			type: "random"
+			weight: 9.0f
+		}
+		{
+			table_id: 5257543516557612307L
+			type: "random"
+			weight: 9.0f
+		}
+		{
+			table_id: 2611214772318451627L
+			type: "random"
+			weight: 9.0f
+		}
+		{
+			table_id: 8408832960257055035L
+			type: "random"
+			weight: 9.0f
+		}
+		{
+			table_id: 5818586641868604724L
+			type: "random"
+			weight: 8.0f
+		}
+		{
+			table_id: 6741936540305183844L
+			type: "random"
+			weight: 8.0f
+		}
+		{
+			table_id: 8379901240442622246L
+			type: "random"
+			weight: 7.0f
+		}
+		{
+			table_id: 5192332733991473485L
+			type: "random"
+			weight: 7.0f
+		}
+		{
+			table_id: 539752012482889498L
+			type: "random"
+			weight: 7.0f
+		}
+		{
+			table_id: 1069965343310386283L
+			type: "random"
+			weight: 7.0f
+		}
+		{
+			table_id: 4007863602923043752L
+			type: "random"
+			weight: 5.0f
+		}
+		{
+			table_id: 1330529437912169738L
+			type: "random"
+			weight: 4.0f
+		}
+		{
+			table_id: 7642608567647731714L
+			type: "random"
+			weight: 4.0f
+		}
+	]
+	title: "Moderate Reward"
+	use_title: true
+}

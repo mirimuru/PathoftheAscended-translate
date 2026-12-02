@@ -1,0 +1,16 @@
+{
+	hide_tooltip: true
+	icon: "minecraft:string"
+	id: "6011B30203FA3CDA"
+	loot_size: 1
+	order_index: 77
+	rewards: [{
+		tags: [
+			"pota_dynamic_reward"
+			"pota_dynamic_extreme_crafting_supplies"
+		]
+		type: "custom"
+	}]
+	title: "Extreme Crafter's Supplies Crate"
+	use_title: true
+}

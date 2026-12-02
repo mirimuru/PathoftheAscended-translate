@@ -1,0 +1,16 @@
+{
+	hide_tooltip: true
+	icon: "minecraft:bricks"
+	id: "3F8155163E46613F"
+	loot_size: 1
+	order_index: 5
+	rewards: [{
+		tags: [
+			"pota_dynamic_reward"
+			"pota_dynamic_easy_architect"
+		]
+		type: "custom"
+	}]
+	title: "Easy Architect Crate"
+	use_title: true
+}

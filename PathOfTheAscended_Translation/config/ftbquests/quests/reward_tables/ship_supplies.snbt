@@ -1,0 +1,19 @@
+{
+	icon: "smallships:dockyard"
+	id: "7F11471C114A20C1"
+	loot_size: 4
+	order_index: 15
+	rewards: [
+		{ count: 48, item: "minecraft:oak_planks", weight: 10.0f }
+		{ count: 16, item: "minecraft:white_wool", weight: 9.0f }
+		{ count: 12, item: "minecraft:string", weight: 9.0f }
+		{ count: 32, item: "minecraft:iron_nugget", weight: 9.0f }
+		{ count: 6, item: "minecraft:iron_ingot", weight: 6.0f }
+		{ count: 8, item: "minecraft:copper_ingot", weight: 6.0f }
+		{ count: 8, item: "minecraft:gunpowder", weight: 6.0f }
+		{ count: 4, item: "minecraft:lead", weight: 5.0f }
+		{ count: 2, item: "minecraft:map", weight: 4.0f }
+		{ item: "minecraft:compass", weight: 3.0f }
+	]
+	title: "Maritime Supply Bundle"
+}

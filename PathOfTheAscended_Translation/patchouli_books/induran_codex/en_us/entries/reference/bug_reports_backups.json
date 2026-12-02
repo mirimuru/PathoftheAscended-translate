@@ -1,0 +1,28 @@
+{
+    "name": "Bug Reports & Backups",
+    "icon": "minecraft:redstone",
+    "category": "patchouli:reference",
+    "sortnum": 3,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "PotA does not provide automatic world backups by default. Back up important worlds manually or use your own scheduled solution.$(br2)Keep a known-good copy before major updates, server changes, or configuration work.",
+            "title": "World Backups"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(li)Try a fresh PotA install$(li)Remove private modifications$(li)Reproduce the problem$(li)Record exactly what happened$(li)Confirm whether it occurs in singleplayer, multiplayer, or both",
+            "title": "Reporting Bugs"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Include screenshots, crash reports, and $(n)latest.log$() whenever possible. For servers, include the relevant server log as well as the client log if the problem involves connection, desync, or rendering.",
+            "title": "Useful Evidence"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Private modifications are allowed, but they make support harder. Reproduce the issue on a clean copy of PotA before assuming it is caused by the official pack.",
+            "title": "Modified Packs"
+        }
+    ]
+}

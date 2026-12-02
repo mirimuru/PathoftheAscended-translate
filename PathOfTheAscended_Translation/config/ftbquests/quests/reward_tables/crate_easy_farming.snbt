@@ -1,0 +1,16 @@
+{
+	hide_tooltip: true
+	icon: "minecraft:wheat_seeds"
+	id: "4AC26837416B87B9"
+	loot_size: 1
+	order_index: 2
+	rewards: [{
+		tags: [
+			"pota_dynamic_reward"
+			"pota_dynamic_easy_farming"
+		]
+		type: "custom"
+	}]
+	title: "Easy Homesteading Crate"
+	use_title: true
+}

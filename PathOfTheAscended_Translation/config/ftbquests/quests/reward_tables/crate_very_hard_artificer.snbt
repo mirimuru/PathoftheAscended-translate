@@ -1,0 +1,16 @@
+{
+	hide_tooltip: true
+	icon: "artifacts:crystal_heart"
+	id: "577995F7B8841CDB"
+	loot_size: 1
+	order_index: 72
+	rewards: [{
+		tags: [
+			"pota_dynamic_reward"
+			"pota_dynamic_very_hard_artificer"
+		]
+		type: "custom"
+	}]
+	title: "Very Hard Artificer Crate"
+	use_title: true
+}

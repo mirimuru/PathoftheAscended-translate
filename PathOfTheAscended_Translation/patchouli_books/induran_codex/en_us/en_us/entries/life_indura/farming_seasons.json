@@ -1,0 +1,58 @@
+{
+  "name": "Farming & Seasons",
+  "icon": "minecraft:iron_hoe",
+  "category": "patchouli:life_indura",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Farming in Indura",
+      "text": "Farming in Indura includes a wide range of crops and foods, seasonal growth, and improved harvesting tools.$(br2)A developed farm supports long journeys, the Diet system, cooking, animal care, and many progression recipes."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:iron_hoe",
+      "title": "Improved Harvesting",
+      "text": "Right-click mature crops with a compatible Hoe to harvest an area at once; better tool tiers cover more ground. Harvested crops stay planted whenever possible.$(br2)Fortune works on compatible single-yield crops, and LevelZ $(n)Chance$() can further improve average Fortune."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": [
+        {
+          "item": "minecraft:wheat"
+        },
+        {
+          "item": "dumplings_delight:chinese_cabbage"
+        },
+        {
+          "item": "dumplings_delight:garlic"
+        }
+      ],
+      "title": "More Crops",
+      "text": "Indura contains many crops, herbs, vegetables, meals, and preserved ingredients. New plants can appear through exploration, agricultural loot, and normal farming.$(br2)Use EMI to check planting conditions, recipes, and uses for anything unfamiliar."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Seasonal Growth",
+      "text": "Crops grow best in their preferred seasons and may slow heavily outside them. Bone Meal is also less effective out of season.$(br2)Use the Calendar to plan planting and harvests, and keep stored food for poor growing periods."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Agriculture Discipline",
+      "text": "LevelZ $(n)Agriculture$() governs Axes, Hoes, Fishing Rods, Shears, and homesteading progression.$(br2)Breeding unlocks at $(n)Agriculture 10$(), the Smoker at 20, each level adds $(n)+1% Crop Duplication$(), and level 50 grants $(n)+25% Twin Breeding Chance$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Farming Experience",
+      "text": "Compatible harvesting can award both $(n)Minecraft XP$() and $(n)LevelZ XP$(). Minecraft XP fills the green bar used by equipment systems; LevelZ XP fills its own bar and awards Stat Points automatically.$(br2)Multi-crop Hoe harvesting rewards each mature crop harvested."
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "Related Chapters",
+      "entries": [
+        "patchouli:path_begins/experience_progression"
+      ],
+      "text": "Read these entries for details and related mechanics."
+    }
+  ]
+}

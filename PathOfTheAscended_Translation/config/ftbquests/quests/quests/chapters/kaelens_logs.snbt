@@ -1,0 +1,3784 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "diamond"
+	default_quest_size: 2.0d
+	filename: "kaelens_logs"
+	group: "08427734E70F53AB"
+	icon: "fieldguide:page"
+	id: "425526C6D3756AEE"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["52E8271C1C620625"]
+			description: [
+				"\"Kaelen. Kaelen. Kaelen."
+				""
+				"I keep screaming it into the dark. If I stop, it will slip away like everything else. My mother's face? Gone. The house I grew up in? Ash. I can feel the ghosts of memories in my head; I know what 'home' means, I know how 'warmth' feels; but the details have been scrubbed raw. It is a map where the ink has been bleached out by a hateful sun."
+				""
+				"My chest is a hollowed-out ruin. Not a wound. Just... a godless emptiness."
+				""
+				"I died last night. I am certain of it. I can still feel the cold, wet slide of that thing’s blade between my ribs. I remember the copper-sting in my mouth and the way the stars blurred into a merciful black. I welcomed it. I begged for the dark. But then I blinked, and the sun was stabbing at my eyes, and I was back on the shingle. No blood. No hole in my gut. Just the mocking blue of the sky."
+				""
+				"Is this hell? It is too beautiful for hell. The trees are vibrant, the water is glass, but it is all so... stagnant. I watched a leaf fall for an hour. It did not rot. It did not wither. It just sat there, defying the very idea of an end."
+				""
+				"I have been shaking for three days. I tried to strike a tree out of a blind, suffocating rage, and my knuckles did not even bleed. They should be shattered. Why won't I break? Why won't this godforsaken world just let me break and stay broken?"
+				""
+				"If I am trapped in this stasis, I have to move. I can’t stay on this beach listening to the waves. They sound like they are laughing at me... something is...\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "1ADA4C4208627E70"
+			rewards: [
+				{
+					id: "1C5178DE16D95456"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "4DF2C5A60630148B"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | The Beach of Glass"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "minecraft:grass_block"
+				id: "578D38D932DE5D4F"
+				title: "Wake up in the land of Indura"
+				type: "advancement"
+			}]
+			title: "Log 1 Found"
+			x: -1.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"3B196C34B3D7CAA2"
+				"52E8271C1C620625"
+			]
+			description: [
+				"\"It did not bleed. Not really."
+				""
+				"I saw it lurking near the treeline; a shape that moved with a stuttering, jagged grace that made my skin crawl. It looked like a man, but the light in its eyes had been snuffed out, replaced by a dull, pulsing grey. I called out to it. I was so desperate for a voice that was not my own that I ignored the way it dragged its feet through the dirt."
+				""
+				"It did not answer. It just hissed; a sound like dry leaves skittering over a tombstone; and lunged."
+				""
+				"I had the dagger. The flint was jagged, poorly knapped, and the binding bit into my palm as I swung. I buried the stone in its throat. I expected a cry. I expected a plea. Instead, there was only the sound of tearing parchment. No blood sprayed. Just a thin, black ichor that smelled of stagnant water and old, forgotten dreams."
+				""
+				"I hacked at it until it stopped moving. I kept hitting it long after the 'life' had left those grey eyes, because I was terrified it would simply stand back up. In this Stasis, why wouldn't it?"
+				""
+				"When I finally stepped back, my hands were shaking so hard I dropped the blade. I looked down at the thing I had killed. It wore the rags of a traveller. It had a locket around its neck, fused shut by the Veil, containing a face that no longer existed in any reality."
+				""
+				"Was he like me? Did he wake up on that beach and scream his name until his throat was raw? Did he simply run out of Spark before he found his way?"
+				""
+				"I fear that if I stay here long enough, I will become the very thing I just slaughtered."
+				""
+				"The dark has started to settle in my lungs as well.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "5364570565EBA937"
+			rewards: [
+				{
+					id: "064E764884A8C3C1"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "19A7F2B70A3FEFDF"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | The Red on the Glass"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: {
+					Count: 1
+					id: "archers:flint_spear"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "36BEFAD581310D60"
+				title: "Fabricate a primitive weapon"
+				type: "advancement"
+			}]
+			title: "Log 2 Found"
+			x: 1.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["52E8271C1C620625"]
+			description: [
+				"\"I found them. People. Real people."
+				""
+				"I saw the smoke first; a thin, grey ribbon rising above the treeline; and I ran. I ran until my lungs burned and the salt in my sweat stung my eyes. I expected survivors huddled around some shared horror. I expected questions. I expected someone to grab me by the coat and demand to know where I had come from."
+				""
+				"Instead, I found a village getting on with its day."
+				""
+				"They have names. Families. Tempers. The farmer complained about the weather. A smith argued over the price of coal. Two neighbours were refusing to speak to one another over a fence line, and by dusk the tavern was loud enough that I could barely hear myself think. There is nothing hollow about them."
+				""
+				"But when I began asking about the Unweaving, the Veil, the Stasis; about what lies beyond the hills or whether anyone had ever tried to leave Indura; something changed. Not fear. Not confusion. Indifference."
+				""
+				"One man shrugged and told me the western road was dangerous. A woman asked why anyone would abandon a good house and a full pantry. Another listened politely while I described the strange fire I feel inside myself, then suggested I speak to the healer about my nerves."
+				""
+				"I think I understand the difference now. They can learn. They can love. They can build, bargain, remember, grieve, marry, quarrel and grow old. But I feel no Spark in them; none of that impossible answering resonance that pulls at me whenever I reach toward the Veil. They live within the rules of this place. I seem to be able to push against them."
+				""
+				"The Stasis has not made dolls of these people. It has done something subtler. It has made the cage comfortable."
+				""
+				"They want warm beds, good harvests, safe roads and people beside them at supper. Ordinary things. Human things. They do not seem to feel the splinter in the mind that keeps telling me there must be something beyond this life. Perhaps that is why they are happy here."
+				""
+				"I envy them more than I want to admit."
+				""
+				"I am staying in their tavern tonight. For the first time since I woke on that beach, I am surrounded by people who are not trying to kill me. Somehow, that frightens me too.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "229F7678E532CBED"
+			rewards: [
+				{
+					id: "37FB08464FF9D5DD"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "5F6BCA8EC6C101B2"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | The Contented"
+			tasks: [
+				{
+					entity_vis_cycle_seconds: 0.0f
+					entity_vis_enabled: false
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_slim_arms: false
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_tag_cycle_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					icon: "artifacts:villager_hat"
+					id: "4C6B4D5B502360E6"
+					observe_type: 5
+					optional_task: true
+					timer: 0L
+					title: "Find signs of life"
+					to_observe: "mca:male_villager"
+					type: "observation"
+				}
+				{
+					entity_vis_cycle_seconds: 0.0f
+					entity_vis_enabled: false
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_slim_arms: false
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_tag_cycle_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					icon: "artifacts:villager_hat"
+					id: "518C33EE43F6AF02"
+					observe_type: 5
+					optional_task: true
+					timer: 0L
+					title: "Find signs of life"
+					to_observe: "mca:female_villager"
+					type: "observation"
+				}
+			]
+			title: "Log 3 Found"
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["52E8271C1C620625"]
+			description: [
+				"\"I found a crate today, wedged in the rotting ribs of a shipwreck that should not have been there. It was gleaming; an untouched, polished oak that defied the brine and the salt of the coast."
+				""
+				"When I reached for the latch, I felt a strange vibration in the air, a hum of Resonance so thick it made my teeth ache. I opened it, expecting mouldy grain or rusted nails. Instead, I found a whetstone and a handful of coin, as fresh as if they had just left the mint."
+				""
+				"But that is not the part that haunts me."
+				""
+				"As I walked away, I looked back and saw another traveller; or a ghost of one; approaching the same crate. I watched from the brush, ready to defend what I had 'claimed.' He reached out, lifted the lid, and pulled out a heavy wool cloak. My heart hammered against my ribs. I ran back after he left and tore the lid open myself, desperate to see what else remained."
+				""
+				"It was empty, bar the scraps I had already left behind."
+				""
+				"It was then I understood the cruelty of the Stasis. The world had recognised my touch and, having yielded its tribute, it had closed its doors to me forever. Yet, for that other man, the crate had been a new beginning. It is as if the Veil keeps a ledger of our lives, doling out 'luck' in measured, singular doses."
+				""
+				"It felt like a gift at first. Now, it feels like a transaction. The world gives you exactly what you need to take one more step, then it bars the way behind you, forcing you deeper into the Tangled Knot. You cannot go back to the well; you can only hunt for the next one."
+				""
+				"These chests are anchors. They are breadcrumbs leading us toward a mouth we cannot see. I took the coins, but I hated the weight of them in my pocket.\""
+			]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "034B1F2C06F8BF60"
+			rewards: [
+				{
+					id: "4B0CB81CA0E7FDF7"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "4F9CF6E499AA669F"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 2.0d
+			subtitle: "&7Difficulty: &aEasy&r | The Echo’s Handout"
+			tasks: [{
+				icon: "minecraft:chest"
+				id: "450071F3F5E6E236"
+				stat: "minecraft:open_chest"
+				title: "Open a chest"
+				type: "stat"
+				value: 1
+			}]
+			title: "Log 4 Found"
+			x: 6.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["52E8271C1C620625"]
+			description: [
+				"\"I thought I had found a tomb. I was wrong. I had found a womb for nightmares."
+				""
+				"It was in the basement of a ruined watchtower, buried under a decade of dust and the stench of wet soil. In the centre of the room sat a cage; a jagged, hateful box of black iron, pulsing with a violet light that made my teeth ache and the hair on my arms stand at attention. Inside that cage, a horror spun in a blur of madness, a tiny effigy of the things that haunt the woods."
+				""
+				"I moved to shatter it. I swung my pick with every ounce of terror I had left. The stone hit the iron with a crack that should have echoed for miles, but the cage did not even dent. It did not chip. It felt like I was trying to strike the horizon itself; immovable, absolute, locked into the Stasis by a force I could not comprehend."
+				""
+				"Then the first one clawed its way out of the air. Then the second."
+				""
+				"I was nearly buried under a tide of grey flesh and snapping teeth. I spent twenty minutes in a blind, suffocating panic, swinging my blade until the copper-scent of the ichor made me gag. I expected them to keep coming until I was just another stain on the floor. I expected the cage to be infinite."
+				""
+				"But then, after the tenth wave, something changed. The violet glow flickered. It sputtered like a candle in a draft, and the iron began to sag. With a sound like a dying sigh, the cage simply... gave up. It collapsed into a heap of cold, rusted slag, its energy spent, its Resonance drained dry by the very monsters it had birthed."
+				""
+				"It taught me a bitter lesson: In Indura, you cannot destroy the source of the veil. You can only survive the rot until it runs out of breath.\""
+			]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "371326A24F4C7CB3"
+			rewards: [
+				{
+					id: "00F3D27A351C8217"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "38E5889923F62084"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 2.0d
+			subtitle: "&7Difficulty: &aEasy&r | The Cages of the Unborn"
+			tasks: [{
+				entity_vis_cycle_seconds: 0.0f
+				entity_vis_enabled: false
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_slim_arms: false
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_tag_cycle_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				icon: "minecraft:spawner"
+				id: "31149AE4BE25EA87"
+				observe_type: 0
+				timer: 0L
+				title: "Find a mysterious cage"
+				to_observe: "minecraft:spawner"
+				type: "observation"
+			}]
+			title: "Log 5 Found"
+			x: 9.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["52E8271C1C620625"]
+			description: [
+				"\"I found the first one near the cliffs; a monolith of dark, etched stone that felt colder than the air around it. I hammered on it for hours, desperate for a spark or a sign of its purpose, but my tools merely bounced off the surface. It was as immovable as the stars, a fixed point in a world that was otherwise falling apart. I left it behind, thinking it was just another silent monument to a dead civilisation."
+				""
+				"Two weeks later, I found its twin."
+				""
+				"It stood in the centre of a clearing, humming with a low, rhythmic vibration that matched the pulse in my own throat. When I reached out to touch the carvings, the world blurred and then shattered. There was no sensation of movement, no wind, no passage of time. One moment I was inhaling the scent of pine and damp soil, and the next, the taste of salt spray was back on my tongue."
+				""
+				"I was back at the cliffs. I was miles from where I had just stood, yet I hadn't taken a single step."
+				""
+				"These pillars are needles stitching the map together. They sit atop the leylines of Indura, tapping into a hidden network of transit that defies the physical laws of the Stasis. Space itself is folded at these points, allowing a traveller to slip through the cracks of the Veil and emerge elsewhere."
+				""
+				"It is a terrifying convenience. It means the world is smaller than it looks, and that the Tangled Knot is held together by memory, fog, and something deeper. I stood by that cold stone for a long time, looking back at the path I had spent days walking. All that effort, all those miles of dodging Hollows and shivering in the rain, bypassed in the blink of an eye."
+				""
+				"The leylines are open to me now. But as I look at the glowing runes, I cannot help but wonder what else is using these roads to move through the dark.\""
+			]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "0AE42316E1893132"
+			rewards: [
+				{
+					id: "059F7892EA5BBB38"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "404EEE92BDFF9A66"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 2.0d
+			subtitle: "&7Difficulty: &aEasy&r | Monoliths of Old"
+			tasks: [
+				{
+					entity_vis_cycle_seconds: 0.0f
+					entity_vis_enabled: false
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_slim_arms: false
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_tag_cycle_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					icon: "waystones:waystone"
+					id: "69532C242883D0CC"
+					observe_type: 3
+					optional_task: true
+					timer: 0L
+					title: "Find a Waystone"
+					to_observe: "waystones:waystone"
+					type: "observation"
+				}
+				{
+					entity_vis_cycle_seconds: 0.0f
+					entity_vis_enabled: false
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_slim_arms: false
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_tag_cycle_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					icon: "waystones:mossy_waystone"
+					id: "6E2462D50A87ACE3"
+					observe_type: 0
+					optional_task: true
+					timer: 0L
+					title: "Find a Waystone"
+					to_observe: "waystones:mossy_waystone"
+					type: "observation"
+				}
+				{
+					entity_vis_cycle_seconds: 0.0f
+					entity_vis_enabled: false
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_slim_arms: false
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_tag_cycle_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					icon: "waystones:sandy_waystone"
+					id: "77E35C776287F456"
+					observe_type: 0
+					optional_task: true
+					timer: 0L
+					title: "Find a Waystone"
+					to_observe: "waystones:sandy_waystone"
+					type: "observation"
+				}
+				{
+					entity_vis_cycle_seconds: 0.0f
+					entity_vis_enabled: false
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_slim_arms: false
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_tag_cycle_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					icon: "waystones:deepslate_waystone"
+					id: "54ACA80D78CA3643"
+					observe_type: 0
+					optional_task: true
+					timer: 0L
+					title: "Find a Waystone"
+					to_observe: "waystones:deepslate_waystone"
+					type: "observation"
+				}
+				{
+					entity_vis_cycle_seconds: 0.0f
+					entity_vis_enabled: false
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_slim_arms: false
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_tag_cycle_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					icon: "waystones:blackstone_waystone"
+					id: "160A4DF8D4C51955"
+					observe_type: 0
+					optional_task: true
+					timer: 0L
+					title: "Find a Waystone"
+					to_observe: "waystones:blackstone_waystone"
+					type: "observation"
+				}
+				{
+					entity_vis_cycle_seconds: 0.0f
+					entity_vis_enabled: false
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_slim_arms: false
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_tag_cycle_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					icon: "waystones:end_stone_waystone"
+					id: "51158F446C89ED1B"
+					observe_type: 0
+					optional_task: true
+					timer: 0L
+					title: "Find a Waystone"
+					to_observe: "waystones:end_stone_waystone"
+					type: "observation"
+				}
+			]
+			title: "Log 6 Found"
+			x: 11.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["52E8271C1C620625"]
+			description: [
+				"\"I remember the smell of it most; the sharp, metallic scent of my own blood hitting the frost."
+				""
+				"I was careless. A shadow moved in the periphery of a ruin, and before I could even draw breath to scream, the world tilted. I felt the sickening crunch of bone and the sudden, violent cold as the life leaked out of me. I fell into the dark, and for a fleeting, beautiful second, I thought it was finally over. I thought the Stasis had finally broken its grip and let me go."
+				""
+				"Then I blinked."
+				""
+				"The ceiling of the tavern was the first thing I saw. The same knotted wood, the same layer of dust, the same dim light filtering through the shutters of the room where I had rested the night before. I was lying on the bed, my chest rising and falling in perfect, rhythmic precision."
+				""
+				"I tore my shirt open. There was no wound. No scar. Not even a bruise to mark where the world had torn me open. But I am not the same. I can feel a hollowness behind my ribs that was not there before; a thinning of my Spark. Pieces of the things I had learned, the hard-won flickers of Resonance I had gathered from the world, have been shaved away. It is as if the Veil demanded a tax for bringing me back, a pound of soul for a second chance."
+				""
+				"This is the true horror of the Tangled Knot. We are tied to the places we rest, anchored to the beds we sleep in by an invisible, unbreakable tether. Death is no longer a destination; it is a revolving door."
+				""
+				"I am back in the tavern, safe and whole, and I have never felt more like a prisoner. The world will not let me die, but it has no problem eating me bit by bit until there is nothing left but a shell that knows how to wake up.\""
+			]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "3C123162082730B2"
+			rewards: [
+				{
+					id: "1396F1A69443C292"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "4E942BE71347454F"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 2.0d
+			subtitle: "&7Difficulty: &aEasy&r | A Debt of Memory"
+			tasks: [{
+				id: "47692C4F9032A97E"
+				stat: "minecraft:deaths"
+				title: "Die."
+				type: "stat"
+				value: 1
+			}]
+			title: "Log 7 Found"
+			x: 14.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"52E8271C1C620625"
+				"6889DA6557557DB9"
+				"6C6E4024C37E4134"
+				"5BC4564D23F22F7A"
+				"1E3EE960FC834059"
+				"1E1577884621EBB9"
+				"30C837923142E69E"
+				"51EE0F2C6A840FCA"
+				"3F302EA955151200"
+				"5EB655800E07863F"
+				"280C58DD3A5A9C84"
+				"1CFB99D5285D997C"
+				"214FFEFBA9C44DFF"
+				"2271B12A7BF83A31"
+				"30772D05759E6CF9"
+				"019512FC3A352BC9"
+				"65DE19D41989C595"
+				"3CE3593E24814B44"
+				"551D2D718A4949BF"
+				"5848F65FE8C4284E"
+				"309A7DF3CBFCB5B5"
+				"142E276C3AA8D24B"
+				"0707ECBBDBE0AE7E"
+				"51EE8F285F4B2AA9"
+				"20064134A37AEDED"
+				"0E0F232016FEB9F4"
+				"43B95DAEFBD4FBE5"
+				"445B57CC95987BA6"
+				"543FC8D4E11A455B"
+				"31DC67678EBBFE2B"
+				"0FB0ACDC45329FF2"
+				"1A0C80210523EB21"
+				"64411AC2FA7AAD48"
+				"4DFFAE1CE4C3BC12"
+				"3EF4DD2D8C48F824"
+				"1241BF1D3384456E"
+				"00C24248D00DBF31"
+				"3029760FFADF7E4F"
+				"3DCC497AC62B45AA"
+				"6BA7EE6FD43B41C9"
+				"240E62AAD581CE9F"
+				"75B8FB8DBE35E8BB"
+				"2B9DACD6E6CB74BF"
+				"5ACDAC82D2042C74"
+				"2788D696A128F276"
+				"6221E32271B277F4"
+				"6560F25E7E3B9DCD"
+				"03B1AA996DF52915"
+				"6D3B494E6BD0A06D"
+				"1D61D23D161AFF8A"
+				"59D60F278A6B2554"
+				"4E7F8365F229C27C"
+				"585B4BAB0B25E604"
+				"7EEF2ADE94C5E225"
+				"796F9FC96A9DE268"
+				"294ACC3D019B6339"
+				"0D0734CE93FFD16F"
+				"40E582DBF7C0B1A5"
+				"3B12290A743EA5FD"
+				"20A73BEC3B75C35C"
+				"365B8B0916059235"
+				"7CA2E30887E530AD"
+				"1C28C794833733EC"
+				"70DA8DB0A20EA18C"
+				"3A56DE223C01A51C"
+				"0BCE620E8DB8C291"
+				"4E1A283D1AD7F09A"
+				"061927DC7124578B"
+				"621F12C3CDF50E42"
+				"2745E6BAA3E8ED7B"
+				"1B0B6299E263571D"
+				"449E27128AB883D8"
+				"7D1CE128879106D7"
+				"6184FFD18B6F25C9"
+				"595525539A3B01C9"
+				"2BE2A98DBA234C38"
+				"7B5AAB9F3E516361"
+				"6B5051130E7B5ECF"
+				"64F769AD4A1AC7B8"
+				"4241B3561ABA2F54"
+				"6F5305C77ED7493F"
+				"0A3D2DB8FCA21FDB"
+				"31C242EBAD453311"
+				"5A5D61ACF114371B"
+				"79828F0FA467DF14"
+				"08D9560DDE47D16D"
+				"539BF032436CFD3A"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"\"The world stopped, shattered, and was glued back together by a madman."
+				""
+				"Everywhere I go, I stumble upon the Echoes. I found a bunker today, buried beneath a layer of ancient sediment, filled with humming machinery that looks like it belongs to a future I cannot imagine; or a past I am not allowed to remember. Copper wires coiled like sleeping serpents, glass screens flickering with ghostly, unintelligible data. And then, just a mile away, the ruins of a sprawling marble cathedral that looks like it has weathered ten thousand years of wind, its stones etched with runes that weep a faint, golden light."
+				""
+				"They do not belong together. The technology and the sorcery, the steel and the stone; they are fragments of different realities, all pulled into this Tangled Knot by the gravity of the Unweaving."
+				""
+				"It is as if the universe was a great library that caught fire, and the wind blew the charred pages of a thousand different books into this one heap. I walked through a hall of rusted iron pipes that bled steam into a room filled with floating, crystalline shards. The logic is gone. All that remains is the function."
+				""
+				"These places are teeming with Resonance, but they are also guarded. The world wants to keep these secrets buried. I find myself wondering: if I can piece together enough of these Echoes, could I find the original blueprint? Or am I just looking at the scattered bones of a billion dead worlds that have no interest in being rebuilt?"
+				""
+				"I spent the night in a room that hummed with a low, electric vibration. It felt like a heartbeat. But when I put my ear to the wall, I realised it was not a heart; it was a clock. A clock that has been ticking for an eternity, waiting for someone with enough Spark to finally turn the key.\""
+			]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "03E114D8715B0794"
+			min_required_dependencies: 2
+			rewards: [
+				{
+					id: "64D6DD95FD03012D"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "5722FBDB592A76B9"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 2.0d
+			subtitle: "&7Difficulty: &aEasy&r | The Scars of the Architect"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				id: "0925BCF624D59139"
+				title: "Discover a rare structure"
+				type: "advancement"
+			}]
+			title: "Log 8 Found"
+			x: 16.5d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"52E8271C1C620625"
+				"0D257CCBAC6A02F3"
+			]
+			description: [
+				"\"The flint was a start, but it was the weapon of a scavenger. Today, I moved beyond the shoreline."
+				""
+				"I took the heavy, grey stones I had gathered and brought them to the Crafting Rock. My hands are already becoming accustomed to the rhythm; the strike, the friction, the binding. I spent hours grinding the edges down, turning a blunt mass of stone into something with a spine. When I finally lashed the stone head to a thick branch with strips of dried vine, I felt a shift in the air."
+				""
+				"For the first time since I woke up on that beach, the world felt… soft."
+				""
+				"I took the pickaxe to a nearby outcropping of granite. When the stone bit into the rock, the granite split, and for a moment it felt as though the Stasis cracked with it. I could feel the vibration travel up my arms and settle in my chest. I was done picking up scraps. I was carving a path. I was forcing Indura to yield its bones to me."
+				""
+				"There is a dangerous sort of comfort in the weight of a stone tool. It makes you feel like you have a say in what happens next. It makes you feel like more than a ghost. But as I stared at the clean, sharp edge of the pick, I realised that the more I build, the deeper I am sinking into this reality."
+				""
+				"I came here wanting only to leave. Somewhere along the way, I began to settle. I am building the very things that will keep me occupied while the Veil pulls the knot tighter."
+				""
+				"I shovelled the soil to clear a space for a floor, and the dirt stayed where I put it. It did not reset. It did not smooth over. I have made a mark. Now I have to decide if I have the strength to keep making them until the world finally breaks under the pressure.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "54502AA64780347F"
+			rewards: [
+				{
+					id: "0420DACE15DDB57C"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "1249445887FA92BD"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | The Weight of Purpose"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "minecraft:cobblestone"
+				id: "2333FF770FA2C931"
+				title: "Craft a set of stone tools"
+				type: "advancement"
+			}]
+			title: "Log 9 Found"
+			x: 19.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"52E8271C1C620625"
+				"59538BFABCEBFADD"
+			]
+			description: [
+				"\"I had forgotten what it felt like to be warm."
+				""
+				"In Indura, the air seems to sift through you. Without protection, you feel exposed, like an open nerve waiting for the Stasis to numb you into nothingness. I spent days hunting the beasts that wander the outskirts of the thickets; creatures that look like cattle but move with a heavy, mournful lethargy."
+				""
+				"Curing the hides was a gruelling, filthy process. The smell of the tan-bark and the raw skin was the first 'real' thing I have smelled in weeks. It did not have that sterile, ghostly scent of the Veil. It was pungent. It was alive. I spent hours scraping away the remnants of a life that no longer needed its coat, my fingers slick with grease and my back aching from the effort."
+				""
+				"When I finally pulled the tunic over my head, I felt a weight I hadn't realised I was missing. It is a barrier against the biting wind and the claws of a Hollow, but it feels like something more personal. It is a boundary. It is a layer of 'me' placed between my Spark and the world that wants to extinguish it."
+				""
+				"I stood by a puddle of rainwater and looked at my reflection. I do not look like the man who woke up on the beach anymore. I look like a scavenger. I look like a survivor. The leather is stiff and smells of woodsmoke and struggle, but for the first time, I do not feel like the wind could blow right through my ribs."
+				""
+				"I am becoming a part of this landscape. I am wearing its skin. I just hope that underneath the hide and the straps, there’s still enough of the man left to remember why I am fighting to stay warm in the first place.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "43C1094AA5A0DC61"
+			rewards: [
+				{
+					id: "01455C4BF18CB672"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "1393FC6F26971B9C"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | The Second Skin"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: {
+					Count: 1
+					id: "minecraft:leather_helmet"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "48DED92F907956B5"
+				title: "Craft a set of Leather Armour"
+				type: "advancement"
+			}]
+			title: "Log 10 Found"
+			x: -1.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"647BD85A578E7003"
+				"3393CF2573AE2017"
+				"52E8271C1C620625"
+			]
+			description: [
+				"\"The roof is solid. The walls are plumb. The door shuts with a heavy, satisfying thud that drowns out the incessant whispering of the wind."
+				""
+				"I have spent the last few days dragging timber and hauling stone, sweating until my clothes felt like a leaden weight. I have built a hearth; a stove of iron and clay that breathes a warmth I haven't felt since the Unweaving took the sun. I have placed a bed in the corner, a frame of sturdy oak with a mattress that actually holds the heat of my body."
+				""
+				"By all accounts, I should be celebrating. I have achieved the impossible: I have carved a pocket of order out of the absolute chaos of Indura."
+				""
+				"But as I sit here, watching the orange glow of the embers dance against the stone walls, a cold realisation is settling in my gut. This house is a fortress, yes, but it is also a tomb. Every nail I drive into these boards is a nail in the coffin of my old life. The more comfortable I make this cage, the less I want to find the key."
+				""
+				"I found myself polishing the surface of the stove today, admiring the way the light reflected off the metal. I caught my own eye in the reflection and did not recognise the man looking back. He looked settled. He looked like he was preparing to stay for a century."
+				""
+				"The Stasis loves a home. It loves anything that stops moving. By building this place, I have given the world a target; a fixed point to anchor me to the Tangled Knot. I will sleep tonight without the fear of a Hollow snapping my neck in the dark, but I fear I might wake up having forgotten why I ever wanted to leave."
+				""
+				"The fire is warm. The bed is soft. And that is the most dangerous thing I have encountered yet.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "6D96A9A5187ACC70"
+			rewards: [
+				{
+					id: "7B7971086FE5E3D5"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "6B8E2E239CDC9E30"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | The Lie of the Hearth"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "minecraft:white_bed"
+				id: "44B7C3E46E8D4977"
+				title: "Craft a bed and read about base building"
+				type: "advancement"
+			}]
+			title: "Log 11 Found"
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["52E8271C1C620625"]
+			description: [
+				"\"I have stopped calling what happens to me 'learning.' The villagers learn well enough in the ordinary way; apprentices imitate their masters, farmers change their methods when the soil turns poor, and experience leaves its mark on anyone who survives long enough. What is happening to me is different. Too sudden. Too complete. It feels less like growth than accumulation."
+				""
+				"I felt it for the first time while I was sharpening my blade by the fire. A sudden, jarring tilt in my perception, like a second set of eyes opening behind my own. The sword suddenly felt familiar in ways I could not explain. I knew the exact weight the pommel needed to balance a killing stroke. I knew how to twist my wrist to bypass a shield I hadn't even seen yet. These were not my memories. They were ghosts."
+				""
+				"The air in Indura is thick with the Resonance of everyone who came before us. Every master smith, every weathered scout, every battle-worn mage who flickered out in this wasteland left a residue behind. When we focus our intent; when we choose a path; our Spark acts as a tuning fork. We are not practising; we are vibrating in harmony with the dead. We are reaching into the Veil and pulling the muscle memory of a thousand fallen warriors into our own limbs."
+				""
+				"It makes me feel 'solid.' Heavier. More real than the fog around me. But there is a price for this stolen strength."
+				""
+				"My Spark is burning brighter now. I can see it when I close my eyes; a fierce, defiant coal in the centre of my chest. It is the only reason I still remember my name when the Amnesia comes crawling. But that light is a flare in a dark ocean. The world has an immune system, and I have become a virus."
+				""
+				"I can feel the eyes of the Heralds turning toward me. The hordes are beginning to stir, drawn to the heat of a soul that refuses to dim. The more I remember, the more the world tries to make me forget. I am becoming a beacon, and I fear the things that are currently swimming through the dark to put my fire out.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "3269F51AC5A5D963"
+			rewards: [
+				{
+					id: "0A75E4B7AB4569CE"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "24133CCF5144CDD4"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | The Symphony of the Fallen"
+			tasks: [{
+				advancement: "pota:ascension/skill_first_point"
+				criterion: ""
+				icon: "minecraft:nether_star"
+				id: "28A69B4E2DA837E9"
+				title: "Spend your first Skill Point in the Skill Tree"
+				type: "advancement"
+			}]
+			title: "Log 12 Found"
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"44320FCF023E3081"
+				"3683A153A6E12CF2"
+				"6676C870BD4BA4D8"
+				"370B845B8EAEECEB"
+				"49E46FC33C7B7139"
+				"5CA136C50517A164"
+				"3CCFA99DD8BCAFF0"
+				"574C2C5898FEE734"
+				"52E8271C1C620625"
+			]
+			description: [
+				"\"It is coming back to me. Not in a flood, but in jagged, stinging flashes; like lightning illuminating a room I haven't stepped in for centuries."
+				""
+				"At first, I thought my mind was finally fracturing under the weight of the Stasis. I began to see patterns in the way the iron cooled on the anvil, and shapes in the smoke of the hearth that I could not have possibly understood before. Diagrams for reinforced plating, the exact weave required for a mantle to hold a charge of raw Resonance, and the geometry of staves that can bend the breath of the Veil."
+				""
+				"I realised then that I am not 'inventing' these things. I am remembering them."
+				""
+				"These disciplines; the paths of the Soldier, the Weaver, the Stalker; are older than the names I have given them. They are ancient archetypes, blueprints of power that existed long before the Unweaving tore the world apart. As my Spark tunes itself to the frequency of the dead, it is as if a dusty library in the back of my skull is being painstakingly reorganised."
+				""
+				"One day, I did not know how to bind a soul-gem to a gauntlet. The next, the knowledge was simply there, as familiar as the shape of my own hand. It makes me wonder how much more is buried in the silt of my memory. Are there more paths? More disciplines that I have yet to 'tune' into? I suspect that as we grow more solid, more of these forgotten arts will claw their way back to the surface."
+				""
+				"We are reclaiming the tools of a civilisation that failed, using the memories of the men and women who died holding the line. Every pattern I recover feels like a victory, but it also feels like a heavy inheritance."
+				""
+				"The more I remember how to craft the gear of the old world, the more I realise just how much we actually lost. We are survivors carrying the armoury of a ghost-world.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "67359D726A946F08"
+			min_required_dependencies: 2
+			rewards: [
+				{
+					id: "452A9C9C293990CE"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "61734262A45F6A67"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | The Unveiled Blueprints"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "minecraft:smithing_table"
+				id: "1601F6CCBD2DB03E"
+				title: "Choose your first Mantle"
+				type: "advancement"
+			}]
+			title: "Log 13 Found"
+			x: 6.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"79CC952D6EC473F5"
+				"5898F3A5B1295016"
+				"6C6B149F2A51BC26"
+				"6722BB5569300CF3"
+				"1AAF0A2A01C9807A"
+				"17B3A7C157929F47"
+				"5564006D1608B218"
+				"35035929FC8E223E"
+				"52E8271C1C620625"
+			]
+			description: [
+				"\"I have done it. I have finally forged something that does not feel like a temporary toy of string and flint. The weight of this iron blade is... unsettling. I have hacked through thick oak logs and parried the strikes of the restless dead with it, and each swing carries a certainty that stone never gave me. It is as if the metal itself has been woven into the fabric of this world's laws; unyielding and absolute."
+				""
+				"But for weeks, I could only stare at it on the workbench. It was humiliating. I had the knowledge of the smith; I shaped the guard and balanced the pommel myself; yet when I tried to take it to the field, I could not lift the damn thing. It felt as though it were rooted in the very core of the soil, a weight far beyond what its size suggested. My hands knew the grip, but my spirit lacked the resonance to command the metal."
+				""
+				"I was forced to return to my crude stone shards. I spent my days battering a straw-filled dummy, focusing on the flow of my movements and the strain on my muscles until my breath came in ragged gasps. I practised until my palms bled. Then, this morning, it just... happened. I reached for the iron hilt, bracing for the weight, and it rose as light as a feather. My body had finally aligned with the density of the steel. I swung it, and the air whistled in approval. Survival is becoming something else. I am becoming a warrior.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "4269F51E1EB3311C"
+			min_required_dependencies: 2
+			rewards: [
+				{
+					id: "6F92EC2B19A1C007"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "360554D88B69243C"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | The Weight of Unyielding Steel"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: {
+					Count: 1
+					id: "minecraft:iron_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "0105607F98216ED0"
+				title: "Craft an Iron tier weapon"
+				type: "advancement"
+			}]
+			title: "Log 14 Found"
+			x: 9.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"52E8271C1C620625"
+				"11D25D1FF5875E8A"
+				"022A7452F4FF3947"
+				"7AB99A5A81A67823"
+				"24DBEF3A25D9731F"
+				"5A148A69FDDC8DC6"
+				"4DD95928467D1C84"
+				"45DBB72C78BBE124"
+				"6AA8DD1C6B39FE26"
+				"2050BA877DE1573B"
+				"2F1066E924A934C0"
+				"61E9B0C5036D5870"
+				"7B69FA7A480AA42D"
+				"691FEC893FA9F429"
+				"52D97C8469A71D4C"
+				"0A18B0C7742DB6A8"
+				"4FE9BC6316782ACF"
+				"1FA0C54858A05F16"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"\"My pack is overflowing with a chaotic assortment of seeds and wilted stalks I have scavenged from the riverbanks and forest floors. I have cleared a small patch of soil near the water; it is not much, but it is a start. For too long, I have subsisted on charred flesh and the occasional bitter berry, and my body has felt the lack of it."
+				""
+				"I noticed the change after a week of diversifying my meals. A full stomach was only part of it. When I eat well; truly well, with a variety of greens, grains, and roots; my very limbs feel more substantial. My skin is tougher, my heart beats with a steadier rhythm, and the wounds I take in the dark heal before the sun has even reached its zenith."
+				""
+				"It is as if the soil itself is fortifying me. When I was starving on scraps, a single stumble felt like a death sentence. Now, I feel sturdier, as if I have physically expanded to meet the dangers of this place. I must keep planting. I must find every variety this land offers. If my strength is tied to the diversity of my garden, then I shall become the finest harvester these woods have ever seen. I cannot go back to the weakness of a monotonous diet.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "0ED950A7F5846A30"
+			min_required_dependencies: 2
+			rewards: [
+				{
+					id: "141C7FB02BEECCC2"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "519E16637B828C77"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | The Bounty of the Wilds"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "farmersdelight:wild_onions"
+				id: "068AECBFD7FADE68"
+				title: "Gather some wild seeds or crops"
+				type: "advancement"
+			}]
+			title: "Log 15 Found"
+			x: 11.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"52E8271C1C620625"
+				"042559894B850E41"
+			]
+			description: [
+				"\"My back feels as though it is being crushed under the sheer weight of my own greed. Or perhaps it is just the weight of survival. I have spent the better part of the morning hunched over my workbench, reinforcing the seams of my pack with cured leather and thick twine. Every time I venture beyond the sight of my shelter, I find myself forced into an agonising choice: do I leave behind the iron ore I spent hours mining, or do I discard the food that keeps me upright?"
+				""
+				"No more. By expanding the frame and adding these extra pouches, I can finally carry enough to sustain a real journey. I have packed three extra loaves of bread, a full stack of tallow torches, and enough spare timber to build a temporary camp should the sun catch me off guard."
+				""
+				"It is strange; as the pack grows heavier, my spirit feels lighter. The horizon does not seem quite so threatening when you know you have a week's worth of supplies strapped to your spine. I am no longer tethered to a three-mile radius around my hearth. Tomorrow, I strike out toward the jagged peaks to the north. I do not know what I will find, but for the first time, I have the room to bring it home.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "76CB95A5291A7BD3"
+			rewards: [
+				{
+					id: "1A891550986F9C29"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "26E7AA85549B68BC"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | The Burden of Ambition"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: {
+					Count: 1
+					id: "inmis:frayed_backpack"
+					tag: { }
+				}
+				id: "448AB584D398BC51"
+				title: "Upgrade your backpack"
+				type: "advancement"
+			}]
+			title: "Log 16 Found"
+			x: 14.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"091D6B93B6EAD9C6"
+				"4C46EFD1C26AFCFB"
+				"52E8271C1C620625"
+			]
+			description: [
+				"\"I am still shaking. My lantern was dying, the oil sputtering in the damp air of that wretched crypt, and I was ready to crawl back to the surface with nothing but more scars to show for it. Then, I saw it. Tucked behind a crumbling sarcophagus was a coffer of strange, dark wood that seemed to hum when I drew near."
+				""
+				"Inside lay a mace. It was not the dull, utilitarian grey of the iron I have been forging; it was a deep, oceanic blue, the metal polished to a mirror finish that the grime of the tomb could not touch. When I gripped the leather-wrapped handle, a jolt of pure, electric heat raced up my arm. I felt... stronger. Faster. It was as if the weapon was waking up my own blood. I actually laughed; a jagged, hysterical sound that echoed off the stone walls. For the first time in months, I did not feel like a hunted animal. I felt like a predator."
+				""
+				"Alongside it was a small, faceted sapphire that caught the dying flicker of my light. Back at my forge, I spent hours staring at the empty socket in the mace's head. With trembling fingers, I brought it to the smithing table. One steady strike of the hammer and the gem clicked into place."
+				""
+				"The transformation was terrifying. The blue metal flared with a soft, pulsing light, and a sudden chill filled the room, frost creeping across the anvil. Calling it a tool for breaking bones feels inadequate now. It is a masterpiece of artifice. I find myself looking at my old iron sword with nothing but contempt. Why settle for a tool when you can wield a miracle? I feel powerful. I feel dangerous. I am going back into that crypt tomorrow, and I pity anything that stands in my way.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "4C51F6F1557C0A91"
+			rewards: [
+				{
+					id: "683EDE20243C6C37"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "3E7A4F21DF51095C"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | The Shimmer in the Dark"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: {
+					Count: 1
+					id: "zenith:gem"
+					tag: {
+						affix_data: {
+							rarity: "zenith:ancient"
+						}
+						gem: "zenith:overworld/royalty"
+					}
+				}
+				id: "6982D6F6359F5801"
+				title: "Find a piece of affixed gear and a gem"
+				type: "advancement"
+			}]
+			title: "Log 17 Found"
+			x: 16.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"1DE4957E6A934360"
+				"52E8271C1C620625"
+			]
+			description: [
+				"\"I think I have forgotten the sound of my own name. The only voices I have heard for months are the guttural snarls of the dead and the whistling wind through the jagged peaks. But tonight, the camp is different. Tonight, there is the sound of steady, rhythmic breathing that isn’t my own."
+				""
+				"I found him near the edge of the dark oak forest, cornered by a pack of those skeletal horrors. He was snarling, snapping at air, his flank matted with blood and burrs. I should have walked away. Every scrap of meat I have is precious, a day of life bought with sweat and iron. But when I saw the defiance in his eyes; the same desperate, angry fire I see in the reflection of the lake every morning; I could not leave him to the crows."
+				""
+				"It took three days. Three days of sitting at a distance, tossing him the best cuts of mutton I had, and speaking in a low, steady voice I did not know I still possessed. When he finally stepped into the light of my fire and pressed his cold nose against my palm, the touch of his fur broke something open in me. I felt a surge of pure, overwhelming relief that nearly brought me to my knees. I wept. I sat there in the dirt, clutching the neck of a wild animal, and sobbed because the crushing weight of being alone had finally, mercifully, snapped."
+				""
+				"He’s sleeping by the embers now. He does not know about the magic stones, the blue steel, or the ancient crypts. He just knows I am his, and he is mine. The dark feels a little less vast tonight. I think I will call him Barnaby. It is a ridiculous name for a wolf, but it is the only other name I know, and for the first time since I woke up in this place, I do not feel like the last soul left in the world.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "3F514726FE60459B"
+			rewards: [
+				{
+					id: "16BD9456D3FF029C"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "61C6AB060B911C4B"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | The End of the Silence"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "minecraft:lead"
+				id: "25B31A6B25025EBE"
+				title: "Tame a wild animal"
+				type: "advancement"
+			}]
+			title: "Log 18 Found"
+			x: 19.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"20E9CE3DA5712945"
+				"52E8271C1C620625"
+			]
+			description: [
+				"\"I sat in the corner of the village tavern today and did something I haven't done in years: I put down my sword and picked up a quill. My fingers, calloused from the hilt and scarred by fire and worse, felt clumsy against the delicate parchment. But as I looked at the scribbled columns of grain, iron ingots, and leather straps, I felt a warmth in my chest that had nothing to do with the hearth fire."
+				""
+				"It is a ledger. A simple, leather-bound book of promises. I have spent so long carrying the weight of the world on my own two shoulders, forgetting that there are others here; farmers with too much wheat, smiths with surplus coal, and hunters who know the woods as well as I do. These supply lines have become a web connecting people who would otherwise remain alone."
+				""
+				"I have set up the first route. If the village to the west gets their iron from the mountains, they’ll keep my stores stocked with bread and bandages. It is a strange kind of relief. Knowing that while I sleep, there are wagons moving, people working, and a system humming along because I dared to lead."
+				""
+				"The strange part is how little resistance there was. I expected arguments. Suspicion. At least one old farmer telling me exactly where I could put my ledger. There was some of that, of course; these people are not fools, and they are certainly not without opinions. But once I drew the road, named the work and promised that the stores would remain full, most of them seemed relieved that someone had bothered to decide."
+				""
+				"I have begun to notice the pattern everywhere. Give them a safer wall and they will help raise it. Set a watch and they will take their turn. Solve three problems in a row and the fourth is brought to your door before you even know it exists. Authority accumulates here almost as easily as Resonance."
+				""
+				"I could become their mayor, I think, without ever meaning to. Given enough years, perhaps their lord. Their monarch."
+				""
+				"The thought should be ridiculous. Instead it unsettles me, because I am not certain anyone would ask by what right. Not because they have no wills of their own; I have seen enough marriages, grudges, bargains and tavern fights to know better. But the Stasis teaches a particular hunger. Stability. Routine. Someone to say that tomorrow will look enough like today that there is no need to fear it."
+				""
+				"Perhaps that is its cleverest trap. It does not need chains if people are comfortable choosing the walls themselves."
+				""
+				"I am exhausted, my head aches from the math of it all, but for the first time, I feel like I am building something that will outlast my own heartbeat. This book is the most powerful tool I have ever forged. I only hope I remember that a ledger is meant to serve people, not own them.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "776283009D1FB509"
+			rewards: [
+				{
+					id: "47395DA1510CF2E6"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "56A4329C938E3C97"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | The Ledger of Shared Burdens"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "minecraft:writable_book"
+				id: "4A38C80A23301110"
+				title: "Discover Kaelen's Ledger"
+				type: "advancement"
+			}]
+			title: "Log 19 Found"
+			x: -1.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"52E8271C1C620625"
+				"356F75C9721B7D83"
+			]
+			description: [
+				"\"My boots are thin, my shins are bruised from a thousand miles of uneven terrain, and my spirit was; until today; flagging. But look at her. I found her grazing in a valley of sun-bleached grass, a mare with a coat the colour of a coming storm. It took hours of patient clicking and pockets full of the sweet, bruised apples I had been saving for myself, but when I finally swung onto her back and felt that first, powerful surge of muscle beneath me, the world did not feel so vast and cruel anymore."
+				""
+				"I spent the evening by the fire, working with the thickest hides I had left in my stores. My hands are cramped from the needlework, but I could not bear the thought of a stray arrow or a jagged briar marking her. I have fashioned a set of leather armour; reinforced at the chest and draped over the flanks. It is the same pattern I used for my own first gambeson, stitched with the same hope: that we might both survive the night."
+				""
+				"Strapping the leather onto her felt like a coronation. She stood still, watching me with those deep, intelligent eyes as I buckled the throat-latch. We move as a unit now. When we moved out at a canter, the wind whipping past my face and the rhythmic thunder of her hooves drowning out the fearful thumping of my own heart, I felt a joy so sharp it nearly cut. I do not have to carry the world on my own two legs anymore. We go together now.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "53BA615FC0CC019F"
+			rewards: [
+				{
+					id: "1D8447F7410EA46F"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "1A8914A36D6BC97E"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | The Gallop of a Second Heart"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "minecraft:saddle"
+				id: "122C82A5DDAE52A3"
+				title: "Craft a saddle"
+				type: "advancement"
+			}]
+			title: "Log 20 Found"
+			x: 1.5d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"52E8271C1C620625"
+				"602E41A52B41D67A"
+				"2623AA083A196CB4"
+				"51B85500E80F7C9D"
+				"5AA7712449144C1D"
+				"09F7299C309C3B4B"
+				"7AA91369D7B3624D"
+				"4768775D2865708F"
+			]
+			description: [
+				"\"I have spent the last few days in a strange, feverish state of creation. It wasn’t born of necessity; my walls were already thick enough to keep out the wind, and my roof didn’t leak. But looking at the raw, jagged stone and the plain, functional planks of my floor, I felt a hollow ache in my chest. This was not a home. It was a cage."
+				""
+				"I have spent my remaining iron and timber to construct a series of specialised benches. They are beautiful things in their own right; heavy wheels for grinding stone, delicate saws for woodwork, and looms for fine tapestries. When I first fed a block of common cobblestone into the mason’s wheel and watched it emerge with a complex, interlaced weave of patterns, I felt a spark of genuine, unadulterated joy. I haven't felt that since before the world broke."
+				""
+				"I have spent hours chiselling the pillars of my hearth and re-laying the floor in a herringbone pattern that catches the morning light. It is a quiet, peaceful sort of labour. The rhythmic snip-snip of the shears and the hum of the lathe drown out the oppressive silence of the forest outside. My hands are covered in sawdust and stone grit, but as I look around this evening, the shadows feel softer. The wood has a warmth it did not have before; the stone has a history, even if I am the one who carved it. I am no longer a tenant in these woods. I am an architect. I am an artist. Survival is no longer enough. I want to live here.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "002D639AF4576C52"
+			rewards: [
+				{
+					id: "676B125C463CCF68"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "0A450D4AE06B8F00"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | The Artisan’s Solace"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "chipped:botanist_workbench"
+				id: "40B1F875D8D90343"
+				title: "Craft every Artisan Workbench"
+				type: "advancement"
+			}]
+			title: "Log 21 Found"
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"52E8271C1C620625"
+				"0E692269E708FA63"
+			]
+			description: [
+				"\"I stood before my anvil today with a heavy hammer in one hand and a masterpiece of ancient history in the other; a shimmering, cobalt-blue blade I had pulled from the throat of a sunken ruin. My heart felt like lead. To any other survivor, this sword was a godsend. To me, it was nothing more than fuel."
+				""
+				"I closed my eyes and struck. The sound of the rare metal shattering was not the dull clang of iron; it was a melodic, crystalline chime that seemed to mourn its own passing. I spent the afternoon reducing those priceless relics into their base essences; glowing dust and pulsing shards that hummed with a rare energy I can barely describe. It felt like sacrilege, but the enemies I faced had grown stronger than my equipment. A sharp edge alone was no longer enough. I needed a miracle."
+				""
+				"I brought my newly forged iron pickaxe to the reforging table, placing it alongside the salvaged essence and a Sigil of Rebirth I had found tucked away in a scholar's satchel. As I began the ritual, the air in the forge grew thick, smelling of ozone and ancient parchment. I felt as though I were reaching into the very threads of the tool's destiny and pulling them taut."
+				""
+				"When the light faded, the iron was transformed. It looked the same, yet it was... different. When I struck the stone wall of my workshop, the pickaxe moved with a speed that made no sense to me, biting into the rock as if it were soft clay. I felt a strange sense of luck wash over me, a certainty that the soil would yield its treasures more freely to this blade. I had changed the tool's very nature. Somewhere in the process, smithing became something stranger, as though I had been allowed to decide what this metal was capable of becoming.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "3B72E3E05AE9374F"
+			rewards: [
+				{
+					id: "0F78D447D1924348"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "7477DF96DE3D5993"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | The Alchemy of Shattered Fate"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: {
+					Count: 1
+					id: "minecraft:iron_pickaxe"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "58259ACC52F272CF"
+				title: "Forge a set of Iron Tools"
+				type: "advancement"
+			}]
+			title: "Log 22 Found"
+			x: 6.5d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"52E8271C1C620625"
+				"240E1E1A13005EBB"
+			]
+			description: [
+				"\"My lungs are burning, and I suspect I will be coughing up soot for a week, but I can’t stop smiling. For months, my life has been a relentless cycle of felling trees, stripping bark, and tending to those gods-forsaken charcoal pits. I have spent half my waking hours just making the fuel required to smell the next day’s iron. It is a slow, hungry process that eats through forests and leaves me smelling like a stale campfire."
+				""
+				"Today, the cycle broke. I was probing a jagged seam of rock near the base of the northern cliffs when my pickaxe struck something brittle and dark. I thought it was just more shale until I brought a torch close. It was coal; pure, dense, and ancient."
+				""
+				"I have just finished feeding the first few chunks into my forge, and the difference is... it is staggering. The heat is consistent, fierce, and it lasts three times as long as the charcoal I have been slaving over. I sat on my stool and just watched the bellows work, feeling a weight lift off my chest that I did not even realise was there. No more endless woodcutting. No more waiting days for a pit to cool."
+				""
+				"I feel like I have finally graduated from a scavenger to a proper dweller of this world. With this stone-fire, I can keep the forge burning through the night without fear of running dry. The trees can grow in peace for a while; I have found a better sun buried in the dark.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "5495F0EC6B93CF2E"
+			rewards: [
+				{
+					id: "67E8BEAE12FB5B42"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "2325C8979380F081"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | The Black Heart of Stone"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "minecraft:coal"
+				id: "357C632D43B4FBE1"
+				title: "Obtain some Coal"
+				type: "advancement"
+			}]
+			title: "Log 23 Found"
+			x: 9.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["52E8271C1C620625"]
+			description: [
+				"\"My armour has always been a tally of my failures; scratched by claws, dented by maces, and stained by the soot of a dozen narrow escapes. It was ugly, utilitarian, and anonymous. But today, while picking through the remains of a coastal watchtower, I found a small, heavy plate of engraved material. A Smithing Template. The patterns on it did not look like blueprints for a blade; they looked like art."
+				""
+				"I spent the evening at the smithing table, the template resting beside a handful of raw copper I had polished until it shone like a sunset. I felt a strange, fluttering anxiety in my chest. If I slipped, I would ruin the metal. But as I struck the hammer, the copper bled into the iron. The orange metal flowed into the grooves provided by the template, tracing a sharp, geometric Vex pattern across my chestplate."
+				""
+				"When I pulled the piece from the anvil and wiped away the oil, I gasped. It is breathtaking. The copper trim catches the firelight, tracing lines of fire across the cold iron. For the first time, when I catch my reflection in the water bucket, I no longer see only a weary scavenger. I see a knight. I see someone who has survived long enough to care about how he looks. I am wearing my history now in scars, gold, and copper. I think I will keep the rest of this copper for my boots; if I am going to walk through hell, I might as well do it with a bit of pride.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "2B7FFCFD24862C74"
+			rewards: [
+				{
+					id: "2BDE1032E6A8D782"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "54BD18401699BA3A"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | The Weaver’s Mark"
+			tasks: [{
+				id: "46060CCAC48D8440"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "minecraft:trim_templates"
+					}
+				}
+				title: "Obtain an Armor Trim Template"
+				type: "item"
+			}]
+			title: "Log 24 Found"
+			x: 11.5d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"52E8271C1C620625"
+				"53A36EE008D3488C"
+			]
+			description: [
+				"\"My shoulders are screaming, and my palms are slick with blood and grease, but I cannot stop looking up. For months, the cliffs have been my walls; impassable, mocking barriers that forced me to take the long, dangerous paths through the ravines. No longer."
+				""
+				"I spent all night at the anvil, forging the hook’s head from a single, heavy ingot of tempered iron. It had to be sharp enough to bite into granite, but curved perfectly so as not to slip when my entire weight depends on it. The chain was the real ordeal; link by agonising link, I hammered them together, testing each one until my eyes burned from the glare of the forge. One weak weld, one brittle joint, and I am a memory at the bottom of a canyon."
+				""
+				"I took it to the base of the Great Spire this morning. My heart was thumping against my ribs like a trapped bird. I swung the weighted head, the chain rattling with a cold, metallic song, and let it fly. The clack of iron meeting stone was the sweetest sound I have ever heard."
+				""
+				"The first pull was terrifying. I dangled there, feet kicking at empty air, waiting for the snap; but the iron held. As I hauled myself up, hand over hand, the world began to open. I saw the canopy of the forest from above; I saw the sun glinting off distant rivers I did not know existed. I feel like I have stolen wings from the gods. The ground is for those who are afraid to climb; I am going to see what lives in the clouds.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "7DABA2C65E74AB51"
+			rewards: [
+				{
+					id: "0A23C162A8D7F625"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "32C84532DF145607"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | The Iron Talon"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: {
+					Count: 1
+					id: "yo_hooks:iron_grappling_hook"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "540977BF8D736C8B"
+				title: "Craft an iron Grappling Hook"
+				type: "advancement"
+			}]
+			title: "Log 25 Found"
+			x: 14.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"65953CFBEAFE25CB"
+				"52E8271C1C620625"
+			]
+			description: [
+				"\"I saw it through the window of a village apothecary today; a spindly, brass-and-rod contraption that smelled of sulphur and old, wet soil. The local healer was drop-feeding something into a glass flask, and the way the liquid turned from a sickly yellow to a vibrant, glowing red was nothing short of hypnotic. I could not stop thinking about it on the trek home. If I can forge steel that does not break, why should not I be able to forge water that heals?"
+				""
+				"I spent my evening at the crafting bench, replicating the design as best I could. The Blaze Rod I took from that ruined bastion felt uncomfortably warm against my palm as I set it into the cobblestone base. My workshop smells like a swamp now. I have been tossing everything into the glass; spider eyes, fermented mushrooms, even those strange, glowing warts I found growing on the soul-sand in the depths."
+				""
+				"It is frustrating, messy work. My first three attempts resulted in nothing but thick, grey sludge that smelled like rotting fish. I almost threw the stand out the door in a fit of temper. But then, I tried a simpler combination. A nether-wart base, followed by a slice of glistening melon I had been saving. The liquid began to hiss, the steam turning a soft, shimmering pink. I took a tentative sip, and the exhaustion in my joints... it just vanished."
+				""
+				"I am laughing as I write this, though my tongue feels a bit numb. I am still a smith, but now I am also a brewer of possibilities. I have a row of empty flasks lined up on the shelf, and for the first time, every weed, root, and monster part now looks like an ingredient waiting to be understood. I just hope I do not turn myself into a frog before I figure out how to make a potion of strength.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "5411CD5D1B257894"
+			rewards: [
+				{
+					id: "230D523A0B3398EF"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "6BDBC6EA4C2E4E58"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | The Bubbling Cauldron"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "minecraft:brewing_stand"
+				id: "21F91302B225BCE4"
+				title: "Craft a brewing stand"
+				type: "advancement"
+			}]
+			title: "Log 26 Found"
+			x: 16.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["52E8271C1C620625"]
+			description: [
+				"\"I am writing this by the light of a single, guttering torch, deep beneath the roots of the world. The air down here feels old and heavy, like it is saturated with the weight of a thousand years of silence. I stumbled into a chamber that must have been a library once, though the damp has claimed most of the knowledge."
+				""
+				"Amidst the rot and the silverfish, I found it. A book that refused to decay. It thrums against the shelf as though something inside it wants out. When I brushed the dust from the leather cover, the purple light emanating from the pages made my skin crawl and my hair stand on end. I can’t read the script; it shifts and coils like smoke when I try to focus; but the power radiating from it is undeniable. It feels like holding a lightning bolt trapped in parchment. My hands were shaking so violently I almost dropped it. It is terrifying, but I can’t leave it here. It is a spark of something divine; or perhaps something much darker."
+				""
+				"On my way out, I passed through a room that froze the marrow in my bones. A massive, circular frame of stone spikes, suspended over a pool of stagnant darkness. There are empty sockets along the rim, twelve of them, staring at me like hollow eyes. I stood there for a long time, feeling a cold breeze coming from... nowhere. I do not know what it is. I do not know what it is for. But looking at it made me feel smaller than I have ever felt in my life. I hurried back to the library, clutching my glowing book like a shield. I need to get back to the sun. This place... it was not built for men like me... not yet.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "137694B0BD2A22B0"
+			rewards: [
+				{
+					id: "77F7B3F263FA8775"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "3E3DCD73F992FC9C"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Voices in the Dust"
+			tasks: [{
+				advancement: "pota:industry/runic_first_tablet"
+				criterion: ""
+				icon: "runic_attunement:runic_tablet_tier_2"
+				id: "087BE58848B58DA8"
+				title: "Find a Tablet"
+				type: "advancement"
+			}]
+			title: "Log 27 Found"
+			x: 19.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"52E8271C1C620625"
+				"2B3F044BED645260"
+			]
+			description: [
+				"\"I have spent too many nights relying solely on the strength of my bowstring and the sharpness of my flint. But the air in this world is... heavy. It is charged with something I can finally name. Today, I finished the Binding Table. It felt less like carpentry and more like an invitation. I have placed my leather-bound volume upon the pedestal, and the very wood seemed to hunger for the ink."
+				""
+				"I have chosen the path of the Archer, though not out of simple habit. There is a purity in the flight of an arrow that lends itself to the focus required for binding. I spent hours chanting into the grain of the parchment, my voice cracking in the dry heat of the forge. I was attempting to bind a Marking spell; an intent that would turn my quarry into a beacon."
+				""
+				"When the final thread of energy snapped into place, the book flared with a cold, pale light. I tested it at dusk. I fired a single arrow at a prowling husk, and as the shaft whistled through the air, it trailed a shimmering, violet mist. The moment it struck, the creature erupted in a soft, ghostly glow. My second shot; usually a mere nuisance to such a beast; tore through its chest as if it were made of paper. The Mark showed me where to hit, and the second arrow struck with a force I still cannot fully explain."
+				""
+				"I am exhilarated, but I am also wary. I have crafted a few other volumes; one for the Way of the Blade, another for the Shifting Arts. I have left them tucked into the back of this journal, for reasons I cannot quite explain. Perhaps I fear that one day my aim will fail, and I will need a different kind of miracle to survive. Or perhaps I simply want to know that I had the choice. Magic is a heavy burden to carry alone; it is best to have every tool ready when the shadows finally stop being afraid of the light.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "04FE69CF95893B20"
+			rewards: [
+				{
+					id: "21047FAE4D61F968"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "1EA1D68F26769FA1"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | The Bound Intent"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "spell_engine:spell_binding"
+				id: "3160AA4168E2FE96"
+				title: "Craft a spell binding table"
+				type: "advancement"
+			}]
+			title: "Log 28 Found"
+			x: -1.0d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"52E8271C1C620625"
+				"3517B94D17228B43"
+			]
+			description: [
+				"\"I have spent the last month as a carpenter of the waves. My back is scorched by the sun and my lungs are filled with the scent of sawdust and brine. Today, I finally pushed her into the surf; a mighty Cog, her ribs made of seasoned oak and her hull sealed with enough tar to coat a castle. I named her The Resolute. As the wind caught the square sail and the shoreline began to shrink into a thin, green line, I felt a surge of pride so immense it nearly choked me. I was no longer a prisoner of the coast."
+				""
+				"The deep ocean is a world of its own, indifferent and vast. I passed merchant vessels with sails like white wings, and the charred, skeletal wrecks of those who were not as lucky. I even had to douse my lantern and drift in silence as a pirate galley bristling with iron and ill intent crossed the horizon. But it was the silence that followed that truly unnerved me."
+				""
+				"Three days out, the water changed. It turned from a vibrant turquoise to a bruised, bottomless ink. Then came the grumbling. It was not the sound of thunder; it was a vibration that started in my teeth and travelled down into the very oak of the deck. I looked over the rail and my heart stopped. Rising from the abyss were limbs; colossal, mottled tentacles, thick as the trunks of ancient redwoods, slick with a terrifying, luminescent slime. They broke the surface with a sickening, wet slap, reaching for the Resolute's hull like the fingers of a starving giant."
+				""
+				"I did not think. I did not pray. I threw the rudder hard and trimmed the sail until the canvas groaned. I pushed that boat until the mast creaked in protest, fleeing the churning wake of whatever god-awful thing was rising beneath me. I reached the shallows by moonrise, my hands shaking so violently I could barely drop the anchor. The Resolute is moored in the cove now, but I haven't set foot on her deck since. The soil beneath my feet feels solid, reliable, and safe. Let the merchants have their gold and the pirates their plunder; I know what waits in the ink, and I am not brave enough to meet it twice.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "1A33704C8CB01F66"
+			rewards: [
+				{
+					id: "454E86D5E8A04AC4"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "7C3873CD397CA998"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | The Timber of the Tide"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "smallships:oak_cog"
+				id: "7E771A05458E8540"
+				title: "Construct a stronger ship and set sail"
+				type: "advancement"
+			}]
+			title: "Log 29 Found"
+			x: 1.5d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"52E8271C1C620625"
+				"2C0D344ED6510041"
+			]
+			description: [
+				"\"The air in my cabin does not smell like wet fur or cold iron tonight. It smells like onion, carrot, and the sweet, heavy scent of roasting venison. I have spent the afternoon at my new workspace; a thick slab of polished oak that serves as my cutting board. There is something profoundly meditative about the rhythmic thwack of the knife, reducing the vegetables from my garden into perfect, uniform slices."
+				""
+				"I fetched my heavy iron cooking pot from the forge and set it over the central fire. This time I layered the ingredients instead of throwing scraps into a bowl. The marbled fat of the meat rendered down into a rich broth, swirling with the greens I have spent weeks nurturing. As the steam began to billow, filling the corners of the room, I found myself doing something I haven't done since I woke up on that cold beach. I was humming."
+				""
+				"I sat at my table with a bowl that actually required two hands to hold. The first spoonful was... overwhelming. The complexity of the flavours, the warmth spreading through my chest, the sheer decadence of a meal that took hours to prepare and minutes to enjoy. I looked around at my chiselled stone walls, my reinforced backpack hanging by the door, and Barnaby snoring softly by the fire."
+				""
+				"A terrifying thought entered my mind: I am enjoying myself. For so long, I defined my existence by the things that tried to kill me. But tonight, the world outside feels distant. The monsters are still there, the deep ocean still hides its terrors, and the shadows are still long; but I have a full belly, a warm fire, and a garden that will be waiting for me in the morning. I no longer feel like a ghost haunting these woods. I think, for the first time, I might actually feel at home.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "2A7A38E590BC0770"
+			rewards: [
+				{
+					id: "604BB9BCE1A94AFA"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "04A0EC38B0ECC517"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | The Fragrance of the Hearth"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "farmersdelight:cooking_pot"
+				id: "04EE1F27D3367CDD"
+				title: "Construct a cooking pot and stove"
+				type: "advancement"
+			}]
+			title: "Log 30 Found"
+			x: 4.0d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"504F51FAE3B57F15"
+				"52E8271C1C620625"
+			]
+			description: [
+				"\"My shins are bruised, my tunic is muddied, and I am fairly certain a chicken has just mocked me. I spent the better part of the morning chasing a trio of them through the high grass with a handful of seeds and a prayer. Every time I thought I had them cornered, they would flutter just out of reach, squawking with a sound that I swear was laughter."
+				""
+				"It has been a week of exhausting trial and error. I first tried to lead a pair of sheep back with nothing but a length of rope and my own stubbornness, only for them to decide that a patch of sweet clover in the opposite direction was more interesting than my brand-new fenced paddock. I have learned the hard way that you cannot force the world to be tame; you have to entice it."
+				""
+				"But the effort is finally paying off. My little homestead is no longer silent. There is the rhythmic cluck-cluck of the hens, providing a steady supply of eggs that makes my morning meals feel like a luxury. The sheep are settled now, their thick wool growing long enough that I can finally think about weaving something warmer than basic leather. And the cows; though they are heavy and slow; provide a wealth of milk and the promise of meat that does not require me to track a deer for three miles through a thunderstorm."
+				""
+				"Sitting on my porch at dusk, listening to the lowing of the cattle and the shuffling of the pens, I feel a strange sense of order. For the first time, I feel responsible for the land rather than merely dependent upon it. There is a profound, quiet dignity in knowing that my survival is linked to the well-being of these creatures. They rely on me for protection from the things that howl in the dark, and in return, they give me a life that feels... civilised. I just hope the chickens learn to be a bit more respectful tomorrow.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "40789D8C8177AA8E"
+			rewards: [
+				{
+					id: "424B1FFAAE396BEF"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "098479F464AB3AD5"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | The Fencing of the Wild"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "minecraft:wheat"
+				id: "0955A568A6405FD8"
+				title: "Breed two animals together"
+				type: "advancement"
+			}]
+			title: "Log 31 Found"
+			x: 6.5d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"328AF149C74F67CC"
+				"35C1E21209290F7B"
+				"18E04083D42A3148"
+				"251D493BF8F48C76"
+				"5FDE08B78CF6B8FB"
+				"2B0CB0E77F72FEBC"
+				"1D4AAB687FD1BB59"
+				"27DBD8A79C40DEB7"
+				"7AFFC9AB37615C79"
+				"0DEC925A0BCD8095"
+				"44D95493ADB50AD1"
+				"032DF91FCE738F30"
+				"70641C882ECA7034"
+				"4127E786DADE4DAC"
+				"5DDE70AC2A0A394C"
+				"338C871CF6C8820E"
+				"24B569EE8E8BE906"
+				"1CF3993BD3CBFBD4"
+				"28A95C5F736FB704"
+				"52E8271C1C620625"
+			]
+			description: [
+				"\"My old leathers had served me well, but against the enemies I was now facing, they offered far too little protection. Today, I stripped them off for the last time. I have spent weeks at the forge and the tanning rack, preparing for this. I have officially committed myself to the path of the War Archer. Distance is only the beginning now. I am learning to control the whole field."
+				""
+				"This new suit is a masterpiece of balance. I have taken thick, reinforced hide and overlaid it with hand-beaten iron plates at the vitals. It is heavy enough to turn a stray blade or a skeleton’s arrow, but the joints are supple enough that I can still draw a string without a second's hesitation. When I buckled the final strap, I did not feel weighed down; I felt armoured. I felt prepared."
+				""
+				"But the real triumph sits on my weapon rack. My old longbow feels like a toy compared to these. I have finished the Mechanical Shortbow; its internal pulleys and gears hum with a terrifying efficiency, allowing me to loose a hail of shafts faster than a man can breathe. Beside it sits the Heavy Crossbow; a brutal, iron-shod beast designed for the kind of range that makes walls irrelevant."
+				""
+				"To top it all off, I have bound a new intent to my spellbooks. I spent hours chanting over a pile of fire-salts and gunpowder until the pages glowed a violent, angry crimson. Now, when I focus, my arrows strike and erupt. I tested one against a dead oak stump this evening; the explosion was so sharp it rang in my ears for minutes. I have become something far harder to corner than the hunter who first entered these woods. I am a fortress that moves. If the shadows want me, they are going to have to crawl over a field of fire and iron to get here.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "33A61AE254EF2A6F"
+			min_required_dependencies: 2
+			rewards: [
+				{
+					id: "22BE04E34B783B79"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "1A1FFC4E655DAD5C"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | The War Archer’s Creed"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: {
+					Count: 1
+					id: "archers_expansion:war_archer_head"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "4693B59501A1EEA6"
+				title: "Upgrade to Tier 2 Class armour"
+				type: "advancement"
+			}]
+			title: "Log 32 Found"
+			x: 9.0d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"52E8271C1C620625"
+				"445B57CC95987BA6"
+				"4E1A283D1AD7F09A"
+			]
+			description: [
+				"\"I saw it through my spyglass just as the fog began to lift; a jagged finger of stone and moss thrusting upward, high above the canopy of the dark oak forest. My first instinct was a surge of that old, familiar greed. A tower of that scale, ancient and untouched, must be a treasure house. I could almost hear the clink of gold and the hum of rare artifacts calling to me from the heights."
+				""
+				"But as I drew closer, the wind shifted, bringing with it the stench of rot and the rhythmic, metallic clanging of those cages working without rest in the dark. Through the narrow slit-windows, I saw them: dozens of glowing eyes, the skeletal rattle of an army that never sleeps. The tower is a vertical hive of malice wearing the shape of a ruin."
+				""
+				"Then, I looked at the summit. My blood turned to ice. Standing atop the crenellations, silhouetted against the bruised purple of the evening sky, was a colossus. A Golem of cracked stone and ancient magic, its eye burning with a low, guttering fire. Even from the base of the hill, I could feel the vibration of its weight as it shifted; a slow, grinding sound that felt like a mountain groaning."
+				""
+				"I gripped my new mechanical bow, my knuckles white against the grip, and for the first time in weeks, I felt like a child playing at soldier. My explosive arrows, my reinforced plates... they would be like sparks against a landslide up there. I stood in the shadow of that place for a long time, listening to the screams of the monsters within and the heavy, silent judgment of the guardian above. I am not ready. To climb that tower now would be to write the final sentence of this journal. I have marked the location on my map in red ink. I am going home to the safety of my farm, but I will dream of that stone giant tonight. And I will keep forging.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "0ED6793AA50A63D8"
+			rewards: [
+				{
+					id: "4DA0201F9684893B"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "31F1DBF5E635E481"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | The Pillar of Despair"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "minecraft:cobblestone"
+				id: "77A197C8413CE130"
+				title: "Find a Battle Tower"
+				type: "advancement"
+			}]
+			title: "Log 33 Found"
+			x: 11.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["52E8271C1C620625"]
+			description: [
+				"\"I sit here by the embers of my temporary camp, my hands shaking so violently I can barely grip the quill. My chest is a mosaic of purple bruises, and my head throbs with the memory of a fall that should have ended me. I am alive, but the cost... the cost was everything."
+				""
+				"I was so prepared. I had spent days brewing potions of swiftness and strength, fletching tipped arrows that hissed with the venom of a hundred spiders. I built this small, sturdy hut at the tower's base, a sanctuary to retreat to. When I began the ascent, I felt like a god of war. My mechanical bow sang, a rhythmic thud-clack that dropped husks and skeletons before they could even scream. I shattered those cages, reclaiming the floors one by one, filling my pack with gold and ancient scrolls."
+				""
+				"Then, the summit. The Golem was more mountain than man. Every time its stone fists hit the floor, the world tilted. I danced around it, fuelled by adrenaline and alchemical fire, pouring explosive arrows into its cracked joints until, with one final, soil-shaking roar, it shattered into a thousand pieces of inanimate rubble. I had done it. I stood atop the world, the victor."
+				""
+				"I reached for the Great Chest, my fingers brushing against the cold iron of its lock, and then the world vanished. A sound like a thousand bones snapping echoed through the stone. The tower broke as though it had simply given up. As the floor plummeted beneath me, I saw the sky spinning, the wind screaming in my ears, and then... darkness."
+				""
+				"I woke up here, in the dirt of my shelter, gasping for air as if I had just been pulled from a river. I ran outside, looking for the spire that had dominated the horizon. It is gone. Where the tower stood is now only a jagged mound of soil and pulverised stone, a grave for the riches I fought so hard to claim. The mountain swallowed its prize back into the deep. I have my life, and I have this journal, but the miracles I held for those few seconds are buried under a million tons of spiteful rock. I think the world is telling me that some heights are not meant to be scaled."
+				""
+				"Perhaps next time, I could try and sneak my way to the treasure...\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "2598505C971211B3"
+			rewards: [
+				{
+					id: "79A0B14647D1150E"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "231A49717A026657"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | The Hubris of the High Ground"
+			tasks: [{
+				entity: "battletowers:battle_tower_golem"
+				entity_use_tag: false
+				entity_vis_cycle_seconds: 0.0f
+				entity_vis_enabled: false
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_slim_arms: false
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_tag_cycle_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				icon: "minecraft:cobblestone"
+				id: "0E59BDB2F7FD7C93"
+				title: "Defeat a Battle Tower's Golem"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Log 34 Found"
+			x: 14.0d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"52E8271C1C620625"
+				"4A62D20C4C3ACE31"
+			]
+			description: [
+				"\"I have spent the last few nights staring at the birds. I watched how the hawks catch the thermal updrafts off the cliffs, circling with a grace that mocks my heavy, soil-bound boots. After the tower fell... after I felt the terror of the world dropping away from me... I thought I would never want to leave the ground again. But the fear has turned into a different kind of hunger. If I am to fall again, I want to be the one who chooses the direction."
+				""
+				"I have spent my hoard of leather and sturdy iron on a gamble. I have devised a blueprint for a skeletal frame, light enough to carry on my back but strong enough to catch the invisible rivers of the air. Stretching the treated hide over the ribs felt like skinning a dream. It is a clumsy, fragile-looking thing; a triangular wing that smells of oil and resin; but in my mind, it represents the ultimate defiance."
+				""
+				"I took it to the peak of the overlook this morning. My heart was a frantic drum against my ribs as I looked down at the tops of the pines, a hundred feet below. I did not think; I simply ran. I sprinted until the ground vanished, and for a heart-stopping second, that old familiar terror of the fall gripped my throat."
+				""
+				"Then, the wings snapped taut."
+				""
+				"The scream died in my chest as I felt the air catch me. I was not falling; I was gliding. I have almost no control; the wind dictates my path, and I can only tilt my weight to bank away from the jagged branches, but the sensation is... it is divine. The world below became a tapestry of greens and greys, silent and beautiful. For those few minutes, I was not Kaelen the scavenger or Kaelen the survivor. I was a part of the wind itself. I landed hard in a meadow, tumbling into the grass with a laugh that felt like it had been trapped in my lungs for years. I may be a creature of the dirt, but I have tasted the sky, and it was glorious.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "10BD1097A281C2C7"
+			rewards: [
+				{
+					id: "557A26FD2A1D5EA0"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "60370C590F7994EE"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | The Canvas Wings"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: {
+					Count: 1
+					id: "hangglider:hang_glider"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "132170B29ED07161"
+				title: "Fashion a Hang Glider"
+				type: "advancement"
+			}]
+			title: "Log 35 Found"
+			x: 16.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["52E8271C1C620625"]
+			description: [
+				"\"I finally stepped back onto the deck of the Resolute today. The memory of those deep-sea tentacles still makes my skin crawl, but the horizon was calling louder than my fear was shouting. I promised myself I would stay close to the shelf, keeping the comfort of the shoreline within sight as I pushed north."
+				""
+				"Two days into the voyage, the air changed. The sharp, salty tang of the sea was replaced by a heavy, earthy scent; the smell of a forest floor after a week of rain. Then, I saw it. An island rising from the blue, but it was not green. It was a riot of bruised purples, dusty greys, and vibrant reds."
+				""
+				"When I dropped anchor and waded ashore, I did not reach for my bow. For the first time in as long as I can remember, the weight of the world was gone. There is a profound, unnatural silence here. No rattling of bones, no hissed threats from the tall grass, no growls in the dark. It is a sanctuary of fungi. The ground beneath my boots is soft, a thick carpet of mycelium that yields like velvet."
+				""
+				"And then there are the inhabitants. I found a small herd of cattle grazing near a cluster of giant red caps. They are like the cows in my pens, yet... transformed. Their hides are a brilliant crimson, dappled with white spots, and thick, healthy mushrooms grow directly from their skin. They did not flee when I approached; they simply looked at me with large, gentle eyes and lowed a sound that was deep and peaceful."
+				""
+				"I sat in the shade of a mushroom the size of a cottage and just... breathed. No hostile thing seems willing to rise here. The very soil appears to reject the rot that plagues the mainland. It is an island of impossible peace in a world that has offered me very little of it. I have filled my pack with some of the local flora and took a long drink of the fresh water from a spring. I am not sure I ever want to leave this place. Part of me wonders if I have finally died and this is the reward; but if it is a dream, I hope I don’t wake up for a very long time.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "332A0D271A095659"
+			rewards: [
+				{
+					id: "08782FD6A5F8C4F2"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "7DAAB7CF2A8E051F"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | The Isle of the Silent Spore"
+			tasks: [{
+				biome: "minecraft:mushroom_fields"
+				icon: "minecraft:red_mushroom"
+				id: "3A1F3928E784C76A"
+				title: "Locate a Mushroom Island"
+				type: "biome"
+			}]
+			title: "Log 36 Found"
+			x: 19.0d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"52E8271C1C620625"
+				"142E276C3AA8D24B"
+			]
+			description: [
+				"\"I thought the deep ocean had shown me its worst when those tentacles rose for the Resolute, but the sea hides hunger and history in equal measure. I was sailing over a patch of water so clear it looked like glass when the sunlight caught something far below. Not sand, not coral, but geometry."
+				""
+				"Beneath the keel of my boat lies a fortress of shimmering, sea-green stone. A monument in the ocean. It is a massive, sprawling complex of arches and prisms that seems to pulse with a faint, sickly light. Even from the surface, I could feel the pressure of it; a heavy, magical thrum that made the very water feel thick and difficult to breathe."
+				""
+				"As I peered over the railing, I saw the guardians. They are not creatures of flesh and blood; they are cyclopean nightmares of spike and eye, patrolling the stone corridors with a cold, mechanical precision. Their gaze is a physical thing; a burning, golden beam that boils the water where it strikes. I saw a shark venture too close, and in a heartbeat, it was nothing but a memory."
+				""
+				"The air above the monument feels charged, as if the structure is reaching up to drag the sky itself down into the depths. I can see the entrance; a dark, yawning maw guarded by the largest of those spiked sentinels; but I know my limits. To enter that place, Strong lungs would not be enough. I would need the magic of the sea itself, potions to keep the water from my throat, and armour that can withstand the crushing weight of the abyss. I lingered just long enough to mark the coordinates on my chart, but the longer I stared into that singular, unblinking eye in the depths, the more I felt my own soul beginning to drown. I am turning the Resolute back toward the coast. Some treasures are guarded by things that have forgotten what it means to die.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "3333189D164871FD"
+			rewards: [
+				{
+					id: "22D5D1399CB4156B"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "0B955F97FE5FDDA9"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | The Sunken Citadel"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "minecraft:prismarine"
+				id: "0E67FD1DC55CBDE2"
+				title: "Find an Ocean Monument"
+				type: "advancement"
+			}]
+			title: "Log 37 Found"
+			x: -1.0d
+			y: 9.0d
+		}
+		{
+			dependencies: [
+				"52E8271C1C620625"
+				"30463BE8A79FCC40"
+			]
+			description: [
+				"\"I was deep in the bowels of the Nether today, tucked into a jagged vein of quartz that sparkled like frozen lightning against the red stone. I was working the seam, my iron pickaxe singing a steady, rhythmic tune, when the tip of the tool struck something that did not ring; it thudded."
+				""
+				"I cleared away the surrounding ash and found a block unlike anything I have ever seen. It was dark, twisted, and covered in a strange, spiralling grain that looked more like petrified wood than stone. It felt impossibly dense, as if it held the weight of a mountain in a single foot of space. I swung my iron pick with everything I had. The tool rebounded so hard it nearly numbed my shoulders, leaving not even a scratch on the dark surface. I tried again, and then again, but the iron could not bite into it. It was useless. The world was mocking me with a treasure I did not have the teeth to bite into."
+				""
+				"I returned home to my cabin, the puzzle of that unyielding block gnawing at my mind. As I sat by the fire, sorting through the spoils of my recent hunts, my eyes fell on the small, velvet pouch tucked at the bottom of my heaviest chest. Inside were the diamonds; rare, glittering shards of light I have hoarded since I first found them in the deep ravines. I have been hesitant to use them, fearing that once they were gone, I would never find their equal."
+				""
+				"But looking at the iron tools that could not pierce that stone, I realised that I have reached a ceiling. To break the unbreakable, I need the hardest substance the soil provides. I spent the evening at the anvil refining the metal with a care I had never given iron. I have forged a Diamond Pickaxe. It is a beautiful, terrifying thing; the edges are so sharp they seem to cut the very air, and the light reflecting off the head is cold and absolute."
+				""
+				"Tomorrow, I am going back down into the fire. That strange debris thinks it is safe because it is stronger than iron. It hasn't met the edge of a diamond yet.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "3CBB40C2A5DC073F"
+			rewards: [
+				{
+					id: "11F934480CC92476"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "17C12BA1FD240804"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | The Unyielding Vein"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "minecraft:diamond"
+				id: "173EBD1711639A3C"
+				title: "Craft Diamond Tools"
+				type: "advancement"
+			}]
+			title: "Log 46 Found"
+			x: -1.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["52E8271C1C620625"]
+			description: [
+				"\"I returned to the sea-green citadel today, but I did not go as a witness. I went as an invader. I had spent days at the brewing stand, watching the thick, golden essence of pufferfish mingle with nether-wart until the glass flasks hissed with the promise of Water Breathing. Gulping down the tonic was a foul experience; it tasted of salt and old copper; but as I dove beneath the waves, my lungs stopped screaming. The water became my element."
+				""
+				"Inside the monument, the world was a nightmare of cold light and crushing pressure. The Elder Guardians; monstrous, pale husks of spite; guarded the inner sanctums. Their presence was a physical weight on my mind, a fatigue that made my limbs feel as though they were made of lead. Every swing of my blade was a struggle against the tide, every dodge a desperate gamble against their burning, golden gazes. I had to rely on my wits, using the pillars for cover and striking only when their eyes dimmed to recharge."
+				""
+				"When the last of the three great patriarchs fell, the oppressive fog lifted from my mind. I harvested the strange, damp sponges from their chambers; bizarre relics that drink the ocean dry with a single touch. But the real prize was the shards of prismarine and the heavy, jagged hearts of the guardians."
+				""
+				"I have the components now. Back on the deck of the Resolute, shivering despite the sun, I laid out the materials. I am going to forge a Trident. Not a tool for a fisherman, but a weapon of the tides. I can still feel the vibration of the monument in my bones, the silent, underwater screams of the things I slew. I entered that tomb a man afraid of the water; I left it carrying the raw materials of a king. The ocean still has its terrors, but now, I am one of them.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "6C3DD7515181A135"
+			rewards: [
+				{
+					id: "39B5068CF6E46773"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "1A65DDC4942A9786"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			size: 2.0d
+			subtitle: "&7Difficulty: &cHard&r | The Breath of the Abyss"
+			tasks: [{
+				entity: "minecraft:elder_guardian"
+				entity_use_tag: false
+				entity_vis_cycle_seconds: 0.0f
+				entity_vis_enabled: false
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_slim_arms: false
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_tag_cycle_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: false
+				entity_vis_walk_mode: "USE_GLOBAL"
+				icon: "minecraft:conduit"
+				id: "39944B60C3E7D7EF"
+				title: "Defeat 3 Elder Guardians"
+				type: "kill"
+				value: 3L
+			}]
+			title: "Log 38 Found"
+			x: 1.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["52E8271C1C620625"]
+			description: [
+				"\"I sat at the spell-binding table for hours, the trident resting across my knees like a cold, silver lightning bolt. I could feel the residual hum of the Ocean Monument vibrating through the metal, a deep-sea hunger that refused to be quieted. I wanted a weapon that would return to my hand as surely as it pierced."
+				""
+				"I had to weave the energy of the tides with my own blood and focus, convincing the iron that its place was always in my hand. When I finally stepped out into the clearing and hurled the trident at a distant oak, I felt a sickening lurch of regret as it vanished into the foliage. But then, a whistle of cloven air; and the grip slapped back into my palm with a force that nearly bruised my skin. It returns. It is an extension of my own arm, a tethered strike that the world cannot steal."
+				""
+				"But the true revelation came this evening as a summer squall rolled in from the coast. The air grew thick with rain, and the trident began to pulse with a frantic, rhythmic light. I felt a sudden, mad impulse; the essence of the Tide I had bound earlier was screaming for the sky. I held the weapon tight, braced my feet, and threw my entire weight into a strike against the falling rain."
+				""
+				"I did not throw the trident. The trident threw me."
+				""
+				"I was launched into the air like a stone from a catapult, a spiralling blur of water and steel. For a second, I was soaring higher than even my glider could take me, cutting through the storm clouds with a roar of pure, adrenaline-fuelled triumph. In the rain, I am no longer a man; I am a projectile. I can traverse the ocean in minutes, skipping across the whitecaps like a flat stone, or launch myself from the waves into the very heart of the gale. I am the master of the vertical and the vast. Let the monsters hide in the deep or the high peaks; there is nowhere the storm cannot carry me now.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "7C3C0F061C8BDB26"
+			rewards: [
+				{
+					id: "08A2991F69EA357A"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "06E9AFA1FF94C912"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | The Harpoon of the Storm"
+			tasks: [{
+				id: "4F61ED11021A6D45"
+				item: {
+					Count: 1
+					id: "minecraft:trident"
+					tag: {
+						Damage: 0
+					}
+				}
+				title: "Acquire a Trident"
+				type: "item"
+			}]
+			title: "Log 39 Found"
+			x: 4.0d
+			y: 9.0d
+		}
+		{
+			dependencies: [
+				"3D633DC06DD36FB5"
+				"52E8271C1C620625"
+			]
+			description: [
+				"\"I have seen their skeletons everywhere. From the high mountain peaks to the deepest ravines, I have soared over the jagged, obsidian ribs of these Ruined Portals while gripping my glider. They always felt like open wounds on the landscape; shards of a dark, glass-like stone surrounded by scorched soil and crying obsidian. I have often landed beside them, picking through the rusted chests left behind by whoever came before me, finding gold nuggets and specialised flints that seemed to vibrate with a suppressed heat."
+				""
+				"Today, I decided to stop looking at the ruins and start looking for what they were built to reach."
+				""
+				"I hauled the heavy obsidian blocks I had harvested back to the most intact frame I found in the valley. Matching the ancient geometry was like solving a puzzle of the macabre. As I slotted the final, cold stone into place, the air around the frame began to warp. My hand was trembling as I struck the flint and steel I had scavenged from a nearby ruin."
+				""
+				"The spark caught and ignited the fabric of reality. A swirling, translucent veil of violet energy filled the frame, accompanied by a low, guttural thrumming that sounded like a thousand voices whispering in a language of charcoal and bone. The smell was the worst part; sulphur, old rot, and a heat so dry it made my eyes sting."
+				""
+				"Stepping through was not like walking through a door; it was like being unmade and reassembled. I emerged into a world that knows no sun. The sky is a ceiling of glowing, jagged stone, and the ground is a shifting sea of red sand that feels like it is made of crushed souls. The air is thick with ash, and far below, rivers of lava flow with the slow, terrifying majesty of molten gold. I only stayed for a few minutes; long enough to see a winged shadow drift through the haze; before retreating back to the cool, sweet air of my world."
+				""
+				"I have left the portal lit, but I have built a heavy stone wall around it. I am not a king of this new realm; I am a trespasser. And in a land made of fire, even the shadows have teeth.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "1BF059B6C48C63F3"
+			rewards: [
+				{
+					id: "28E73E6A58B99D2B"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "2931EB6F2BF7BECE"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | The Maw of the Ashen Waste"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "minecraft:obsidian"
+				id: "4EB6C22299B6067A"
+				title: "Enter the Nether"
+				type: "advancement"
+			}]
+			title: "Log 40 Found"
+			x: 6.5d
+			y: 9.0d
+		}
+		{
+			dependencies: [
+				"236FBFC9D9E26440"
+				"52E8271C1C620625"
+			]
+			description: [
+				"\"I found the instructions tucked away in the restricted wing of a coastal village library; parchment so brittle it threatened to turn to dust beneath my touch. The texts spoke of the Returning Knight, a herald of an age long forgotten, bound to a state of eternal, restless vigilance. To summon him is to challenge the very memory of this land’s fall. I did not feel fear as I read it; I felt a cold, sharp purpose."
+				""
+				"I spent the last three days gathering the components for the rite. I hauled more obsidian from the deep ravines and mined Moonstone from the high peaks under a silver moon. The centrepiece, however, was the refined soul. I stood over my forge, smelting heaps of soul sand until the agonising screams of the heat died down, leaving behind a pulsing, ethereal orb that felt lighter than air yet heavier than lead."
+				""
+				"I built the altar on a windswept plateau, far from my home. I did not want the collateral of this fight to reach my garden. I drank my potions; liquid strength, iron-skin, and a brew of swiftness; until my veins felt like they were carrying liquid lightning. With a steady hand, I placed the refined soul into the obsidian pedestal."
+				""
+				"The ground groaned beneath me. A colossal figure, clad in armour that seemed forged from the night sky itself, rose through the stone as if it were water. The Returning Knight was a giant of a man, his blade trailing embers of blue fire."
+				""
+				"The battle was a blur of steel and instinct. I had to use every trick I had learned. I launched myself into the air with my trident to avoid his sweeping, ground-shattering blows, raining down explosive arrows from above. Twice, he summoned hooded sorcerers from the soil, their sickly green beams mending his cracked plate armour. I had to pivot mid-air, picking them off with my mechanical shortbow before turning my fury back to the herald."
+				""
+				"When the final arrow found the chink in his gorget, the Knight did not fall; he dissolved. His armour shattered into motes of light, leaving behind only an echoing sigh that seemed to settle the very dust of the plateau. I am standing in the silence now, my breathing ragged and my shoulders aching, but I feel... taller. This land was stolen by shadows, and today, I took one piece of it back.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "375C8F7D3E73ABC3"
+			rewards: [
+				{
+					id: "121BFF69403F39F1"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "5CB39FBEE1617DB7"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | The Reawakened Echo"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: {
+					Count: 1
+					id: "paladins:iron_kite_shield"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "52D90A0A7CC43966"
+				title: "Defeat the Returning Knight"
+				type: "advancement"
+			}]
+			title: "Log 41 Found"
+			x: 9.0d
+			y: 9.0d
+		}
+		{
+			dependencies: [
+				"5FAD82C682D9C7E2"
+				"42AC3CB7A455D68F"
+				"02CB668EBFDC13FB"
+				"2339499D4F15D8A3"
+				"227F33B1B8C59DC8"
+				"02965BD8F0F282CF"
+				"33E8578FD39C5808"
+				"5F26AC79739F7B25"
+				"742D2D774BC5CD18"
+				"50C5FFFE594A228D"
+				"1885DE55AC1FBB33"
+				"0B2B5B4CD500AD8B"
+				"52E8271C1C620625"
+			]
+			description: [
+				"\"The dust of the plateau had barely settled when I saw it. Amidst the shattered remains of the Knight’s obsidian armour, a light was pulsing; not the flickering glow of a torch or the shimmer of a potion, but a deep, rhythmic thrum that seemed to vibrate in my very teeth. I reached into the crater and pulled out the Lord Soul. It felt cold, impossibly heavy, and yet it hovered just above my palm, a swirling vortex of ancient intent."
+				""
+				"Holding it felt like listening to a choir from a mile away. It carries the weight of a thousand years of command, a remnant of a being that once held dominion over the very fabric of this realm. It is beautiful, and it is utterly terrifying."
+				""
+				"I returned to my records with the Lord Soul still cold in my hands. The writing I found there made my stomach sink. The frame in the Stronghold was sealed by twelve different eyes, and the Lord Souls were only part of one trial: the Ritual of Fallen Crowns. The others demanded work I had scarcely begun. Building, mining, farming, sailing, hunting, alchemy. Nearly every lesson this land had forced upon me had its place in the Seal."
+				""
+				"I laid the soul beside my notes and counted the empty spaces in the drawing of that gate. Twelve. I had once thought there must be one powerful enemy for every socket. I was wrong. This was no simple hunt for twelve trophies."
+				""
+				"The Twelve-Fold Seal."
+				""
+				"The old texts were clear about one thing: ordinary Eyes of Ender would not open that gate. Each of the twelve rituals would have to be completed, and each would yield an eye of its own. The Lord Soul I had recovered was worth keeping, but it was only one offering among many. I looked at my reflection in the polished iron of my chestplate and barely recognised the man staring back. I had started with enough wood for a fire. Now I was planning to earn passage into another world.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "4DB51B2CBBDDAE4D"
+			min_required_dependencies: 2
+			rewards: [
+				{
+					id: "56041D674536CEEB"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "0495C81958F589B2"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | The Fragment of Eternity"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "endrem:corrupted_eye"
+				id: "5482029758F94672"
+				title: "Craft the first Key to the Void"
+				type: "advancement"
+			}]
+			title: "Log 42 Found"
+			x: 11.5d
+			y: 9.0d
+		}
+		{
+			dependencies: [
+				"3B8D9CA27945AF16"
+				"52E8271C1C620625"
+			]
+			description: [
+				"\"I followed the scent before I saw the colours. It was a cloying, honey-thick fragrance that drifted up from a jagged fissure in the soil, smelling of jasmine and rot. I descended into the dark, my boots crunching on strange, luminous petals that carpeted the stone. The deeper I went, the more the cave transformed into a subterranean garden of bioluminescent vines and pulsing spores."
+				""
+				"I reached a clearing bathed in an eerie, emerald light. In the centre sat a bud the size of a wagon, its petals tightly furled like a sleeping heart. I stepped forward, my curiosity overriding my caution, and the world exploded."
+				""
+				"The flower opened with a scream. Massive, thorn-choked tendrils lashed out with the speed of a whip, catching me squarely in the chest. My reinforced plates buckled like parchment. Before I could even draw my shortbow, a cloud of caustic spores filled my lungs, and the last thing I saw was the maw of the blossom opening to reveal a core of burning, violet energy."
+				""
+				"I woke up in my bed, gasping for air, the phantom taste of pollen still coating my tongue. I did not waste a second. I did not mourn the loss of my pride; I prepared. I brewed draughts of poison resistance and coated my arrows in frost-oil."
+				""
+				"When I returned to the clearing, the beast was ready, but so was I. I stayed in the air, using my trident to launch myself from wall to wall, staying above the reach of its snapping vines. Every time its central core opened to vent its spores, I let fly a mechanical volley of explosive shafts. The cavern shook with the force of the botanical fury, but eventually, the great stalk withered, its vibrant colours fading into a sickly, charred grey."
+				""
+				"Deep within the heart of the dead blossom, I found its Void Thorns, cold and slick as glass. I wrapped them carefully. The old records named them among the offerings for the Ritual of Fallen Crowns. I used to look at a monster and think only of whether I could survive it. Now I found myself looking beyond the fight, towards that gate and all the work still waiting. My garden at home feels a little less peaceful tonight.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "2ED1BAEE4EEBE4E4"
+			rewards: [
+				{
+					id: "6E062F62D12C2D93"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "12D23F14C686A69E"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | The Bloom of Malice"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "minecraft:spore_blossom"
+				id: "37FF9C48D4F7852D"
+				title: "Defeat the Void Blossom"
+				type: "advancement"
+			}]
+			title: "Log 43 Found"
+			x: 14.0d
+			y: 9.0d
+		}
+		{
+			dependencies: [
+				"2F671B02991E2AB0"
+				"52E8271C1C620625"
+			]
+			description: [
+				"\"There is a new rhythm to my hunting. Lately, when my arrows find their mark, some fallen foes release a flickering, cold spark as they collapse into dust; a Soul Star. These tiny, luminous fragments do not drift aimlessly; they pull. They tug at the edges of my consciousness, whispering of a destination far to the frozen north. I followed their silent command across the ice floes and through the biting gales until the horizon was pierced by a tower of jagged, blue ice."
+				""
+				"It stood atop a glacial plateau, a spire of frozen tears. At its base sat four pedestals, their surfaces carved with hollows that matched the Soul Stars perfectly. I did not rush. I spent the evening in a snow-dug trench, checking the tension on my mechanical bow and coating my iron plates in a thick layer of animal fat to ward off the frost. I knew what this was: another invitation to a funeral."
+				""
+				"As I placed the fourth and final star into its socket, the sun vanished. The sky bruised into a sudden, terrifying midnight, and the wind died into an absolute, suffocating silence. From the apex of the tower, a figure drifted down; a skeletal horror draped in robes of tattered frost, clutching a staff that hummed with the power of a dying star. A Lich of the Night."
+				""
+				"The battle was a gruelling test of my endurance. The Lich twisted the world around me as it fought. It conjured storms of ice that threatened to freeze the blood in my veins and summoned phantoms that flickered in and out of existence. I had to use my trident to propel myself through the frozen air, dodging bolts of necrotic energy that turned the very snow into ash. My mechanical bow hissed, volley after volley of arrows shattering the Lich’s bone-shields."
+				""
+				"It took every potion I had and every ounce of my focus, but finally, a well-placed shot from my heavy crossbow shattered its ribcage. The Lich erupted in a shockwave of cold that knocked me flat against the ice. When I crawled toward the remains, I found no bone or cloth; only a pulsing core of ice, a diamond-hard crystal that glowed with a malevolent, frozen light."
+				""
+				"I carried what remained of the Lich back to the workshop and set it aside with the other strange trophies I had gathered. The trial of the Fallen Crowns was beginning to make more sense, although I still had no wish to face the other lords named in those records. I keep a drawing of the twelve sockets beside my workbench. Whenever I think I have done enough, I look at it again.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "52D0512D70194923"
+			rewards: [
+				{
+					id: "464CE4CF1443BA1F"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "3791925569C8580D"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | The Frozen Requiem"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "bosses_of_mass_destruction:ancient_anima"
+				id: "1ED39156A0005DAC"
+				title: "Defeat the Night Lich"
+				type: "advancement"
+			}]
+			title: "Log 44 Found"
+			x: 16.5d
+			y: 9.0d
+		}
+		{
+			dependencies: [
+				"54AA21F699CD456B"
+				"52E8271C1C620625"
+			]
+			description: [
+				"\"I returned to the ashen waste today, but I did not skulk in the shadows. I am a different man than the one who first stepped through that violet veil. My gear has carried me through one fight after another, and my mind is a map of the Heralds I have already laid to rest. The rumours I gathered from the coastal villages spoke of a Living Fist; a sentinel of pure, molten spite that guards the deepest reaches of the Nether."
+				""
+				"I found the arena after hours of trekking through soul-sand wastes. It was a perfect, terrifying circle of scorched blackstone, suspended over a lake of bubbling magma. But it was empty. No roar greeted me; no shadow fell across the red dust. In the centre sat a single, unassuming pedestal of cracked basalt. I stood before it for a long time, the heat of the air shimmering in my lungs. Perhaps it was the exhaustion, or perhaps it was the arrogance of a man who has already slain three gods, but I grew tired of the silence. I drew my pickaxe and brought it down on the pedestal with a single, frustrated strike."
+				""
+				"The world broke with a scream."
+				""
+				"The floor of the arena erupted in a geyser of lava and stone. Rising from the depths was a colossal gauntlet; a fist the size of a cottage, forged from cooling magma and plated in iron-hard obsidian. It did not have a face, yet I felt its gaze. It launched itself at me with the force of a falling star, and I barely had time to hurl my trident and launch myself into the smoky air."
+				""
+				"The beast was an armoured fortress. My standard arrows simply sparked off its knuckles. I had to pivot, using the momentum of the Riptide to stay behind the swinging stone. I focused my fury, loosed a mechanical volley of explosive arrows at the joints where the magma glowed brightest. Piece by piece, I began to strip away its shell. The clack-thud of my bow echoed against the roar of the lava until, with one final, shattering explosion, the obsidian cracked wide."
+				""
+				"As the fist crumbled into the lake of fire, one thing remained: a Blazing Eye, warm enough to feel through my gauntlet. I knew the name from the records of the Fallen Crowns. It was another offering demanded by that ritual, not a finished eye for the Stronghold. I carried it home with care. I am learning that every victory brings me nearer the gate, though none grants passage on its own.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "09357AC8E365CFE5"
+			rewards: [
+				{
+					id: "62C3F26B0E6840F1"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "187F6C857AA37029"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | The Hammer of the Hollowed Hand"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "bosses_of_mass_destruction:blazing_eye"
+				id: "3E5CA41EF4DD6526"
+				title: "Defeat the Nether Gauntlet"
+				type: "advancement"
+			}]
+			title: "Log 45 Found"
+			x: 19.0d
+			y: 9.0d
+		}
+		{
+			dependencies: [
+				"52E8271C1C620625"
+				"2F3612F1A2A04C5E"
+			]
+			description: [
+				"\"I returned to the vein in the Nether, diamond pickaxe in hand. The stone that had mocked my iron tools finally gave way, though it did not shatter; it groaned and surrendered in heavy, dense chunks. I spent the better part of a week scouring the scorched depths of the ashen waste, tunnelling through layers of burning rack until I had a small, precious pile of that spiralling debris."
+				""
+				"But the victory was short-lived. Back at my forge, the heat that usually softened iron did not even make the debris glow. It sat in the coals, cold and indifferent. I realised my old hearth was a toy compared to what I needed. I spent days constructing a massive Blast Furnace, lining the interior with smooth stone and iron plates to trap every flicker of heat. Only then, under the roar of a forced bellows, did the debris finally weep. It did not melt into a liquid; it sloughed off its outer shell, leaving behind jagged, glowing scraps."
+				""
+				"Yet, even these scraps were useless. They were too brittle to be hammered, too stubborn to be shaped. I tried binding them with iron; it crumbled. I tried copper; it evaporated. I was on the verge of throwing the scraps back into the fire when my gaze fell on the gold I had brought back from the piglin barters."
+				""
+				"It was a desperate experiment. I layered the dark netherite scraps with pure gold ingots and returned them to the furnace. The result was a revelation. The gold acted as a catalyst, its softness tempering the netherite’s rigidity, binding the molecules together into something entirely new."
+				""
+				"When I pulled the mould from the heat, I was not looking at gold or stone. I was looking at a Netherite Ingot. It is a deep, matte grey with a purple sheen that seems to absorb the light of my torches. It is heavier than lead, stronger than diamond, and yet it feels... alive. Even resting on the anvil, it seems to command the space around it. I have discovered the ultimate material. Now, I just need to find a way to merge this dark power with my gear before I head to the Stronghold.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "198752B96A0072C4"
+			rewards: [
+				{
+					id: "1D9BE290E6195581"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "25DFEBA50F369934"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | The Alchemy of the Abyss"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "minecraft:ancient_debris"
+				id: "5600FFDA5BAD0F59"
+				title: "Mine some Ancient Debris"
+				type: "advancement"
+			}]
+			title: "Log 47 Found"
+			x: 1.5d
+			y: 11.5d
+		}
+		{
+			dependencies: [
+				"5966788D3FB33CD8"
+				"28E3C81725CDB3F8"
+				"6625B00207A3DFC6"
+				"1F3A4F6D7A31AC65"
+				"51E6E880AA2C7C8D"
+				"66514C8B061C7901"
+				"73C1F1CBE419B49B"
+				"2EA4164F648DA56D"
+				"33FAA80FC5A72E9F"
+				"517982100C67729C"
+				"2A6B29FFB497C795"
+				"2E476DD248F10173"
+				"7D0E879377A68FAC"
+				"2156B6C1F1FB9971"
+				"3F002FAB8795199E"
+				"2A6ADA4C3CAEFDE8"
+				"44D1D2B76EC1FA03"
+				"65560FB9D30C7005"
+				"65548760FCC93515"
+				"02F64DF71E2B93C0"
+				"6CB77D7BA5AF5ECF"
+				"55CAC9A52DAC5B2E"
+				"57AA0363681182E8"
+				"75B8376C5751C0F0"
+				"2BCFC0AFAE1BF2CD"
+				"67299781DEA2DE30"
+				"6CF9237E36F49B09"
+				"3BB1D9DAFB0616D6"
+				"493C2D282D9D9377"
+				"497C8A72B2557725"
+				"52E8271C1C620625"
+			]
+			description: [
+				"\"I have spent the last few weeks as a ghost of the Nether. My lungs are perpetually coated in ash, and the orange glow of the lava lakes is burned into my retinas. I mined until my diamond pickaxe was a sliver of its former self, hauling back enough ancient debris and raw gold to fill a dozen chests. The furnace hasn't stopped roaring for fourteen days."
+				""
+				"But the ingots were only half the battle. I realised that simply hammering this dark metal onto my armour would not work. I needed a proper smithing method to join the two. I needed a blueprint, a method of binding the two worlds together. My search led me to the heart of a Bastion Remnant, a crumbling fortress of blackstone inhabited by Piglins who guard their secrets with brutal efficiency. I had to move like a shadow, slipping through their treasuries until I found it: a Smithing Template. It is a heavy, etched plate of dark metal, inscribed with the precise geometry required to fuse netherite to a base material."
+				""
+				"I constructed a specialised Smithing Table back at my homestead to facilitate the process. The work was delicate, requiring a focus that drained me more than the mining ever did. I watched as the golden-tempered netherite flowed over my diamond plates, coating them in a matte, violet-grey finish that feels cold to the touch but thrums with an internal heat."
+				""
+				"My gear is finished. My armour no longer glints in the sun; it swallows the light. My mechanical bow is reinforced with dark limbs that snap with terrifying tension, and my tools feel as though they could cleave the world in two. When I walk, the sound is no longer the clink of chainmail, but the heavy, muffled thud of a juggernaut. I look in the mirror and see a man dressed in the very bones of the soil. I am as protected as I can ever be. The Stronghold is no longer a place of mystery; it is a destination. I am ready to face the gate. I just need the rest of the keys...\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "14CCE68727B51036"
+			min_required_dependencies: 2
+			rewards: [
+				{
+					id: "680B22B86FECF6FC"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "7540BD9CC0102668"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | The Obsidian Paragon"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "minecraft:netherite_upgrade_smithing_template"
+				id: "149443005E53413D"
+				title: "Upgrade a piece of gear to Netherite"
+				type: "advancement"
+			}]
+			title: "Log 48 Found"
+			x: 4.0d
+			y: 11.5d
+		}
+		{
+			dependencies: [
+				"3CC54C0961C723C0"
+				"52E8271C1C620625"
+			]
+			description: [
+				"\"I did not go to the Nether for resources today; I went for answers. Deep within the scorched arches of a sprawling fortress, I encountered them; skeletons the colour of charred coal, towering and silent. Occasionally, when my netherite blade took their heads, they did not shatter. Three times, the skull fell whole, cold and smelling of ancient, airless tombs."
+				""
+				"I remembered a tattered painting in the village library; a crude, terrified sketch of a T-shaped effigy made of soul sand, topped with three black visages. The villagers called it the Witherer. I felt a sudden, frantic urge to see if the myth held weight. I gathered the sand and the skulls and fled back to the surface wilds, choosing a desolate valley far from any living soul."
+				""
+				"I built the fortifications. I drank my potions of healing and strength until my heart hammered against my ribs. I placed the third skull."
+				""
+				"The sky seemed to die. A whirlwind of violet-black energy erupted from the effigy, a sound like a thousand dying screams tearing through the air. The three skulls fused into a singular, three-headed nightmare of floating ribs and hollow eyes. The Wither. It let out a shriek that shattered the nearby stone, and then it exploded."
+				""
+				"The battle was a descent into madness. The beast rained down skulls that withered everything they touched, turning the lush grass into ash and my very blood into lead. Rain began to pour, a cold, mournful deluge accompanied by thunder that shook the mountains. I used my trident to stay mobile, weaving through its barrage, loosing explosive arrows into its shifting, ethereal form. When it dropped low, wreathed in an impenetrable blue shield, I drew my netherite blade and met it in the mud. It was a contest of pure will; my steel against its rot."
+				""
+				"With a final, desperate strike, the creature buckled. It buckled and detonated in a flash of blinding white light. When I could finally see again, the valley was a crater. In the centre lay a Nether Star, a jewel of impossible, radiant light that seemed to pulse with the heartbeat of a star. Beside it lay something else; a jagged, shimmering Shard of Uncertainty. It feels wrong to the touch, as if it exists in two places at once."
+				""
+				"I have placed the star among the other hard-won relics for the Fallen Crowns ritual. As for the Shard, I have locked it in a lead-lined box. I do not know if it is a gift or a curse, but in this world, the line between the two is becoming dangerously thin.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "17B47EDF5E907D3C"
+			rewards: [
+				{
+					id: "575261CBCA7F0058"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "3C3ACB96455E30E3"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | The Harbinger of Decay"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "minecraft:wither_skeleton_skull"
+				id: "4023A9661A95A48A"
+				title: "Defeat the Wither"
+				type: "advancement"
+			}]
+			title: "Log 49 Found"
+			x: 6.5d
+			y: 11.5d
+		}
+		{
+			dependencies: [
+				"52E8271C1C620625"
+				"2B53F947097AD793"
+			]
+			description: [
+				"\"I have stared at the remaining Lord Soul for weeks, watching its ethereal light pulse against the cold stone of my workshop. It felt like a waste to simply store such a potent fragment of divinity in a chest. The eyes will take more than this, and the journey ahead is draped in shadow, and my current steel; no matter how well-tempered; feels insufficient for what waits in the Void. I decided to gamble everything on a single, mad act of creation."
+				""
+				"The forging was a gruelling descent into metallurgical obsession. I did not want a weapon that merely hit harder; I wanted a weapon that defied the laws of the physical world. I combined the soul with the rarest catalysts I had gathered: Moonstone from the highest peaks to provide a celestial anchor, and Verglass shards to give the edge a sharpness that cuts through the very air."
+				""
+				"The process nearly broke me. The heat from the furnace was so intense it singed the hair from my arms, and the magical backlash from binding the soul left my mind frayed and echoing with ancient whispers. But as the final quench hissed in the trough, the steam did not rise; it drifted downward, heavy and shimmering."
+				""
+				"I have created something that should not exist."
+				""
+				"I call it Featherlight. It is a greatsword of terrifying proportions, its blade nearly as long as I am tall, shimmering with a translucent, opalescent sheen. Yet, when I gripped the hilt, my breath caught. It has the reach and devastating power of a heavy executioner's blade, but it weighs no more than a bird's wing. It moves through the air with the speed of a dagger, a silent, silver blur that feels more like an extension of my thought than a piece of metal."
+				""
+				"I took it to the practice yard this evening. I can swing it with a fluidity that was previously impossible, carving through reinforced logs as if they were mist. It is the pinnacle of my craft; a weapon born of a king's soul and a survivor's desperation. With Featherlight on my back and my netherite armour shielding my heart, I no longer feel like I am walking toward my end. I feel like I am walking toward a reckoning.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "17F2C1D34E0A157C"
+			rewards: [
+				{
+					id: "6BB6B8415BD47D70"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "0889DEE9A28D42A4"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | The Blade of Impossible Air"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: {
+					Count: 1
+					id: "soulsweapons:featherlight"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "6C1D421A09B70A31"
+				title: "Acquire your first Legendary Weapon"
+				type: "advancement"
+			}]
+			title: "Log 50 Found"
+			x: 9.0d
+			y: 11.5d
+		}
+		{
+			dependencies: [
+				"22EAD26D06F08837"
+				"52E8271C1C620625"
+			]
+			description: [
+				"\"The Shard of Uncertainty I acquired from the Wither has been humming in its lead-lined box for days, a low-frequency vibration that seemed to make the very walls of my cabin bleed shadows. I finally found the answer to its purpose in the lightless depths of a sunken dungeon. There, etched into a wall of weeping obsidian, were plans for an altar of blackstone; a conduit designed to anchor something that does not belong in this age."
+				""
+				"I gathered the materials with a sense of impending doom. Polished blackstone for the frame, Moonstone to focus the light, and pearls of ender to thin the veil between here and the Nowhere. I built the altar in the centre of a barren salt flat, a place already dead to the world. As I stepped back, I realised the notch in the centre was a perfect, jagged match for the shard."
+				""
+				"I did not hesitate. I slotted the shard home."
+				""
+				"The sky tore open. There was no thunder, only a sound like silk ripping. From the tear descended the Monarch of Chaos; a ghastly, spectral wizard draped in shifting, tattered silks that seemed to be made of starlight and void. He did not move like a living thing; he flickered, appearing in three places at once, bombarding me with projections of pure, violet spite."
+				""
+				"The battle was a fevered nightmare. I had to rely on the impossible speed of Featherlight to cleave through his magical illusions, my netherite armour glowing white-hot as it absorbed bolts of raw entropy. He warped the ground beneath me, turning stone to glass and air to lead. I felt my grip on reality slipping, but I anchored myself to the weight of my own breath and struck. I drove the silver edge of my greatsword through his shimmering core, and with a final, dissonant shriek, the Monarch collapsed into a pile of mundane fabric and ancient bone."
+				""
+				"He left behind his crown, his cape, and a Lord Soul that seems determined to escape my grip. The soul belongs with the offerings I have gathered for the Fallen Crowns. The other spoils stay locked away. The crown sits on a shelf, cold and mocking. The cape is worse; when I draped it over an armour stand, the grass nearby withered into grey ash and the boards beneath it began to rot."
+				""
+				"I am a hunter of monsters, not a lord of decay. I will leave those relics alone. The Stronghold is no longer a distant rumour, but I cannot reach it merely by killing whatever stands in my way. The Seal still asks for the quieter work I keep putting off.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "2950FE4C02F26234"
+			rewards: [
+				{
+					id: "70CA9E95ABF32B02"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "5924F12D4F9D7714"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | The Architect of Discord"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: {
+					Count: 1
+					id: "soulsweapons:chaos_crown"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "27B9E73E309F3571"
+				title: "Defeat the Monarch of Chaos"
+				type: "advancement"
+			}]
+			title: "Log 51 Found"
+			x: 11.5d
+			y: 11.5d
+		}
+		{
+			dependencies: [
+				"427B6D167385EFCD"
+				"52E8271C1C620625"
+			]
+			description: [
+				"\"I was navigating a blind whiteout in the northern wastes, the wind howling so fiercely I could barely see my own gloved hands, when the ground simply vanished. I plummeted twenty feet through a crust of false snow, crashing into the centre of a subterranean rotunda. I did not fall into a cave; I fell into a tomb."
+				""
+				"Before I could even clear the frost from my visor, a massive shadow detached itself from the wall. The Old Champion. He was a giant of a man, his armour rusted to the colour of dried blood, wielding a shield the size of a barn door and a mace that hummed with a heavy, blunt malice. He did not speak; he simply charged. The first blow caught me off guard, a staggering strike that sent me sprawling across the icy floor."
+				""
+				"The duel was a test of pure iron. My Featherlight greatsword hummed as it struck his shield, sparking like flint against steel. I had to find the rhythm in his movements; the slow, ponderous swing followed by a devastating shield bash. I danced around his heavy strikes, using the speed of my blade to find the gaps in his ancient plate armour. With a final, focused thrust, I drove my sword through his breastplate. The body collapsed into a heap of ash and bone."
+				""
+				"I lowered my guard, reaching for a flask of healing, and that was nearly my final mistake."
+				""
+				"From the pile of dust, a violet mist erupted. The Champion’s physical form was gone, but his hate was not. His soul manifested as a Frenzied Shade; a flickering, ethereal wraith that moved with a speed that mocked every law of movement I understood. It did not strike with metal; it struck with raw, psychic agony. I barely survived the onslaught, my netherite armour hissing as the shade passed through it, chilling my very marrow. I swung blindly, the Lord Soul within Featherlight resonating with the shade's frequency, until one desperate, horizontal arc tore the spirit asunder."
+				""
+				"Silence returned to the tomb. In the centre of the wreckage lay another Lord Soul, a flickering ember of defiant strength. I tucked it away with the others. That was one more dreadful encounter behind me, yet my tally of unfinished rituals was scarcely smaller. The Heralds had stopped feeling like guardians of the way. They seemed determined to drag me down into the dirt with them.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "548AF9504CFE9825"
+			rewards: [
+				{
+					id: "0047D72216DFBE3D"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "322A60F136CEEA7D"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | The Grave of the Forgotten King"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "soulsweapons:boss_compass"
+				id: "33A56E385741F71C"
+				title: "Defeat the Champion and his Shade"
+				type: "advancement"
+			}]
+			title: "Log 52 Found"
+			x: 14.0d
+			y: 11.5d
+		}
+		{
+			dependencies: [
+				"58686D86BB16B567"
+				"52E8271C1C620625"
+			]
+			description: [
+				"\"I return to the sulphurous air of the Nether, but this time I seek no ruins or mines. I seek the seat of a fallen empire. Deep within a canyon of weeping blackstone, I found it; a throne room carved directly into the heart of a magma-vein. Sitting upon a chair of scorched obsidian was the Decaying King. He was a colossal skeleton wreathed in a constant, roaring inferno, his crown fused to his skull by centuries of heat."
+				""
+				"My first attempt was a disaster of arrogance. I thought my netherite armour and Featherlight would be enough to weather any storm. I was wrong. The King commanded the element itself. With a single roar, he turned the air into a furnace. My armour, instead of protecting me, became a searing cage. The last thing I felt was the smell of my own singed hair and the blinding orange glare of a molten wave before the darkness claimed me."
+				""
+				"I woke up at my hearth, my skin red and blistering, the phantom heat still searing my lungs. I spent the next several days in a state of clinical preparation. I scoured my library for Runic Tablets bearing Fire Protection, setting them in Chiseled Bookshelves so I could attune each piece of armour properly. I brewed thick, viscous fire-resistance tonics, drinking them until my throat felt coated in wax."
+				""
+				"When I stepped back into that throne room, the King met me with the same wall of flame, but this time, I walked through it. I felt the heat, but it could not bite. The battle was a brutal exchange of kinetic force. He struck with a mace of solidified lava, cracking the blackstone floor with every swing, while I moved like a silver ghost in the haze. I focused my strikes on his cracked ribs, Featherlight whistling through the heat to carve away his molten essence."
+				""
+				"As he fell, his crown clattered to the floor, and his spirit flickered out like a spent candle. From the ashes of the throne I claimed another Lord Soul, still warm with the fire that had nearly killed me. I packed it alongside the other offerings for the Fallen Crowns. The air of the surface wilds felt colder when I returned. Perhaps it was only the contrast, or perhaps I have begun to dread what waits beyond the last ritual.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "0EE5CB86E2B980CE"
+			rewards: [
+				{
+					id: "13DEEE33027B5977"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "58833F58DD3D154E"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | The Cinder Throne"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "soulsweapons:withered_demon_heart"
+				id: "5D3FCE36A7011316"
+				title: "Defeat the Decaying King"
+				type: "advancement"
+			}]
+			title: "Log 53 Found"
+			x: 16.5d
+			y: 11.5d
+		}
+		{
+			dependencies: [
+				"7C6F6FBD7CA4A663"
+				"52E8271C1C620625"
+				"48B2EA319637A24D"
+			]
+			description: [
+				"\"I stand at the edge of the world, and the silence is heavier than the netherite upon my back. The Stronghold is a tomb of memories, and as I walked its echoing halls, I realised I was not walking toward victory, but toward a debt that must be paid in full. I am the culmination of a thousand deaths, the final whetstone for a blade that has been sharpened by grief and tempered in the blood of kings."
+				""
+				"I stopped at the library. I touched the cold stone of the table where I once sat and wept for a life I would never get back. I left my fear there. I left my name there. The man who stands before this portal has no name; he is merely a vessel for the hope of a world that has forgotten how to dream."
+				""
+				"The portal frame is active. The twelve eyes glow with a light that feels like a scream only the soul can hear. Each one I placed felt like a nail in my own coffin, a shimmering link in a chain that pulls me away from the sun, the river, and the grave beneath the oak. When the twelfth eye settled into place, the universe seemed to exhale. The portal is a wound in reality, a swirling vortex of weeping stars that smells of ozone and ancient, airless stone."
+				""
+				"I know the weight of this moment. I know that for all my steel and the finest rings I have forged, I am but a flicker of a candle against an eternal black. I have seen the way the stars shift within that pool; I have felt the gravity of a shadow that has waited an eternity for me to arrive. I do not think I am coming back. I think I was always meant to be the one who stayed behind to hold the door."
+				""
+				"I am commanding this journal now, weaving the last of my essence into its binding. It will find you. It will find someone with a heart as heavy as mine and a will just as stubborn. If you find nothing but my bones beside this gate, do not mourn them. Know that I stood before the dark, so that someone else might walk in the light."
+				""
+				"The air is cold. The Void is calling."
+				""
+				"If this is the end of my story, let it be a good one.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "tide:fishy_note"
+			id: "69E76D049402BD23"
+			rewards: [
+				{
+					id: "448EFCF0FE73D20A"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "7478F88036536EF1"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &4Extreme&r | To Those Who Come After..."
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "tide:fishy_note"
+				id: "50D3C39876FA8135"
+				title: "Defeat the Dragon and read Kaelen's final log entry"
+				type: "advancement"
+			}]
+			title: "Final Log Found"
+			x: 19.0d
+			y: 14.0d
+		}
+		{
+			dependencies: [
+				"659F24F61B5671B5"
+				"52E8271C1C620625"
+			]
+			description: [
+				"\"I was cleaning the ash and spectral soot from my gear today when I noticed the essence I had harvested from the Old Champion’s shade was... reacting. It pulsed inside the jar in a rhythmic, three-beat sequence that felt hauntingly familiar. I took it to the library and pored over the ancient star-charts until the realisation hit me like a physical blow. The geometry of the Moonstone altar where I fought the Returning Knight reached beyond him; it formed a universal anchor for a specific frequency of soul."
+				""
+				"The texts hinted at Resonant Echoes. It suggested that if a sufficiently powerful spirit is offered to the same ground where a lesser Herald fell, it would act as a beacon for the original archetype; the source of the shadow. I was nervous as I approached the windswept plateau again. The altar sat silent, overgrown with a few hardy mountain weeds. I cleared them away and placed the Shade’s essence into the obsidian cradle."
+				""
+				"I expected a fight. I did not expect a revelation."
+				""
+				"The ground did not groan this time; it shrieked. A pillar of white, blinding light pierced the clouds, and from the radiance stepped the Fallen Icon. He bore the silhouette of the Returning Knight, but he was clad in armour of pure, translucent silver that seemed to vibrate with celestial energy. He carried no shield, only two massive, curved blades that hummed with a sound like a choir."
+				""
+				"The battle was a three-act tragedy. In the first phase, he was a whirlwind of speed, forcing me to use my trident just to stay out of reach of his flashing steel. When I finally shattered his silver shell, he did not die; he evolved. His armour darkened to the colour of a bruised sky, and he began to command the light itself, calling down strikes that turned the plateau into a field of glass. In the final, desperate stretch, he cast aside his blades and fought with raw light, hurling energy and warping the air around me."
+				""
+				"I only survived because of the impossible balance of Featherlight. I moved within the eye of his storm, finding the rhythm in the chaos. When he finally dissolved into motes of light, he left behind a Lord Soul that felt ancient beyond reckoning; a Primeval Soul."
+				""
+				"I brought the Primeval Soul home with the rest of the offerings. Whatever else the Fallen Crowns ritual demands, this trial had cost me more than I cared to admit. The light on that plateau stayed behind my eyes for days. I could still see it whenever I closed them.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "08D2402D19C43094"
+			rewards: [
+				{
+					id: "5082CB03D5087A57"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "7719F3E2E1C7A366"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | The Fallen Light"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "soulsweapons:essence_of_eventide"
+				id: "0AB8442F98FC6A3A"
+				title: "Defeat the Fallen Icon"
+				type: "advancement"
+			}]
+			title: "Log 54 Found"
+			x: 19.0d
+			y: 11.5d
+		}
+		{
+			dependencies: [
+				"2960BC77829A6020"
+				"52E8271C1C620625"
+			]
+			description: [
+				"\"I thought I had mastered the artifacts of this world. I thought that by locking them in heavy, iron-bound chests, I had contained their influence. I was a fool."
+				""
+				"It started as a low vibration that I felt in the soles of my boots while I was stoking the forge. By the time I reached my storage hall, the room was a cacophony of violent, metallic rattling. My heaviest chest; the one reinforced with netherite plates; was dancing across the stone floor as if something inside was trying to claw its way out."
+				""
+				"I barely got the lid open before the contents erupted. It was terrifying to watch. The Monarch’s crown, the Decaying King’s smoldering heart, the shimmering essence of the Icon, and the shattered remains of the Knight’s armour... they lurched toward one another as though yearning to be made whole. They flew from the chest, suspended in a swirling vortex of violet and crimson energy. There was a sound like a magnetic snap; a sharp, deafening crack; and the disparate relics fused into a single, pulsing sphere."
+				""
+				"The Orb of Chaos."
+				""
+				"It is no larger than a man’s head, but it feels as though it weighs as much as the Resolute. It is a shifting mass of dark matter, flickering between a solid, jagged stone and a liquid, oily smoke. When I tried to reach for it, the Orb surged upward, straining against the very air, desperate to reach the open sky. The Orb behaves like a compass pointing toward a catastrophe I haven't yet named."
+				""
+				"I managed to catch it with a pair of insulated tongs and force it into a reinforced obsidian containment vessel, but even now, I can hear it humming through the walls. It wants to be released. It wants to call down whatever occupies the throne of that chaos."
+				""
+				"My hands are still shaking. I have faced giants, liches, and kings of fire, but the energy radiating from this orb feels... different. It feels final. I am not ready for the storm this thing will bring. Armour and a fast blade will not be enough. I need to understand the nature of the Void itself before I let this orb see the stars. For now, it stays in the dark. I hope the dark is enough to hold it.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "6294984C16395663"
+			rewards: [
+				{
+					id: "2056142AFD7D61AA"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "6E621F507F2D5A0C"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | The Singularity of Strife"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "soulsweapons:chaos_orb"
+				id: "1A32EFAEE15B1325"
+				title: "Craft the Orb of Chaos"
+				type: "advancement"
+			}]
+			title: "Log 55 Found"
+			x: -1.0d
+			y: 14.0d
+		}
+		{
+			dependencies: [
+				"6BDFE7C33A64D5CB"
+				"0E28E58FF863B6B1"
+				"52E8271C1C620625"
+			]
+			description: [
+				"\"I have spent the last fortnight preparing for a war I was not even sure was coming. I traded my last reserves of gold and emeralds for rare herbs and rare breath-vials, brewing enough potions to fill a cellar. I forged a new Netherite Shortbow and a heavy Crossbow, their limbs reinforced with soul-steel and bound with Infinity and Piercing enchantments. I even constructed a massive arena of reinforced slate, carving protective runes into the floor."
+				""
+				"I was terrified. Truly terrified. For the first time since I woke up in this world, I felt like a child holding a wooden sword against the tide. I locked Barnaby and the other animals in the deep cellar, but my loyal hound refused to leave my side. He sat by the obsidian vessel, his low growl echoing the humming of the Orb of Chaos."
+				""
+				"I released the Orb in the centre of the arena. At first, nothing. It simply hovered, a silent, oily marble against the blue sky. I reached out, thinking the ritual had failed, and that’s when reality shattered. The Orb snapped. The sky split into a jagged seam of blinding white and absolute void. From the rift, they descended: the Night Prowler and the Day Stalker. Twin beings of pure celestial energy who had been watching my every move from the heights I could never reach."
+				""
+				"The battle was a blur of exhaustion and pain. When I struck the Prowler, the Stalker would phase through the floor to blindside me with a pillar of light. When I aimed for the Stalker, the Prowler would shroud the arena in a necrotic fog that turned my very breath to ice. I loosed hundreds of arrows, my fingers bleeding against the bowstring, my netherite armour groaning under the weight of their dual assault."
+				""
+				"It happened in a heartbeat. The Day Stalker raised a blade of living flame to strike me while I was pinned by the Prowler’s shadows. My Barnaby; that brave, foolish soul; did not hesitate. He lunged, snapping at the Stalker’s heels to draw the blow. The flaming sword descended. There was no bark, no whimper. Just a flash of heat, and he was gone."
+				""
+				"I did not scream. I did not cry. Something inside me simply turned to stone. I fought with a cold, mechanical fury I did not know I possessed, Featherlight carving through their light and shadow until both beings dissolved into the ether."
+				""
+				"I am sitting in the ruins of my arena now. The two Lord Souls, one gold and one violet, rest in my palms, but they feel like lead. I buried Barnaby beneath the great oak by the river and marked the spot with his favourite old leather collar. Those souls were meant for the Fallen Crowns ritual, but they are no comfort. I have gathered offerings from kings and monsters, and I would give every one of them back to hear his claws at the door again.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "719F66CFF407A5B1"
+			rewards: [
+				{
+					id: "3D09C27EE47E8E08"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "2ACD57F3B9799D07"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | The Eclipse of the Twin Sentinels"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: {
+					Count: 1
+					id: "soulsweapons:empowered_dawnbreaker"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "40440B772CF5D34B"
+				title: "Defeat the Twins of Night and Day"
+				type: "advancement"
+			}]
+			title: "Log 56 Found"
+			x: 1.5d
+			y: 14.0d
+		}
+		{
+			dependencies: [
+				"5FAD82C682D9C7E2"
+				"42AC3CB7A455D68F"
+				"02CB668EBFDC13FB"
+				"2339499D4F15D8A3"
+				"227F33B1B8C59DC8"
+				"02965BD8F0F282CF"
+				"33E8578FD39C5808"
+				"5F26AC79739F7B25"
+				"742D2D774BC5CD18"
+				"50C5FFFE594A228D"
+				"1885DE55AC1FBB33"
+				"0B2B5B4CD500AD8B"
+				"52E8271C1C620625"
+			]
+			description: [
+				"\"The house is too quiet. I find myself listening for the click of claws on the stone floor or the thud of a tail against the doorframe, only to hear wind. Barnaby is gone. The materials for the Seal are spread across my workshop, and I cannot bear to look at them. I thought the last trial would be another enemy to kill. Instead, the work still left was ordinary: the sea, the land, the things I once tended with him at my side."
+				""
+				"I spent days in a fog of grief, pacing the workshop and moving items aimlessly from chest to chest. In a moment of desperate distraction, I pulled out the old shards of prismarine I had hauled from the Ocean Monument so long ago. I looked at their shifting, sea-green surface and thought of the Elder Guardians. I had faced the lords of fire, the masters of the night, and the harbingers of the sky... but the ocean was a debt I had never fully settled."
+				""
+				"I tried to force the shards together. I tried smelting them with gold, binding them with soul-steel, and even tempering them in the blast furnace. Nothing worked. The material was stubborn, rejecting every forge-fire I offered it. I finally threw my hammer across the room and slumped over the anvil, laying my trident down in a gesture of absolute, weary defeat."
+				""
+				"That’s when I saw it."
+				""
+				"The jagged, lightning-scarred prongs of my trident were resting against the pile of prismarine shards. The geometry was unmistakable. The weapon I had carried through the storms and the depths was the missing anchor. The shards did not need to be melted; they needed to be seated. I spent the night meticulously carving the slots into the base of the trident's tines, sliding the shards home until they clicked with a sound like a locking vault door."
+				""
+				"I set the trident down again and returned to the list of offerings for the Ritual of the Tide. Prismarine, fish, the relics of drowned halls, and the work of the sea itself. I had spent so long hunting kings and monsters that I had nearly forgotten another kind of patience. I began gathering what the ritual demanded, one task at a time."
+				""
+				"At last, the eyes are together. Twelve, each earned through a different part of my life in Indura. They lie on the table before me, and I should feel triumphant. I do not. The grave by the oak tree is still fresh, and the memory of the Day Stalker’s blade is too bright. I am going to tend the farm and listen to the river for a while. Then I will take them to the Stronghold.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "351942A67E1F574E"
+			rewards: [
+				{
+					id: "58F797FE2247AFDA"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "43624FEA0F0C74C2"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | The Salt-Stained Seal"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "minecraft:end_portal_frame"
+				id: "42165D7A8F1BFA74"
+				title: "Complete all 12 Rituals to the End"
+				type: "advancement"
+			}]
+			title: "Log 57 Found"
+			x: 4.0d
+			y: 14.0d
+		}
+		{
+			dependencies: [
+				"0803DE1E7231128D"
+				"52E8271C1C620625"
+			]
+			description: [
+				"\"I do not know how many suns have risen and set since I buried him. The passage of time has become a grey, featureless blur. For a long while, I sat by the river and waited for the grief to subside, but it only grew heavier, a cold stone in my chest that made every breath a labour. Eventually, the weight became too much to carry. I left the forge cold, left the farm to the weeds, and walked into the yawning mouth of a deep mountain fissure. I was not looking for minerals or glory. I was looking for an end that would not let me wake up again."
+				""
+				"I descended until the air grew stale and the light of the surface was a forgotten dream. I stumbled, my foot catching on a slick, calcified root, and tumbled into a lightless abyss. When I regained consciousness, my face was pressed against something soft and pulsating; strange, midnight-blue vines that felt like velvet soaked in ink. I scrambled back, my lantern flickering to life, and saw that the entire cavern was alive with it. Sculk, the old texts called it. A living silence."
+				""
+				"As I pushed through the growth, the cave opened into a sight that stole what little breath I had left. A city. A sprawling, silent necropolis of reinforced deepslate, with long, carpeted avenues and rows of guttering candles that never seemed to melt. It was beautiful in a way that felt like a funeral. I stepped off the carpet, my boot clicking against the stone, and the world screamed."
+				""
+				"A shrieking mouth nearby let out a high, soul-piercing wail that vibrated in my teeth. Within seconds, my vision began to fail. Dark, oily shadows crept in from the edges of my eyes until I was blind in the heart of the soil. Then, I heard it. A heavy, wet thud. A moan of shifting stone and stretching sinew. From the ground itself, a titan emerged; the Warden. It had no eyes, but its chest was a literal ribcage of trapped souls, and I could hear its heart beating with a sound like a muffled war-drum. Thump-thump. Thump-thump."
+				""
+				"I ran. I did not care about the noise; I ran until my lungs burned and my legs turned to lead, scaling the jagged walls until I felt the cool air of the upper caves."
+				""
+				"I am back at the cabin now, my armour covered in sculk-dust, but for the first time in months, I am not thinking about the Void. I am thinking about that heart. That rhythmic, powerful pulse I heard in the dark. If that beast is made of the souls of the departed, if its heart can command the very life-force of the deep... could it be used to reach back? Could it bring a soul back from the other side of the veil? It is madness. It is a fool’s hope. But it is the only spark I have left. I am readying my blade. I am coming for that heart.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "1725FC2167966251"
+			rewards: [
+				{
+					id: "4BA3D9D752A1FBBF"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "0A30AC13E1BBD947"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | The Pulse of the Deep"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "minecraft:sculk"
+				id: "51FD6E423D7C3FE2"
+				title: "Find the Ancient City"
+				type: "advancement"
+			}]
+			title: "Log 58 Found"
+			x: 6.5d
+			y: 14.0d
+		}
+		{
+			dependencies: [
+				"6008F110595F3E8B"
+				"52E8271C1C620625"
+			]
+			description: [
+				"\"I returned to the Deep Dark today not as a victim, but as a surgeon of the shadows. I spent days at the forge, reinforcing a long-handled hoe with netherite; it is the only tool that can slice through the sculk’s fleshy vines without getting snagged in the rot. I sheared every sheep in the valley, weaving the wool into thick, heavy carpets that I carried in bundles upon my back."
+				""
+				"The descent was methodical. I laid paths of grey wool across the Ancient City’s plazas, creating a network of silence. Every sensor I found, I smothered with wool before shearing it away, clearing a sanitised zone around a singular, pulsing Shrieker. I drank a draught of invisibility; a cold, shimmering liquid that made my skin tingle; and waited."
+				""
+				"I struck the Shrieker with my hammer."
+				""
+				"The darkness rolled in instantly, but I was ready. The Warden rose from the floorboards of the world, its massive, horned head tilting as it listened for the heartbeat of an interloper. I did not move. I loosed a single arrow into a distant stone pillar. The beast lunged toward the sound, its heavy footsteps shaking the very foundations of the city. I moved like a ghost, repositioning with every shot, never letting it pin down the source of the noise."
+				""
+				"It was a gruelling, terrifying dance. I wore it down with mechanical bolts and quick, desperate strikes from Featherlight, always retreating back into the silence of my wool paths before it could unleash its sonic wail. When the titan finally collapsed, its body dissolved back into the sculk from which it was born. I rushed forward, my hands shaking as I reached for the pulsing, blue core where its heart should have been."
+				""
+				"It crumbled. The moment my fingers brushed the centre, the heart turned to cold, grey ash, drifting away into the dark."
+				""
+				"I sat there in the silence for a long time. The hope that had sustained me; the idea that I could drag Barnaby back from the light; was gone. I cannot save him. The laws of this world are cruel and absolute. But as I looked at the Echo Shard left in the ash, I realised something. This world is broken. These monsters, these Heralds, they are the reason there are so many fresh graves beneath so many oaks."
+				""
+				"I cannot bring back the dead. But I can make sure no one else has to stand by a river and listen to the silence of a house that used to be full of life. I am not doing this for myself anymore. I am going to see this through to the end to break the cycle. I am going to save everyone.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "34F91BDA8F1D0BF0"
+			rewards: [
+				{
+					id: "2D52C491CF37247B"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "05170377D62719C1"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | The Echo of the Silent Heart"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "minecraft:echo_shard"
+				id: "42D7FDDF30E5BF9C"
+				title: "Slay the Warden"
+				type: "advancement"
+			}]
+			title: "Log 59 Found"
+			x: 9.0d
+			y: 14.0d
+		}
+		{
+			dependencies: [
+				"3C7B7D5DF33CD2FD"
+				"478A341AB7BEEB93"
+				"278DDEDCC5F74579"
+				"52E8271C1C620625"
+			]
+			description: [
+				"\"The air in my workshop has become thick with the scent of ozone and cooling metal. I have returned from the Nether not with raw ore, but with trophies; heavy, purple-tinged armaments found in the most treacherous bastions and hidden vaults. These violet-marked relics were forged by hands long before my arrival, and the essence woven through them was still potent."
+				""
+				"I spent days at my reforging table, but the old stone could no longer handle the energies I was trying to channel. I had to rebuild it from the ground up, reinforcing the base with netherite and setting focusing crystals into the corners until the table could contain the strain. I did not preserve the relics; I salvaged them. I broke them down into their core components; shards of pure, concentrated excellence; and used them to re-temper my own gear."
+				""
+				"My netherite plates now carry a violet Resonance. Every strike I take is met with a shield of shimmering energy, and every swing of Featherlight feels like it is guided by the ghosts of a thousand warriors. I did not stop at my armour. My grappling hook, once a simple tool of iron and rope, is now a masterpiece of netherite engineering. The winch is silent, the line is unbreakable, and the hook can bite into the hardest obsidian as if it were soft clay."
+				""
+				"Finally, I turned to my gems. The dull stones I used to wear are gone. In their place, I have seated the finest gems I have found; flawless, pulsing jewels that glow with internal light. They lend a final edge to my strength and speed. Layer by layer, I have turned the armour around me into a fortress of salvaged history and hard-won craft. I have pushed every piece as far as I know how. If there is a finer edge left to find, I no longer know where to look. For now, there is only the journey.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "0CC90DEEB55DD2B3"
+			rewards: [
+				{
+					id: "6ED574A232D44406"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "24A418A1DCFE1491"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | The Apex of the Forge"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "zenith:reforging_table"
+				id: "2FF7AE57B3792CB0"
+				title: "Upgrade your reforging equipment and gear"
+				type: "advancement"
+			}]
+			title: "Log 60 Found"
+			x: 11.5d
+			y: 14.0d
+		}
+		{
+			dependencies: [
+				"52E8271C1C620625"
+				"6CA988FA8A3EC805"
+			]
+			description: [
+				"\"For months, my workshop has smelled like a boiling swamp. I realised that in the chaos of the Void, I cannot afford to fumble with glass phials or wait for a potion to take hold while some great horror breathes fire down my neck. I needed the magic to be part of me; constant, unwavering, and unbreakable."
+				""
+				"The theory was simple: use gold as a conductor and lapis lazuli as a lattice to trap the alchemical spirit of a potion forever. The execution, however, was a nightmare of shattered glass and wasted gold. My early attempts resulted in nothing but dull, leaden bands that did little more than turn my fingers green. My understanding of alchemy was still too crude; I could mix a drink, but I could not weave a soul."
+				""
+				"I spent the better part of a season back at the brewing stand. I refined hundreds of gallons of nether wart, fermented spider eyes, and ghast tears, pushing my understanding of the craft until my hands moved with the precision of a clockmaker. I learned the exact moment the liquid transitions from a physical brew to a metaphysical essence."
+				""
+				"Finally, the forge sang. I took pure, molten gold and folded in crushed lapis, tempering the metal in a bath of concentrated iron-skin elixir. The result was the Ring of Resistance. It sits heavy on my left hand, and the moment I slid it on, the air felt thicker, as if the air around me were conspiring to soften any blow."
+				""
+				"I also forged a second potion ring: the Ring of Regeneration. This one was tempered in a solution of ghast tears and golden apples. The ring seems to breathe against my finger. I can feel a constant, warm tingle in my marrow, a slow and steady mending of every old scar and ache I have carried since the beginning of this journey."
+				""
+				"I still carry bottles for emergencies, but these rings give me a choice I never had before. When I need to endure a blow, I wear Resistance. When I need time to recover, I exchange it for Regeneration. Neither replaces caution, but either may buy me a few precious seconds. Only one duty remains before the Stronghold: securing the world I am leaving behind.\""
+			]
+			entity_vis_size: 1.0f
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "7218C90D89E59FD6"
+			rewards: [
+				{
+					id: "127779C603799CAD"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "053CF7E4D462E370"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | The Boundless Pulse"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: {
+					Count: 1
+					id: "potionring:ring_of_resistance"
+					tag: { }
+				}
+				id: "25D0EFDBAA18B157"
+				title: "Forge a tier 4 potion ring"
+				type: "advancement"
+			}]
+			title: "Log 61 Found"
+			x: 14.0d
+			y: 14.0d
+		}
+		{
+			dependencies: [
+				"58B5428106D5DA79"
+				"52E8271C1C620625"
+			]
+			description: [
+				"\"I have spent the night sitting on the porch of the cabin I built with blistered hands so long ago. The twelve ritual eyes are packed. My armour is silent. My rings hum with a life that is not mine. Tomorrow, I step into the dark. For the first time in years, I am writing less to survive and more to remember who I was before this land changed me."
+				""
+				"I remember the first night. I remember the paralysing terror of a wooden door being the only thing between me and the scratching of the dead. I remember the taste of that first fresh apple, and how the simple act of making fire felt like a victory over the heavens. It was a smaller world then. A simpler one."
+				""
+				"My mind drifts to the Lowest Moments; the cold, suffocating weight of the deep mines where I thought I would never see the sky again. The searing heat of the Cinder Throne. And the silence... that god-awful silence after the Day Stalker’s blade fell. I still find myself reaching for a bowl of scraps at dinner to feed a friend who is not there. I still look at the empty patch of rug by the fire and feel a hole in my chest that no enchanted ring can ever mend."
+				""
+				"But then, I remember the Fondest. The first time my trident caught the wind and carried me above the clouds. The way the sunrise looks over the valley after a night spent defending the village. The look of awe on a young farmer’s face when I handed him a tool made of materials he didn’t even know existed."
+				""
+				"I do not know what the Void is. I do not know if The Path of the Ascended leads to a throne, a new world, or simply a quiet grave. If I succeed, perhaps the sun will stay up a little longer. Perhaps the monsters will retreat into the stories where they belong. But if I fail... if the gate closes and the darkness swallows me whole... then at least I died trying to be the shield I never had."
+				""
+				"I have left the forge hot and the chests unlocked. If you are reading this, and the hearth is cold, then the farm is yours. The tools are yours. Use them well. Don't let the grief turn you to stone like it did me. Stay human."
+				""
+				"The stars are fading. The moon is setting. It is time to go.\""
+			]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			hide_text_until_complete: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "7C6F6FBD7CA4A663"
+			rewards: [
+				{
+					id: "2447F5984F30E5D1"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/playerstats @s add experience 10"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "3B17083DB88CACFD"
+					silent: true
+					title: "10 LevelZ Experience"
+					type: "command"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | The Weight of the Black Horizon"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "minecraft:end_stone"
+				id: "41BC82D82E2CEEE7"
+				title: "Locate the stronghold and light the portal"
+				type: "advancement"
+			}]
+			title: "Log 62 Found"
+			x: 16.5d
+			y: 14.0d
+		}
+		{
+			dependencies: [
+				"548AF9504CFE9825"
+				"6294984C16395663"
+				"54502AA64780347F"
+				"4DB51B2CBBDDAE4D"
+				"1ADA4C4208627E70"
+				"3F514726FE60459B"
+				"40789D8C8177AA8E"
+				"375C8F7D3E73ABC3"
+				"0EE5CB86E2B980CE"
+				"7C6F6FBD7CA4A663"
+				"7C3C0F061C8BDB26"
+				"04FE69CF95893B20"
+				"3CBB40C2A5DC073F"
+				"3333189D164871FD"
+				"7218C90D89E59FD6"
+				"76CB95A5291A7BD3"
+				"1A33704C8CB01F66"
+				"08D2402D19C43094"
+				"2ED1BAEE4EEBE4E4"
+				"002D639AF4576C52"
+				"3B72E3E05AE9374F"
+				"3269F51AC5A5D963"
+				"53BA615FC0CC019F"
+				"229F7678E532CBED"
+				"6D96A9A5187ACC70"
+				"1BF059B6C48C63F3"
+				"5364570565EBA937"
+				"0ED6793AA50A63D8"
+				"69E76D049402BD23"
+				"1725FC2167966251"
+				"5495F0EC6B93CF2E"
+				"33A61AE254EF2A6F"
+				"52D0512D70194923"
+				"17B47EDF5E907D3C"
+				"7DABA2C65E74AB51"
+				"14CCE68727B51036"
+				"0AE42316E1893132"
+				"0CC90DEEB55DD2B3"
+				"43C1094AA5A0DC61"
+				"0ED950A7F5846A30"
+				"4C51F6F1557C0A91"
+				"371326A24F4C7CB3"
+				"34F91BDA8F1D0BF0"
+				"2A7A38E590BC0770"
+				"17F2C1D34E0A157C"
+				"4269F51E1EB3311C"
+				"6C3DD7515181A135"
+				"2950FE4C02F26234"
+				"67359D726A946F08"
+				"137694B0BD2A22B0"
+				"332A0D271A095659"
+				"3C123162082730B2"
+				"2598505C971211B3"
+				"719F66CFF407A5B1"
+				"10BD1097A281C2C7"
+				"351942A67E1F574E"
+				"2B7FFCFD24862C74"
+				"776283009D1FB509"
+				"03E114D8715B0794"
+				"198752B96A0072C4"
+				"5411CD5D1B257894"
+				"09357AC8E365CFE5"
+				"034B1F2C06F8BF60"
+			]
+			description: [
+				"If this page has opened, then the last of Kaelen's surviving logs has been gathered, and the chain that held his memory has finally loosened."
+				""
+				"You have carried the scattered thoughts of a broken man farther than he could carry himself. For that, the path owes a gift."
+				""
+				"Take this final star and the tokens bound beside it. Kaelen wrote so he would not vanish. You proved that he did not."
+				""
+				"- The Architect"
+			]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			id: "7344CD2044E75DB2"
+			rewards: [
+				{
+					id: "168149117139BE1A"
+					type: "xp"
+					xp: 2000
+				}
+				{
+					command: "/playerstats @s add experience 2000"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "6EB4295FF407A315"
+					silent: true
+					title: "2000 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2C48F8E8B618EED1"
+					table_id: 4837476676751910490L
+					type: "choice"
+				}
+			]
+			size: 3.0d
+			subtitle: "&7Difficulty: &4Extreme&r | All Logs Gathered"
+			tasks: [{
+				id: "25ED592B9990B372"
+				title: "You... you did it?!"
+				type: "checkmark"
+			}]
+			title: "The Architect's Parting Gift"
+			x: 9.0d
+			y: 19.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "194747EB3FAA8A7C"
+			invisible: true
+			optional: true
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "00C7192F964F31B4"
+				type: "checkmark"
+			}]
+			title: "LEAVE BLANK> JUST FOR POSITIONING"
+			x: -5.5d
+			y: -7.0d
+		}
+	]
+	title: "&eKaelen's Logs&r"
+}

@@ -1,0 +1,1048 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "the_savage_beast"
+	group: "37BB129C78134CD3"
+	icon: {
+		Count: 1
+		id: "rogues:iron_double_axe"
+		tag: {
+			Damage: 0
+		}
+	}
+	id: "680F2C58A40C190F"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["44320FCF023E3081"]
+			description: [
+				"\"Some dangers in &3Indura&r cannot be outrun. When the wilds close in and there is no room left to bargain, a strong arm and a heavier &eweapon&r can still make a path through blood and &6bone&r."
+				""
+				"You will need &earmour&r that can take a hard strike and &eweapons&r with enough reach to keep death from your throat. Axes, glaives, and brutal blades suit this road. They are not graceful tools, but they do honest work."
+				""
+				"Do not mistake rage for strength. Rage starts the swing. Discipline makes sure it lands.\""
+				""
+				"&bMore information: Induran Codex - Classes and Skill Sets, page 2 (The Eight Classes).&r"
+			]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "rogues:iron_double_axe"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "0B1BE0A1BA653B48"
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "Choose the Way of the Warrior"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: {
+					Count: 1
+					id: "rogues:iron_double_axe"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "5B7B592D844A0CCB"
+				title: "Choose the Way of the Warrior"
+				type: "advancement"
+			}]
+			title: "The Iron Hunger"
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0B1BE0A1BA653B48"]
+			description: [
+				"\"If this path is chosen, then light clothing will not be enough. The front line belongs to those who can take a blow, keep their footing, and answer before the next one falls."
+				""
+				"Craft a full set of &eWarrior Armour&r. The helm, chest, leggings, and boots should sit tight enough to hold under strain, but not so tight that they steal the breath. A warrior who cannot breathe cannot fight."
+				""
+				"This &earmour&r favours those who meet danger face to face. Wear it with care, and keep every strap checked before leaving shelter.\""
+				""
+				"&cLevel 10 Resilience is required to wear this armour, alongside level 10 Smithing to craft it.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "6121CBE789F80000"
+			rewards: [
+				{
+					id: "458F25D8611A2631"
+					item: {
+						Count: 1
+						id: "rogues:warrior_spell_book"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "126109E29EE41E0D"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "4ADB256413848BCE"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "33DC12BAC85F999E"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "rogues:warrior_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7B21CBE789F80000"
+					stage: "pota_armory_6121cbe789f80000"
+					team_reward: false
+					title: "Unlocks Plate for the Fray in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Craft a Full Set of Warrior Armour"
+			tasks: [
+				{
+					id: "05EA9D3FDA278967"
+					item: {
+						Count: 1
+						id: "rogues:warrior_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "392FB19BC2F40247"
+					item: {
+						Count: 1
+						id: "rogues:warrior_armor_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "727C93E3D3C468E5"
+					item: {
+						Count: 1
+						id: "rogues:warrior_armor_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6B6B4B5A35F738D6"
+					item: {
+						Count: 1
+						id: "rogues:warrior_armor_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Plate for the Fray"
+			x: 0.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["6121CBE789F80000"]
+			description: [
+				"\"The &eBerserker Armour&r is not for hiding. It is intended for the fighter who commits to a close battle and needs protection while delivering heavier blows."
+				""
+				"Smith a full set from your &eWarrior Armour&r. You will need an &eOverworld Upgrade Template&r and &6Redstone Dust&r for each matching piece. Finish the helm, chest, leggings, and boots before calling the work done."
+				""
+				"I would still keep a way out in mind. A warrior who has nowhere to move can be surrounded no matter what armour they wear.\""
+				"&bSmithing: &eOverworld Upgrade Template&r + one piece of &eWarrior Armour&r + &6Redstone Dust&r = matching &eBerserker Armour (Warrior path)&r. Repeat for all four pieces.&r"
+				"&cLevel 30 Resilience is required to wear this armour, alongside level 30 Smithing to perform the upgrade.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "35C1E21209290F7B"
+			rewards: [
+				{
+					id: "67D5DF71F9986879"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "5F479053470A6560"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1AD88CBB81EC9CEA"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "rogues:berserker_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7BC1E21209290F7B"
+					stage: "pota_armory_35c1e21209290f7b"
+					team_reward: false
+					title: "Unlocks Berserker Iron in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Craft a Full Set of Berserker Armour"
+			tasks: [
+				{
+					id: "423A25BFF48D2B59"
+					item: {
+						Count: 1
+						id: "rogues:berserker_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "689D026ABBD99CBA"
+					item: {
+						Count: 1
+						id: "rogues:berserker_armor_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "40B9CF1D85956A84"
+					item: {
+						Count: 1
+						id: "rogues:berserker_armor_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4353EE86559D9D51"
+					item: {
+						Count: 1
+						id: "rogues:berserker_armor_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Berserker Iron"
+			x: 0.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["35C1E21209290F7B"]
+			description: [
+				"\"Reinforce your full set of &eBerserker Armour&r with &6netherite&r before taking it against better-armed foes. You will need all four pieces, the upgrade materials, and enough &eSmithing&r and &eResilience&r to make and wear them."
+				""
+				"Better protection is worth having, but I would still keep an eye on the enemies to either side.\""
+				""
+				"&cLevel 50 Resilience is required to wear this armour, alongside level 50 Smithing to craft it.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "2A6ADA4C3CAEFDE8"
+			rewards: [
+				{
+					id: "06DCCEBE8929061F"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "66F6BB7B8800B43E"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "413832900404E5F9"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "rogues:netherite_berserker_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7B6ADA4C3CAEFDE8"
+					stage: "pota_armory_2a6ada4c3caefde8"
+					team_reward: false
+					title: "Unlocks Berserker Plate Reinforced in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | Upgrade Your Berserker Armour to Netherite"
+			tasks: [
+				{
+					id: "26EDE4133230E98B"
+					item: {
+						Count: 1
+						id: "rogues:netherite_berserker_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1970D005C481C18B"
+					item: {
+						Count: 1
+						id: "rogues:netherite_berserker_armor_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7A12193834899061"
+					item: {
+						Count: 1
+						id: "rogues:netherite_berserker_armor_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "375FB484CE711F95"
+					item: {
+						Count: 1
+						id: "rogues:netherite_berserker_armor_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Berserker Plate Reinforced"
+			x: 0.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["0B1BE0A1BA653B48"]
+			description: [
+				"\"&6Iron&r gives a warrior choices. A cleaving &eaxe&r can open &earmour&r. A &eglaive&r can hold danger at a distance. A heavier blade can punish anything foolish enough to stand close."
+				""
+				"Craft an &eIron Double Axe&r, &eIron Glaive&r, or &eIron Berserker Axe&r. Sharpen the edge, test the balance, and make sure the grip does not roll in the palm."
+				""
+				"If the &eweapon&r pulls your shoulder out of line, adjust it before carrying it into a real fight.\""
+			]
+			entity_vis_size: 1.0f
+			id: "5898F3A5B1295016"
+			rewards: [
+				{
+					id: "4400308DAC921437"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "49C627ED316ABFD3"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "117C1F111D7C2714"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "rogues:iron_double_axe"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7B98F3A5B1295016"
+					stage: "pota_armory_5898f3a5b1295016"
+					team_reward: false
+					title: "Unlocks Iron Reach in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Craft an Iron Warrior Weapon"
+			tasks: [
+				{
+					id: "73AAA0AA27610A35"
+					item: {
+						Count: 1
+						id: "rogues:iron_double_axe"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "11A606DFBC883EFB"
+					item: {
+						Count: 1
+						id: "rogues:iron_glaive"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "29EE745762549A72"
+					item: {
+						Count: 1
+						id: "berserker_rpg:iron_berserker_axe"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "Iron Reach"
+			x: 1.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["5898F3A5B1295016"]
+			description: [
+				"\"Iron can do a great deal of damage, but some creatures in &3Indura&r take more convincing. The &6diamond&r versions of the Warrior's heavy weapons are meant for harder fights."
+				""
+				"Smith a &eDiamond Double Axe&r, &eDiamond Glaive&r, or &eDiamond Berserker Axe&r from its iron counterpart. Choose the weapon you have already learned to handle, then bring it against the enemies your iron edge struggled to pierce."
+				""
+				"A wide swing has its place. Just make sure there is room to finish it.\""
+				""
+				"&bSmithing: Overworld Upgrade Template + Iron Double Axe / Iron Glaive / Iron Berserker Axe + Diamond = the matching Diamond weapon.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "3F6F937A5E593756"
+			rewards: [
+				{
+					id: "42B2F60A7321200B"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "5274A0F01AA09870"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7FEB9C46ACB2429E"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "rogues:diamond_double_axe"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7B6F937A5E593756"
+					stage: "pota_armory_3f6f937a5e593756"
+					team_reward: false
+					title: "Unlocks Diamond Cleave in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Craft a Diamond Warrior Weapon"
+			tasks: [
+				{
+					id: "0E51CC33FF84C82A"
+					item: {
+						Count: 1
+						id: "rogues:diamond_double_axe"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "0E32AFD3ECCF2818"
+					item: {
+						Count: 1
+						id: "rogues:diamond_glaive"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "18BB22418D0BE0BA"
+					item: {
+						Count: 1
+						id: "berserker_rpg:diamond_berserker_axe"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "Diamond Cleave"
+			x: 1.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["3F6F937A5E593756"]
+			description: [
+				"\"&6Netherite&r belongs on &eweapons&r that have already proven their worth. It adds weight, heat, and the force needed when lesser materials fail against harder &earmour&r."
+				""
+				"Upgrade a &6diamond&r warrior &eweapon&r into its &6Netherite&r form. Set the black metal cleanly along the head or blade, then test the swing slowly before trusting it in battle."
+				""
+				"A stronger &eweapon&r will not fix poor judgment. It only makes the results heavier.\""
+			]
+			entity_vis_size: 1.0f
+			id: "7D0E879377A68FAC"
+			rewards: [
+				{
+					id: "1280C3B3A1CC926F"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "15E2CEB3AB53B367"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "40C07ECCDD222978"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "rogues:netherite_double_axe"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7B0E879377A68FAC"
+					stage: "pota_armory_7d0e879377a68fac"
+					team_reward: false
+					title: "Unlocks Black Metal Sunderer in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Upgrade Your Warrior Weapon to Netherite"
+			tasks: [
+				{
+					id: "5B0B848B4DFB842F"
+					item: {
+						Count: 1
+						id: "rogues:netherite_double_axe"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "321604DED6C6D599"
+					item: {
+						Count: 1
+						id: "rogues:netherite_glaive"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "467C5C026DEDF504"
+					item: {
+						Count: 1
+						id: "berserker_rpg:netherite_berserker_axe"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "Black Metal Sunderer"
+			x: 1.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["0B1BE0A1BA653B48"]
+			description: [
+				"\"Warrior spellwork is not delicate. It feeds the body in motion, hardens the strike, and turns momentum into a &eweapon&r of its own."
+				""
+				"You will need to collect every &eWarrior Spell&r and infuse them into the proper &ebook&r until all four unique spells are held within it. The &ebook&r is only the vessel. The spells are the tools that matter."
+				""
+				"Use them when steel alone is not enough, but never forget that every working needs control.\""
+			]
+			entity_vis_size: 1.0f
+			id: "411909941C28FDCA"
+			optional: true
+			rewards: [
+				{
+					id: "77CAD79EBEB3B36B"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "68E24B99D92A2DC2"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2FEC1EFC82E7A673"
+					table_id: 7733246273925847345L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &5Very Hard&r | Collect Every Warrior Spell"
+			tasks: [{
+				advancement: "rpg_series:spell_master_warrior"
+				criterion: ""
+				id: "76A0A7B025B07DAD"
+				type: "advancement"
+			}]
+			title: "The Blooded Path"
+			x: -1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0B1BE0A1BA653B48"]
+			description: [
+				"\"Not every warrior survives by hiding behind plate. Some &earmour&r must bend with the body, drink the weather, and carry the smell of the hunt without falling apart."
+				""
+				"Craft a full set of &eWildling Armour&r. Work the &6hide&r until it flexes without tearing, then reinforce the places most likely to catch claws, teeth, or a glancing blade."
+				""
+				"This &earmour&r suits fast violence and hard travel. Fit every seam carefully, or the wilds will find the gaps you overlooked.\""
+				""
+				"&cLevel 10 Resilience is required to wear this armour, alongside level 10 Smithing to craft it.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "799A6666C185A974"
+			rewards: [
+				{
+					id: "58AC6A44D922BACA"
+					item: {
+						Count: 1
+						id: "berserker_rpg:berserker_spell_book"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "4371BD4689AFE187"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "2CEA5812FB27B67A"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "23A8F3AE9FE01E78"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "berserker_rpg:wildling_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7B9A6666C185A974"
+					stage: "pota_armory_799a6666c185a974"
+					team_reward: false
+					title: "Unlocks Hide for the Wild Fight in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Craft a Full Set of Wildling Armour"
+			tasks: [
+				{
+					id: "2700CEDEAFFA5A11"
+					item: {
+						Count: 1
+						id: "berserker_rpg:wildling_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7319414AA5503882"
+					item: {
+						Count: 1
+						id: "berserker_rpg:wildling_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0A4333C83EF5E212"
+					item: {
+						Count: 1
+						id: "berserker_rpg:wildling_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4006AA1A957A1277"
+					item: {
+						Count: 1
+						id: "berserker_rpg:wildling_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Hide for the Wild Fight"
+			x: 1.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["799A6666C185A974"]
+			description: [
+				"\"Not every warrior chooses the same armour. In colder country, the &eNorthling Armour&r offers another path beyond the first pieces of protective gear."
+				""
+				"Smith all four pieces of &eNorthling Armour&r, keeping the arms free enough to swing and the legs ready to move. The recipe below describes the upgrade from your earlier set."
+				""
+				"Cold ground is bad footing. Watch the slope before you commit to a charge.\""
+				"&bSmithing: &eOverworld Upgrade Template&r + one piece of &eWildling&r + &6bear or polar-bear fur (#pota:berserker_bear_fur)&r = matching &eNorthling Armour&r. Repeat for all four pieces.&r"
+				"&cLevel 30 Resilience is required to wear this armour, alongside level 30 Smithing to perform the upgrade.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "5FDE08B78CF6B8FB"
+			rewards: [
+				{
+					id: "76E02EB36B662F51"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "766B5B1C1D539887"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "67C37DFD7F6D262C"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "berserker_rpg:northling_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7BDE08B78CF6B8FB"
+					stage: "pota_armory_5fde08b78cf6b8fb"
+					team_reward: false
+					title: "Unlocks Iron of the North in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Craft a Full Set of Northling Armour"
+			tasks: [
+				{
+					id: "4567469ECC570986"
+					item: {
+						Count: 1
+						id: "berserker_rpg:northling_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0CDE71B0F1425A02"
+					item: {
+						Count: 1
+						id: "berserker_rpg:northling_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0CBC33116F9CB7EC"
+					item: {
+						Count: 1
+						id: "berserker_rpg:northling_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3DC71D22FC9F0BF8"
+					item: {
+						Count: 1
+						id: "berserker_rpg:northling_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Iron of the North"
+			x: 1.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["5FDE08B78CF6B8FB"]
+			description: [
+				"\"The &eNorthling Armour&r can serve a warrior well in colder country. When you are ready to improve it, upgrade all four pieces into the reinforced &6Netherite&r set. Keep the earlier armour until the materials and skill requirements are met."
+				""
+				"Even properly equipped, I would not let a fight run long on open, frozen ground.\""
+				""
+				"&cLevel 50 Resilience is required to wear this armour, alongside level 50 Smithing to craft it.&r"
+			]
+			entity_vis_size: 1.0f
+			id: "2BCFC0AFAE1BF2CD"
+			rewards: [
+				{
+					id: "58B354B7BD5B55CE"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "5F5D1B2581561E99"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0FD32156314B1706"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: {
+						Count: 1
+						id: "berserker_rpg:netherite_northling_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "7BCFC0AFAE1BF2CD"
+					stage: "pota_armory_2bcfc0afae1bf2cd"
+					team_reward: false
+					title: "Unlocks Northling Armour Reinforced in Armory Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | Upgrade Your Northling Armour to Netherite"
+			tasks: [
+				{
+					id: "553A975769149405"
+					item: {
+						Count: 1
+						id: "berserker_rpg:netherite_northling_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7EECA39FC99084F2"
+					item: {
+						Count: 1
+						id: "berserker_rpg:netherite_northling_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3082B02E0BD5231A"
+					item: {
+						Count: 1
+						id: "berserker_rpg:netherite_northling_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6A6B0888CD227A88"
+					item: {
+						Count: 1
+						id: "berserker_rpg:netherite_northling_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Northling Armour Reinforced"
+			x: 1.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["0B1BE0A1BA653B48"]
+			description: [
+				"\"Berserker spellwork is dangerous because it tempts the body to ignore pain. That can save a life, or spend it too quickly."
+				""
+				"You will need to collect every &eBerserker Spell&r and infuse them into the proper &ebook&r until all four unique spells are held within it. The &ebook&r keeps the rites ordered. The spells carry the fury."
+				""
+				"Use them when the line must break, but remember that surviving the fight still matters.\""
+			]
+			entity_vis_size: 1.0f
+			id: "5A9D85045F5FCC88"
+			optional: true
+			rewards: [
+				{
+					id: "28B6D2E8BDFD0047"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "61A2757BA6B95163"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "798E0C76EAEB8CA6"
+					table_id: 7733246273925847345L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			subtitle: "&7Difficulty: &5Very Hard&r | Collect Every Berserker Spell"
+			tasks: [{
+				advancement: "more_rpg_content:berserker_spells"
+				criterion: ""
+				id: "720B08B527987F95"
+				type: "advancement"
+			}]
+			title: "The Berserker Path"
+			x: 3.5d
+			y: 2.0d
+		}
+	]
+	title: "The Savage Beast"
+}

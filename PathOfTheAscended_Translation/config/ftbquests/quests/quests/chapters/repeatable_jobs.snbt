@@ -1,0 +1,5416 @@
+{
+	consume_items: true
+	default_hide_dependency_lines: false
+	default_quest_shape: "diamond"
+	disable_toast: true
+	filename: "repeatable_jobs"
+	group: ""
+	hide_quest_until_deps_complete: true
+	icon: "minecraft:emerald"
+	id: "6D219424828D8F68"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: false
+			dependencies: ["2E782B5612673A86"]
+			description: [
+				"\"A settlement can have gold in its vaults and still go hungry. On the road, I found that the people who lasted were the ones who traded what they had for what they lacked: timber for the builders, grain for the kitchens, iron for the smiths."
+				""
+				"I kept a copy of the Guild's old contracts because they were useful to me, and may yet be useful to you. The work is rarely glorious. But a shipment delivered, or a road made safer, can keep people alive long after the one who did it has moved on.\""
+				""
+				"&bItem contracts: submit the requested goods through the quest task. Submitted materials are consumed. Hunt contracts track the required kills. Claim a reward to begin that job's cooldown before it can be repeated.&r"
+				""
+				"&bUnlock this chapter by completing \"The Wayfarer’s Ledger\" in \"The Art of Survival\".&r"
+			]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: true
+			icon: "minecraft:emerald"
+			id: "20E9CE3DA5712945"
+			rewards: [
+				{
+					id: "605C68EDD6332E15"
+					type: "xp"
+					xp: 5
+				}
+				{
+					command: "/playerstats @s add experience 5"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "4CE7765BBEAAC746"
+					silent: true
+					title: "5 LevelZ Experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "Repeatable Jobs"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "minecraft:emerald"
+				id: "6DC69FD266B1CA66"
+				title: "Repeatable Jobs Unlocked"
+				type: "advancement"
+			}]
+			title: "The Guild's Ledger"
+			x: -1.5d
+			y: -17.5d
+		}
+		{
+			dependencies: ["20E9CE3DA5712945"]
+			description: [
+				"\"The first contracts are the sort anyone can help with: timber, food, fibre, and the small supplies a village uses faster than it can replace them. Take a job that suits what you can gather, and keep some provisions for yourself. A trader who arrives hungry has made a poor bargain.\""
+				""
+				"&bComplete \"The Wayfarer’s Ledger\" in \"The Art of Survival\" to unlock Easy Jobs.&r"
+			]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			hide_until_deps_complete: false
+			icon: "minecraft:flint"
+			id: "7EB9B38B57BAE8D1"
+			rewards: [
+				{
+					id: "3D6651264F3D39DF"
+					type: "xp"
+					xp: 5
+				}
+				{
+					command: "/playerstats @s add experience 5"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "393DAEF25757DB5A"
+					silent: true
+					title: "5 LevelZ Experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Securing the basics of survival"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "minecraft:flint"
+				id: "130DE7C91BFB7D5F"
+				title: "Unlock Easy Repeatable Quests"
+				type: "advancement"
+			}]
+			title: "&aEasy Jobs&r"
+			x: -7.5d
+			y: -14.5d
+		}
+		{
+			dependencies: [
+				"20E9CE3DA5712945"
+				"3D633DC06DD36FB5"
+			]
+			description: [
+				"\"Some Guild requests lead beyond the ordinary roads. The deeper expeditions need rare minerals, brewing supplies, and whatever can be carried back from the Nether. Take stock of what you can defend before promising it to someone else.\""
+				""
+				"&bComplete \"The Gates of Hell\" in \"The Heralds of Indura\" to unlock Hard Jobs.&r"
+			]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			hide_until_deps_complete: false
+			icon: "minecraft:raw_gold_block"
+			id: "001BB35B79851983"
+			rewards: [
+				{
+					id: "572F731FC2D6FFF4"
+					type: "xp"
+					xp: 5
+				}
+				{
+					command: "/playerstats @s add experience 5"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "7E4E5430EA3F89CF"
+					silent: true
+					title: "5 LevelZ Experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Knowledge from the Deep"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "minecraft:raw_gold_block"
+				id: "42C223AE053FE911"
+				title: "Unlock Hard Repeatable Quests"
+				type: "advancement"
+			}]
+			title: "&cHard Jobs&r"
+			x: -7.5d
+			y: -8.0d
+		}
+		{
+			dependencies: [
+				"20E9CE3DA5712945"
+				"48B2EA319637A24D"
+			]
+			description: [
+				"&bThe handwriting changes here. These contracts are newer, unsigned, and absent from Kaelen's original ledger. Their instructions are given plainly, with no claim that Kaelen witnessed what lies beyond.&r"
+				""
+				"&bComplete \"Beyond the Veil\" in \"The Twelve-Fold Seal\" to unlock Extreme Jobs.&r"
+			]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			hide_until_deps_complete: false
+			icon: "minecraft:netherite_block"
+			id: "1DD8F3151B9DA703"
+			rewards: [
+				{
+					id: "6665766C347E51E1"
+					type: "xp"
+					xp: 5
+				}
+				{
+					command: "/playerstats @s add experience 5"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "41DD4C8E69880E84"
+					silent: true
+					title: "5 LevelZ Experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Unattributed Contracts"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "minecraft:netherite_block"
+				id: "7229457E385C348F"
+				title: "Unlock Extreme Repeatable Jobs"
+				type: "advancement"
+			}]
+			title: "&4Extreme Jobs&r"
+			x: 4.5d
+			y: -8.0d
+		}
+		{
+			dependencies: [
+				"20E9CE3DA5712945"
+				"30463BE8A79FCC40"
+			]
+			description: [
+				"\"Black metal, rare stones, old skulls, and equipment suited to the worst roads are costly things to ask of anyone. These are among the last difficult contracts I copied into my notes. Read the terms carefully before you hand over something you may need yourself.\""
+				""
+				"&bComplete \"Master of the Crust\" in \"The Art of Survival\" to unlock Very Hard Jobs.&r"
+			]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			hide_until_deps_complete: false
+			icon: "minecraft:diamond_block"
+			id: "217D0CC9B9778E52"
+			rewards: [
+				{
+					id: "3B3AFAF238927EE9"
+					type: "xp"
+					xp: 5
+				}
+				{
+					command: "/playerstats @s add experience 5"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "7E04DBFC89897045"
+					silent: true
+					title: "5 LevelZ Experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "The Last Lines of Kaelen's Ledger"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "minecraft:diamond_block"
+				id: "7E6997AA54D65DC0"
+				title: "Unlock Very Hard Repeatable Quests"
+				type: "advancement"
+			}]
+			title: "&5Very Hard Jobs&r"
+			x: -1.5d
+			y: -8.0d
+		}
+		{
+			dependencies: [
+				"20E9CE3DA5712945"
+				"0E692269E708FA63"
+			]
+			description: [
+				"\"Old ruins and abandoned workings still yield supplies worth recovering. Some things are scarce; others are simply needed in larger quantities than any one village can find. The work is less forgiving than carrying a cart of timber, so bring the right tools and know when to turn back.\""
+				""
+				"&bComplete \"Tools of the Forge\" in \"The Art of Survival\" to unlock Challenging Jobs.&r"
+			]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			hide_until_deps_complete: false
+			icon: "minecraft:iron_block"
+			id: "1E3E288BB4E9801B"
+			rewards: [
+				{
+					id: "0EAEF320879F0E2F"
+					type: "xp"
+					xp: 5
+				}
+				{
+					command: "/playerstats @s add experience 5"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "29718B637396626F"
+					silent: true
+					title: "5 LevelZ Experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Artifacts of the Fallen"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "minecraft:iron_block"
+				id: "75F097F2D14BEFA8"
+				title: "Unlock Challenging Repeatable Quests"
+				type: "advancement"
+			}]
+			title: "&6Challenging Jobs&r"
+			x: 4.5d
+			y: -14.5d
+		}
+		{
+			dependencies: [
+				"20E9CE3DA5712945"
+				"0D257CCBAC6A02F3"
+			]
+			description: [
+				"\"A flint edge will only take you so far. Mines, roads, and village workshops need fuel, metal, food, and people capable of gathering them. The loads are heavier than the first contracts, but they are still work worth doing.\""
+				""
+				"&bComplete \"Tools of the Mountain\" in \"The Art of Survival\" to unlock Moderate Jobs.&r"
+			]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			hide_until_deps_complete: false
+			icon: "minecraft:copper_block"
+			id: "0764B3DBC77D38CE"
+			rewards: [
+				{
+					id: "785E509C9CCCF54C"
+					type: "xp"
+					xp: 5
+				}
+				{
+					command: "/playerstats @s add experience 5"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "4BEEC71AA0334644"
+					silent: true
+					title: "5 LevelZ Experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "The Frontier’s Weight"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "minecraft:copper_block"
+				id: "5FE68B16718EC222"
+				title: "Unlock Moderate Repeatable Quests"
+				type: "advancement"
+			}]
+			title: "&eModerate Jobs&r"
+			x: -1.5d
+			y: -14.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["7EB9B38B57BAE8D1"]
+			description: ["\"Roads and walls are built from stone by the cartload. Clear your tunnels, gather 128 pieces of &6cobbled stone&r, and submit them through the ledger for the builders.\""]
+			entity_vis_size: 1.0f
+			id: "09FA0B4270254B6D"
+			repeat_cooldown: 1200
+			rewards: [
+				{
+					id: "41E5E29F0816B500"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "65D055913CB9282E"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2EBBB3397D8085BA"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Gather and ship 128 of any cobbled stone"
+			tasks: [{
+				consume_items: true
+				count: 128L
+				id: "0157846FCD45537C"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "c:cobblestones"
+					}
+				}
+				title: "128x Any Cobbled Stone"
+				type: "item"
+			}]
+			title: "Foundations of the Valley"
+			x: -5.5d
+			y: -13.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1E3E288BB4E9801B"]
+			description: ["\"The high-road workshops consume more &6gold&r than the villages can mine locally. Raw ore or clean ingots are both acceptable; weight matters more than polish.\""]
+			entity_vis_size: 1.0f
+			id: "04BFD75BC7491800"
+			repeat_cooldown: 3600
+			rewards: [
+				{
+					id: "7ED32C2590CFE5A1"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "59BC2FB5D28BECB8"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "60FE28F61BA868E0"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Gather and ship 64 raw or smelted gold"
+			tasks: [
+				{
+					consume_items: true
+					count: 64L
+					id: "402545590EBA5157"
+					item: "minecraft:raw_gold"
+					optional_task: true
+					title: "64x Raw Gold"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "5D7695731CD3A245"
+					item: "minecraft:gold_ingot"
+					optional_task: true
+					title: "64x Gold Ingots"
+					type: "item"
+				}
+			]
+			title: "The Gilded Tribute"
+			x: 2.5d
+			y: -11.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["0764B3DBC77D38CE"]
+			description: ["\"The outposts need fuel more than they need a particular kind of fuel. Mine &6coal&r or burn timber into &6charcoal&r; either will keep hearths and torches alive.\""]
+			entity_vis_size: 1.0f
+			id: "5F3E0744A044F793"
+			repeat_cooldown: 2400
+			rewards: [
+				{
+					id: "700746EE0879D41E"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "760335E646C2974A"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0DD1DAE041C2D781"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Gather and ship 64 coal or charcoal"
+			tasks: [
+				{
+					consume_items: true
+					count: 64L
+					id: "3625EFD716D88AB5"
+					item: "minecraft:coal"
+					optional_task: true
+					title: "64x Coal"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "22F51A81738AC9EC"
+					item: "minecraft:charcoal"
+					optional_task: true
+					title: "64x Charcoal"
+					type: "item"
+				}
+			]
+			title: "Fuel for the Road"
+			x: -3.5d
+			y: -13.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1E3E288BB4E9801B"]
+			description: ["\"Mechanisms, signals, and newer workshops all depend on &6redstone&r. Mine a full shipment from the deep veins and keep the frontier machinery moving.\""]
+			entity_vis_size: 1.0f
+			id: "3123AD96B31985CA"
+			repeat_cooldown: 3600
+			rewards: [
+				{
+					id: "1310DBA9CA6228CC"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "308A6968F9AA63AC"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "49B86762BC0512CC"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Gather and ship 128 redstone dust"
+			tasks: [{
+				consume_items: true
+				count: 128L
+				id: "10AD616FE02A0E03"
+				item: "minecraft:redstone"
+				type: "item"
+			}]
+			title: "The Red Pulse"
+			x: 6.5d
+			y: -13.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1E3E288BB4E9801B"]
+			description: ["\"Alchemists need both volatility and something to temper it. Send gunpowder and sugar together so the brewers can prepare their faster and more dangerous mixtures.\""]
+			entity_vis_size: 1.0f
+			id: "7EF049457B0CAAAE"
+			repeat_cooldown: 3600
+			rewards: [
+				{
+					id: "13B83A4A1605FF6E"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "5191B45A59553601"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3FB5A964BFF88CBF"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Gather and ship 32 gunpowder and 32 sugar"
+			tasks: [
+				{
+					consume_items: true
+					count: 32L
+					id: "217D6F23A9382A74"
+					item: "minecraft:gunpowder"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 32L
+					id: "31DA8B2EAC34644D"
+					item: "minecraft:sugar"
+					type: "item"
+				}
+			]
+			title: "The Witch’s Spoils"
+			x: 5.5d
+			y: -11.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["7EB9B38B57BAE8D1"]
+			description: ["\"Glassblowers and builders never seem to have enough &6sand&r. Any proper &6sand&r will do. Fill a crate, keep it dry, and let the Guild move it where the furnaces are hottest.\""]
+			entity_vis_size: 1.0f
+			id: "05A9EC0537CC681D"
+			repeat_cooldown: 1200
+			rewards: [
+				{
+					id: "6729A0B832CAA36E"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "3F7F4D57B4437C56"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6765B874ED91ECF4"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Gather and ship 64 of any sand"
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "5B8AD469F02D687F"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "minecraft:sand"
+					}
+				}
+				title: "64x Any Sand"
+				type: "item"
+			}]
+			title: "The Shifting Earth"
+			x: -8.5d
+			y: -13.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1E3E288BB4E9801B"]
+			description: ["\"The scholars use &6lapis&r for pigments, enchantment work, and more experiments than they admit. A bulk shipment will keep the outpost tables supplied.\""]
+			entity_vis_size: 1.0f
+			id: "5194825216F1FA20"
+			repeat_cooldown: 3600
+			rewards: [
+				{
+					id: "49B9D4C59EAEF4E8"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "40676933346373D1"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "218881584F9B110C"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Gather and ship 128 lapis lazuli"
+			tasks: [{
+				consume_items: true
+				count: 128L
+				id: "1266BB95DC689FDD"
+				item: "minecraft:lapis_lazuli"
+				type: "item"
+			}]
+			title: "The Scribe's Ink"
+			x: 5.5d
+			y: -13.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["001BB35B79851983"]
+			description: ["\"The Vanguard needs weapons suited to the deeper roads. Craft four &eTier 2 class weapons&r and send them to the quartermasters. The choice of fighting style is yours.\""]
+			entity_vis_size: 1.0f
+			id: "2471CCEB04362C85"
+			repeat_cooldown: 4800
+			rewards: [
+				{
+					id: "68C670C714B62DAA"
+					type: "xp"
+					xp: 200
+				}
+				{
+					command: "/playerstats @s add experience 200"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "0D134998E1E87D79"
+					silent: true
+					title: "200 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "45C5DA3C332C9896"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Craft and ship 4 Tier 2 weapons"
+			tasks: [{
+				consume_items: true
+				count: 4L
+				id: "51D502C1B457BC5E"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "pota:t2_weapons"
+					}
+				}
+				only_from_crafting: true
+				title: "4x Any Tier 2 Weapon"
+				type: "item"
+			}]
+			title: "Master’s Tribute"
+			x: -7.5d
+			y: -5.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["7EB9B38B57BAE8D1"]
+			description: ["\"Every settlement needs timber, but the Guild has no reason to care which forest it came from. Oak, fir, redwood, strange &3Nether&r stems; sound wood is sound wood. Send a full load and leave the sorting to the builders.\""]
+			entity_vis_size: 1.0f
+			id: "1F2A8CC05538806A"
+			repeat_cooldown: 1200
+			rewards: [
+				{
+					id: "7F0446D660ABF484"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "332EEA9E817874DF"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "04666EEDA0119881"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Gather and ship 64 of any log or stem"
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "0E1C339E9CB309DF"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "minecraft:logs"
+					}
+				}
+				title: "64x Any Log or Stem"
+				type: "item"
+			}]
+			title: "Timber for the Guild"
+			x: -7.5d
+			y: -13.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["0764B3DBC77D38CE"]
+			description: ["\"Skeletons have made the high roads dangerous after dark. Break a hundred of the ancient dead and make the night routes usable again.\""]
+			entity_vis_size: 1.0f
+			id: "1BE733E5E4ED286F"
+			repeat_cooldown: 2400
+			rewards: [
+				{
+					id: "1883A0D7CAF21718"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "78A37C1CD98760DC"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3081476B8CE9E800"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			shape: "diamond"
+			subtitle: "&7Difficulty: &6Challenging&r | Slay 100 skeletons"
+			tasks: [{
+				entity: "minecraft:skeleton"
+				entity_use_tag: false
+				entity_vis_cycle_seconds: 0.0f
+				entity_vis_enabled: true
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_slim_arms: false
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_tag_cycle_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: true
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "6FF7922614B82AB3"
+				type: "kill"
+				value: 100L
+			}]
+			title: "The Rattle of Bones"
+			x: -2.5d
+			y: -12.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["7EB9B38B57BAE8D1"]
+			description: ["\"Fletchers, builders, and toolmakers use &6sticks&r by the bundle. It is simple work, but simple work keeps the frontier running. Prepare four stacks and submit the shipment through the ledger.\""]
+			entity_vis_size: 1.0f
+			id: "7734D1815D9FEED0"
+			repeat_cooldown: 1200
+			rewards: [
+				{
+					id: "6166FCF9CEA29DCA"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "44F0F464372EE88F"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "024697D89BB69FEA"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Gather and ship 256 sticks"
+			tasks: [{
+				consume_items: true
+				count: 256L
+				id: "221E6DD44C6EF786"
+				item: "minecraft:stick"
+				type: "item"
+			}]
+			title: "The Fletcher's Supply"
+			x: -9.5d
+			y: -11.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["7EB9B38B57BAE8D1"]
+			description: ["\"A forest is not a mine. If we take timber, we make sure there is something left to grow. Gather spare &6saplings&r from your felling and send them to the crews restoring the old groves.\""]
+			entity_vis_size: 1.0f
+			id: "79EC71A6F9CC8B0D"
+			repeat_cooldown: 1200
+			rewards: [
+				{
+					id: "2F11E470A775A78F"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "64BB1829ACC916B8"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7AF319E399384230"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Gather and ship 32 saplings"
+			tasks: [{
+				consume_items: true
+				count: 32L
+				id: "0FAD7960B0DF334D"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "minecraft:saplings"
+					}
+				}
+				title: "32x Any Saplings"
+				type: "item"
+			}]
+			title: "Rebirth of the Grove"
+			x: -9.5d
+			y: -12.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["0764B3DBC77D38CE"]
+			description: ["\"Copper is the quiet metal behind pipes, fittings, lightning rods, and half the small repairs nobody notices until they fail. Send raw ore or clean ingots; the smiths can use either.\""]
+			entity_vis_size: 1.0f
+			id: "60F9F12F515AEF58"
+			repeat_cooldown: 2400
+			rewards: [
+				{
+					id: "6D367AAD3E81F396"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "5EAF130675F06967"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "36B5A58BCB4E72F4"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Gather and ship 64 raw or smelted copper"
+			tasks: [
+				{
+					consume_items: true
+					count: 64L
+					id: "5409FB52837F571C"
+					item: "minecraft:raw_copper"
+					optional_task: true
+					title: "64x Raw Copper"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "07674E6B5B8F614B"
+					item: "minecraft:copper_ingot"
+					optional_task: true
+					title: "64x Copper Ingots"
+					type: "item"
+				}
+			]
+			title: "The Bronze Age's Foundation"
+			x: -2.5d
+			y: -13.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["001BB35B79851983"]
+			description: ["\"The northern smiths work two very different materials: scarce &6Verglas&r and the more plentiful &6Moonstone&r. Either shipment is useful, but the quantities reflect how often each can be found.\""]
+			entity_vis_size: 1.0f
+			id: "469DB090D7D81BE5"
+			repeat_cooldown: 4800
+			rewards: [
+				{
+					id: "7F3DDF8AC8F39AE4"
+					type: "xp"
+					xp: 200
+				}
+				{
+					command: "/playerstats @s add experience 200"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "2B99C7F7E9100450"
+					silent: true
+					title: "200 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2AE6561D11FA08E4"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Gather and ship 48 moonstone or 12 Verglas"
+			tasks: [
+				{
+					consume_items: true
+					count: 48L
+					id: "43C020C6B7F1B80C"
+					item: "soulsweapons:moonstone"
+					optional_task: true
+					title: "48x Moonstone"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 12L
+					id: "00C3FEE8DD16CACF"
+					item: "soulsweapons:verglas"
+					optional_task: true
+					title: "12x Verglas"
+					type: "item"
+				}
+			]
+			title: "Northern Mineral Stock"
+			x: -7.5d
+			y: -6.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1E3E288BB4E9801B"]
+			description: ["\"&6Soul Stars&r are rare enough that every recovered one matters. Gather four from the restless dead and send them under seal; scholars and priests are both waiting for the shipment.\""]
+			entity_vis_size: 1.0f
+			id: "7271FF045478E7DA"
+			repeat_cooldown: 3600
+			rewards: [
+				{
+					id: "678EA96C9C770D70"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "2CAE6FA3B15E5468"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6BBD1764E0CFAD97"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Gather and ship 4 Soul Stars"
+			tasks: [{
+				consume_items: true
+				count: 4L
+				id: "25CE9BF147535A57"
+				item: "bosses_of_mass_destruction:soul_star"
+				type: "item"
+			}]
+			title: "Freight of the Fallen"
+			x: 4.5d
+			y: -11.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["0764B3DBC77D38CE"]
+			description: ["\"The Guild needs &6Honey Bottles&r for kitchens and medicine stores, or &6Honeycomb&r for the apiaries and workshops. Gather sixteen of either and leave enough in your hives for the next harvest.\""]
+			entity_vis_size: 1.0f
+			id: "3AAD2A280534B957"
+			repeat_cooldown: 2400
+			rewards: [
+				{
+					id: "626AE364E41793B1"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "2851F2B2632FA581"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "19AE40E543F2F102"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Gather and ship 16 honey bottles or honeycomb"
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "4CA0AB6991F5C9D4"
+					item: "minecraft:honey_bottle"
+					optional_task: true
+					title: "16x Honey Bottles"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16L
+					id: "641CF26A370E32A7"
+					item: "minecraft:honeycomb"
+					optional_task: true
+					title: "16x Honeycomb"
+					type: "item"
+				}
+			]
+			title: "The Hive’s Sweet Gold"
+			x: -1.5d
+			y: -10.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["0764B3DBC77D38CE"]
+			description: ["\"Most travellers want nothing to do with &6Rotten Flesh&r, but the Guild has a standing request for it. Gather 128 pieces from the restless dead, then submit them through the ledger. I recommend keeping the parcel well away from your food.\""]
+			entity_vis_size: 1.0f
+			id: "49DC5E68E19B3500"
+			repeat_cooldown: 2400
+			rewards: [
+				{
+					id: "06172125B9C5D912"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "5F1756F13E6F7236"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "01C7F87D2FC8E508"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Gather and ship 128 rotten flesh"
+			tasks: [{
+				consume_items: true
+				count: 128L
+				id: "6EBF0083962FA12D"
+				item: "minecraft:rotten_flesh"
+				type: "item"
+			}]
+			title: "Spoils of the Restless"
+			x: -0.5d
+			y: -13.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["0764B3DBC77D38CE"]
+			description: ["\"Boots, straps, saddles, and packs all consume &6leather&r. Send finished &6leather&r if you have it, or a larger load of raw &6hide&r for the tanners.\""]
+			entity_vis_size: 1.0f
+			id: "57966E68CF150451"
+			repeat_cooldown: 2400
+			rewards: [
+				{
+					id: "25201725945EADD6"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "233560A400BA0035"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "36A2A0A36DC3E345"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Gather and ship 32 leather or 64 hide"
+			tasks: [
+				{
+					consume_items: true
+					count: 32L
+					id: "28A0FFEF1E753A80"
+					item: "minecraft:leather"
+					optional_task: true
+					title: "32x Leather"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "22E9CF17CA1DE8DB"
+					item: "fleshz:hide"
+					optional_task: true
+					title: "64x Hide"
+					type: "item"
+				}
+			]
+			title: "Leather and Hide"
+			x: -0.5d
+			y: -12.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["0764B3DBC77D38CE"]
+			description: ["\"A single creeper can erase a bridge, wall, or storehouse in seconds. Hunt a hundred of them before they reach something the Guild has to rebuild.\""]
+			entity_vis_size: 1.0f
+			id: "417AC0A70AAFAFE2"
+			repeat_cooldown: 2400
+			rewards: [
+				{
+					id: "249537E22705C566"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "4C7EF05E6F83C032"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "210618A4EF8AEC6A"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			shape: "diamond"
+			subtitle: "&7Difficulty: &6Challenging&r | Slay 100 creepers"
+			tasks: [{
+				entity: "minecraft:creeper"
+				entity_use_tag: false
+				entity_vis_cycle_seconds: 0.0f
+				entity_vis_enabled: true
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_slim_arms: false
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_tag_cycle_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: true
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "4A748092525BE089"
+				type: "kill"
+				value: 100L
+			}]
+			title: "Cutting the Fuse"
+			x: -3.5d
+			y: -10.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["0764B3DBC77D38CE"]
+			description: ["\"Webbing across the roads is bad enough before the thing that spun it drops from a tree. Clear a hundred spiders or cave spiders from the routes.\""]
+			entity_vis_size: 1.0f
+			id: "6C1DD278D40103F7"
+			repeat_cooldown: 2400
+			rewards: [
+				{
+					id: "53F6544259A2CD40"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "50C75A6AB6B5DB91"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5C2AB7052E2D3D05"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			shape: "diamond"
+			subtitle: "&7Difficulty: &6Challenging&r | Slay 100 spiders"
+			tasks: [
+				{
+					entity: "minecraft:spider"
+					entity_use_tag: false
+					entity_vis_cycle_seconds: 0.0f
+					entity_vis_enabled: true
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_slim_arms: false
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_tag_cycle_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: true
+					entity_vis_walk_mode: "USE_GLOBAL"
+					id: "74FFD67D295ADFBE"
+					optional_task: true
+					type: "kill"
+					value: 100L
+				}
+				{
+					entity: "minecraft:cave_spider"
+					entity_use_tag: false
+					entity_vis_cycle_seconds: 0.0f
+					entity_vis_enabled: true
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_slim_arms: false
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_tag_cycle_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					id: "5209EBD8576F5CFE"
+					optional_task: true
+					type: "kill"
+					value: 100L
+				}
+			]
+			title: "Weaver’s Web"
+			x: -0.5d
+			y: -11.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1E3E288BB4E9801B"]
+			description: ["\"Long nights draw phantoms to exhausted travellers. If they begin circling, put down twelve and clear the sky before someone less prepared takes the road.\""]
+			entity_vis_size: 1.0f
+			id: "703675AF553B30DA"
+			repeat_cooldown: 3600
+			rewards: [
+				{
+					id: "6E2EAA61BEC858B1"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "025C64632536332A"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "28ACBF6018ED2E49"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:phantom_membrane"
+					id: "7E003D5EF73C9936"
+					stage: "pota_hunter_phantom"
+					team_reward: false
+					title: "Hunting Progress: Phantom"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Slay 12 phantoms"
+			tasks: [{
+				entity: "minecraft:phantom"
+				entity_use_tag: false
+				entity_vis_cycle_seconds: 0.0f
+				entity_vis_enabled: true
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_slim_arms: false
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_tag_cycle_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: true
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "64A59996FDA69837"
+				type: "kill"
+				value: 12L
+			}]
+			title: "Wings of the Insomniac"
+			x: 3.5d
+			y: -13.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["001BB35B79851983"]
+			description: ["\"Drowned ruins cannot be searched safely on a single breath. Brew six Water Breathing Potions or three extended versions for the excavation crews.\""]
+			entity_vis_size: 1.0f
+			id: "3C590D0FF148042C"
+			repeat_cooldown: 4800
+			rewards: [
+				{
+					id: "219F730631161D79"
+					type: "xp"
+					xp: 200
+				}
+				{
+					command: "/playerstats @s add experience 200"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "05E76CC2D769BC8F"
+					silent: true
+					title: "200 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "78AC6328A4F96E8A"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Brew and ship 6 water breathing potions or 3 extended versions"
+			tasks: [
+				{
+					consume_items: true
+					count: 6L
+					id: "692BC5ECDEE8D0E1"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:water_breathing"
+						}
+					}
+					optional_task: true
+					title: "6x Water Breathing Potions"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 3L
+					id: "2C63BB0F674402F0"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:long_water_breathing"
+						}
+					}
+					optional_task: true
+					title: "3x Extended Water Breathing Potions"
+					type: "item"
+				}
+			]
+			title: "Depth-Dweller’s Draught"
+			x: -5.5d
+			y: -5.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1E3E288BB4E9801B"]
+			description: ["\"Witches do more damage to a settlement than their numbers suggest. Hunt twenty-five of them and keep their brews away from the roads. Watch the bottles they throw, not just the distance between you.\""]
+			entity_vis_size: 1.0f
+			id: "1DD898C6C92E36E7"
+			repeat_cooldown: 3600
+			rewards: [
+				{
+					id: "4DED9A481EF3F51D"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "6B27DAF02C1EFDD6"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "25CF59EA48F4F85A"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Slay 25 witches"
+			tasks: [{
+				entity: "minecraft:witch"
+				entity_use_tag: false
+				entity_vis_cycle_seconds: 0.0f
+				entity_vis_enabled: true
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_slim_arms: false
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_tag_cycle_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: true
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "669740D9E557B5E1"
+				type: "kill"
+				value: 25L
+			}]
+			title: "The Witch-Hunt"
+			x: 2.5d
+			y: -13.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1E3E288BB4E9801B"]
+			description: ["\"The frontier guards need more than &eweapons&r. Forge four unused pieces of &estandard class armour&r and send them to the quartermaster for fitting.\""]
+			entity_vis_size: 1.0f
+			id: "0A858CDD1DB06BD4"
+			repeat_cooldown: 3600
+			rewards: [
+				{
+					id: "000E4AF8DB5391EE"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "76CE89177BA82BE6"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6083DDA31714B662"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Craft and ship 4 Tier 1 armour pieces"
+			tasks: [{
+				consume_items: true
+				count: 4L
+				id: "231DC8E1401E11EA"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "rpg_series:tier_1_armors"
+					}
+				}
+				only_from_crafting: true
+				title: "4x Any Tier 1 Class Armour"
+				type: "item"
+			}]
+			title: "The Guard's Plate"
+			x: 5.5d
+			y: -12.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["0764B3DBC77D38CE"]
+			description: ["\"Bamboo grows quickly and turns into useful scaffolding almost as fast. Cut a bulk shipment for the builders working above the safety of solid ground.\""]
+			entity_vis_size: 1.0f
+			id: "30C91C38FF0A08A8"
+			repeat_cooldown: 2400
+			rewards: [
+				{
+					id: "042A813E72BC81F6"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "19989361C0A6ADB5"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3B71C87087BFA40C"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Gather and ship 128 bamboo"
+			tasks: [{
+				consume_items: true
+				count: 128L
+				id: "27AD5E576F55F7CF"
+				item: "minecraft:bamboo"
+				type: "item"
+			}]
+			title: "The Scaffolder's Stock"
+			x: -2.5d
+			y: -10.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["7EB9B38B57BAE8D1"]
+			description: ["\"Apples and berries are welcome at any roadside kitchen, especially where orchards are scarce. Gather thirty-two and let the Guild carry them where they are needed.\""]
+			entity_vis_size: 1.0f
+			id: "70CF76BE13F0549D"
+			repeat_cooldown: 1200
+			rewards: [
+				{
+					id: "2A29CF98D9962F22"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "010D0E9A4B4DC397"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4D7647710B907CD8"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Gather and ship 32 apples or berries"
+			tasks: [
+				{
+					consume_items: true
+					count: 32L
+					id: "2173178715A286DB"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "c:foods/berries"
+						}
+					}
+					optional_task: true
+					title: "32x Any Berries"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 32L
+					id: "0B40F8A35C31F496"
+					item: "minecraft:apple"
+					optional_task: true
+					title: "32x Apples"
+					type: "item"
+				}
+			]
+			title: "Orchard Maintenance"
+			x: -5.5d
+			y: -11.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["7EB9B38B57BAE8D1"]
+			description: ["\"The village kitchens and smokehouses need raw meat from the hunters. Bring thirty-two portions of any accepted kind; the butchers can prepare what follows.\""]
+			entity_vis_size: 1.0f
+			id: "3846A07992358E8E"
+			repeat_cooldown: 1200
+			rewards: [
+				{
+					id: "5A03D74142400046"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "3EFF51C793A01FEB"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1178A4EC4ABA82C9"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Gather and ship 32 raw meat"
+			tasks: [{
+				consume_items: true
+				count: 32L
+				id: "0E6713E01F6A115D"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "c:foods/raw_meat"
+					}
+				}
+				title: "32x Any Raw Meat"
+				type: "item"
+			}]
+			title: "The Butcher’s Stock"
+			x: -5.5d
+			y: -12.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["0764B3DBC77D38CE"]
+			description: ["\"The newer kitchens have dishes that depend on crops unfamiliar to the old farms. Supply &6garlic&r, &6garlic chives&r, &6Chinese cabbage&r, &6eggplant&r, or &6green onions&r and keep those kitchens working.\""]
+			entity_vis_size: 1.0f
+			id: "263A709D2E2C522B"
+			repeat_cooldown: 2400
+			rewards: [
+				{
+					id: "2DD784F7F04E9E0F"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "53CAFFEC06CB36FD"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "26628C4880E8491F"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Gather and ship 128 eastern vegetables"
+			tasks: [
+				{
+					consume_items: true
+					count: 128L
+					id: "0C577BBADF733575"
+					item: "dumplings_delight:garlic"
+					optional_task: true
+					title: "128x Garlic"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 128L
+					id: "42BCBF11A3289C15"
+					item: "dumplings_delight:garlic_chive"
+					optional_task: true
+					title: "128x Garlic Chive"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 128L
+					id: "0246B83D4F8A0770"
+					item: "dumplings_delight:chinese_cabbage"
+					optional_task: true
+					title: "128x Chinese Cabbage"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 128L
+					id: "68E88EF565D69A2E"
+					item: "dumplings_delight:eggplant"
+					optional_task: true
+					title: "128x Eggplant"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 128L
+					id: "37AB4068A6DDCAFF"
+					item: "dumplings_delight:greenonion"
+					optional_task: true
+					title: "128x Green Onion"
+					type: "item"
+				}
+			]
+			title: "Eastern Produce"
+			x: -2.5d
+			y: -11.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["0764B3DBC77D38CE"]
+			description: ["\"The taverns have started asking for better produce than roots alone. Bring a full harvest of cabbage, onions, or tomatoes from a proper market garden.\""]
+			entity_vis_size: 1.0f
+			id: "2FDA0C0E54234472"
+			repeat_cooldown: 2400
+			rewards: [
+				{
+					id: "1CD9706D7D2FC6F9"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "5BF8749178F62B4F"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6AE1A94194D1379F"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Gather and ship 128 market vegetables"
+			tasks: [
+				{
+					consume_items: true
+					count: 128L
+					id: "5732E9EB0A0F0A22"
+					item: "farmersdelight:cabbage"
+					optional_task: true
+					title: "128x Cabbage"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 128L
+					id: "131A5C71EF0B6A0F"
+					item: "farmersdelight:onion"
+					optional_task: true
+					title: "128x Onions"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 128L
+					id: "39999791D6CAABB3"
+					item: "farmersdelight:tomato"
+					optional_task: true
+					title: "128x Tomatoes"
+					type: "item"
+				}
+			]
+			title: "The Market Garden"
+			x: -3.5d
+			y: -11.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["0764B3DBC77D38CE"]
+			description: ["\"Farmers, carvers, and alchemists all find uses for clean bones. Gather the remains from the roads and send what can still be worked.\""]
+			entity_vis_size: 1.0f
+			id: "1FC1CB488E188FB5"
+			repeat_cooldown: 2400
+			rewards: [
+				{
+					id: "297686AEEB5C19ED"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "65466A331952ACFA"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "187060E6640124AA"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Gather and ship 128 bones"
+			tasks: [{
+				consume_items: true
+				count: 128L
+				id: "624B1652BD4F80BE"
+				item: "minecraft:bone"
+				type: "item"
+			}]
+			title: "The Bone-Grinder's Levy"
+			x: -1.5d
+			y: -12.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["0764B3DBC77D38CE"]
+			description: ["\"Rice demands wetter fields and a little more patience, but once the paddies are established they feed a great many people. Send a full harvest to the Guild granaries.\""]
+			entity_vis_size: 1.0f
+			id: "0AA147BD6017F255"
+			repeat_cooldown: 2400
+			rewards: [
+				{
+					id: "0099FC708A89F802"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "113CFD066CD84DEE"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3F51EFC1F9D348F4"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Gather and ship 64 rice"
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "71F360AC9CB04A9B"
+				item: "farmersdelight:rice"
+				type: "item"
+			}]
+			title: "The Paddy Shipment"
+			x: -1.5d
+			y: -11.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["001BB35B79851983"]
+			description: ["\"The Soulsmiths have asked for finished Soul Ingots rather than loose components. Forge eight clean bars and send them wrapped for transport.\""]
+			entity_vis_size: 1.0f
+			id: "22EE01465AC93B60"
+			repeat_cooldown: 4800
+			rewards: [
+				{
+					id: "148470D1B284333D"
+					type: "xp"
+					xp: 200
+				}
+				{
+					command: "/playerstats @s add experience 200"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "2D47D9FDDCF37099"
+					silent: true
+					title: "200 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "26F42EA32399AC04"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Gather and ship 8 Soul Ingots"
+			tasks: [{
+				consume_items: true
+				count: 8L
+				id: "3555376337D3AD54"
+				item: "soulsweapons:soul_ingot"
+				type: "item"
+			}]
+			title: "Soulforged Stock"
+			x: -5.5d
+			y: -6.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["0764B3DBC77D38CE"]
+			description: ["\"The mountain wind does not care what colour a blanket is. Shear a full shipment of wool and send it to the weavers before the cold reaches the outer camps.\""]
+			entity_vis_size: 1.0f
+			id: "34044D5BE9C245C9"
+			repeat_cooldown: 2400
+			rewards: [
+				{
+					id: "27F8679792A20AE5"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "1A9C6FD0886EF50A"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "33DBA31F7124B839"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Gather and ship 64 wool of any colour"
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "314154E497D4C35C"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "minecraft:wool"
+					}
+				}
+				title: "64x Any Wool"
+				type: "item"
+			}]
+			title: "The Weaver's Wool"
+			x: -3.5d
+			y: -12.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["001BB35B79851983"]
+			description: ["\"Brewers need &6Nether Wart&r in greater quantities than a single expedition can find. Plant it on &6Soul Sand&r, harvest the growth, and spare 128 for the Guild. You can keep a patch of it growing between journeys.\""]
+			entity_vis_size: 1.0f
+			id: "374087C7F66176B2"
+			repeat_cooldown: 4800
+			rewards: [
+				{
+					id: "3A075A983A43B7B1"
+					type: "xp"
+					xp: 200
+				}
+				{
+					command: "/playerstats @s add experience 200"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "01DA87B00A99FAE0"
+					silent: true
+					title: "200 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0E969C8292192FFF"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Gather and ship 128 nether wart"
+			tasks: [{
+				consume_items: true
+				count: 128L
+				id: "1ED990DC593CF204"
+				item: "minecraft:nether_wart"
+				type: "item"
+			}]
+			title: "The Crimson Foundation"
+			x: -8.5d
+			y: -6.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["001BB35B79851983"]
+			description: ["\"Higher-grade Arcane work consumes &6Gem Dust&r in larger batches. Send thirty-two to the reforgers and keep their slate and sigil production moving.\""]
+			entity_vis_size: 1.0f
+			id: "2356838AAEEC59FA"
+			repeat_cooldown: 4800
+			rewards: [
+				{
+					id: "612E4E72F17F4E7B"
+					type: "xp"
+					xp: 200
+				}
+				{
+					command: "/playerstats @s add experience 200"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "6D9ADFB46111D576"
+					silent: true
+					title: "200 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0BF758FF8A03AF06"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Gather and ship 32 Gem Dust"
+			tasks: [{
+				consume_items: true
+				count: 32L
+				id: "397E84C49326F176"
+				item: "zenith:gem_dust"
+				type: "item"
+			}]
+			title: "Refined Gem Reserve"
+			x: -6.5d
+			y: -4.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["001BB35B79851983"]
+			description: ["\"Brewers and builders both consume &6Glowstone&r by the stack. Harvest two stacks of dust from &3the Nether&r ceilings and keep the brighter work supplied.\""]
+			entity_vis_size: 1.0f
+			id: "6A6F2BB13BF5ECC1"
+			repeat_cooldown: 4800
+			rewards: [
+				{
+					id: "1326802EBA9B6464"
+					type: "xp"
+					xp: 200
+				}
+				{
+					command: "/playerstats @s add experience 200"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "2BCD51011C74445A"
+					silent: true
+					title: "200 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1132233DEE0286E4"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Gather and ship 128 glowstone dust"
+			tasks: [{
+				consume_items: true
+				count: 128L
+				id: "500E4D4D744A1C8A"
+				item: "minecraft:glowstone_dust"
+				type: "item"
+			}]
+			title: "Bottled Sunlight"
+			x: -8.5d
+			y: -4.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["001BB35B79851983"]
+			description: ["\"The old &3Nether&r routes still pass through territory held by Piglins. Thin a hundred of them from the roads and Bastion approaches so the Guild can move again.\""]
+			entity_vis_size: 1.0f
+			id: "056ADF67AA3D6258"
+			repeat_cooldown: 4800
+			rewards: [
+				{
+					id: "19A4A82ECB1B376E"
+					type: "xp"
+					xp: 200
+				}
+				{
+					command: "/playerstats @s add experience 200"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "2073EC822D283A96"
+					silent: true
+					title: "200 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3A142035274F8171"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Slay 100 piglins"
+			tasks: [
+				{
+					entity: "minecraft:piglin"
+					entity_use_tag: false
+					entity_vis_cycle_seconds: 0.0f
+					entity_vis_enabled: true
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_slim_arms: false
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_tag_cycle_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: true
+					entity_vis_walk_mode: "USE_GLOBAL"
+					id: "4CC27B292EFAF7B9"
+					optional_task: true
+					type: "kill"
+					value: 100L
+				}
+				{
+					entity: "minecraft:piglin_brute"
+					entity_use_tag: false
+					entity_vis_cycle_seconds: 0.0f
+					entity_vis_enabled: true
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_slim_arms: false
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_tag_cycle_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					id: "7C10992E6F47A934"
+					optional_task: true
+					type: "kill"
+					value: 100L
+				}
+			]
+			title: "The Bastion’s Reckoning"
+			x: -7.5d
+			y: -4.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["001BB35B79851983"]
+			description: ["\"The patrols need finished medicine, not ingredients. Brew six Healing Potions or three stronger versions and send the sealed bottles to the Guild healers.\""]
+			entity_vis_size: 1.0f
+			id: "48A1BB7D94EE406B"
+			repeat_cooldown: 4800
+			rewards: [
+				{
+					id: "6353E4198C174169"
+					type: "xp"
+					xp: 200
+				}
+				{
+					command: "/playerstats @s add experience 200"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "2D16AA456BAE04BD"
+					silent: true
+					title: "200 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0F8816B5223B1D14"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Brew and ship 6 healing potions or 3 strong healing potions"
+			tasks: [
+				{
+					consume_items: true
+					count: 6L
+					id: "1B2BC4CEE2ADCA4A"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:healing"
+						}
+					}
+					optional_task: true
+					title: "6x Healing Potions"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 3L
+					id: "7A7E3B62DCA751BC"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:strong_healing"
+						}
+					}
+					optional_task: true
+					title: "3x Strong Healing Potions"
+					type: "item"
+				}
+			]
+			title: "The Brewer's Standard"
+			x: -9.5d
+			y: -6.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["001BB35B79851983"]
+			description: ["\"Ghast Tears are difficult to gather and too useful to waste. Recover six from &3the Nether&r skies and let the alchemists decide which preparations need them most.\""]
+			entity_vis_size: 1.0f
+			id: "34FFCE49329649E0"
+			repeat_cooldown: 4800
+			rewards: [
+				{
+					id: "15BB778F2E4A2E99"
+					type: "xp"
+					xp: 200
+				}
+				{
+					command: "/playerstats @s add experience 200"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "5A9CBD88DCB2B1EB"
+					silent: true
+					title: "200 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "753AC742BFCC45E9"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:ghast_tear"
+					id: "40FD009B68FE96BD"
+					stage: "pota_hunter_ghast"
+					team_reward: false
+					title: "Hunting Progress: Ghast"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Gather and ship 6 ghast tears"
+			tasks: [{
+				consume_items: true
+				count: 6L
+				id: "5DB7785FA2B0EB0E"
+				item: "minecraft:ghast_tear"
+				type: "item"
+			}]
+			title: "Tears of the Sky"
+			x: -9.5d
+			y: -4.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["001BB35B79851983"]
+			description: ["\"The deeper workshops consume Blaze fuel constantly. Bring twenty-four rods or twice that amount as powder; both shipments carry the same useful fire.\""]
+			entity_vis_size: 1.0f
+			id: "6F2B5473C321DDD6"
+			repeat_cooldown: 4800
+			rewards: [
+				{
+					id: "13187CD528060537"
+					type: "xp"
+					xp: 200
+				}
+				{
+					command: "/playerstats @s add experience 200"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "251462633F28F367"
+					silent: true
+					title: "200 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5C7CBD394EB5257A"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:blaze_rod"
+					id: "689852925D678695"
+					stage: "pota_hunter_blaze"
+					team_reward: false
+					title: "Hunting Progress: Blaze"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Gather and ship 24 blaze rods or 48 blaze powder"
+			tasks: [
+				{
+					consume_items: true
+					count: 24L
+					id: "58555DE3A936496B"
+					item: "minecraft:blaze_rod"
+					optional_task: true
+					title: "24x Blaze Rods"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 48L
+					id: "1820B209A4EFDAE1"
+					item: "minecraft:blaze_powder"
+					optional_task: true
+					title: "48x Blaze Powder"
+					type: "item"
+				}
+			]
+			title: "The Internal Furnace"
+			x: -9.5d
+			y: -5.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1E3E288BB4E9801B"]
+			description: ["\"The Guild needs class &eweapons&r that can be issued to whichever fighter comes next. Craft eight &eTier 1 class weapons&r using the proven patterns, then submit the finished shipment. No single fighting style is required.\""]
+			entity_vis_size: 1.0f
+			id: "6C1A236732E1AAC6"
+			repeat_cooldown: 3600
+			rewards: [
+				{
+					id: "68026E91CF76E575"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "3ECC0768ECB81135"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5CDB7554186BD260"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Craft and ship 8 Tier 1 weapons"
+			tasks: [{
+				consume_items: true
+				count: 8L
+				id: "734744DCF3D13113"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "pota:t1_weapons"
+					}
+				}
+				only_from_crafting: true
+				title: "8x Any Tier 1 Weapon"
+				type: "item"
+			}]
+			title: "Arms for the Vanguard"
+			x: 2.5d
+			y: -12.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1E3E288BB4E9801B"]
+			description: ["\"A settlement is built with more than swords. Supply two complete sets of ordinary &6iron&r tools so road crews, miners, and farmers can keep working.\""]
+			entity_vis_size: 1.0f
+			id: "4101ECECE071F836"
+			repeat_cooldown: 3600
+			rewards: [
+				{
+					id: "3B8B371A14E8E514"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "3F24EA38EB9D3248"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "77EF90AA1656A5BC"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Craft and ship 2 of each listed tool"
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "4AE8F2B71270DF54"
+					item: {
+						Count: 1
+						id: "minecraft:iron_shovel"
+						tag: {
+							Damage: 0
+						}
+					}
+					only_from_crafting: true
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 2L
+					id: "70031518A61802BF"
+					item: {
+						Count: 1
+						id: "minecraft:iron_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					only_from_crafting: true
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 2L
+					id: "2904B140F47DC080"
+					item: {
+						Count: 1
+						id: "minecraft:iron_axe"
+						tag: {
+							Damage: 0
+						}
+					}
+					only_from_crafting: true
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 2L
+					id: "3E649309D05C16AC"
+					item: {
+						Count: 1
+						id: "minecraft:iron_hoe"
+						tag: {
+							Damage: 0
+						}
+					}
+					only_from_crafting: true
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 2L
+					id: "1ED098475B0FDC12"
+					item: {
+						Count: 1
+						id: "minecraft:shears"
+						tag: {
+							Damage: 0
+						}
+					}
+					only_from_crafting: true
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 2L
+					id: "3E04276936C398A8"
+					item: {
+						Count: 1
+						id: "minecraft:flint_and_steel"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Tools of the Frontier"
+			x: 3.5d
+			y: -12.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["001BB35B79851983"]
+			description: ["\"Weapons are only half a field kit. Forge four unused pieces of advanced class &earmour&r for crews heading into the more dangerous ruins.\""]
+			entity_vis_size: 1.0f
+			id: "76C1C080DFDC24FC"
+			repeat_cooldown: 4800
+			rewards: [
+				{
+					id: "61F1AC8D66A1B962"
+					type: "xp"
+					xp: 200
+				}
+				{
+					command: "/playerstats @s add experience 200"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "08B2CD011F0B869C"
+					silent: true
+					title: "200 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7C8DEA531DEED822"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Craft and ship 4 Tier 2 armour pieces"
+			tasks: [{
+				consume_items: true
+				count: 4L
+				id: "7FC31216AF42688A"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "rpg_series:tier_2_armors"
+					}
+				}
+				only_from_crafting: true
+				title: "4x Any Tier 2 Class Armour"
+				type: "item"
+			}]
+			title: "Armour of the Deep"
+			x: -6.5d
+			y: -5.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1E3E288BB4E9801B"]
+			description: ["\"Pillagers have learned which routes carry the best cargo. Put down fifty of them, whether from patrols or guarded outposts, and make the roads a little safer for the next caravan.\""]
+			entity_vis_size: 1.0f
+			id: "5953B498FDEDCE5D"
+			repeat_cooldown: 3600
+			rewards: [
+				{
+					id: "7750B8B37D1574AD"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "29B2A4513987FF60"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "439A93509F9D857B"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Slay 50 pillagers"
+			tasks: [{
+				entity: "minecraft:pillager"
+				entity_use_tag: false
+				entity_vis_cycle_seconds: 0.0f
+				entity_vis_enabled: true
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_slim_arms: false
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_tag_cycle_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: true
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "39816AC42073BEE4"
+				type: "kill"
+				value: 50L
+			}]
+			title: "The Illager Menace"
+			x: 4.5d
+			y: -12.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1E3E288BB4E9801B"]
+			description: ["\"A settlement without &6iron&r is waiting for the first gate hinge to fail. Send raw ore or clean ingots and keep the smithies supplied.\""]
+			entity_vis_size: 1.0f
+			id: "55A963B6428906D5"
+			repeat_cooldown: 3600
+			rewards: [
+				{
+					id: "439E43F4989287E2"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "04A675B99F72D896"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "01362D1F267D32B9"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Gather and ship 64 raw or smelted iron"
+			tasks: [
+				{
+					consume_items: true
+					count: 64L
+					id: "0E32AA6CD1A2CD6B"
+					item: "minecraft:raw_iron"
+					optional_task: true
+					title: "64x Raw Iron"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "7C452B2D0C1BFDBA"
+					item: "minecraft:iron_ingot"
+					optional_task: true
+					title: "64x Iron Ingots"
+					type: "item"
+				}
+			]
+			title: "The Bastion's Iron"
+			x: 6.5d
+			y: -12.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1DD8F3151B9DA703"]
+			description: ["\"Required material: 256 &6Chorus Fruit&r. Collection area: &3the End&r. Deliver intact produce for study and reserve cultivation. Compensation follows verified delivery.\""]
+			entity_vis_size: 1.0f
+			id: "6B0795D330BF793E"
+			repeat_cooldown: 7200
+			rewards: [
+				{
+					id: "6F9C4E647347C457"
+					type: "xp"
+					xp: 500
+				}
+				{
+					command: "/playerstats @s add experience 500"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "490E46FC533A5176"
+					silent: true
+					title: "500 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "04EB14AEB0EBCD5C"
+					table_id: 4837476676751910490L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &4Extreme&r | Gather and ship 256 chorus fruit"
+			tasks: [{
+				consume_items: true
+				count: 256L
+				id: "228EF6316D1127EA"
+				item: "minecraft:chorus_fruit"
+				type: "item"
+			}]
+			title: "Chorus Requisition"
+			x: 5.5d
+			y: -4.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1E3E288BB4E9801B"]
+			description: ["\"Builders and tinkerers have found too many uses for slime to keep relying on chance discoveries. Bring in a full stack and let the workshops argue over it.\""]
+			entity_vis_size: 1.0f
+			id: "6BF5BC487E7917E6"
+			repeat_cooldown: 3600
+			rewards: [
+				{
+					id: "349C9F861DA7CD74"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "0FA5B921B781D0F4"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4F2EF4DDC82C64D2"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:slime_ball"
+					id: "4BF5031A63F117C7"
+					stage: "pota_hunter_slime"
+					team_reward: false
+					title: "Hunting Progress: Slime"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Gather and ship 64 slime balls"
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "316AF708AC962FF8"
+				item: "minecraft:slime_ball"
+				type: "item"
+			}]
+			title: "The Adhesive Harvest"
+			x: 6.5d
+			y: -11.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["001BB35B79851983"]
+			description: ["\"&6Nether Quartz&r has become a staple for instruments, mechanisms, and decorative stonework. If your stores are overflowing, send four stacks through the Guild instead of leaving them in a chest.\""]
+			entity_vis_size: 1.0f
+			id: "5ECC8245E996C1B2"
+			repeat_cooldown: 4800
+			rewards: [
+				{
+					id: "57E40619AB5B8FA9"
+					type: "xp"
+					xp: 200
+				}
+				{
+					command: "/playerstats @s add experience 200"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "071B1FF3F59AFBBC"
+					silent: true
+					title: "200 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1C5829992842823E"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Gather and ship 256 nether quartz"
+			tasks: [{
+				consume_items: true
+				count: 256L
+				id: "0432566B772AE9D9"
+				item: "minecraft:quartz"
+				type: "item"
+			}]
+			title: "Foundations of the Nether"
+			x: -8.5d
+			y: -5.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["001BB35B79851983"]
+			description: ["\"Fire-resistant mixtures consume magma cream faster than &3the Nether&r crews can collect it. Bring in thirty-two and keep the miners from becoming part of the landscape.\""]
+			entity_vis_size: 1.0f
+			id: "1FDEAC43DAAF0525"
+			repeat_cooldown: 4800
+			rewards: [
+				{
+					id: "2E8F93E783D22E78"
+					type: "xp"
+					xp: 200
+				}
+				{
+					command: "/playerstats @s add experience 200"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "34BFE7FCEC9490A9"
+					silent: true
+					title: "200 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1195B3BC2798DE80"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Gather and ship 32 magma cream"
+			tasks: [{
+				consume_items: true
+				count: 32L
+				id: "62DFB962E5E242E0"
+				item: "minecraft:magma_cream"
+				type: "item"
+			}]
+			title: "The Magma-Tempered Draught"
+			x: -6.5d
+			y: -6.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["7EB9B38B57BAE8D1"]
+			description: ["\"A full seed store is insurance against a bad season. Gather whatever viable seeds you can spare and let the Guild distribute them to farms that need another planting.\""]
+			entity_vis_size: 1.0f
+			id: "2B22154CD291F68E"
+			repeat_cooldown: 1200
+			rewards: [
+				{
+					id: "34B463E3778B3D8F"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "4B21F69FBFFBBDF1"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "430688B065ADBDB7"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Gather and ship 64 of any seeds"
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "71007703F2D9F8B4"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "c:seeds"
+					}
+				}
+				title: "64x Any Seeds"
+				type: "item"
+			}]
+			title: "The Thresher’s Toll"
+			x: -6.5d
+			y: -11.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["7EB9B38B57BAE8D1"]
+			description: ["\"Before proper cloth comes &6Plant Fibre&r. It is useful for tying tool heads, stitching cloth, and making early supplies. Gather thirty-two strands for the Guild stores.\""]
+			entity_vis_size: 1.0f
+			id: "4DAA1BA475726BB0"
+			repeat_cooldown: 1200
+			rewards: [
+				{
+					id: "45B90D7837683C9C"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "4BCDEFD0F75CC081"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5B56262508550E66"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Gather and ship 32 plant fiber"
+			tasks: [{
+				consume_items: true
+				count: 32L
+				id: "1070108543475F57"
+				item: "notreepunching:plant_fiber"
+				type: "item"
+			}]
+			title: "Fibers of the Earth"
+			x: -7.5d
+			y: -12.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["7EB9B38B57BAE8D1"]
+			description: ["\"The riverbanks still hold good clay, and the potters use every handful for bricks, vessels, and repairs. Dig out a clean shipment and send it through the Guild before the next round of building starts.\""]
+			entity_vis_size: 1.0f
+			id: "0C492855DF3352B7"
+			repeat_cooldown: 1200
+			rewards: [
+				{
+					id: "032BAAB64364B835"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "7F0CA54581295CE1"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3BFB9C0445C786BC"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Gather and ship 64 clay balls"
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "73AF3D393D23A8A4"
+				item: "minecraft:clay_ball"
+				type: "item"
+			}]
+			title: "The Mud-Mason’s Debt"
+			x: -9.5d
+			y: -13.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["7EB9B38B57BAE8D1"]
+			description: ["\"Colour is a small luxury, but it matters. The dyers use flowers for banners, road marks, cloth, and anything meant to be seen at a distance. Bring in a mixed basket from the meadows.\""]
+			entity_vis_size: 1.0f
+			id: "554AC7CC241E36C9"
+			repeat_cooldown: 1200
+			rewards: [
+				{
+					id: "5A661055F95F9171"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "1816A8A8D85E6BCF"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "264C86862E99B4F2"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Gather and ship 32 flowers"
+			tasks: [{
+				consume_items: true
+				count: 32L
+				id: "104E239E9A45EEE0"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "minecraft:flowers"
+					}
+				}
+				title: "32x Any Flowers"
+				type: "item"
+			}]
+			title: "Floral Pigments"
+			x: -6.5d
+			y: -12.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["7EB9B38B57BAE8D1"]
+			description: ["\"Good flint still matters wherever metal is scarce. Fletchers and toolmakers are always short of sharp pieces, so sift the gravel and send the best fragments onward.\""]
+			entity_vis_size: 1.0f
+			id: "630AF6A8241869CC"
+			repeat_cooldown: 1200
+			rewards: [
+				{
+					id: "1E8E42A1C9E14ACA"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "310651F907D214D0"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "14694C5910323582"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Gather and ship 32 flint"
+			tasks: [{
+				consume_items: true
+				count: 32L
+				id: "1B45C3B6F284E696"
+				item: "minecraft:flint"
+				type: "item"
+			}]
+			title: "The Flint-Knapper's Stock"
+			x: -7.5d
+			y: -11.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["7EB9B38B57BAE8D1"]
+			description: ["\"Outposts need earth for foundations, embankments, farms, and repairs. It is the lowliest cargo on the road, but there is always somewhere that needs another four stacks.\""]
+			entity_vis_size: 1.0f
+			id: "5226520F1E734F7E"
+			repeat_cooldown: 1200
+			rewards: [
+				{
+					id: "33AAF96418D27A2E"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "7AEA94D1EA83595C"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "04F9666A3C02F22E"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Gather and ship 256 dirt"
+			tasks: [{
+				consume_items: true
+				count: 256L
+				id: "020CD0E291F805D4"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "minecraft:dirt"
+					}
+				}
+				title: "256x Any Dirt"
+				type: "item"
+			}]
+			title: "The Earth-Mover’s Burden"
+			x: -8.5d
+			y: -11.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["7EB9B38B57BAE8D1"]
+			description: ["\"The mapmakers burn through paper faster than I expected. River reeds grow quickly, so cut a fresh load of sugar cane and keep the records moving.\""]
+			entity_vis_size: 1.0f
+			id: "0AE206AB5E94A940"
+			repeat_cooldown: 1200
+			rewards: [
+				{
+					id: "76F119C83D98FE03"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "67A486B8BF6BAB2D"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "336BF27EFA153B31"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Gather and ship 64 sugar cane"
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "5356EA1D1921E953"
+				item: "minecraft:sugar_cane"
+				type: "item"
+			}]
+			title: "The Scribe's Harvest"
+			x: -8.5d
+			y: -12.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["217D0CC9B9778E52"]
+			description: ["\"&6Ancient Debris&r lies buried among the &3Nether&r rocks, where lava can reach you before you reach the ore. Take a &eDiamond Pickaxe&r or better, uncover the ground a little at a time, and bring back six pieces. The Guild smiths can do the refining; finding the metal is danger enough.\""]
+			entity_vis_size: 1.0f
+			id: "450741087AA27472"
+			repeat_cooldown: 7200
+			rewards: [
+				{
+					id: "52F948EE726AE346"
+					type: "xp"
+					xp: 300
+				}
+				{
+					command: "/playerstats @s add experience 300"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "541156DB397027FE"
+					silent: true
+					title: "300 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1930588B201C1F0E"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | Gather and ship 6 ancient debris"
+			tasks: [{
+				consume_items: true
+				count: 6L
+				id: "40D2D79FD13FD549"
+				item: "minecraft:ancient_debris"
+				type: "item"
+			}]
+			title: "Black Metal Beneath the Wastes"
+			x: -2.5d
+			y: -6.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1DD8F3151B9DA703"]
+			description: ["\"Required material: 4 &6End Crystals&r. Deliver a complete Dragon-resummoning set. Crystals must be intact and suitable for immediate use. Payment is cleared after integrity is confirmed.\""]
+			entity_vis_size: 1.0f
+			id: "77AC8EA0349A7A67"
+			repeat_cooldown: 7200
+			rewards: [
+				{
+					id: "27947CE983FD4890"
+					type: "xp"
+					xp: 500
+				}
+				{
+					command: "/playerstats @s add experience 500"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "4D147754D5B6759D"
+					silent: true
+					title: "500 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3BD0A72492A1B58C"
+					table_id: 4837476676751910490L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &4Extreme&r | Craft and ship 4 end crystals"
+			tasks: [{
+				consume_items: true
+				count: 4L
+				id: "7AF770AEF3DE4415"
+				item: "minecraft:end_crystal"
+				only_from_crafting: true
+				type: "item"
+			}]
+			title: "End Crystal Requisition"
+			x: 2.5d
+			y: -4.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["217D0CC9B9778E52"]
+			description: ["\"Cutting and salvaging gems can leave useful &6Gem Dust&r behind. Keep the powder instead of throwing it away; the Guild needs sixty-four for arcane work and reforging. A damaged gem is not always the end of its usefulness.\""]
+			entity_vis_size: 1.0f
+			id: "1EA5707EB84EE652"
+			repeat_cooldown: 7200
+			rewards: [
+				{
+					id: "5D24FAC670942676"
+					type: "xp"
+					xp: 300
+				}
+				{
+					command: "/playerstats @s add experience 300"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "0A7B75B7A83524FF"
+					silent: true
+					title: "300 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "337F37FD380C2302"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | Gather and ship 64 Gem Dust"
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "0FF5CF6B6E33A6A5"
+				item: "zenith:gem_dust"
+				type: "item"
+			}]
+			title: "Dust from Broken Gems"
+			x: 0.5d
+			y: -6.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1E3E288BB4E9801B"]
+			description: ["\"Emeralds have uses beyond old trading customs, especially in enchantment work and delicate crafting. Send a clean batch to the Guild scholars.\""]
+			entity_vis_size: 1.0f
+			id: "33E14CF7C7070403"
+			repeat_cooldown: 3600
+			rewards: [
+				{
+					id: "606D17DB76299D4A"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "1AD0CB3F883C9D21"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7C5A2D3CBB425610"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Gather and ship 32 emeralds"
+			tasks: [{
+				consume_items: true
+				count: 32L
+				id: "4856A052FA1F6B95"
+				item: "minecraft:emerald"
+				type: "item"
+			}]
+			title: "Resonance of the Trade"
+			x: 3.5d
+			y: -11.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1DD8F3151B9DA703"]
+			description: ["\"Required material: 16 &6Gold Blocks&r. Material is allocated to protected mechanisms, powered systems, and strategic reserve. Guild payment follows receipt of the full reserve.\""]
+			entity_vis_size: 1.0f
+			id: "6CB4936B24C0A12C"
+			repeat_cooldown: 7200
+			rewards: [
+				{
+					id: "1DF746476680C835"
+					type: "xp"
+					xp: 500
+				}
+				{
+					command: "/playerstats @s add experience 500"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "6DD62F1B555AECCE"
+					silent: true
+					title: "500 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2E074C717CA28FA8"
+					table_id: 4837476676751910490L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &4Extreme&r | Gather and ship 16 gold blocks"
+			tasks: [{
+				consume_items: true
+				count: 16L
+				id: "0BE48D2B9A50A76F"
+				item: "minecraft:gold_block"
+				type: "item"
+			}]
+			title: "Gold Reserve"
+			x: 4.5d
+			y: -6.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["217D0CC9B9778E52"]
+			description: ["\"The black skeletons of &3the Nether&r fortresses do not give up their skulls willingly. Three are enough to call something far worse into the world, which is exactly why the Guild keeps a controlled reserve. Bring 3 Wither Skeleton Skulls. If you collect them yourself, do not let the number make the hunt sound safer than it is.\""]
+			entity_vis_size: 1.0f
+			id: "64A5635454D7AE5D"
+			repeat_cooldown: 7200
+			rewards: [
+				{
+					id: "28F12EA24A24A40D"
+					type: "xp"
+					xp: 300
+				}
+				{
+					command: "/playerstats @s add experience 300"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "16F1881FF3B9624F"
+					silent: true
+					title: "300 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1FF623C725FF0C77"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | Gather and ship 3 wither skeleton skulls"
+			tasks: [{
+				consume_items: true
+				count: 3L
+				id: "3F38DFFD855F2F4C"
+				item: "minecraft:wither_skeleton_skull"
+				type: "item"
+			}]
+			title: "Three Heads for One Grave"
+			x: -1.5d
+			y: -6.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["217D0CC9B9778E52"]
+			description: ["\"A &eGolden Apple&r is an absurd amount of good metal wrapped around a piece of fruit, right up until someone eats one while bleeding out. The Guild keeps them for field teams who expect the road home to fight back. Send 12 Golden Apples. If that sounds excessive, you have not yet seen how quickly a desperate expedition can empty a medicine chest.\""]
+			entity_vis_size: 1.0f
+			id: "3F92B6B2D3E41DA0"
+			repeat_cooldown: 7200
+			rewards: [
+				{
+					id: "19A716D8189BAE5D"
+					type: "xp"
+					xp: 300
+				}
+				{
+					command: "/playerstats @s add experience 300"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "4011F0491946DBB2"
+					silent: true
+					title: "300 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "107F5634F5E3F654"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | Gather and ship 12 golden apples"
+			tasks: [{
+				consume_items: true
+				count: 12L
+				id: "051932A68C2A815F"
+				item: "minecraft:golden_apple"
+				type: "item"
+			}]
+			title: "Gold Against the Grave"
+			x: -0.5d
+			y: -6.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["217D0CC9B9778E52"]
+			description: ["\"Diamonds disappear quickly once a settlement stops using them only for tools. Fine mechanisms, reforging, enchantment work, and serious &eequipment&r all ask for the same blue &6stones&r. Bring 48 Diamonds to the Guild stores. It is a rich shipment, but the work waiting for it is richer still.\""]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			id: "6B6BAA0346FE32D4"
+			repeat_cooldown: 7200
+			rewards: [
+				{
+					id: "38CC839F7A5225C3"
+					type: "xp"
+					xp: 300
+				}
+				{
+					command: "/playerstats @s add experience 300"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "17D951C5EB4E8992"
+					silent: true
+					title: "300 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "38C9F7C739D7F3F6"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | Gather and ship 48 diamonds"
+			tasks: [{
+				consume_items: true
+				count: 48L
+				id: "7C541BDD82799D3A"
+				item: "minecraft:diamond"
+				type: "item"
+			}]
+			title: "A Cutter's Fortune"
+			x: -3.5d
+			y: -6.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1DD8F3151B9DA703"]
+			description: ["\"Required material: 24 &6Shulker Shells&r. Primary recovery area: &3End cities&r. Material is allocated to expedition storage and logistics. Compensation is released after the count is verified.\""]
+			entity_vis_size: 1.0f
+			id: "2655E53F276CA0DE"
+			repeat_cooldown: 7200
+			rewards: [
+				{
+					id: "6EB717DEBB6AFCEC"
+					type: "xp"
+					xp: 500
+				}
+				{
+					command: "/playerstats @s add experience 500"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "2EB75C753F7290C2"
+					silent: true
+					title: "500 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "055F54BD32332D6D"
+					table_id: 4837476676751910490L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &4Extreme&r | Gather and ship 24 shulker shells"
+			tasks: [{
+				consume_items: true
+				count: 24L
+				id: "074D0DF887ED6795"
+				item: "minecraft:shulker_shell"
+				type: "item"
+			}]
+			title: "Shulker Shell Requisition"
+			x: 3.5d
+			y: -4.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["217D0CC9B9778E52"]
+			description: ["\"&6Ender Pearls&r are strange things to count by the stack. One can save a life by crossing a gap. Dozens can feed &3stronghold&r searches, transport work, and experiments I would rather leave to steadier hands. Gather 64 &6Ender Pearls&r and send them on. Keep a few for yourself; long roads have a habit of becoming shorter very suddenly.\""]
+			entity_vis_size: 1.0f
+			id: "67ACAD60DD5E7D3E"
+			repeat_cooldown: 7200
+			rewards: [
+				{
+					id: "14644C8B80390502"
+					type: "xp"
+					xp: 300
+				}
+				{
+					command: "/playerstats @s add experience 300"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "52523E07D19084A9"
+					silent: true
+					title: "300 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "74470D1BEB7C3EFE"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | Gather and ship 64 ender pearls"
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "5A49EBC5AA2B76B2"
+				item: "minecraft:ender_pearl"
+				type: "item"
+			}]
+			title: "Pearls for the Long Road"
+			x: -2.5d
+			y: -5.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1DD8F3151B9DA703"]
+			description: ["\"Required material: 16 &6Dragon’s Breath&r. Collect it with &6Glass Bottles&r during an &cEnder Dragon&r encounter. Avoid standing in the breath clouds. Compensation follows confirmed delivery.\""]
+			entity_vis_size: 1.0f
+			id: "4FBFFB43FF17DDDB"
+			repeat_cooldown: 7200
+			rewards: [
+				{
+					id: "265407D93EB56D84"
+					type: "xp"
+					xp: 500
+				}
+				{
+					command: "/playerstats @s add experience 500"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "32325DE03936A37B"
+					silent: true
+					title: "500 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "06D678EC57EB7435"
+					table_id: 4837476676751910490L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &4Extreme&r | Gather and ship 16 dragon’s breath"
+			tasks: [{
+				consume_items: true
+				count: 16L
+				id: "3B817B91C32AB65F"
+				item: "minecraft:dragon_breath"
+				type: "item"
+			}]
+			title: "Dragon's Breath Requisition"
+			x: 4.5d
+			y: -4.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["217D0CC9B9778E52"]
+			description: ["\"Beyond the frontier, some enemies can shrug off blows that ordinary &6iron&r cannot answer. The Guild wants one newly crafted piece of &eTier 3 class armour&r for the people sent into those fights. Give them protection suited to the danger, not merely a polished piece of metal.\""]
+			entity_vis_size: 1.0f
+			id: "7A5512D81D28D974"
+			repeat_cooldown: 7200
+			rewards: [
+				{
+					id: "55983019F37EEC76"
+					type: "xp"
+					xp: 300
+				}
+				{
+					command: "/playerstats @s add experience 300"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "1BDF45ABE56602A3"
+					silent: true
+					title: "300 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6C6AE61C0F8ACC33"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | Craft and ship 1 Tier 3 armour piece"
+			tasks: [{
+				consume_items: true
+				id: "48C6C1D0BB39DCCC"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "rpg_series:tier_3_armors"
+					}
+				}
+				only_from_crafting: true
+				title: "1x Any Tier 3 Class Armour"
+				type: "item"
+			}]
+			title: "Armour for the Last Road"
+			x: -0.5d
+			y: -5.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1DD8F3151B9DA703"]
+			description: ["\"Required material: 512 &6End Stone&r. Collection area: &3the End&r. Material is designated for void-adjacent construction and testing. Payment is cleared once the full shipment is logged.\""]
+			entity_vis_size: 1.0f
+			id: "37FD2AEF53DFCA3D"
+			repeat_cooldown: 7200
+			rewards: [
+				{
+					id: "36EEC0C9772EE077"
+					type: "xp"
+					xp: 500
+				}
+				{
+					command: "/playerstats @s add experience 500"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "5BF6536F55A66139"
+					silent: true
+					title: "500 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "28E3ECD9BFEE37B8"
+					table_id: 4837476676751910490L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &4Extreme&r | Gather and ship 512 end stone"
+			tasks: [{
+				consume_items: true
+				count: 512L
+				id: "281BF28D57A75896"
+				item: "minecraft:end_stone"
+				type: "item"
+			}]
+			title: "End Stone Requisition"
+			x: 6.5d
+			y: -4.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1DD8F3151B9DA703"]
+			description: ["\"Required material: 1 &6Nether Star&r. Obtain it by defeating the Wither, then submit the star for beacon-grade infrastructure. Compensation follows delivery.\""]
+			entity_vis_size: 1.0f
+			id: "380DC601374AF208"
+			repeat_cooldown: 7200
+			rewards: [
+				{
+					id: "46F7F76B6A3FEB9F"
+					type: "xp"
+					xp: 500
+				}
+				{
+					command: "/playerstats @s add experience 500"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "2FB685BBA025CD30"
+					silent: true
+					title: "500 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "26F9EF01F913DD05"
+					table_id: 4837476676751910490L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &4Extreme&r | Gather and ship 1 nether star"
+			tasks: [{
+				consume_items: true
+				id: "34AFD276C696ACA1"
+				item: "minecraft:nether_star"
+				type: "item"
+			}]
+			title: "Nether Star Requisition"
+			x: 6.5d
+			y: -6.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1DD8F3151B9DA703"]
+			description: ["\"Required material: 2 &6Netherite Ingots&r. Refined stock is designated for apex &eequipment&r and high-temperature reinforcement. Payment is released on verified delivery.\""]
+			entity_vis_size: 1.0f
+			id: "6335AF21532C8703"
+			repeat_cooldown: 7200
+			rewards: [
+				{
+					id: "6EF0339BE794F811"
+					type: "xp"
+					xp: 500
+				}
+				{
+					command: "/playerstats @s add experience 500"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "4581A7F15D5009BD"
+					silent: true
+					title: "500 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "445B71EDF1585B3F"
+					table_id: 4837476676751910490L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &4Extreme&r | Gather and ship 2 netherite ingots"
+			tasks: [{
+				consume_items: true
+				count: 2L
+				id: "06D82189E5EDBBF6"
+				item: "minecraft:netherite_ingot"
+				type: "item"
+			}]
+			title: "Netherite Reserve"
+			x: 5.5d
+			y: -6.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1DD8F3151B9DA703"]
+			description: ["\"Required material: 128 &6Gem Dust&r. Stock is reserved for advanced crafting and reforging. Submit the full quantity for Guild compensation.\""]
+			entity_vis_size: 1.0f
+			id: "3660D57B98F3D087"
+			repeat_cooldown: 7200
+			rewards: [
+				{
+					id: "282FF354AD06F62D"
+					type: "xp"
+					xp: 500
+				}
+				{
+					command: "/playerstats @s add experience 500"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "1338BE2576AD6616"
+					silent: true
+					title: "500 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5CD209B813D089B3"
+					table_id: 4837476676751910490L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &4Extreme&r | Gather and ship 128 Gem Dust"
+			tasks: [{
+				consume_items: true
+				count: 128L
+				id: "28CB1C2B779D50F0"
+				item: "zenith:gem_dust"
+				type: "item"
+			}]
+			title: "Gem Dust Reserve"
+			x: 2.5d
+			y: -5.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1DD8F3151B9DA703"]
+			description: ["\"Target: 50 Shulkers. Primary area: &3End cities&r and related structures. Reduce hostile presence to permit recovery operations. Payment follows confirmed reduction.\""]
+			entity_vis_size: 1.0f
+			id: "0FF291051924B1DB"
+			repeat_cooldown: 7200
+			rewards: [
+				{
+					id: "19FE0ADDBC6A593D"
+					type: "xp"
+					xp: 500
+				}
+				{
+					command: "/playerstats @s add experience 500"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "11BB004822EADA84"
+					silent: true
+					title: "500 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3FC5A6D39E1CCEEC"
+					table_id: 4837476676751910490L
+					type: "choice"
+				}
+			]
+			shape: "diamond"
+			subtitle: "&7Difficulty: &4Extreme&r | Slay 50 shulkers"
+			tasks: [{
+				entity: "minecraft:shulker"
+				entity_use_tag: false
+				entity_vis_cycle_seconds: 0.0f
+				entity_vis_enabled: true
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_slim_arms: false
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_tag_cycle_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: true
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "366F1BB9A09084D1"
+				type: "kill"
+				value: 50L
+			}]
+			title: "Shulker Clearance"
+			x: 4.5d
+			y: -5.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1DD8F3151B9DA703"]
+			description: ["\"Required material: 8 pieces of &6the finest reforging salvage&r. Deliver the full reserve for inspection. Compensation is released once the shipment is logged.\""]
+			entity_vis_size: 1.0f
+			id: "0CEAFF71E6D21C61"
+			repeat_cooldown: 7200
+			rewards: [
+				{
+					id: "69431B2CCF3812FE"
+					type: "xp"
+					xp: 500
+				}
+				{
+					command: "/playerstats @s add experience 500"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "1C0501459AAE824A"
+					silent: true
+					title: "500 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "18A7C2501DC4E146"
+					table_id: 4837476676751910490L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &4Extreme&r | Gather and ship 8 Mythic Materials"
+			tasks: [{
+				consume_items: true
+				count: 8L
+				id: "0F8752CD6994B47B"
+				item: "zenith:mythic_material"
+				type: "item"
+			}]
+			title: "Mythic Material Reserve"
+			x: 3.5d
+			y: -5.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1DD8F3151B9DA703"]
+			description: ["\"Required material: 8 &6Diamond Blocks&r. Reserve is allocated to high-load &eequipment&r and strategic fabrication. Deliver the complete shipment. Payment is cleared when the full shipment is logged.\""]
+			entity_vis_size: 1.0f
+			id: "2CC3E74AE6AA94ED"
+			repeat_cooldown: 7200
+			rewards: [
+				{
+					id: "3DEDCA861B45059F"
+					type: "xp"
+					xp: 500
+				}
+				{
+					command: "/playerstats @s add experience 500"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "15B8917DCCAEE666"
+					silent: true
+					title: "500 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6AC88D154C412695"
+					table_id: 4837476676751910490L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &4Extreme&r | Gather and ship 8 diamond blocks"
+			tasks: [{
+				consume_items: true
+				count: 8L
+				id: "2FF4F6EEFA07DC58"
+				item: "minecraft:diamond_block"
+				type: "item"
+			}]
+			title: "Diamond Reserve"
+			x: 2.5d
+			y: -6.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1DD8F3151B9DA703"]
+			description: ["\"Required material: 32 &6Iron Blocks&r. Material is allocated to large-scale reinforcement and industrial stock. Deliver the complete shipment. Guild payment follows confirmed receipt.\""]
+			entity_vis_size: 1.0f
+			id: "7B31AA9142108FCE"
+			repeat_cooldown: 7200
+			rewards: [
+				{
+					id: "3973824CB3248EC0"
+					type: "xp"
+					xp: 500
+				}
+				{
+					command: "/playerstats @s add experience 500"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "4C6F1F3FAE46C1AC"
+					silent: true
+					title: "500 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "48014CDB03E0D416"
+					table_id: 4837476676751910490L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &4Extreme&r | Gather and ship 32 iron blocks"
+			tasks: [{
+				consume_items: true
+				count: 32L
+				id: "5715CAE599FACF57"
+				item: "minecraft:iron_block"
+				type: "item"
+			}]
+			title: "Iron Reserve"
+			x: 3.5d
+			y: -6.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["217D0CC9B9778E52"]
+			description: ["\"The Guild needs one newly crafted &eTier 3 class weapon&r for the last and most dangerous roads. A stronger edge, a more powerful bow, or a better spell focus may make the difference where lesser equipment cannot. Craft one qualifying weapon and submit it.\""]
+			entity_vis_size: 1.0f
+			id: "2C1318DE6A4B596C"
+			repeat_cooldown: 7200
+			rewards: [
+				{
+					id: "1970225862172996"
+					type: "xp"
+					xp: 300
+				}
+				{
+					command: "/playerstats @s add experience 300"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "6DD7B0F1FAB541C5"
+					silent: true
+					title: "300 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "09CC2A3718082E6C"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | Craft and ship 1 Tier 3 weapon"
+			tasks: [{
+				consume_items: true
+				id: "3E09E5A2947C710D"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "pota:t3_weapons"
+					}
+				}
+				only_from_crafting: true
+				title: "1x Any Tier 3 Weapon"
+				type: "item"
+			}]
+			title: "Steel for the Last Fight"
+			x: -3.5d
+			y: -5.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["0764B3DBC77D38CE"]
+			description: ["\"The restless dead gather along the roads every night. Put down a hundred zombies and give the caravans a little room to breathe.\""]
+			entity_vis_size: 1.0f
+			id: "0E4F7E8BBFC836D2"
+			repeat_cooldown: 2400
+			rewards: [
+				{
+					id: "6211BEBF56E69AB6"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "4DC675EF6D161C96"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4D24B174432554EE"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			shape: "diamond"
+			subtitle: "&7Difficulty: &6Challenging&r | Slay 100 zombies"
+			tasks: [{
+				entity: "minecraft:zombie"
+				entity_use_tag: false
+				entity_vis_cycle_seconds: 0.0f
+				entity_vis_enabled: true
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_slim_arms: false
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_tag_cycle_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: true
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "3E2BE7E0DE4E2521"
+				type: "kill"
+				value: 100L
+			}]
+			title: "Restless Shadows"
+			x: -1.5d
+			y: -13.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["001BB35B79851983"]
+			description: ["\"Exceptional reforging requires exceptional salvage. Recover eight pieces of &5Epic Reforging Material&r from unwanted affixed gear and submit them to the Guild. The smiths will put them to work.\""]
+			entity_vis_size: 1.0f
+			id: "3D3A9F7CBCEF9F7E"
+			repeat_cooldown: 4800
+			rewards: [
+				{
+					id: "7877309070CB4CB9"
+					type: "xp"
+					xp: 300
+				}
+				{
+					command: "/playerstats @s add experience 300"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "1B6F62948882FCFB"
+					silent: true
+					title: "300 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "57FD5A14E6F58E4E"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | Gather and ship 8 Epic Materials"
+			tasks: [{
+				consume_items: true
+				count: 8L
+				id: "1D4AD82B3FC25BC8"
+				item: "zenith:epic_material"
+				type: "item"
+			}]
+			title: "Epic Reforging Stock"
+			x: -5.5d
+			y: -4.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["7EB9B38B57BAE8D1"]
+			description: ["\"Masons need sound &6stone&r for pillars, arches, and retaining walls. Quarry whatever the land gives you and send the unbroken blocks onward.\""]
+			entity_vis_size: 1.0f
+			id: "305FAE68E9329450"
+			repeat_cooldown: 1200
+			rewards: [
+				{
+					id: "3B460F5F6C2E541D"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "3CD36AAC8955453D"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "67AC779D2D3FD151"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Gather and ship 64 of any natural stone"
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "33B4A57A8EC24C54"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "c:stones"
+					}
+				}
+				title: "64x Any Natural Stone"
+				type: "item"
+			}]
+			title: "Bones of the Mountain"
+			x: -6.5d
+			y: -13.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1E3E288BB4E9801B"]
+			description: ["\"&eTotems of Undying&r are too useful to leave scattered in raider hands. Recover two and send them to the Guild healers for emergency stores.\""]
+			entity_vis_size: 1.0f
+			id: "69AA536C3D8C9608"
+			repeat_cooldown: 3600
+			rewards: [
+				{
+					id: "3F390742ABA6FBC7"
+					type: "xp"
+					xp: 300
+				}
+				{
+					command: "/playerstats @s add experience 300"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "699394763F3CB7B3"
+					silent: true
+					title: "300 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2DFD30F0225F9DF5"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | Gather and ship 2 Totems of Undying"
+			tasks: [{
+				consume_items: true
+				count: 2L
+				id: "2CA5E2F7338E2D7D"
+				item: "minecraft:totem_of_undying"
+				type: "item"
+			}]
+			title: "Second Chances"
+			x: 4.5d
+			y: -13.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1E3E288BB4E9801B"]
+			description: ["\"Amethyst carries a clean resonance that scholars use in lenses, instruments, and enchantment work. Harvest a full stack without destroying the budding crystal.\""]
+			entity_vis_size: 1.0f
+			id: "6FDD2DE09211346A"
+			repeat_cooldown: 3600
+			rewards: [
+				{
+					id: "6C845E178CD4F60B"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "55B17280BBAF8EED"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0D7DE608F38D5AAA"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Gather and ship 64 amethyst shards"
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "0560F3566396F9E5"
+				item: "minecraft:amethyst_shard"
+				type: "item"
+			}]
+			title: "Vibrational Resonance"
+			x: 2.5d
+			y: -10.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["0764B3DBC77D38CE"]
+			description: ["\"Healers cannot bottle a remedy without a clean vessel. Keep the apothecaries supplied with &6glass bottles&r so they can spend their time brewing instead of bargaining with glassblowers.\""]
+			entity_vis_size: 1.0f
+			id: "0A91198840CFF425"
+			repeat_cooldown: 2400
+			rewards: [
+				{
+					id: "5F144A9F23F1928E"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "2B0FB320F423796D"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7B7316CA2C6123E0"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Gather and ship 64 glass bottles"
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "701D2CB67FC226D4"
+				item: "minecraft:glass_bottle"
+				type: "item"
+			}]
+			title: "The Vessel Supplier"
+			x: 0.5d
+			y: -13.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["0764B3DBC77D38CE"]
+			description: ["\"The simplest crops are still the ones that keep people fed through winter. Fill the cellars with &6carrots&r, &6potatoes&r, or &6beetroot&r and the cooks will handle the rest.\""]
+			entity_vis_size: 1.0f
+			id: "64B3B56AEC157963"
+			repeat_cooldown: 2400
+			rewards: [
+				{
+					id: "70E5DF9A3E874901"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "2A161D98237D6ACE"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "077F72FED5DF9C1E"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Gather and ship 128 root crops"
+			tasks: [
+				{
+					consume_items: true
+					count: 128L
+					id: "455976B2927C1D56"
+					item: "minecraft:carrot"
+					optional_task: true
+					title: "128x Carrots"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 128L
+					id: "1E2AD75D73EBDAD0"
+					item: "minecraft:potato"
+					optional_task: true
+					title: "128x Potatoes"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 128L
+					id: "739A2A08F5F505C0"
+					item: "minecraft:beetroot"
+					optional_task: true
+					title: "128x Beetroot"
+					type: "item"
+				}
+			]
+			title: "The Root Cellar"
+			x: 0.5d
+			y: -12.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["0764B3DBC77D38CE"]
+			description: ["\"The watchtowers burn through &6arrows&r faster than the fletchers can replace them. Send a full stack and buy the scouts another night of safety.\""]
+			entity_vis_size: 1.0f
+			id: "003C958D513D6E3A"
+			repeat_cooldown: 2400
+			rewards: [
+				{
+					id: "62A4BA0B610365F7"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "371BFAA372716FAE"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "66EF51B14B0CC820"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Gather and ship 64 arrows"
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "32851FC6ADB9D78F"
+				item: "minecraft:arrow"
+				type: "item"
+			}]
+			title: "Quivers for the Watch"
+			x: 0.5d
+			y: -11.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6E542B4B0DC48212"
+			invisible: true
+			optional: true
+			tasks: [{
+				id: "1F7A38B06ACDB8DA"
+				type: "checkmark"
+			}]
+			title: "LEAVE BLANK> JUST FOR POSITIONING"
+			x: -14.0d
+			y: -3.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["7EB9B38B57BAE8D1"]
+			description: ["\"Rivers and coasts can help feed a settlement when its fields fall short. Catch sixteen &6Raw Fish&r from the local waters and submit the crate to the Guild kitchens.\""]
+			entity_vis_size: 1.0f
+			id: "5591F02EAC625BBB"
+			repeat_cooldown: 1200
+			rewards: [
+				{
+					id: "77ECD25AD638005A"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "3B211B6CEE7AFF13"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5D567C24964A0CBD"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Gather and ship 16 raw fish"
+			tasks: [{
+				consume_items: true
+				count: 16L
+				id: "0911866F393C3E11"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "minecraft:fishes"
+					}
+				}
+				title: "16x Any Raw Fish"
+				type: "item"
+			}]
+			title: "The Fisherman's Crate"
+			x: -9.5d
+			y: -10.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["7EB9B38B57BAE8D1"]
+			description: ["\"Bakers can stretch grain much further when they have &6eggs&r to work with. Keep the coops productive and send a fresh shipment to the village kitchens.\""]
+			entity_vis_size: 1.0f
+			id: "4F7478FE14AEB2C6"
+			repeat_cooldown: 1200
+			rewards: [
+				{
+					id: "793D6CB368229042"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "506B905D3A356E0A"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1ED8CED60198FED5"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Gather and ship 32 eggs"
+			tasks: [{
+				consume_items: true
+				count: 32L
+				id: "7E78C86F27756BA4"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "c:eggs"
+					}
+				}
+				title: "32x Any Eggs"
+				type: "item"
+			}]
+			title: "The Baker’s Secret"
+			x: -8.5d
+			y: -10.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["7EB9B38B57BAE8D1"]
+			description: ["\"A granary lives or dies by its grain. The Guild will take the crop as &6wheat&r or accept a smaller shipment already baked into &6bread&r. Either way, the stores need filling.\""]
+			entity_vis_size: 1.0f
+			id: "4952BE06324E6FDE"
+			repeat_cooldown: 1200
+			rewards: [
+				{
+					id: "101CA2679E5BB136"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "60B42C58525DA58F"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "67F6A26FB6219168"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Gather and ship 64 wheat or 32 bread"
+			tasks: [
+				{
+					consume_items: true
+					count: 64L
+					id: "74E69A2D4B20E7DA"
+					item: "minecraft:wheat"
+					optional_task: true
+					title: "64x Wheat"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 32L
+					id: "6FF780F8C455A4C0"
+					item: "minecraft:bread"
+					optional_task: true
+					title: "32x Bread"
+					type: "item"
+				}
+			]
+			title: "The Great Grain Haul"
+			x: -7.5d
+			y: -10.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["7EB9B38B57BAE8D1"]
+			description: ["\"A cook can do a surprising amount with a basket of mushrooms. Search damp forests and caves, or grow a few of your own, then submit thirty-two for the village kitchens.\""]
+			entity_vis_size: 1.0f
+			id: "2E4600BE1072D2AC"
+			repeat_cooldown: 1200
+			rewards: [
+				{
+					id: "40D3A2ECB33F2C00"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "048D4FD099EF7874"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2C14490E449E57E0"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Gather and ship 32 mushrooms"
+			tasks: [
+				{
+					consume_items: true
+					count: 32L
+					id: "3C0A230E56DC3BF2"
+					item: "minecraft:brown_mushroom"
+					optional_task: true
+					title: "32x Brown Mushrooms"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 32L
+					id: "36935EEE35E33D22"
+					item: "minecraft:red_mushroom"
+					optional_task: true
+					title: "32x Red Mushrooms"
+					type: "item"
+				}
+			]
+			title: "The Forager's Basket"
+			x: -6.5d
+			y: -10.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["7EB9B38B57BAE8D1"]
+			description: ["\"Not every item is worth keeping, but the fragments left after salvaging still have value. The reforgers need a steady supply of &7common reforging salvage&r for ordinary work.\""]
+			entity_vis_size: 1.0f
+			id: "6ED29215ECD8DA8D"
+			repeat_cooldown: 1200
+			rewards: [
+				{
+					id: "716EDC7DABA4DA50"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "5D72A6313F35F940"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "09752DB4173D64F5"
+					table_id: 2434854630311904583L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &aEasy&r | Gather and ship 32 Common Materials"
+			tasks: [{
+				consume_items: true
+				count: 32L
+				id: "7482ADC072DDA6E2"
+				item: "zenith:common_material"
+				type: "item"
+			}]
+			title: "Salvager's Stock"
+			x: -5.5d
+			y: -10.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["0764B3DBC77D38CE"]
+			description: ["\"Fishing crews need a steady supply of &6Bait&r alongside their rods and lines. Prepare thirty-two portions for the coastal camps, and the anglers can spend more time fishing than gathering supplies.\""]
+			entity_vis_size: 1.0f
+			id: "70FBACB970B9D3FC"
+			repeat_cooldown: 2400
+			rewards: [
+				{
+					id: "60C74D2FB7252343"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "7BCBAC1C59C326CB"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "080364BF2BE9408F"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Gather and ship 32 bait"
+			tasks: [{
+				consume_items: true
+				count: 32L
+				id: "294BEAE36AAA9052"
+				item: "tide:bait"
+				type: "item"
+			}]
+			title: "The Angler's Supplies"
+			x: -0.5d
+			y: -10.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["0764B3DBC77D38CE"]
+			description: ["\"The reforgers need stronger salvage for more demanding work. Recover twenty-four pieces of &aUncommon Reforging Material&r from unwanted affixed gear, then submit them through the ledger.\""]
+			entity_vis_size: 1.0f
+			id: "59373C631A377ABB"
+			repeat_cooldown: 2400
+			rewards: [
+				{
+					id: "38B8FF5F482506AA"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "0A14EBDF5ADC795A"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "123649D74DC56CDD"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Gather and ship 24 Uncommon Materials"
+			tasks: [{
+				consume_items: true
+				count: 24L
+				id: "08BAB9D2822B9E45"
+				item: "zenith:uncommon_material"
+				type: "item"
+			}]
+			title: "Refiner's Stock"
+			x: 0.5d
+			y: -10.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1E3E288BB4E9801B"]
+			description: ["\"Obsidian is slow to quarry but invaluable anywhere heat and impact would destroy ordinary &6stone&r. Send thirty-two intact blocks for the heavier construction work.\""]
+			entity_vis_size: 1.0f
+			id: "72BFEEED8524A3E8"
+			repeat_cooldown: 3600
+			rewards: [
+				{
+					id: "0E9F693BC0F1DD91"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "26A350ACFF6EFE64"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2AB93F5CE5277829"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Gather and ship 32 obsidian"
+			tasks: [{
+				consume_items: true
+				count: 32L
+				id: "1D3C3AE99B465396"
+				item: "minecraft:obsidian"
+				type: "item"
+			}]
+			title: "The Obsidian Anchor"
+			x: 3.5d
+			y: -10.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1E3E288BB4E9801B"]
+			description: ["\"The drowned monuments still contain useful &6prismarine&r. Recover equal shipments of shards and crystals so the coastal workshops can keep their lanterns and fittings supplied.\""]
+			entity_vis_size: 1.0f
+			id: "7EA13AC204CF7EB4"
+			repeat_cooldown: 3600
+			rewards: [
+				{
+					id: "7CCBFFF9395650C5"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "550A2B65434F46F8"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0BA7CBBFBC99E8F7"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Gather and ship 16 prismarine shards and 16 crystals"
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "4157B8D6EA7688D0"
+					item: "minecraft:prismarine_shard"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16L
+					id: "5E422A82F2724AAD"
+					item: "minecraft:prismarine_crystals"
+					type: "item"
+				}
+			]
+			title: "Heart of the Tide"
+			x: 4.5d
+			y: -10.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1E3E288BB4E9801B"]
+			description: ["\"Cutting and salvaging gems leaves dust that can still be put to good use. Submit sixteen &6Gem Dust&r for the Guild's next batch of arcane work.\""]
+			entity_vis_size: 1.0f
+			id: "490B3A85E9540071"
+			repeat_cooldown: 3600
+			rewards: [
+				{
+					id: "47A6D07C4FCC6122"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "4D0C12EF1153F986"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "60693F89EB19492C"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Gather and ship 16 Gem Dust"
+			tasks: [{
+				consume_items: true
+				count: 16L
+				id: "6A7CEDD1E2C1EF0A"
+				item: "zenith:gem_dust"
+				type: "item"
+			}]
+			title: "Refined Gem Stock"
+			x: 5.5d
+			y: -10.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1E3E288BB4E9801B"]
+			description: ["\"Refining good equipment takes more than common salvage. Recover sixteen pieces of &9Rare Reforging Material&r from unwanted affixed gear and submit them to the Guild.\""]
+			entity_vis_size: 1.0f
+			id: "79A82AC4B9EA6E2F"
+			repeat_cooldown: 3600
+			rewards: [
+				{
+					id: "6A0F9F63EA5E40BC"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "762DA209286E8B02"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3EB10BAC97CE13D8"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Gather and ship 16 Rare Materials"
+			tasks: [{
+				consume_items: true
+				count: 16L
+				id: "6068C663E41AD601"
+				item: "zenith:rare_material"
+				type: "item"
+			}]
+			title: "Reforging Stock"
+			x: 6.5d
+			y: -10.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["217D0CC9B9778E52"]
+			description: ["\"&6Netherite&r is too costly to waste, though some expeditions need more than &6iron&r or &6diamond&r can offer. Refine one &6Netherite Ingot&r and send it to the Guild reserve. There are enemies and materials for which a stronger edge matters far more than a fine finish.\""]
+			entity_vis_size: 1.0f
+			id: "1436A213BDDA057B"
+			repeat_cooldown: 7200
+			rewards: [
+				{
+					id: "73A1D28168194B3D"
+					type: "xp"
+					xp: 300
+				}
+				{
+					command: "/playerstats @s add experience 300"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "62DB39A3C0CB606E"
+					silent: true
+					title: "300 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5F36F8A2EE1A1D6C"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | Gather and ship 1 netherite ingot"
+			tasks: [{
+				consume_items: true
+				id: "2C572B3BD2E47B39"
+				item: "minecraft:netherite_ingot"
+				type: "item"
+			}]
+			title: "Black Iron for the Worst Roads"
+			x: -1.5d
+			y: -5.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1DD8F3151B9DA703"]
+			description: ["\"Target: 1 &cEnder Dragon&r. Resummoned encounters are acceptable. Confirm termination of the target. Compensation is released on confirmed termination.\""]
+			entity_vis_size: 1.0f
+			id: "7D09C276C91FD344"
+			repeat_cooldown: 7200
+			rewards: [
+				{
+					id: "01E329CF381FA2C6"
+					type: "xp"
+					xp: 500
+				}
+				{
+					command: "/playerstats @s add experience 500"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "101C9823943B294F"
+					silent: true
+					title: "500 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "125E219FD225134A"
+					table_id: 4837476676751910490L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &4Extreme&r | Slay 1 Ender Dragon"
+			tasks: [{
+				entity: "minecraft:ender_dragon"
+				entity_use_tag: false
+				entity_vis_cycle_seconds: 0.0f
+				entity_vis_enabled: true
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_slim_arms: false
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_tag_cycle_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: true
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "345B10225B385335"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Dragon Elimination"
+			x: 5.5d
+			y: -5.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1DD8F3151B9DA703"]
+			description: ["\"Target: 1 Warden. Engagement is not recommended without apex-grade &eequipment&r. Confirm termination of the target. Payment follows confirmed termination.\""]
+			entity_vis_size: 1.0f
+			id: "0304C19049147722"
+			repeat_cooldown: 7200
+			rewards: [
+				{
+					id: "400D9618AC565095"
+					type: "xp"
+					xp: 500
+				}
+				{
+					command: "/playerstats @s add experience 500"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "06B8F982809F23B4"
+					silent: true
+					title: "500 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "72285E14CFEC733B"
+					table_id: 4837476676751910490L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &4Extreme&r | Slay 1 Warden"
+			tasks: [{
+				entity: "minecraft:warden"
+				entity_use_tag: false
+				entity_vis_cycle_seconds: 0.0f
+				entity_vis_enabled: true
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_slim_arms: false
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_tag_cycle_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: true
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "2FEDACBB43CDC930"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Warden Elimination"
+			x: 6.5d
+			y: -5.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["217D0CC9B9778E52"]
+			description: ["\"Piglins sometimes barter blocks of black glass veined with purple light. I do not know why the &6stone&r seems to weep, only that portalwrights and brewers keep finding uses for it. Bring the Guild 32 &6Crying Obsidian&r. Let someone more patient decide whether the purple light is grief, heat, or merely another &3Nether&r joke.\""]
+			entity_vis_size: 1.0f
+			id: "12C7E7727E9ADE34"
+			repeat_cooldown: 7200
+			rewards: [
+				{
+					id: "29E7E7BB141CDD8E"
+					type: "xp"
+					xp: 300
+				}
+				{
+					command: "/playerstats @s add experience 300"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "6C173F2C25E28BD3"
+					silent: true
+					title: "300 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6F25E9DE2FC267FB"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | Gather and ship 32 crying obsidian"
+			tasks: [{
+				consume_items: true
+				count: 32L
+				id: "3FF85D053B6FD581"
+				item: "minecraft:crying_obsidian"
+				title: "32x Crying Obsidian"
+				type: "item"
+			}]
+			title: "Stone That Weeps"
+			x: 0.5d
+			y: -5.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["217D0CC9B9778E52"]
+			description: ["\"&6Eyes of Ender&r can guide you towards a buried &3Stronghold&r. Combine &6Ender Pearls&r with &6Blaze Powder&r and prepare sixty-four for the Guild. But remember what I learned at the portal: these are not the keys to its frame. That requires twelve distinct Eyes and their own rituals.\""]
+			entity_vis_size: 1.0f
+			id: "082AB88B329BFEE9"
+			repeat_cooldown: 7200
+			rewards: [
+				{
+					id: "2C1CB0709996DFBE"
+					type: "xp"
+					xp: 300
+				}
+				{
+					command: "/playerstats @s add experience 300"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "47A8B00629CF1078"
+					silent: true
+					title: "300 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "46CDD5FFB56A8F62"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | Gather and ship 64 Eyes of Ender"
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "3AAB937F3FACD939"
+				item: "minecraft:ender_eye"
+				title: "64x Eyes of Ender"
+				type: "item"
+			}]
+			title: "Eyes for the Crossing"
+			x: -3.5d
+			y: -4.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["217D0CC9B9778E52"]
+			description: ["\"I do not trust any object that promises to argue with death, but I trust an empty hand even less. Evokers carry small idols that can turn one fatal mistake into another chance to run. Recover 8 &eTotems of Undying&r for the Guild's most exposed crews. Do not test one merely to prove that it works.\""]
+			entity_vis_size: 1.0f
+			id: "231FF535F863AD5A"
+			repeat_cooldown: 7200
+			rewards: [
+				{
+					id: "05054BB9DFF71AE3"
+					type: "xp"
+					xp: 300
+				}
+				{
+					command: "/playerstats @s add experience 300"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "48DCDFD7C976A467"
+					silent: true
+					title: "300 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1525D1A0E34FACCF"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | Gather and ship 8 Totems of Undying"
+			tasks: [{
+				consume_items: true
+				count: 8L
+				id: "6296D31439E168B7"
+				item: "minecraft:totem_of_undying"
+				title: "8x Totems of Undying"
+				type: "item"
+			}]
+			title: "Charms Against Death"
+			x: -2.5d
+			y: -4.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["217D0CC9B9778E52"]
+			description: ["\"&6Netherite&r is not only a matter of metal. The old bastions preserve patterns that teach a smith how to marry black &6iron&r to finished gear without ruining both. Secure 4 copies of the &6smithing pattern&r for the Guild forges. Copies are acceptable; the diamonds spent reproducing a good pattern are cheaper than losing the knowledge entirely.\""]
+			entity_vis_size: 1.0f
+			id: "70AB42E905585C73"
+			repeat_cooldown: 7200
+			rewards: [
+				{
+					id: "6C183F123B7B9FF4"
+					type: "xp"
+					xp: 300
+				}
+				{
+					command: "/playerstats @s add experience 300"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "636EC0E717DD9AFE"
+					silent: true
+					title: "300 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "62A8BCAF9E77FB34"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | Gather and ship 4 Netherite Upgrade Smithing Templates"
+			tasks: [{
+				consume_items: true
+				count: 4L
+				id: "4941385EB7576780"
+				item: "minecraft:netherite_upgrade_smithing_template"
+				title: "4x Netherite Upgrade Smithing Templates"
+				type: "item"
+			}]
+			title: "Patterns for Black Iron"
+			x: -1.5d
+			y: -4.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["217D0CC9B9778E52"]
+			description: ["\"At this grade, reforging calls for expensive materials. Recover sixteen pieces of &5Epic Reforging Material&r and keep them separate from common scrap. The Guild is gathering a reserve for equipment that needs more than ordinary improvement.\""]
+			entity_vis_size: 1.0f
+			id: "20C11F89346D4363"
+			repeat_cooldown: 7200
+			rewards: [
+				{
+					id: "118CBC983DAA8B19"
+					type: "xp"
+					xp: 300
+				}
+				{
+					command: "/playerstats @s add experience 300"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "17AE425DC2826BC3"
+					silent: true
+					title: "300 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "386D9434D2522DBB"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | Gather and ship 16 Epic Materials"
+			tasks: [{
+				consume_items: true
+				count: 16L
+				id: "482D0D8353049312"
+				item: "zenith:epic_material"
+				title: "16x Epic Materials"
+				type: "item"
+			}]
+			title: "The Reforger's Finest Stock"
+			x: -0.5d
+			y: -4.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["217D0CC9B9778E52"]
+			description: ["\"&3Nether fortresses&r do not empty themselves. Their black-boned guards return to the bridges and corridors until every expedition becomes another fight through the same ash. Clear 100 Wither Skeletons from those halls. This is not a hunt for one lucky skull; it is the slow work of making a dangerous road slightly less crowded for whoever follows.\""]
+			entity_vis_size: 1.0f
+			id: "650D931E062A04DC"
+			repeat_cooldown: 7200
+			rewards: [
+				{
+					id: "24F599CAF81AEC6F"
+					type: "xp"
+					xp: 300
+				}
+				{
+					command: "/playerstats @s add experience 300"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "3D4B3CB6B985FA60"
+					silent: true
+					title: "300 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "44C5125963A9F6AF"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | Slay 100 Wither Skeletons"
+			tasks: [{
+				entity: "minecraft:wither_skeleton"
+				entity_use_tag: false
+				entity_vis_cycle_seconds: 0.0f
+				entity_vis_enabled: true
+				entity_vis_idle_mode: "USE_GLOBAL"
+				entity_vis_offset_x: 0.0f
+				entity_vis_offset_y: 0.0f
+				entity_vis_rotation: 0.0f
+				entity_vis_silhouette_mode: "NONE"
+				entity_vis_size: 1.0f
+				entity_vis_slim_arms: false
+				entity_vis_spin_mode: "USE_GLOBAL"
+				entity_vis_tag_cycle_mode: "USE_GLOBAL"
+				entity_vis_use_as_quest_icon: true
+				entity_vis_walk_mode: "USE_GLOBAL"
+				id: "57807F1150A0E9DB"
+				title: "Slay 100 Wither Skeletons"
+				type: "kill"
+				value: 100L
+			}]
+			title: "Ashes of the Fortress"
+			x: 0.5d
+			y: -4.5d
+		}
+	]
+	title: "Repeatable Jobs"
+}

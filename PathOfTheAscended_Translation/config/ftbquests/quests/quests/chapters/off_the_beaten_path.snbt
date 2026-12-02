@@ -1,0 +1,4358 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "off_the_beaten_path"
+	group: "1A7DE79858E225C2"
+	hide_quest_until_deps_visible: true
+	icon: "minecraft:map"
+	id: "0995A9399796129A"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5BC51974163631A1"]
+			description: [
+				"\"I started this section because my maps were becoming crowded with places that deserved more than a symbol. A tower can change a route. A village can save a week of hunger. A ruin can hold the answer to a question I had not learned to ask yet."
+				""
+				"The Echoes are scattered everywhere in Indura. Some belong to histories that seem familiar, while others look as though the Unweaving tore them from worlds I could never have known. I stopped trying to make every style agree. I began recording what survived."
+				""
+				"Some of these pages come from my own boots and bruises. The entries beyond the final gate do not. I never reached the End. Those notes are copied from travellers, damaged journals, old maps and stories that repeated often enough to earn a place here. If you go farther than I did, correct me.\""
+				""
+				"&bMore information: Induran Codex - Navigation, page 1.&r"
+				"&bMore information: Induran Codex - Structures and Dangerous Places, page 1.&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:filled_map"
+			id: "1EFC43C7B0565F91"
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "Places worth finding after the road runs out."
+			tasks: [{
+				advancement: "pota:exploration/root"
+				criterion: ""
+				icon: "minecraft:filled_map"
+				id: "7DE9A64791313104"
+				title: "Open Kaelen's exploration notes"
+				type: "advancement"
+			}]
+			title: "Off the Beaten Path"
+			x: 0.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1EFC43C7B0565F91"]
+			description: [
+				"\"I used to think exploration began somewhere distant. It took a few hungry nights to cure me of that. The country close to home is full of camps, villages, shrines and small ruins that can save a traveller before the grand adventures ever begin."
+				""
+				"Learn the nearby ground until you can picture it with your eyes closed. A reliable first page makes every later map easier to trust.\""
+				""
+				"&bMore information: Induran Codex - Navigation, page 1.&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:compass"
+			id: "31D6B04B756AE7A0"
+			rewards: [
+				{
+					id: "4AD263351FF2A808"
+					type: "xp"
+					xp: 5
+				}
+				{
+					command: "/playerstats @s add experience 5"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "4281D132C9732B46"
+					silent: true
+					title: "5 LevelZ Experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Start with the landmarks close enough to learn from."
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "minecraft:compass"
+				id: "7BA3A2C8948D09A2"
+				title: "Start with the landmarks close enough to learn from."
+				type: "advancement"
+			}]
+			title: "Near Horizon"
+			x: -1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["31D6B04B756AE7A0"]
+			description: [
+				"\"For the first few weeks after the beach, smoke could make me run like a starving man. I kept hoping the next fire would belong to someone who remembered more than I did. More than once I found only a bedroll, cold ash and footprints already filling with rain."
+				""
+				"Follow the smoke when you can do so safely, and look for a &2traveller's campsite&r. Mark its position even if nobody is there. Level ground and a sheltered fire can be worth remembering on the journey home.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:campfire"
+			id: "1CFB99D5285D997C"
+			rewards: [
+				{
+					id: "0A4260D681534506"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "24CB1B4AC1850AB0"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5C4214A4120AB34B"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Locate a traveller's campsite"
+			tasks: [{
+				icon: "minecraft:campfire"
+				id: "2106A4A90E985156"
+				structure: "mvs:campsite"
+				title: "Locate a traveller's campsite"
+				type: "structure"
+			}]
+			title: "Smoke Beyond the Trees"
+			x: -2.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["31D6B04B756AE7A0"]
+			description: [
+				"\"The first village should have felt like rescue. Instead I spent a sleepless night listening to people repeat the same chores with the same empty patience. I still mark villages carefully. Food, shelter and company matter, even when the Stasis has made the company difficult to understand."
+				""
+				"Find any &2village&r and record it. Follow the paths beyond the houses too; I have found wells, fields, bridges and roads that never appeared on the maps I bought.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:bell"
+			id: "6F5305C77ED7493F"
+			rewards: [
+				{
+					id: "4B5614AE24ACBA59"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "68F81BBEBA9CBE53"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7162B9BF21FF88B3"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Locate any village"
+			tasks: [{
+				icon: "minecraft:bell"
+				id: "2D3E820742CAADE3"
+				structure: "#pota:villages"
+				title: "Locate any village"
+				type: "structure"
+			}]
+			title: "Where Chimneys Gather"
+			x: -1.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["31D6B04B756AE7A0"]
+			description: [
+				"\"A blizzard once erased my trail so completely that I circled the same ridge until dusk. An igloo appeared through the white at the last possible moment. I remember sitting inside with numb fingers around a torch, promising myself I would stop treating small shelters as unimportant."
+				""
+				"Look for an &2igloo&r among the snowdrifts; its doorway may be easier to recognise than its roof. Take a bearing before leaving. The weather can erase your tracks much sooner than you expect.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:snow_block"
+			id: "294ACC3D019B6339"
+			rewards: [
+				{
+					id: "0F04B7F1AE4BE05A"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "04F46F2547F18983"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "39A30D9D88E58C00"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Locate an igloo"
+			tasks: [{
+				icon: "minecraft:snow_block"
+				id: "45AB0473A87E1AC6"
+				structure: "minecraft:igloo"
+				title: "Locate an igloo"
+				type: "structure"
+			}]
+			title: "The Frozen Vigil"
+			x: -0.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["31D6B04B756AE7A0"]
+			description: [
+				"\"I first reached one of these temples while crossing a desert with half a waterskin left. The sandstone gave me shade, which was enough reason to be grateful. Then I found the patterned floor and learned that old places can be generous and spiteful in the same room."
+				""
+				"Find a &2desert temple&r and record its position. Walk slowly once you are inside. Old builders had a habit of protecting what they buried.\""
+				""
+				"&bMore information: Induran Codex - Structures and Dangerous Places, page 2 (Structure Danger).&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:chiseled_sandstone"
+			id: "30772D05759E6CF9"
+			rewards: [
+				{
+					id: "466DEFD3771C5226"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "5D8ADC2EF0350BC4"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4D45829A877F13EB"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Locate a desert temple"
+			tasks: [{
+				icon: "minecraft:chiseled_sandstone"
+				id: "0DB99DF0D4CB3FF7"
+				structure: "#betterdeserttemples:better_desert_temples"
+				title: "Locate a desert temple"
+				type: "structure"
+			}]
+			title: "The Gilded Grave"
+			x: -2.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["31D6B04B756AE7A0"]
+			description: [
+				"\"The jungle had swallowed most of the temple I found. Roots had split the outer stone, yet the mechanisms inside still clicked when I brushed the wrong block. The Unweaving has broken whole histories apart, but some little pieces of craft remain stubbornly alive."
+				""
+				"Find a &2jungle temple&r. Watch the walls, floors and corners before pulling anything that looks deliberate.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:mossy_cobblestone"
+			id: "3F302EA955151200"
+			rewards: [
+				{
+					id: "626187CA9F0068DC"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "006A74E9DE00CC44"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1D0ECB0A949E31B6"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Locate a jungle temple"
+			tasks: [{
+				icon: "minecraft:mossy_cobblestone"
+				id: "411CE31966924B90"
+				structure: "#betterjungletemples:better_jungle_temples"
+				title: "Locate a jungle temple"
+				type: "structure"
+			}]
+			title: "The Overgrown Engine"
+			x: -1.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["31D6B04B756AE7A0"]
+			description: [
+				"\"I spent one wet evening watching a swamp hut from beneath a mangrove root, trying to decide whether the smoke meant warmth or trouble. By morning I had decided that curiosity is easier to indulge when you have already planned how to leave."
+				""
+				"Find a &2witch hut&r and mark the surrounding marsh. Swamps are difficult to cross quickly, so choose your way in before curiosity carries you too far.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:cauldron"
+			id: "64F769AD4A1AC7B8"
+			rewards: [
+				{
+					id: "038F8C0706DB76A2"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "73A45CD1A38C2CF8"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "687784889273CB72"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Locate a witch hut"
+			tasks: [{
+				icon: "minecraft:cauldron"
+				id: "720503EC379BC997"
+				structure: "betterwitchhuts:witch_hut"
+				title: "Locate a witch hut"
+				type: "structure"
+			}]
+			title: "The Ghost of the Glade"
+			x: -0.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["31D6B04B756AE7A0"]
+			description: [
+				"\"I came upon my first circle after sunset. There were no footprints around it and no sensible reason for the stones to sit as neatly as they did. I made camp well outside the ring and slept badly anyway."
+				""
+				"Find a &2witch circle&r and record where it stands. Looking costs nothing. Touching things can wait.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:red_mushroom"
+			id: "20A73BEC3B75C35C"
+			rewards: [
+				{
+					id: "5C1497C4E7F41F51"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "41A3168BD0D9C95A"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "420FAAD0EB1800B9"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Locate a witch circle"
+			tasks: [{
+				icon: "minecraft:red_mushroom"
+				id: "4451056B998DF850"
+				structure: "betterwitchhuts:witch_circle"
+				title: "Locate a witch circle"
+				type: "structure"
+			}]
+			title: "A Circle Best Left Quiet"
+			x: -2.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["31D6B04B756AE7A0"]
+			description: [
+				"\"Some of the standing stones feel older than the roads around them. I once met a farmer who had ploughed the same field for years and still could not tell me who raised the stones at its edge. He did know never to move them. That was enough advice for me."
+				""
+				"Find the old &2stone circle&r and mark it as a landmark. Paths sometimes bend around such stones even after everyone has forgotten why. Leave room in your notes for whatever history you uncover later.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:chiseled_stone_bricks"
+			id: "7D1CE128879106D7"
+			rewards: [
+				{
+					id: "429A8BD3ADAC5C57"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "245B862144B564CE"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "73177BAA8EF1EAD1"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Locate the stone circle"
+			tasks: [{
+				icon: "minecraft:chiseled_stone_bricks"
+				id: "43C63819D6D3A83B"
+				structure: "jvs:stonehenge"
+				title: "Locate the stone circle"
+				type: "structure"
+			}]
+			title: "Stones Before Names"
+			x: -1.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["31D6B04B756AE7A0"]
+			description: [
+				"\"Rain drove me into a ruined castle whose gates still hung open. There were cups on one table, a collapsed banner in the hall, and no sign that anyone had packed before leaving. I slept in the gatehouse with my boots on."
+				""
+				"Find the &2lost castle&r. Walk its outside first and note the gates, towers and broken approaches before you enter.\""
+				""
+				"&bMore information: Induran Codex - Structures and Dangerous Places, page 2 (Structure Danger).&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:iron_bars"
+			id: "3DCC497AC62B45AA"
+			rewards: [
+				{
+					id: "7A715C07BD837084"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "4195A8E08FE4F4CC"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1B9D24B9EC0BB847"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Locate the lost castle"
+			tasks: [{
+				icon: "minecraft:iron_bars"
+				id: "41EBC997E92296F1"
+				structure: "tlc:lost_castle"
+				title: "Locate the lost castle"
+				type: "structure"
+			}]
+			title: "The Castle Nobody Claimed"
+			x: -0.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["31D6B04B756AE7A0"]
+			description: [
+				"\"Once I started comparing my maps with those bought from cartographers, I noticed the same strange landmarks appearing in different hands. Towers, floating islands, cathedrals and ruins survived every disagreement about roads. Large things are difficult for a mapmaker to lie about."
+				""
+				"Look for one of the great &2Voyager landmarks&r and add it to your chart. Give it a name you will recognise when the way home is less familiar than you hoped.\""
+				""
+				"&bMore information: Induran Codex - Navigation, page 1.&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:cartography_table"
+			id: "51EE8F285F4B2AA9"
+			rewards: [
+				{
+					id: "7134FB35DAC8D37E"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "75F820411A90B3F4"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "43576F07E74E5C55"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Locate a major Voyager landmark"
+			tasks: [{
+				icon: "minecraft:cartography_table"
+				id: "50DB4C8E9C8C2333"
+				structure: "#pota:mvs_major_landmarks"
+				title: "Locate a major Voyager landmark"
+				type: "structure"
+			}]
+			title: "The Voyager's Mark"
+			x: -2.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["31D6B04B756AE7A0"]
+			description: [
+				"\"I learned to value tall landmarks after losing three days to a featureless stretch of woodland. When I finally climbed above the canopy and saw a distant tower, it gave the whole country a shape again. Height can be as useful as a compass."
+				""
+				"Find one of the major &2Soaring landmarks&r. Check it from more than one direction; a good landmark should help you recognise the country around it as well as the structure itself.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:spyglass"
+			id: "6560F25E7E3B9DCD"
+			rewards: [
+				{
+					id: "1EB8734A7EFC9AAD"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "0E94031F4ECDCFE7"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "132DB275EC3BEE8B"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Locate a major Soaring landmark"
+			tasks: [{
+				icon: "minecraft:spyglass"
+				id: "24B75AD255DCAE3F"
+				structure: "#pota:mss_major_landmarks"
+				title: "Locate a major Soaring landmark"
+				type: "structure"
+			}]
+			title: "Built Against the Sky"
+			x: -0.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["1EFC43C7B0565F91"]
+			description: [
+				"\"Ruins became my favourite kind of question. Towers tell you where someone wanted to see. Walls tell you what they wanted kept out. Crypts and palaces tell you what they thought was worth preserving. The Echoes rarely explain themselves, but stone remembers habits."
+				""
+				"Walk the outside before the inside. I have regretted ignoring that rule often enough to write it twice.\""
+				""
+				"&bMore information: Induran Codex - Structures and Dangerous Places, page 2 (Structure Danger).&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:cracked_stone_bricks"
+			id: "6A3A3542B0C9D67C"
+			rewards: [
+				{
+					id: "1D04B8F56F71E8C2"
+					type: "xp"
+					xp: 5
+				}
+				{
+					command: "/playerstats @s add experience 5"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "70FE6C922458B47B"
+					silent: true
+					title: "5 LevelZ Experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Follow stonework that has outlived the people who raised it."
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "minecraft:cracked_stone_bricks"
+				id: "61B3770AD29FC926"
+				title: "Follow stonework that has outlived the people who raised it."
+				type: "advancement"
+			}]
+			title: "Ruins and Towers"
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6A3A3542B0C9D67C"]
+			description: [
+				"\"I remember my first Battle Tower too well. I marked it in red ink and went home to the farm because the thing on the summit made every weapon I carried feel childish. I returned much later with better armour, better arrows, and enough pride to nearly get myself killed anyway."
+				""
+				"Find a &2surface Battle Tower&r and mark the ground around its base. You only need to locate it for these notes. What waits inside is another decision.\""
+				""
+				"&bMore information: Induran Codex - Structures and Dangerous Places, page 2 (Structure Danger).&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:cobblestone"
+			id: "4E1A283D1AD7F09A"
+			rewards: [
+				{
+					id: "49D45F34F347449E"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "2B94027060B987B7"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4AD280212E87097C"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Locate a surface Battle Tower"
+			tasks: [{
+				icon: "minecraft:cobblestone"
+				id: "296F4CEDEF5CC734"
+				structure: "#pota:battletowers_surface"
+				title: "Locate a surface Battle Tower"
+				type: "structure"
+			}]
+			title: "The Spire of Strife"
+			x: 1.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6A3A3542B0C9D67C"]
+			description: [
+				"\"The first buried tower caught me by accident. I broke through a cave wall expecting another pocket of stone and found worked masonry dropping away beneath my feet. I tied a spare torch to the entrance before taking another step. That little scrap of light saved me hours on the way back."
+				""
+				"Find an &2underground Battle Tower&r. Mark the entrance you used. A buried landmark is only useful if you can reach it twice.\""
+				""
+				"&bMore information: Induran Codex - Structures and Dangerous Places, page 2 (Structure Danger).&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:deepslate_bricks"
+			id: "445B57CC95987BA6"
+			rewards: [
+				{
+					id: "30C0E1D05B4B734A"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "5F9378B4156A2CDB"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "66DAE06E021A8B92"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Locate an underground Battle Tower"
+			tasks: [{
+				icon: "minecraft:deepslate_bricks"
+				id: "00DD38FF5CAD81B6"
+				structure: "#pota:battletowers_underground"
+				title: "Locate an underground Battle Tower"
+				type: "structure"
+			}]
+			title: "The Buried Spire"
+			x: 2.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6A3A3542B0C9D67C"]
+			description: [
+				"\"Castle ruins make me think of the Echoes more than almost anything else. I have found walls built in styles that should never have shared the same world. The Unweaving gathered them here without asking whether their histories agreed."
+				""
+				"Castle ruins are good teachers. Broken walls show where gates once stood, fallen roofs expose room layouts, and old paths remain visible after the people are gone."
+				""
+				"Find a &2castle ruin&r and walk the perimeter. Sketching the outline first makes the interior much easier to understand.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:stone_brick_wall"
+			id: "6BA7EE6FD43B41C9"
+			rewards: [
+				{
+					id: "2B0E296E82292242"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "24209EDE0BA8E821"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "72C74A2427DDB8AD"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Locate a ruined castle"
+			tasks: [{
+				icon: "minecraft:stone_brick_wall"
+				id: "23AE473D73475AF5"
+				structure: "mss:castle_ruin"
+				title: "Locate a ruined castle"
+				type: "structure"
+			}]
+			title: "Walls Without a Kingdom"
+			x: 3.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6A3A3542B0C9D67C"]
+			description: [
+				"\"I climbed one tower at dawn and stayed at the top until the sun was well up. From there I found a river, two roads and the roof of a village I had missed entirely from below. The climb paid for itself before I ever opened a chest."
+				""
+				"Find the &2large tower&r and mark it. If the climb is safe, look outward before looking for anything inside.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:ladder"
+			id: "621F12C3CDF50E42"
+			rewards: [
+				{
+					id: "44D07CA378509626"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "25FECC74178639D5"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2B1A7263A0BBFF98"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Locate a great tower"
+			tasks: [{
+				icon: "minecraft:ladder"
+				id: "2F539A6E59539166"
+				structure: "mss:large_tower"
+				title: "Locate a great tower"
+				type: "structure"
+			}]
+			title: "The Long Watch"
+			x: 1.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["6A3A3542B0C9D67C"]
+			description: [
+				"\"An empty arena is worse than a crowded one. Crowds explain themselves. Empty seats leave you imagining what filled them. I once found claw marks in the floor of one and decided I did not need an answer badly enough to camp there."
+				""
+				"Find the old &2arena&r and record its approaches. A place built to admit crowds may have more entrances than you expect, so look around its outer walls before going in.\""
+				""
+				"&bMore information: Induran Codex - Structures and Dangerous Places, page 2 (Structure Danger).&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:target"
+			id: "2745E6BAA3E8ED7B"
+			rewards: [
+				{
+					id: "4B21B959C12D8435"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "3C5E880ADDAB50B7"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7B31D6CDA53340AC"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Locate the old arena"
+			tasks: [{
+				icon: "minecraft:target"
+				id: "778D3F184E73EA80"
+				structure: "mss:arena"
+				title: "Locate the old arena"
+				type: "structure"
+			}]
+			title: "The Empty Arena"
+			x: 1.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["6A3A3542B0C9D67C"]
+			description: [
+				"\"One of the old crypts gave me the blue mace and sapphire that changed the way I thought about enchanted gear. I had gone in expecting bones and dust. I came out carrying something that hummed in my hand like it remembered being made."
+				""
+				"I dislike crypts for practical reasons. The air is poor, the passages are narrow, and every builder seems to assume the dead deserve more privacy than the living."
+				""
+				"Find the &2ancient crypt&r and mark the entrance. If you go farther, keep a simple route back to daylight.\""
+				""
+				"&bMore information: Induran Codex - Structures and Dangerous Places, page 2 (Structure Danger).&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:skeleton_skull"
+			id: "6B5051130E7B5ECF"
+			rewards: [
+				{
+					id: "79BE58A1D6300F72"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "2F9FB6EA46DAD7B2"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "59495167145C7069"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Locate an ancient crypt"
+			tasks: [{
+				icon: "minecraft:skeleton_skull"
+				id: "60AA508C7C880D5F"
+				structure: "philipsruins:ancient_crypt"
+				title: "Locate an ancient crypt"
+				type: "structure"
+			}]
+			title: "Crypt of the First Age"
+			x: 2.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["6A3A3542B0C9D67C"]
+			description: [
+				"\"Some ruins stop me because I recognise them. The rare ones stop me because I do not. When the stonework, measurements or symbols refuse to match anything nearby, I copy them carefully. A strange detail may be the only clue to which lost world an Echo came from."
+				""
+				"Find one of these &2rare ruins&r. Record what makes it stand out. The unusual details are usually the reason the place is worth remembering.\""
+				""
+				"&bMore information: Induran Codex - Structures and Dangerous Places, page 2 (Structure Danger).&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:lodestone"
+			id: "1B0B6299E263571D"
+			rewards: [
+				{
+					id: "181689625A6DA302"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "3591D5AF06BAEEBF"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1F248249851ED9A6"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Locate a rare ruin"
+			tasks: [{
+				icon: "minecraft:lodestone"
+				id: "74352CE661AF905B"
+				structure: "philipsruins:rare_ruin"
+				title: "Locate a rare ruin"
+				type: "structure"
+			}]
+			title: "The Rare Ruin"
+			x: 2.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["6A3A3542B0C9D67C"]
+			description: [
+				"\"I laughed when I first saw pumpkins growing through a ruin. After weeks of grim stone and bad weather, the sight felt almost cheerful. I carried two home; one became soup and the other sat beside the door until I finally found a use for it."
+				""
+				"Find the &2pumpkin ruins&r. Look for the bright growth among the old stone and mark the surrounding ground. A strange landmark is still a good landmark.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:carved_pumpkin"
+			id: "0FB0ACDC45329FF2"
+			rewards: [
+				{
+					id: "0A8C0AAC07A365C1"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "2DCC4D0B1D48B923"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "615B7E2CE72EB1BB"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Locate the pumpkin ruins"
+			tasks: [{
+				icon: "minecraft:carved_pumpkin"
+				id: "25467E0EC223EEBB"
+				structure: "philipsruins:pumpkin_ruins"
+				title: "Locate the pumpkin ruins"
+				type: "structure"
+			}]
+			title: "Harvest of Stone"
+			x: 3.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["6A3A3542B0C9D67C"]
+			description: [
+				"\"Two towers once guided me through a storm when rain had hidden every familiar ridge. I kept one silhouette on my left until the second appeared through the mist. That crude line between them brought me back to known ground."
+				""
+				"Find the &2ancient towers&r and mark them from the direction you approached. Twin landmarks are much more useful when you remember how they line up.\""
+				""
+				"&bMore information: Induran Codex - Structures and Dangerous Places, page 2 (Structure Danger).&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:stone_bricks"
+			id: "0A3D2DB8FCA21FDB"
+			rewards: [
+				{
+					id: "67A95E210E816C30"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "12A10D6E59F4386A"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2F2F95F97E7733EB"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Locate the ancient towers"
+			tasks: [{
+				icon: "minecraft:stone_bricks"
+				id: "7E87C240B9113A54"
+				structure: "philipsruins:ancient_towers"
+				title: "Locate the ancient towers"
+				type: "structure"
+			}]
+			title: "The Ancient Towers"
+			x: 3.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["6A3A3542B0C9D67C"]
+			description: [
+				"\"I mistook a ruined beacon for an active one from half a valley away. Disappointment lasted about a minute. The broken frame was still visible from three different ridges, which made it more useful to me than many intact buildings. Find the &2ruined beacon&r. Record the nearby roads and high ground as well.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:beacon"
+			id: "061927DC7124578B"
+			rewards: [
+				{
+					id: "1A311F4ED4D35DF3"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "6D683C30F64D598F"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "05B47BEE209ACCEF"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Locate a ruined beacon"
+			tasks: [{
+				icon: "minecraft:beacon"
+				id: "07F5500F3C08A9D3"
+				structure: "mvs:ruined_beacon"
+				title: "Locate a ruined beacon"
+				type: "structure"
+			}]
+			title: "The Fallen Beacon"
+			x: 3.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["6A3A3542B0C9D67C"]
+			description: [
+				"\"I spent a night in the courtyard of an ancient palace because the outer walls kept the wind down. The place was grand enough to make my little farm feel ridiculous. By morning I missed my crooked fence, my stove and the sound of the river more than ever."
+				""
+				"Find an &2ancient palace&r and walk its outer grounds. Large ruins are easier to read when you begin with the whole footprint.\""
+				""
+				"&bMore information: Induran Codex - Structures and Dangerous Places, page 2 (Structure Danger).&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:gold_block"
+			id: "796F9FC96A9DE268"
+			rewards: [
+				{
+					id: "35DCEC0757B52C2E"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "7314488AE5B05B01"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "10A87F647AE4900F"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Locate an ancient palace"
+			tasks: [{
+				icon: "minecraft:gold_block"
+				id: "0F56F9D76B9D288C"
+				structure: "#pota:adorabuild_ancient_palaces"
+				title: "Locate an ancient palace"
+				type: "structure"
+			}]
+			title: "Palaces in the Dust"
+			x: 1.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["7BA1618F2058F8F8"]
+			description: [
+				"\"A travelling camp once took me in during a week when I was soaked through and living mostly on dried roots. Nobody asked for a grand story. They gave me a bowl of stew and a place by the fire. I have marked camps with a kinder hand ever since."
+				""
+				"Find a &2nomad camp or travelling site&r. Watch for sheltered ground, water and grazing land; a settlement need not have permanent walls to be a useful stop.\""
+				""
+				"&bMore information: Induran Codex - Navigation, page 1.&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:lead"
+			id: "1A0C80210523EB21"
+			rewards: [
+				{
+					id: "3AA7BA2F7F7D4D09"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "03512A599283225C"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "528E7D685FF92031"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Locate a nomad settlement"
+			tasks: [{
+				icon: "minecraft:lead"
+				id: "51B124B2B2AB5AF3"
+				structure: "#pota:jvsnomad_sites"
+				title: "Locate a nomad settlement"
+				type: "structure"
+			}]
+			title: "The Nomad Road"
+			x: -4.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7BA1618F2058F8F8"]
+			description: [
+				"\"I found a desert market before I found the road to it. Traders arrived from three directions, so I sat with a cup of bitter tea and watched where they came from. By sunset I had mapped more country than I had in the previous two days. Find the &2desert market&r and mark the tracks that lead away from it.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:emerald"
+			id: "4E7F8365F229C27C"
+			rewards: [
+				{
+					id: "514AD56FE736B20C"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "75A6AC58626C2957"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1405BFE81307FC93"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Locate the desert market"
+			tasks: [{
+				icon: "minecraft:emerald"
+				id: "640D3F8B4CB326ED"
+				structure: "jvs:desert_market"
+				title: "Locate the desert market"
+				type: "structure"
+			}]
+			title: "Market at the Edge"
+			x: -5.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7BA1618F2058F8F8"]
+			description: [
+				"\"At one dojo I found practice cuts worn into a row of posts. I tried to copy the stance from the marks and nearly put myself on the ground. Whoever trained there understood balance better than I did. I left the posts intact and my pride slightly damaged. Find the &2samurai dojo&r and add it to your map.\""
+			]
+			entity_vis_size: 1.0f
+			icon: {
+				Count: 1
+				id: "minecraft:iron_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "70DA8DB0A20EA18C"
+			rewards: [
+				{
+					id: "79978BDBB6B9E0F2"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "4BEC1514302E77C6"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0040B1AD245E94A5"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Locate the samurai dojo"
+			tasks: [{
+				icon: {
+					Count: 1
+					id: "minecraft:iron_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "4345E1868A355939"
+				structure: "jvs:samourai_dojo"
+				title: "Locate the samurai dojo"
+				type: "structure"
+			}]
+			title: "The Eastern Gate"
+			x: -6.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7BA1618F2058F8F8"]
+			description: [
+				"\"The homes scattered across Indura rarely agree on how a home should look. Some have steep roofs, some hide courtyards behind heavy walls, and some seem pulled from places I cannot remember. I started sketching them because the differences made the Tangled Knot feel visible."
+				""
+				"Find one of the &2medieval buildings&r and note its roofline, stonework and layout. You may recognise the same hand in another settlement miles away.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:oak_door"
+			id: "280C58DD3A5A9C84"
+			rewards: [
+				{
+					id: "515706D3577472B1"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "41A7B47243ABFFA1"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0D76CD67DF20A541"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Locate a medieval settlement"
+			tasks: [{
+				icon: "minecraft:oak_door"
+				id: "3EAD637CDBB7A69E"
+				structure: "#pota:medieval_overworld"
+				title: "Locate a medieval settlement"
+				type: "structure"
+			}]
+			title: "Houses of Another Hand"
+			x: -6.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["7BA1618F2058F8F8"]
+			description: [
+				"\"A cook once let me sleep beside his stove after I arrived soaked through and shivering. The room smelled of onions, smoke and bread. I had spent so long eating whatever kept me alive that a proper meal felt almost indecent. I still look twice at any roof with a working chimney."
+				""
+				"Find one of the &2cook sites&r and mark it among the settled places on your map.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:smoker"
+			id: "1D61D23D161AFF8A"
+			rewards: [
+				{
+					id: "14ED3FC721B8E569"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "6F2333967DBF4FD4"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "633FC690DA06A1A4"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Locate a cook's settlement"
+			tasks: [{
+				icon: "minecraft:smoker"
+				id: "26FE7F91C9F87365"
+				structure: "#pota:farmers_cook_sites"
+				title: "Locate a cook's settlement"
+				type: "structure"
+			}]
+			title: "A Cook's Roof"
+			x: -5.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["7BA1618F2058F8F8"]
+			description: [
+				"\"Paladin shrines have a habit of standing where the road can see them. I have rested beneath their eaves more than once. I do not share every oath carved into those stones, but I respect anyone who leaves a lamp burning for the next traveller."
+				""
+				"Find one of the &2paladin sites&r and note which road leads there. Even when you have no reason to enter, the path may be useful.\""
+				""
+				"&bMore information: Induran Codex - Structures and Dangerous Places, page 2 (Structure Danger).&r"
+			]
+			entity_vis_size: 1.0f
+			icon: {
+				Count: 1
+				id: "paladins:paladin_armor_head"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "2B9DACD6E6CB74BF"
+			rewards: [
+				{
+					id: "440015E6DBA46F0D"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "0304B737CE514255"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5EF5D6824C7564B8"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Locate a paladin site"
+			tasks: [{
+				icon: {
+					Count: 1
+					id: "paladins:paladin_armor_head"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "68FCC584AC6847E1"
+				structure: "#pota:lne_paladin_sites"
+				title: "Locate a paladin site"
+				type: "structure"
+			}]
+			title: "Shrines of the Oathbound"
+			x: -4.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["7BA1618F2058F8F8"]
+			description: [
+				"\"Rogue hideouts taught me to distrust paths that end too neatly. One trail vanished against a rock face until I noticed the moss had been rubbed away at shoulder height. The door behind it was better hidden than my camp had ever been."
+				""
+				"Find one of the &2rogue sites&r and mark it accurately. A hidden place loses much of its advantage once you know the route.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:tripwire_hook"
+			id: "5A5D61ACF114371B"
+			rewards: [
+				{
+					id: "6A97020B9FCF8DF8"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "6EEF1F3EB054A191"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "17512229B87D2D04"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Locate a rogue hideout or cache"
+			tasks: [{
+				icon: "minecraft:tripwire_hook"
+				id: "3AD6E14B6FA8541C"
+				structure: "#pota:lne_rogue_sites"
+				title: "Locate a rogue hideout or cache"
+				type: "structure"
+			}]
+			title: "Signs of the Hidden Blade"
+			x: -4.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7BA1618F2058F8F8"]
+			description: [
+				"\"Rangers choose good ground. I once borrowed the view from an empty watch post and spotted smoke from my own camp much farther away than I expected. It was a useful reminder that anyone on the high ground had probably seen me first. Find one of the &2ranger or archer sites&r and study its lines of sight before approaching.\""
+			]
+			entity_vis_size: 1.0f
+			icon: {
+				Count: 1
+				id: "minecraft:bow"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "4DFFAE1CE4C3BC12"
+			rewards: [
+				{
+					id: "27E6A632D6772E82"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "4B719E0991DE81CD"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0E0C33477C8DFC6D"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Locate an archer or ranger site"
+			tasks: [{
+				icon: {
+					Count: 1
+					id: "minecraft:bow"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "0817546606997AA0"
+				structure: "#pota:lne_archer_sites"
+				title: "Locate an archer or ranger site"
+				type: "structure"
+			}]
+			title: "Banners of the Rangers"
+			x: -5.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7BA1618F2058F8F8"]
+			description: [
+				"\"The first wizard tower I approached made the hair on my arms rise before I could see the doorway. The air carried that same pressure I have come to associate with Resonance. I learned to identify some schools by colour and stonework long before I understood their spells."
+				""
+				"Find one of the &2wizard towers&r and mark which school or style it belongs to.\""
+				""
+				"&bMore information: Induran Codex - Structures and Dangerous Places, page 2 (Structure Danger).&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:blaze_rod"
+			id: "6184FFD18B6F25C9"
+			rewards: [
+				{
+					id: "3F0721AF75F7D4F7"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "063A67229902E200"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "39EA7816EB965E7E"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Locate a wizard tower"
+			tasks: [{
+				icon: "minecraft:blaze_rod"
+				id: "5B6A852CEFE1824E"
+				structure: "#pota:lne_wizard_towers"
+				title: "Locate a wizard tower"
+				type: "structure"
+			}]
+			title: "Towers of the Six Winds"
+			x: -6.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7BA1618F2058F8F8"]
+			description: [
+				"\"The elemental monoliths feel like punctuation marks in the landscape. I have stood beside one humming with heat and another cold enough to silver the grass with frost. Find one of the &2elemental monoliths&r and record the element it bears. Even from a distance, they make useful markers.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:amethyst_shard"
+			id: "51EE0F2C6A840FCA"
+			rewards: [
+				{
+					id: "0867095DE536A22D"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "1862B6492FAD7480"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1F330D9EA311BAB0"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Locate an elemental monolith"
+			tasks: [{
+				icon: "minecraft:amethyst_shard"
+				id: "215AEEFF0AE3969F"
+				structure: "#pota:lne_elemental_monoliths"
+				title: "Locate an elemental monolith"
+				type: "structure"
+			}]
+			title: "The Elemental Stones"
+			x: -5.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["1EFC43C7B0565F91"]
+			description: [
+				"\"Whenever I felt lost, I started looking for signs that somebody else had needed the same road. Camps, markets, shrines and settlements form a second map beneath the one drawn on parchment. People choose good water and easy crossings for reasons worth learning."
+				""
+				"Watch how a place connects to the land around it. The road leaving a settlement can be more useful than anything stored inside.\""
+				""
+				"&bMore information: Induran Codex - Navigation, page 1.&r"
+			]
+			entity_vis_size: 1.0f
+			icon: {
+				Count: 1
+				id: "minecraft:leather_boots"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "7BA1618F2058F8F8"
+			rewards: [
+				{
+					id: "5CC4DF0AF6A9E089"
+					type: "xp"
+					xp: 5
+				}
+				{
+					command: "/playerstats @s add experience 5"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "2F079AEFE906AF54"
+					silent: true
+					title: "5 LevelZ Experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Find the places where travellers stop long enough to leave a mark."
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: {
+					Count: 1
+					id: "minecraft:leather_boots"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "48320F15E2D9ECE7"
+				title: "Find the places where travellers stop long enough to leave a mark."
+				type: "advancement"
+			}]
+			title: "Roads and Settlements"
+			x: -5.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3DADA831F79BF670"]
+			description: [
+				"\"I spent half a day belly-down in wet grass watching a pillager outpost before I dared move closer. Their patrols followed the road more faithfully than most merchants. Knowing that pattern was worth the mud in my coat. Find a &2Pillager Outpost&r and mark it from a safe distance.\""
+			]
+			entity_vis_size: 1.0f
+			icon: {
+				Count: 1
+				id: "minecraft:crossbow"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "7B5AAB9F3E516361"
+			rewards: [
+				{
+					id: "4C2D90390644F8A5"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "7FA219ACCCC06442"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7D82C677477F2F95"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Locate a Pillager Outpost"
+			tasks: [{
+				icon: {
+					Count: 1
+					id: "minecraft:crossbow"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "068738750BD94A38"
+				structure: "minecraft:pillager_outpost"
+				title: "Locate a Pillager Outpost"
+				type: "structure"
+			}]
+			title: "The High Watch"
+			x: 5.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3DADA831F79BF670"]
+			description: [
+				"\"The first mansion I saw seemed to grow as I walked around it. Every corner revealed another wing hidden by dark oak. I gave up trying to count the windows and concentrated on remembering which side of the forest held my horse."
+				""
+				"Find a &2Woodland Mansion&r. Map the outside first; the forest makes it easy to lose your sense of direction around something that large.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:dark_oak_log"
+			id: "65DE19D41989C595"
+			rewards: [
+				{
+					id: "0159DAA5BB19C3F5"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "06F832CF81971E36"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "77948CC668A9A9FD"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Locate a Woodland Mansion"
+			tasks: [{
+				icon: "minecraft:dark_oak_log"
+				id: "43EC0DE4F17A0220"
+				structure: "minecraft:mansion"
+				title: "Locate a Woodland Mansion"
+				type: "structure"
+			}]
+			title: "The House Behind the Trees"
+			x: 5.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["3DADA831F79BF670"]
+			description: [
+				"\"Arenas built by illagers have a theatrical cruelty to them. I found one littered with broken bolts and emerald chips, as though somebody had turned violence into a wager. I stayed in the stands and kept my hands away from anything that looked like an invitation."
+				""
+				"Locate the &2Illager Arena&r and record it. You need not enter the contest to put the place on your map.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:emerald_block"
+			id: "6889DA6557557DB9"
+			rewards: [
+				{
+					id: "6AF2B676C14583EF"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "721501761A30B5E6"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2FD8718E9F279D05"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Locate the Illager Arena"
+			tasks: [{
+				icon: "minecraft:emerald_block"
+				id: "5D10DC33283E93F2"
+				structure: "illager_arena:illager_arena"
+				title: "Locate the Illager Arena"
+				type: "structure"
+			}]
+			title: "The Gauntlet of Greed"
+			x: 5.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["3DADA831F79BF670"]
+			description: [
+				"\"An illusioner's shack nearly fooled me because it looked so ordinary. A small fire, a rough roof, enough signs of habitation to lower my guard. Then I noticed the tracks around it doubled back on themselves in ways that made no sense."
+				""
+				"Find an &2illusioner shack&r and mark it. Pay attention to the surroundings as much as the building.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:tinted_glass"
+			id: "2788D696A128F276"
+			rewards: [
+				{
+					id: "1CE49BA30E5DF97F"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "6108B9388A758652"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "04C54BF0A4B00993"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Locate an Illusioner Shack"
+			tasks: [{
+				icon: "minecraft:tinted_glass"
+				id: "575097EB29EB5215"
+				structure: "friendsandfoes:illusioner_shack"
+				title: "Locate an Illusioner Shack"
+				type: "structure"
+			}]
+			title: "The False Hearth"
+			x: 5.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["3DADA831F79BF670"]
+			description: [
+				"\"I crossed an illusioner training ground after the occupants had gone. Straw targets stood at impossible angles and painted markers seemed designed to pull the eye away from the real path. Even empty, the place was trying to teach the wrong lesson. Find the &2illusioner training grounds&r and add them to your map.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:armor_stand"
+			id: "3EF4DD2D8C48F824"
+			rewards: [
+				{
+					id: "76A14235AB66FFB2"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "6A56F951C6602DF0"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "61F8D483BED1231B"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Locate the Illusioner Training Grounds"
+			tasks: [{
+				icon: "minecraft:armor_stand"
+				id: "4A28757AE6173562"
+				structure: "friendsandfoes:illusioner_training_grounds"
+				title: "Locate the Illusioner Training Grounds"
+				type: "structure"
+			}]
+			title: "Lessons in Deceit"
+			x: 6.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["3DADA831F79BF670"]
+			description: [
+				"\"I found an iceologer cabin during weather so bright with snow that distance disappeared. Frost had grown across the windows from the inside. I marked the place from a ridge and did not linger close enough to learn why. Find an &2iceologer cabin&r and take a bearing from a visible landmark before moving on.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:packed_ice"
+			id: "79828F0FA467DF14"
+			rewards: [
+				{
+					id: "3EC6AF28604A545F"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "7C6B165DDA3F14C4"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "36F345ADD6A27F79"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Locate an Iceologer Cabin"
+			tasks: [{
+				icon: "minecraft:packed_ice"
+				id: "0BECC7D6A3C4F00E"
+				structure: "friendsandfoes:iceologer_cabin"
+				title: "Locate an Iceologer Cabin"
+				type: "structure"
+			}]
+			title: "A Cabin in White"
+			x: 6.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["3DADA831F79BF670"]
+			description: [
+				"\"The citadel changed my route before I was anywhere near its walls. Roads bent away from it, farms thinned out, and every traveller I met suddenly had advice about where not to camp. A fortress can cast a shadow farther than its towers."
+				""
+				"Find the &2illager citadel&r and mark its approaches. A place that large deserves more than a dot on the page.\""
+				""
+				"&bMore information: Induran Codex - Structures and Dangerous Places, page 2 (Structure Danger).&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:gray_banner"
+			id: "543FC8D4E11A455B"
+			rewards: [
+				{
+					id: "2D2687DB62DAD705"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "1800C5E68FC23715"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1F4C059EC5AEB566"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Locate the Illager Citadel"
+			tasks: [{
+				icon: "minecraft:gray_banner"
+				id: "73EB61D0809A02C4"
+				structure: "friendsandfoes:citadel"
+				title: "Locate the Illager Citadel"
+				type: "structure"
+			}]
+			title: "Citadel of Grey"
+			x: 6.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["3DADA831F79BF670"]
+			description: [
+				"\"Small illager camps worry me more than large forts. A fort announces itself. A few dark tents can vanish into ordinary country until you are close enough to smell the cookfire. I learned that lesson with an arrow through my sleeve."
+				""
+				"Find one of the &2illager camps&r and record where it sits in relation to nearby roads.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:black_banner"
+			id: "365B8B0916059235"
+			rewards: [
+				{
+					id: "2B421979C94AF327"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "5D7845C03CD25B95"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "438569CDFDBE00D7"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Locate an illager camp"
+			tasks: [{
+				icon: "minecraft:black_banner"
+				id: "663B93CE046FD3FF"
+				structure: "#pota:illager_camps"
+				title: "Locate an illager camp"
+				type: "structure"
+			}]
+			title: "Banners in the Grass"
+			x: 6.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3DADA831F79BF670"]
+			description: [
+				"\"After marking enough illager towers, I started recognising them by silhouette. Some watch roads, others rough country, and a few seem built simply for the advantage of height. The shapes differ, but their purpose rarely does."
+				""
+				"Find one of the &2illager towers&r and note which kind you found. Keep far enough back to see its approaches before deciding whether to go nearer.\""
+				""
+				"&bMore information: Induran Codex - Structures and Dangerous Places, page 2 (Structure Danger).&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:arrow"
+			id: "551D2D718A4949BF"
+			rewards: [
+				{
+					id: "37783307F0134410"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "355B08469F6EA6F1"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0B82A2C90D161DAA"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Locate an illager tower"
+			tasks: [{
+				icon: "minecraft:arrow"
+				id: "12AA26E1FD9AFC0C"
+				structure: "#pota:illager_towers"
+				title: "Locate an illager tower"
+				type: "structure"
+			}]
+			title: "Three Towers, One Purpose"
+			x: 7.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["3DADA831F79BF670"]
+			description: [
+				"\"I learned not to assume every illager banner at sea belonged to a ship. Some mark platforms, bases and positions built where the water itself becomes part of the defence. Look beyond the shoreline for an &2illager sea site&r, then mark the nearest safe approach.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:oak_chest_boat"
+			id: "4241B3561ABA2F54"
+			rewards: [
+				{
+					id: "788E06EDEBE8FBF5"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "28BA9E5CECDAFC83"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3EAB455596327E75"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Locate an illager sea site"
+			tasks: [{
+				icon: "minecraft:oak_chest_boat"
+				id: "3E540355E5E1EA03"
+				structure: "#pota:illager_sea_sites"
+				title: "Locate an illager sea site"
+				type: "structure"
+			}]
+			title: "Banners Beyond the Shore"
+			x: 7.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1EFC43C7B0565F91"]
+			description: [
+				"\"Illagers taught me to map danger before testing it. Their camps, towers and strongholds are placed with purpose, and even their sea positions can make a stretch of country or coast unsafe long before a traveller sees a banner."
+				""
+				"Mark the banners first. Decide what to do about them later. I survived several bad ideas by keeping those two tasks separate.\""
+			]
+			entity_vis_size: 1.0f
+			icon: {
+				Count: 1
+				id: "minecraft:iron_axe"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "3DADA831F79BF670"
+			rewards: [
+				{
+					id: "3FB494F5008F9903"
+					type: "xp"
+					xp: 5
+				}
+				{
+					command: "/playerstats @s add experience 5"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "49DCB7C3E966D166"
+					silent: true
+					title: "5 LevelZ Experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Chart the camps, towers and strongholds claimed by illagers."
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: {
+					Count: 1
+					id: "minecraft:iron_axe"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "34DC10F0EA9A8CA1"
+				title: "Chart the camps, towers and strongholds claimed by illagers."
+				type: "advancement"
+			}]
+			title: "Black Banners"
+			x: 6.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["28E4C0551659696D"]
+			description: [
+				"\"Mineshafts taught me how quickly confidence disappears underground. I once followed rails for so long that I began treating them like a road. Then the line ended at a collapse and I realised I had no idea which turns I had taken to get there. Find an &2overworld mineshaft&r and mark the entrance you used. If you explore farther, leave yourself a clear route back.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:rail"
+			id: "449E27128AB883D8"
+			rewards: [
+				{
+					id: "085E906B86029497"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "275736AD54D2AE4C"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5976DA1B1BE76DDB"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Locate a Moog's mineshaft"
+			tasks: [{
+				icon: "minecraft:rail"
+				id: "22B254A6377CB8CC"
+				structure: "#pota:mmr_overworld_mineshafts"
+				title: "Locate a Moog's mineshaft"
+				type: "structure"
+			}]
+			title: "The Iron Arteries"
+			x: -4.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["28E4C0551659696D"]
+			description: [
+				"\"My first real dungeon taught me about the cages. I tried to break a spawner until my hands went numb. It would not yield, and the torches did nothing to quiet it. I survived ten waves before it finally fell silent. I have treated small stone rooms with considerably less optimism ever since."
+				""
+				"Find one of the &2Better Dungeons&r and record its location. You only need to locate it for this entry. If you choose to fight inside, remember that the spawners cannot be broken or disabled with light. You must survive all ten waves.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:spawner"
+			id: "6D3B494E6BD0A06D"
+			rewards: [
+				{
+					id: "741F8257D182F2DA"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "3019B99F806167A9"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "17A8415FFB28E1C8"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Locate a Better Dungeon"
+			tasks: [{
+				icon: "minecraft:spawner"
+				id: "2675BD7BBF30D301"
+				structure: "#betterdungeons:better_dungeons"
+				title: "Locate a Better Dungeon"
+				type: "structure"
+			}]
+			title: "Small Dark Places"
+			x: -4.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["28E4C0551659696D"]
+			description: [
+				"\"There are dungeons where torchlight seems to die a few steps ahead of you. I carried two lanterns into one and still kept touching the wall to reassure myself that the passage had not moved."
+				""
+				"Find a &2Dark Dungeon&r and mark the way in before you spend time below.\""
+				""
+				"&bMore information: Induran Codex - Structures and Dangerous Places, page 2 (Structure Danger).&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:deepslate_tiles"
+			id: "3B12290A743EA5FD"
+			rewards: [
+				{
+					id: "29DC1A80C0B8C6A0"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "77F8C75B7D334933"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2D62BB4879782F8B"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Locate the Dark Dungeon"
+			tasks: [{
+				icon: "minecraft:deepslate_tiles"
+				id: "03D0982DF5DBD9E2"
+				structure: "#dungeonz:dark_dungeon"
+				title: "Locate the Dark Dungeon"
+				type: "structure"
+			}]
+			title: "The Dark Dungeon"
+			x: -4.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["28E4C0551659696D"]
+			description: [
+				"\"I discovered a desert dungeon when the floor gave way under a pack mule. We both survived, although the mule held the grudge longer. Buried stone beneath loose sand deserves more respect than its surface suggests. Find the &2desert dungeon&r and note the surface landmark above it.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:cut_sandstone"
+			id: "3029760FFADF7E4F"
+			rewards: [
+				{
+					id: "0DB79068271E582B"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "4CF1F2D90AB9592E"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "530C7E38C8571F6B"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Locate the Desert Dungeon"
+			tasks: [{
+				icon: "minecraft:cut_sandstone"
+				id: "686EEA419A5356F0"
+				structure: "dungeonz:desert_dungeon_structure"
+				title: "Locate the Desert Dungeon"
+				type: "structure"
+			}]
+			title: "Sand Below Sand"
+			x: -4.5d
+			y: 14.0d
+		}
+		{
+			dependencies: ["28E4C0551659696D"]
+			description: [
+				"\"One cramped dungeon caught the frame of my backpack between two stones while something moved in the dark ahead. I had to abandon half my supplies just to turn around. I started packing for underground work differently after that. Find a &2Claustrophobic Dungeon&r. Keep the entrance marked and give yourself room to turn back.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:chain"
+			id: "59D60F278A6B2554"
+			rewards: [
+				{
+					id: "7E47D61FE3E4EA3D"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "430DCF35221E443D"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "091265E72015671F"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Locate a Claustrophobic Dungeon"
+			tasks: [{
+				icon: "minecraft:chain"
+				id: "427D20824450CBC2"
+				structure: "claustrophobic_dungeons:classic"
+				title: "Locate a Claustrophobic Dungeon"
+				type: "structure"
+			}]
+			title: "No Room to Breathe"
+			x: -5.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["28E4C0551659696D"]
+			description: [
+				"\"Some ancient dungeons carry the same wrongness as the older Echoes. The masonry changes style halfway down a corridor, or a chamber appears to belong to a building that cannot possibly fit above it. I copy those contradictions instead of trying to explain them away."
+				""
+				"Find an &2ancient dungeon&r and record where the old construction begins.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:cobbled_deepslate"
+			id: "08D9560DDE47D16D"
+			rewards: [
+				{
+					id: "3D37E11633FAB0CE"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "132DB54D07039B9D"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "07E0BBBDE96AB07B"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Locate an Ancient Dungeon"
+			tasks: [{
+				icon: "minecraft:cobbled_deepslate"
+				id: "77B91A54D7F2EBFD"
+				structure: "philipsruins:ancient_dungeon"
+				title: "Locate an Ancient Dungeon"
+				type: "structure"
+			}]
+			title: "Deeper Than Memory"
+			x: -6.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["28E4C0551659696D"]
+			description: [
+				"\"Bone dungeons announce themselves by smell before sight. Dry dust, old marrow and the sour air of sealed earth. I once followed that scent by accident and spent the next hour wishing my curiosity had a weaker nose. Find a &2bone dungeon&r and mark it among the deeper sites on your map.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:bone_block"
+			id: "43B95DAEFBD4FBE5"
+			rewards: [
+				{
+					id: "56094CDA01434FDF"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "74D36AF7A08ADA36"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "246E16FE290FAFCC"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Locate a Bone Dungeon"
+			tasks: [{
+				icon: "minecraft:bone_block"
+				id: "7DB896174D40E2CB"
+				structure: "philipsruins:bone_dungeon"
+				title: "Locate a Bone Dungeon"
+				type: "structure"
+			}]
+			title: "Bones Beneath"
+			x: -6.5d
+			y: 14.0d
+		}
+		{
+			dependencies: ["28E4C0551659696D"]
+			description: [
+				"\"I heard water running behind a wall in one underground ruin and followed it to a chamber far grander than anything near the surface. Somebody had buried ornament, arches and carved stone where no sun could reach them. I still wonder whether it was hidden deliberately."
+				""
+				"Find one of the &2underground ruins&r and record the entrance and depth.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:deepslate"
+			id: "5ACDAC82D2042C74"
+			rewards: [
+				{
+					id: "3D722DA22D356654"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "632401AB8769F544"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7C4CE4AFAF175F06"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Locate an underground ruin"
+			tasks: [{
+				icon: "minecraft:deepslate"
+				id: "57FBCDB157B166BB"
+				structure: "philipsruins:underground_structures"
+				title: "Locate an underground ruin"
+				type: "structure"
+			}]
+			title: "The Buried Crown"
+			x: -6.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["28E4C0551659696D"]
+			description: [
+				"\"Sculk changed the way I moved. In most ruins I watch my footing for traps. Around sculk, I learned that a careless step could be enough to announce my presence. I stopped rushing, kept my movements quiet and paid attention to every patch spreading across the stone."
+				""
+				"Find the &2sculk dungeon&r and mark it. If you venture inside, take care around sculk sensors and shriekers. Noise can bring something you would rather not meet.\""
+				""
+				"&bMore information: Induran Codex - Structures and Dangerous Places, page 2 (Structure Danger).&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:sculk_catalyst"
+			id: "31C242EBAD453311"
+			rewards: [
+				{
+					id: "27EA0DC818D49795"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "5DD4C7145DBE5E33"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "37379C9B50F6F3DF"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Locate the Sculk Dungeon"
+			tasks: [{
+				icon: "minecraft:sculk_catalyst"
+				id: "62DF106B49F1E2E0"
+				structure: "philipsruins:sculk_dungeon"
+				title: "Locate the Sculk Dungeon"
+				type: "structure"
+			}]
+			title: "The Sculk Vault"
+			x: -6.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["28E4C0551659696D"]
+			description: [
+				"\"I found the Ancient City long before I was willing to call it explored. Blue fire, impossible halls and that dreadful carpet of sculk stretched farther than my light. I made three maps from the outskirts and left all three unfinished. Some blanks are warnings."
+				""
+				"Find an &2Ancient City&r and record the route to it. Give the place more caution than curiosity.\""
+				""
+				"&bMore information: Induran Codex - Structures and Dangerous Places, page 2 (Structure Danger).&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:echo_shard"
+			id: "5BC4564D23F22F7A"
+			rewards: [
+				{
+					id: "11B0C8DE0407137D"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "674BD03E51903867"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "16EF4C15F15D7F6F"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:bricks"
+					id: "0BDD7E396FCDD020"
+					stage: "pota_architect_ancient_city"
+					team_reward: false
+					title: "Unlocks Ancient City Rewards in Architect Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Locate an Ancient City"
+			tasks: [{
+				icon: "minecraft:echo_shard"
+				id: "7E99585E3AB5CA07"
+				structure: "minecraft:ancient_city"
+				title: "Locate an Ancient City"
+				type: "structure"
+			}]
+			title: "The City Below Silence"
+			x: -5.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["28E4C0551659696D"]
+			description: [
+				"\"The stronghold library is where the End stopped being a scholar's story. I found the portal frame there, dark and incomplete, waiting for twelve different eyes I did not yet possess. I remember resting my hand on the stone and feeling certain that every road I had walked was somehow pointing toward that room."
+				""
+				"Find a &2Stronghold&r and map the route you took to reach it. Its corridors can be extensive, and the frame is no ordinary doorway. The usual Eyes of Ender will not open it.\""
+				""
+				"&bMore information: Induran Codex - Structures and Dangerous Places, page 2 (Structure Danger).&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:ender_eye"
+			id: "2BE2A98DBA234C38"
+			rewards: [
+				{
+					id: "51FDB197C33DB472"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "263AE6C2234B44BD"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5FB745F6A84356E5"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Locate a Stronghold"
+			tasks: [{
+				icon: "minecraft:ender_eye"
+				id: "56DFB31184A66929"
+				structure: "minecraft:stronghold"
+				title: "Locate a Stronghold"
+				type: "structure"
+			}]
+			title: "The Stronghold Beneath"
+			x: -5.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["1EFC43C7B0565F91"]
+			description: [
+				"\"Below ground, memory becomes a liar. Tunnels repeat, torchlight flattens distance, and a confident turn can lead back to a wall you swear you have never seen. I began drawing underground maps after spending one whole night trying to rediscover daylight."
+				""
+				"Mark entrances and junctions. Leave yourself something better than hope for the return journey.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:torch"
+			id: "28E4C0551659696D"
+			rewards: [
+				{
+					id: "3235CC72A1E1E33F"
+					type: "xp"
+					xp: 5
+				}
+				{
+					command: "/playerstats @s add experience 5"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "5B514EE0BB5495FC"
+					silent: true
+					title: "5 LevelZ Experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Keep a map when the horizon disappears."
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "minecraft:torch"
+				id: "649EA1D86B878E22"
+				title: "Keep a map when the horizon disappears."
+				type: "advancement"
+			}]
+			title: "Understone"
+			x: -5.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["0AB5A3EAFE2BAB74"]
+			description: [
+				"\"A shipwreck gave me one of my earliest lessons about the Stasis. I opened a pristine chest in rotten timbers, took what it offered, then watched another traveller draw different spoils from the same place. I have never trusted the world's generosity since."
+				""
+				"Find a &2shipwreck&r and mark the coastline or shoal beside it.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:spruce_boat"
+			id: "40E582DBF7C0B1A5"
+			rewards: [
+				{
+					id: "0CB039B8698868A9"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "59710E4BAF674845"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "58A866D7D18E7342"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Locate a shipwreck"
+			tasks: [{
+				icon: "minecraft:spruce_boat"
+				id: "3DDC53441EADF827"
+				structure: "#pota:shipwrecks"
+				title: "Locate a shipwreck"
+				type: "structure"
+			}]
+			title: "Ribs of the Sea"
+			x: 5.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["0AB5A3EAFE2BAB74"]
+			description: [
+				"\"The first treasure map I trusted led me along the same beach three times because I kept misreading the curve of the coast. When the shovel finally struck a chest, I was too tired to feel clever. I did feel better after counting the contents."
+				""
+				"If you find a treasure map, compare the shoreline with the mark before digging. Locate the &2buried treasure&r and note the spot; a little patience with the coast is worth more than a dozen random holes.\""
+				""
+				"&bMore information: Induran Codex - Navigation, page 1.&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:chest"
+			id: "5EB655800E07863F"
+			rewards: [
+				{
+					id: "07A4A9DBC631718C"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "61861C0CC95A473A"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "25D32FAB9444D682"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Locate buried treasure"
+			tasks: [{
+				icon: "minecraft:chest"
+				id: "4ACE6F6491222C32"
+				structure: "minecraft:buried_treasure"
+				title: "Locate buried treasure"
+				type: "structure"
+			}]
+			title: "X Marks the Spot"
+			x: 5.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["0AB5A3EAFE2BAB74"]
+			description: [
+				"\"I first saw an Ocean Monument from the deck of the Resolute. The prismarine showed beneath the keel and guardians moved through the water like living weapons. I turned the ship home that day. When I returned, I brought potions, better armour and a much healthier fear of deep water."
+				""
+				"Find an &2Ocean Monument&r and mark it from the surface before attempting to enter. Plan for the guardians, the depth and a reliable way back to air.\""
+				""
+				"&bMore information: Induran Codex - Structures and Dangerous Places, page 2 (Structure Danger).&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:prismarine"
+			id: "142E276C3AA8D24B"
+			rewards: [
+				{
+					id: "10366FD4A7E5678D"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "1144B372DB8B3992"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "16AD8CA65714A401"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Locate an Ocean Monument"
+			tasks: [{
+				icon: "minecraft:prismarine"
+				id: "6EE7275EE627C6AB"
+				structure: "#betteroceanmonuments:better_ocean_monuments"
+				title: "Locate an Ocean Monument"
+				type: "structure"
+			}]
+			title: "The Drowned Cathedral"
+			x: 5.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["0AB5A3EAFE2BAB74"]
+			description: [
+				"\"Ocean ruins always make me wonder where the shoreline used to be. I have swum through doorways with fish moving where families might once have eaten. The Stasis preserves strange things, but the sea still knows how to take a house apart."
+				""
+				"Find an &2ocean ruin&r and mark the nearest shore.\""
+				""
+				"&bMore information: Induran Codex - Structures and Dangerous Places, page 2 (Structure Danger).&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:kelp"
+			id: "0BCE620E8DB8C291"
+			rewards: [
+				{
+					id: "3C1665ADA8C0A3E3"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "602622BB8C8DDDC4"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "048D35E72BD1A4FD"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Locate an ocean ruin"
+			tasks: [{
+				icon: "minecraft:kelp"
+				id: "2DB8B6E1BA5AF7C9"
+				structure: "#pota:ocean_ruins"
+				title: "Locate an ocean ruin"
+				type: "structure"
+			}]
+			title: "The Ruined Tide"
+			x: 5.5d
+			y: 14.0d
+		}
+		{
+			dependencies: ["0AB5A3EAFE2BAB74"]
+			description: [
+				"\"A tower underwater looks absurd until you try to approach it. Currents turn every straight line into work. I used more air circling my first one than I spent inside it, which was a lesson I only needed once. Find the &2Deep Sea Tower&r and approach with a reliable way to breathe.\""
+				""
+				"&bMore information: Induran Codex - Structures and Dangerous Places, page 2 (Structure Danger).&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:sea_lantern"
+			id: "00C24248D00DBF31"
+			rewards: [
+				{
+					id: "6516DB59C518916D"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "04F8F75710F663D6"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "34BC830A7E3B1245"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Locate the Deep Sea Tower"
+			tasks: [{
+				icon: "minecraft:sea_lantern"
+				id: "3B67B898D2E289A1"
+				structure: "jvs:deep_sea_tower"
+				title: "Locate the Deep Sea Tower"
+				type: "structure"
+			}]
+			title: "The Deep Sea Tower"
+			x: 6.5d
+			y: 14.0d
+		}
+		{
+			dependencies: ["0AB5A3EAFE2BAB74"]
+			description: [
+				"\"Fog hid the first ghost ship until its mast appeared almost above me. There was no creak of rope, no call from a deckhand, only a hull keeping its shape long after it should have surrendered to the sea. I kept the Resolute at a respectful distance."
+				""
+				"Find the &2Ghost Ship&r and record where it rests. I would approach it with more caution than a common wreck.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:soul_lantern"
+			id: "7EEF2ADE94C5E225"
+			rewards: [
+				{
+					id: "5EAAD96969D1F55E"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "327D1F644FF70FEA"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "27DAC538E256AAA2"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Locate the Ghost Ship"
+			tasks: [{
+				icon: "minecraft:soul_lantern"
+				id: "64E269B1B29E7F9A"
+				structure: "jvs:ghost_ship"
+				title: "Locate the Ghost Ship"
+				type: "structure"
+			}]
+			title: "The Ghost Ship"
+			x: 7.5d
+			y: 14.0d
+		}
+		{
+			dependencies: ["0AB5A3EAFE2BAB74"]
+			description: [
+				"\"Small wrecks taught me more practical salvage than the grand ones. You learn where cargo settles, how sand shifts around a hull, and which boards will trap a careless swimmer. I have lost enough tools to the seabed to call that knowledge expensive. Find the &2sunken boat&r and mark the nearby shoreline.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:birch_boat"
+			id: "7CA2E30887E530AD"
+			rewards: [
+				{
+					id: "264A247C3B598036"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "137C85501FB1FA34"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "54158A7039556615"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Locate the sunken boat"
+			tasks: [{
+				icon: "minecraft:birch_boat"
+				id: "525D427F0431E5C3"
+				structure: "jvs:sunken_boat"
+				title: "Locate the sunken boat"
+				type: "structure"
+			}]
+			title: "The Sunken Hull"
+			x: 7.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["0AB5A3EAFE2BAB74"]
+			description: [
+				"\"Once, after a storm turned my charts to pulp, a lighthouse brought me back to the right coast. I could not have named the bay, but I knew the pattern of the light. I began recording lighthouses as carefully as villages after that night."
+				""
+				"Find the &2lighthouse&r and add the stretch of coast it watches to your map.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:lantern"
+			id: "03B1AA996DF52915"
+			rewards: [
+				{
+					id: "105A5D3576BD7AC9"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "7AFB32CC11F46592"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0E41C51333E9F213"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Locate the lighthouse"
+			tasks: [{
+				icon: "minecraft:lantern"
+				id: "0F1844C1C4A55D0D"
+				structure: "u_sea:lighthouse"
+				title: "Locate the lighthouse"
+				type: "structure"
+			}]
+			title: "A Light at the Edge"
+			x: 6.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["0AB5A3EAFE2BAB74"]
+			description: [
+				"\"The sea keeps stranger architecture farther from shore. I have seen carved cages, drowned shrines and vessels sitting where no sensible captain would have anchored them. Each discovery made the map larger and my list of questions worse."
+				""
+				"Find one of the &2great ocean structures&r and record its position from the surface.\""
+				""
+				"&bMore information: Induran Codex - Structures and Dangerous Places, page 2 (Structure Danger).&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:nautilus_shell"
+			id: "0E0F232016FEB9F4"
+			rewards: [
+				{
+					id: "61A891DF4C36F66E"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "26F7091CB5433D01"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7CA4912C149D2A5B"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Locate an Awesome Ocean structure"
+			tasks: [{
+				icon: "minecraft:nautilus_shell"
+				id: "3834D9896A1C72EB"
+				structure: "#pota:awesome_ocean_sites"
+				title: "Locate an Awesome Ocean structure"
+				type: "structure"
+			}]
+			title: "Temples Beneath the Foam"
+			x: 6.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["0AB5A3EAFE2BAB74"]
+			description: [
+				"\"A fortress in open water uses the sea as part of its wall. I learned that while trying to circle one against the current. By the time I found a calmer approach, I had drifted farther than the fortress was wide."
+				""
+				"Find the &2Ocean Fortress&r and mark its position from safe water. Work out where you can land or retreat before trying to reach the walls.\""
+				""
+				"&bMore information: Induran Codex - Structures and Dangerous Places, page 2 (Structure Danger).&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:prismarine_bricks"
+			id: "1E3EE960FC834059"
+			rewards: [
+				{
+					id: "7DBF6B051197222B"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "2E81C6BA44D50EE2"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1185FBCE6469F7E2"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:bricks"
+					id: "451888D5F1BED0A6"
+					stage: "pota_architect_ocean_monument"
+					team_reward: false
+					title: "Unlocks Ocean Monument Rewards in Architect Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Locate the Ocean Fortress"
+			tasks: [{
+				icon: "minecraft:prismarine_bricks"
+				id: "773C3A67FEBC4B46"
+				structure: "philipsruins:ocean_fortress"
+				title: "Locate the Ocean Fortress"
+				type: "structure"
+			}]
+			title: "The Ocean Fortress"
+			x: 7.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["0AB5A3EAFE2BAB74"]
+			description: [
+				"\"Fields of ocean ruins bother me more than single wrecks. One lost building can be misfortune. A whole drowned district suggests a coast, a settlement, perhaps an entire history that the water inherited. Find the &2ocean ruins&r and sketch the larger pattern if the water is clear enough.\""
+				""
+				"&bMore information: Induran Codex - Structures and Dangerous Places, page 2 (Structure Danger).&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:sea_pickle"
+			id: "585B4BAB0B25E604"
+			rewards: [
+				{
+					id: "63E57F226E6DFCEC"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "028931B3A9FEE1CE"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3E6F59B86C3D6BC4"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Locate Philips' ocean ruins"
+			tasks: [{
+				icon: "minecraft:sea_pickle"
+				id: "461E1DC93873E7F4"
+				structure: "philipsruins:ocean_ruins"
+				title: "Locate Philips' ocean ruins"
+				type: "structure"
+			}]
+			title: "Sea of Ruins"
+			x: 7.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["0AB5A3EAFE2BAB74"]
+			description: [
+				"\"I once hauled an ancient object from the seabed with a rope looped around my waist and Barnaby barking himself hoarse from the boat. It was far heavier than its size suggested. I never worked out whether that was the metal or the history."
+				""
+				"Find the &2ancient aquatic artefact&r and record where it lies beneath the water. If you attempt to recover anything, plan how you will get both yourself and your cargo back to the surface.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:heart_of_the_sea"
+			id: "1241BF1D3384456E"
+			rewards: [
+				{
+					id: "4F826582D0EDFD83"
+					type: "xp"
+					xp: 100
+				}
+				{
+					command: "/playerstats @s add experience 100"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "2D6263F6148CD2AE"
+					silent: true
+					title: "100 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2C2E28B8CA022385"
+					table_id: 4223013475937780200L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &6Challenging&r | Locate the aquatic ancient artefact"
+			tasks: [{
+				icon: "minecraft:heart_of_the_sea"
+				id: "38DDD71AD9CFE5A2"
+				structure: "jvs:aquatic_ancient_artefact"
+				title: "Locate the aquatic ancient artefact"
+				type: "structure"
+			}]
+			title: "The Drowned Relic"
+			x: 6.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["1EFC43C7B0565F91"]
+			description: [
+				"\"The Resolute changed the size of my world. Once I could travel the coast properly, shipwrecks, lighthouses, drowned streets and monuments became a chain of landmarks across water that had once looked empty from shore."
+				""
+				"The sea punishes poor preparation faster than land does. Know where you will breathe, where you will land, and how you will find the coast again.\""
+			]
+			entity_vis_size: 1.0f
+			icon: {
+				Count: 1
+				id: "minecraft:turtle_helmet"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "0AB5A3EAFE2BAB74"
+			rewards: [
+				{
+					id: "34B5DE866F956FB9"
+					type: "xp"
+					xp: 5
+				}
+				{
+					command: "/playerstats @s add experience 5"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "621CC454B25BB169"
+					silent: true
+					title: "5 LevelZ Experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Read the coast, then follow the things the sea kept."
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: {
+					Count: 1
+					id: "minecraft:turtle_helmet"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "33A2D45454B26918"
+				title: "Read the coast, then follow the things the sea kept."
+				type: "advancement"
+			}]
+			title: "Salt and Wreckage"
+			x: 6.5d
+			y: 9.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "1573B041DD74C13B"
+			invisible: true
+			optional: true
+			tasks: [{
+				id: "66E1BAC2D1818035"
+				type: "checkmark"
+			}]
+			title: "LEAVE BLANK> JUST FOR POSITIONING"
+			x: -10.5d
+			y: 14.5d
+		}
+		{
+			dependencies: ["1EFC43C7B0565F91"]
+			description: [
+				"\"My first minutes in the Nether were spent staring at the portal and wondering whether stepping back through it counted as wisdom or cowardice. The Ashen Waste destroyed my sense of distance. I learned to trust fixed structures because almost everything else seemed determined to make the map useless."
+				""
+				"Mark the gate that brought you in. Then mark every fortress, bastion and ruin that can lead you back to it.\""
+			]
+			entity_vis_size: 1.0f
+			icon: {
+				Count: 1
+				id: "minecraft:flint_and_steel"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "7263DF9F2F399B3B"
+			rewards: [
+				{
+					id: "7B9FBA0CDA152DAE"
+					type: "xp"
+					xp: 5
+				}
+				{
+					command: "/playerstats @s add experience 5"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "6BD2314F9EE0BFB5"
+					silent: true
+					title: "5 LevelZ Experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Carry your maps into the Nether and trust fixed landmarks."
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: {
+					Count: 1
+					id: "minecraft:flint_and_steel"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "349CB48331CDD985"
+				title: "Carry your maps into the Nether and trust fixed landmarks."
+				type: "advancement"
+			}]
+			title: "Ash Beyond the Gate"
+			x: -1.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["1EFC43C7B0565F91"]
+			description: [
+				"\"I never crossed the final gate. I came close enough to stand in the stronghold and feel the frame humming under my hand, but these pages were assembled from other people's journeys. Some returned with maps. Some returned with scars. Some left only notebooks behind."
+				""
+				"Treat every entry here as a lead. If you reach the End, your eyes outrank my ink.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:chorus_fruit"
+			id: "42D96102989AC752"
+			rewards: [
+				{
+					id: "3E47135C442FAD45"
+					type: "xp"
+					xp: 5
+				}
+				{
+					command: "/playerstats @s add experience 5"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "0E1C6AFEB1CD0D8C"
+					silent: true
+					title: "5 LevelZ Experience"
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Rumours from a road I never walked."
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "minecraft:chorus_fruit"
+				id: "76739C67FF619C9A"
+				title: "Rumours from a road I never walked."
+				type: "advancement"
+			}]
+			title: "Beyond the Veil"
+			x: 2.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["7263DF9F2F399B3B"]
+			description: [
+				"\"Before I built my own portal, I studied ruined ones whenever I found them. Obsidian frames half-swallowed by earth proved that others had crossed between realms before me. They also proved that gates can fail. Find a &2Ruined Portal&r and mark it, even if the frame no longer works.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:crying_obsidian"
+			id: "30C837923142E69E"
+			rewards: [
+				{
+					id: "43954E87077CA847"
+					type: "xp"
+					xp: 50
+				}
+				{
+					command: "/playerstats @s add experience 50"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "1DE845F986A344B4"
+					silent: true
+					title: "50 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "361705DA67B9A526"
+					table_id: 7953085469394052508L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &eModerate&r | Locate a Ruined Portal"
+			tasks: [{
+				icon: "minecraft:crying_obsidian"
+				id: "027E10E01CFAFB8D"
+				structure: "minecraft:ruined_portal"
+				title: "Locate a Ruined Portal"
+				type: "structure"
+			}]
+			title: "A Gate Left Broken"
+			x: -2.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["7263DF9F2F399B3B"]
+			description: [
+				"\"The first Nether Fortress I entered gave me the blaze powder that made serious brewing possible. I remember running its bridges with a shield smoking in my hand and thinking that whoever built those corridors had never worried about falling into fire."
+				""
+				"Find a &2Nether Fortress&r by looking for its long bridges against the surrounding wastes. Mark a route back to your portal before following the passages inside.\""
+				""
+				"&bMore information: Induran Codex - Structures and Dangerous Places, page 2 (Structure Danger).&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:nether_bricks"
+			id: "1C28C794833733EC"
+			rewards: [
+				{
+					id: "40CE1F3315F6AFC4"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "34B4ABC526DEA3F2"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "26725B5BE479D38A"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:bricks"
+					id: "5AB54D439E44DECC"
+					stage: "pota_architect_nether_fortress"
+					team_reward: false
+					title: "Unlocks Nether Fortress Rewards in Architect Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Locate a Nether Fortress"
+			tasks: [{
+				icon: "minecraft:nether_bricks"
+				id: "0127582D0C7FB157"
+				structure: "#betterfortresses:better_fortresses"
+				title: "Locate a Nether Fortress"
+				type: "structure"
+			}]
+			title: "The Heart of the Fortress"
+			x: -1.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["7263DF9F2F399B3B"]
+			description: [
+				"\"Piglin bastions taught me that blackstone can feel crowded even when a hall is empty. Gold draws the eye everywhere, which is exactly why I learned to watch the balconies instead. Greed makes a poor lookout."
+				""
+				"Find a &2Bastion Remnant&r and record which side you approached from.\""
+				""
+				"&bMore information: Induran Codex - Structures and Dangerous Places, page 2 (Structure Danger).&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:gilded_blackstone"
+			id: "539BF032436CFD3A"
+			rewards: [
+				{
+					id: "0F34EE9BC47093DC"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "11D28DB8643CC69D"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "49991D77825820A0"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:bricks"
+					id: "219FF020D1BDCA12"
+					stage: "pota_architect_bastion"
+					team_reward: false
+					title: "Unlocks Bastion Rewards in Architect Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Locate a Bastion Remnant"
+			tasks: [{
+				icon: "minecraft:gilded_blackstone"
+				id: "598515A77B9CAD55"
+				structure: "minecraft:bastion_remnant"
+				title: "Locate a Bastion Remnant"
+				type: "structure"
+			}]
+			title: "The Bastion's Remnant"
+			x: -0.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["7263DF9F2F399B3B"]
+			description: [
+				"\"Finding a mineshaft in the Nether answered one question and created ten more. Someone had wanted resources badly enough to drive timbers into that heat. I followed the workings until the supports started burning and decided their ambition did not need to become mine. Find a &2Nether mineshaft&r and mark the way back to open ground.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:minecart"
+			id: "309A7DF3CBFCB5B5"
+			rewards: [
+				{
+					id: "5CF32222B56A52B7"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "4287B3E2F22CA97F"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "42A83DEA9128D5FA"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Locate a Nether mineshaft"
+			tasks: [{
+				icon: "minecraft:minecart"
+				id: "3DEA092D0A7CA4A2"
+				structure: "mmr:nether_mineshaft"
+				title: "Locate a Nether mineshaft"
+				type: "structure"
+			}]
+			title: "Mines Beneath Fire"
+			x: -0.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["7263DF9F2F399B3B"]
+			description: [
+				"\"The first proper dwelling I saw in the Nether unsettled me more than a fortress. A home implies routine. Somebody had chosen to sleep, cook and store belongings under that burning ceiling. For a moment the Ashen Waste felt inhabited rather than merely hostile."
+				""
+				"Find one of the &2medieval Nether structures&r and add it to your route map.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:crimson_planks"
+			id: "0D0734CE93FFD16F"
+			rewards: [
+				{
+					id: "5AA54AACC6FCDDC0"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "6606D7E6729D0DB0"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "30211CDA6B871CF9"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Locate a medieval Nether structure"
+			tasks: [{
+				icon: "minecraft:crimson_planks"
+				id: "3FA2DF3A3CECF673"
+				structure: "#pota:medieval_nether"
+				title: "Locate a medieval Nether structure"
+				type: "structure"
+			}]
+			title: "Houses in the Ash"
+			x: -1.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["7263DF9F2F399B3B"]
+			description: [
+				"\"Nether ruins weather differently. Stone cracks from heat, metal dulls, and ash settles into every hollow. I have found carvings preserved perfectly on one wall while the room beside it had slumped into lava."
+				""
+				"Find one of the &2Nether ruins&r and record the nearest stable landmark.\""
+				""
+				"&bMore information: Induran Codex - Structures and Dangerous Places, page 2 (Structure Danger).&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:netherrack"
+			id: "5848F65FE8C4284E"
+			rewards: [
+				{
+					id: "2BBA0E5F42C5C2B1"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "32952DF6A148CCAD"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "210ADA04C9797143"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Locate a Philips Nether ruin"
+			tasks: [{
+				icon: "minecraft:netherrack"
+				id: "2C3BDACA60D5C072"
+				structure: "#pota:philips_nether_ruins"
+				title: "Locate a Philips Nether ruin"
+				type: "structure"
+			}]
+			title: "Ruins in the Red"
+			x: -2.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["7263DF9F2F399B3B"]
+			description: [
+				"\"I learned more about piglins from watching a village than I ever did from fighting them. Gold passed from hand to hand, paths had purpose, and even the guards relaxed near their own doors. I kept my distance and made sure the gold I wore stayed visible."
+				""
+				"Find the &2Piglin Village&r and mark it without starting trouble. A settlement can show you more about its inhabitants when you are not busy defending yourself.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:gold_ingot"
+			id: "1E1577884621EBB9"
+			rewards: [
+				{
+					id: "0D6A5765B60280B9"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "46FAA9EA7AA1A2A4"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2D111448D57F19F9"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Locate the Piglin Village"
+			tasks: [{
+				icon: "minecraft:gold_ingot"
+				id: "25FBB921C156E769"
+				structure: "incendium:piglin_village"
+				title: "Locate the Piglin Village"
+				type: "structure"
+			}]
+			title: "The Piglin Village"
+			x: -2.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["7263DF9F2F399B3B"]
+			description: [
+				"\"The ruined laboratory reminded me of the strangest Echoes: machinery beside materials that belonged to no craft I knew. Some instruments still clicked in the heat. I left one humming device exactly where I found it after it made my teeth ache. Find the &2Ruined Laboratory&r and record its position. Leave experiments for another page.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:brewing_stand"
+			id: "6C6E4024C37E4134"
+			rewards: [
+				{
+					id: "1E1FBC3749C5CCA7"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "06E16CA3023BEF1D"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2EBE108C1098AF46"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Locate the Ruined Laboratory"
+			tasks: [{
+				icon: "minecraft:brewing_stand"
+				id: "6B6FE433BEEF63D0"
+				structure: "incendium:ruined_lab"
+				title: "Locate the Ruined Laboratory"
+				type: "structure"
+			}]
+			title: "A Laboratory Left Burning"
+			x: -1.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["7263DF9F2F399B3B"]
+			description: [
+				"\"I could feel the reactor before I could see it. Resonance pressed against my skull in slow pulses, close to the sensation I get near active waystones but far less friendly. I copied the shape from a distance before curiosity could become stupidity."
+				""
+				"Find the &2Nether Reactor&r and make a careful note of the surrounding terrain. I would rather have a reliable map than a clever theory.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:respawn_anchor"
+			id: "0707ECBBDBE0AE7E"
+			rewards: [
+				{
+					id: "17BC835EB1F9B763"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "4CEF0462793C4DBC"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "425FF3D2EE269FA3"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Locate the Nether Reactor"
+			tasks: [{
+				icon: "minecraft:respawn_anchor"
+				id: "3C6118BA0B0BBC5A"
+				structure: "incendium:nether_reactor"
+				title: "Locate the Nether Reactor"
+				type: "structure"
+			}]
+			title: "The Reactor That Shouldn't Be"
+			x: -0.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["7263DF9F2F399B3B"]
+			description: [
+				"\"The Sanctum felt deliberate in a way most Nether ruins do not. Every approach narrowed toward the same centre. I remember checking my supplies twice at the entrance because the building seemed to expect commitment from anyone who crossed the threshold. Find the &2Sanctum&r and record the route in.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:glowstone"
+			id: "595525539A3B01C9"
+			rewards: [
+				{
+					id: "1A00F49B4069AEC8"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "76CB3FEA279BBED5"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "518E01F80C084A78"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Locate the Sanctum"
+			tasks: [{
+				icon: "minecraft:glowstone"
+				id: "5124F62C436A8A7C"
+				structure: "incendium:sanctum"
+				title: "Locate the Sanctum"
+				type: "structure"
+			}]
+			title: "The Sanctum"
+			x: -0.5d
+			y: 14.0d
+		}
+		{
+			dependencies: ["7263DF9F2F399B3B"]
+			description: [
+				"\"I was told the name before I ever saw the walls. Forbidden Castle sounded theatrical until the place rose out of the ash. After that, the name felt practical. I marked it heavily on the map and made no promises about how soon I would return."
+				""
+				"Find the &2Forbidden Castle&r and chart the safest approach you can see.\""
+				""
+				"&bMore information: Induran Codex - Structures and Dangerous Places, page 2 (Structure Danger).&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:netherite_block"
+			id: "20064134A37AEDED"
+			rewards: [
+				{
+					id: "0DD97E66A4C39D02"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "233489303B285455"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "53EACB26F64AB501"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Locate the Forbidden Castle"
+			tasks: [{
+				icon: "minecraft:netherite_block"
+				id: "676934B4DAFBB0EE"
+				structure: "incendium:forbidden_castle"
+				title: "Locate the Forbidden Castle"
+				type: "structure"
+			}]
+			title: "The Forbidden Castle"
+			x: -2.5d
+			y: 14.0d
+		}
+		{
+			dependencies: ["42D96102989AC752"]
+			description: [
+				"\"I never crossed the final gate. My notes on End Cities came from two expedition journals and a cartographer who swore he had seen one with his own eyes. All three described pale towers on distant islands hanging over a void."
+				""
+				"If you reach the End, find an &2End City&r and correct these notes with something better than hearsay. I would welcome a fourth account from someone I trust.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:purpur_block"
+			id: "6221E32271B277F4"
+			rewards: [
+				{
+					id: "1ED10E3C1B1FBF8B"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "27F6105117630535"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "069C0D62B2930F80"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+				{
+					auto: "no_toast"
+					icon: "minecraft:bricks"
+					id: "6A52F110BD57FC97"
+					stage: "pota_architect_end_city"
+					team_reward: false
+					title: "Unlocks End City Rewards in Architect Crates"
+					type: "gamestage"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Locate an End City"
+			tasks: [{
+				icon: "minecraft:purpur_block"
+				id: "06317A82DB13F014"
+				structure: "minecraft:end_city"
+				title: "Locate an End City"
+				type: "structure"
+			}]
+			title: "Cities Beyond the Sky"
+			x: 1.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["42D96102989AC752"]
+			description: [
+				"\"A traveller with acid scars across one boot told me about broken towers beyond the first End islands. He could not agree with his own companion about their colour, but both described stone that looked burned without fire. I wrote down the disagreement as carefully as the claim."
+				""
+				"Find one of the &2strange End ruins&r and see which parts of the old stories survive contact with the real thing.\""
+				""
+				"&bMore information: Induran Codex - Structures and Dangerous Places, page 2 (Structure Danger).&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:end_stone_bricks"
+			id: "240E62AAD581CE9F"
+			rewards: [
+				{
+					id: "7AFE458E2390F1F9"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "47FECA0694B16F47"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0B6EFF84BBD94A32"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Locate a Phantasm ruin"
+			tasks: [{
+				icon: "minecraft:end_stone_bricks"
+				id: "7CD9342344132DD9"
+				structure: "#pota:phantasm_ruins"
+				title: "Locate a Phantasm ruin"
+				type: "structure"
+			}]
+			title: "Ruins Where Time Thins"
+			x: 2.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["42D96102989AC752"]
+			description: [
+				"\"I bought a bundle of sketches from a woman who said her brother never returned from the End. Houses, forts and a ship appeared among them. The drawings were ordinary enough to be convincing, except that every horizon was left blank."
+				""
+				"Find one of the &2medieval structures of the End&r. If her sketches were honest, add your own notes beside mine.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:chorus_flower"
+			id: "3CE3593E24814B44"
+			rewards: [
+				{
+					id: "4EBBBB35F7E34E86"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "720BB6CF4B7A15FE"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1B756D7A6BB24704"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Locate a Medieval End structure"
+			tasks: [{
+				icon: "minecraft:chorus_flower"
+				id: "3460511E761D2086"
+				structure: "#pota:medieval_end"
+				title: "Locate a Medieval End structure"
+				type: "structure"
+			}]
+			title: "A Kingdom at the Edge"
+			x: 3.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["42D96102989AC752"]
+			description: [
+				"\"Stories of End castles sound like tavern boasting until the same details begin turning up in unrelated journals. High walls, strange palaces, no sunrise. I have learned that repetition does not prove a tale, but it earns the tale a place in the notebook."
+				""
+				"Find one of the &2great End dungeons&r and write down what the storytellers got wrong.\""
+				""
+				"&bMore information: Induran Codex - Structures and Dangerous Places, page 2 (Structure Danger).&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:shulker_shell"
+			id: "214FFEFBA9C44DFF"
+			rewards: [
+				{
+					id: "79261E5700D79BD6"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "355D47FE9C282513"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5B52E900A8A5D3B7"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | Locate an Awesome End dungeon"
+			tasks: [{
+				icon: "minecraft:shulker_shell"
+				id: "51FB1063270AD851"
+				structure: "#pota:awesome_end_dungeons"
+				title: "Locate an Awesome End dungeon"
+				type: "structure"
+			}]
+			title: "Castles Without a Sun"
+			x: 3.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["42D96102989AC752"]
+			description: [
+				"\"A damaged expedition journal from a stronghold library mentioned gates and fortifications far beyond the central islands. Several pages had been torn out. I spent an embarrassing amount of time searching the floor for scraps before accepting that someone else had wanted those pages more."
+				""
+				"Find one of the &2End ruins&r and see whether the remaining account deserves to be trusted.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:end_rod"
+			id: "31DC67678EBBFE2B"
+			rewards: [
+				{
+					id: "07CDA9AD07E9F76F"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/playerstats @s add experience 150"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "3BE2435854CE7D2D"
+					silent: true
+					title: "150 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7DD71ECD06010E91"
+					table_id: 1056226420862435123L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &cHard&r | Locate a Philips End ruin"
+			tasks: [{
+				icon: "minecraft:end_rod"
+				id: "1CB0541B1645D133"
+				structure: "#pota:philips_end_ruins"
+				title: "Locate a Philips End ruin"
+				type: "structure"
+			}]
+			title: "The Last Gatehouse"
+			x: 2.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["42D96102989AC752"]
+			description: [
+				"\"One old map showed a single narrow tower labelled Enderwatch. No scale, no route, no explanation. I cursed the cartographer for three full lines in the margin, then copied the mark anyway. A bad clue is still better than an empty page. Find the &2Enderwatch Tower&r and give this entry the measurements it should have had.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:dragon_breath"
+			id: "019512FC3A352BC9"
+			rewards: [
+				{
+					id: "4592BAF8AC24EB0E"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "054B558DFB2D50A2"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "73EC58BED46E0837"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | Locate the Enderwatch Tower"
+			tasks: [{
+				icon: "minecraft:dragon_breath"
+				id: "4C32130DBD45FBE8"
+				structure: "mes:enderwatch_tower"
+				title: "Locate the Enderwatch Tower"
+				type: "structure"
+			}]
+			title: "The Watcher at World's End"
+			x: 1.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["42D96102989AC752"]
+			description: [
+				"\"Three travellers gave me three descriptions of the Phantom Citadel. One called it white, one violet, and one claimed the walls vanished when he looked directly at them. The only agreement was that all three had been frightened. That is enough to make me curious and cautious in equal measure."
+				""
+				"Find the &2Phantom Citadel&r. I would like one account of it written by somebody standing in front of the walls.\""
+				""
+				"&bMore information: Induran Codex - Structures and Dangerous Places, page 2 (Structure Danger).&r"
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:ender_pearl"
+			id: "2271B12A7BF83A31"
+			rewards: [
+				{
+					id: "41705D204CCEBD77"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "2A86916D24AECD1D"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "39E5D84EA2008185"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | Locate the Phantom Citadel"
+			tasks: [{
+				icon: "minecraft:ender_pearl"
+				id: "75F9A224B6C51131"
+				structure: "mes:phantom_citadel"
+				title: "Locate the Phantom Citadel"
+				type: "structure"
+			}]
+			title: "The Phantom Citadel"
+			x: 1.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["42D96102989AC752"]
+			description: [
+				"\"A quiet man in a coastal tavern told me about the Starlight Voyager. He said the vessel hung among the End islands with no sea beneath it. When I asked what he found aboard, he paid for his drink and left. I have wondered about that silence ever since."
+				""
+				"Find the &2Starlight Voyager&r and decide how much of his story was worth believing.\""
+				""
+				"&bMore information: Induran Codex - Navigation, page 1.&r"
+			]
+			entity_vis_size: 1.0f
+			icon: {
+				Count: 1
+				id: "minecraft:elytra"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "64411AC2FA7AAD48"
+			rewards: [
+				{
+					id: "022C825FEC00C0A4"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "5CAAB7CDFC0DF449"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4B131C2F156890BD"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | Locate the Starlight Voyager"
+			tasks: [{
+				icon: {
+					Count: 1
+					id: "minecraft:elytra"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "7F3B2993F3075EC0"
+				structure: "mes:starlight_voyager"
+				title: "Locate the Starlight Voyager"
+				type: "structure"
+			}]
+			title: "A Voyager Among Stars"
+			x: 2.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["42D96102989AC752"]
+			description: [
+				"\"The largest ships in the End sounded impossible until I compared sketches from two expeditions that had never met. Their proportions matched closely enough to make me uneasy. If the drawings are true, the builders had a very different idea of what a ship was for."
+				""
+				"Find one of the &2Mega Ships&r and take measurements if you can. I have been curious about those drawings for years.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:dragon_head"
+			id: "3A56DE223C01A51C"
+			rewards: [
+				{
+					id: "656716D4D1CF75E9"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "569BFA4E9205889D"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0E9C3D169F97ADEE"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | Locate a Mega Ship"
+			tasks: [{
+				icon: "minecraft:dragon_head"
+				id: "5ADB9D5DA38E5923"
+				structure: "#pota:mes_mega_ships"
+				title: "Locate a Mega Ship"
+				type: "structure"
+			}]
+			title: "Ships That Never Sailed"
+			x: 3.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["42D96102989AC752"]
+			description: [
+				"\"The Monolith is the End tale I trust most, which is not the same as saying I understand it. The same black mark appears on maps made years apart, usually with little written beside it. People who returned were willing to discuss cities, ships and ruins. They became evasive when I asked about the stone."
+				""
+				"Find the &2Monolith&r and make your own entry. If you learn what it means, leave enough detail for the next traveller.\""
+			]
+			entity_vis_size: 1.0f
+			icon: "minecraft:obsidian"
+			id: "75B8FB8DBE35E8BB"
+			rewards: [
+				{
+					id: "588A98958F8D0E6A"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/playerstats @s add experience 250"
+					elevate_perms: true
+					icon: "supplementaries:lumisene_bottle"
+					id: "4097A313C083002D"
+					silent: true
+					title: "250 LevelZ Experience"
+					type: "command"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1889829C83F5D316"
+					table_id: 7733246273925847345L
+					type: "choice"
+				}
+			]
+			subtitle: "&7Difficulty: &5Very Hard&r | Locate the End Monolith"
+			tasks: [{
+				icon: "minecraft:obsidian"
+				id: "1CBABCEC48110D50"
+				structure: "mes:monolith"
+				title: "Locate the End Monolith"
+				type: "structure"
+			}]
+			title: "The Monolith"
+			x: 2.5d
+			y: 14.0d
+		}
+	]
+	title: "Off the Beaten Path"
+}

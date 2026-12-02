@@ -1,0 +1,27 @@
+{
+  "name": "Performance & Visuals",
+  "icon": "minecraft:redstone",
+  "category": "patchouli:reference",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "PotA is a large RPG modpack with extensive performance tuning. Your results depend on hardware, render distance, shader settings, and distant-terrain settings.$(br2)The default visual configuration aims to balance atmosphere with performance."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Distant Horizons & Photon",
+      "text": "PotA offers Distant Horizons for far-off terrain and Photon-based shader profiles for atmosphere.$(br2)Both can be demanding. Choose a visual preset that runs well on your machine; a lower setting does not change progression or quest rewards."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Performance Priorities",
+      "text": "If your framerate drops, test one change at a time:$(li)Reduce shader quality or disable shaders$(li)Lower Distant Horizons quality or range$(li)Adjust normal render distance$(li)Review heavy visual effects$(br2)Keep the settings that give you a stable experience."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Preserve Custom Tweaks",
+      "text": "Keep a separate copy of any custom shader or visual preset you want to preserve. Pack updates may overwrite shipped configuration files."
+    }
+  ]
+}

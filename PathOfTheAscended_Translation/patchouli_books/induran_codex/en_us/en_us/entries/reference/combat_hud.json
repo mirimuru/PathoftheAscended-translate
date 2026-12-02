@@ -1,0 +1,36 @@
+{
+  "name": "Combat HUD",
+  "icon": "minecraft:compass",
+  "category": "patchouli:reference",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Your screen displays Health, Mana, Stamina and active skill effects. Jade identifies creatures and plants recorded in your Field Guide and can show enemy armour.$(br2)Enemy health bars appear when a creature takes damage. Use the on-screen indicators to follow changing combat conditions."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Ascendancy Display",
+      "text": "The Ascendancy panel can show an active state, charges, progress, stored power or a cooldown. Some abilities require a valid target or action before activation.$(br2)Look for the $(n)Ascendancy Ability$() binding in Controls."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Keystone Displays",
+      "text": "Some Keystones display timers, stacks, charges or cooldowns. An inactive indicator does not mean the node is broken; many effects need a specific combat trigger.$(br2)Hover the Keystone in the Skill Tree to understand its requirements."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Reading the Screen",
+      "text": "If a HUD element is in the way, check that mod's settings or Controls. The Ascendant Path shows what a skill does; the on-screen indicators help track it during combat.$(br2)For unknown creature names and scanning, see $(l:patchouli:roads_indura/field_guide)The Field Guide$(/l)."
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "Related Chapters",
+      "entries": [
+        "patchouli:path_begins/sixfold_path",
+        "patchouli:steel_sorcery/combat_resources"
+      ],
+      "text": "See the ability and resource systems behind the HUD."
+    }
+  ]
+}

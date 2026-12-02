@@ -1,0 +1,59 @@
+{
+    "name": "Alloy Forgery",
+    "icon": "alloy_forgery:deepslate_bricks_forge_controller",
+    "category": "patchouli:life_indura",
+    "sortnum": 5,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "$(n)Alloy Forgery$() adds multiblock forges which can be used for advanced material progression."
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "alloy_forgery:deepslate_bricks_forge_controller",
+            "text": "The Deepslate Brick Forge Controller forms a Tier 1 forge when built with matching Deepslate Bricks.",
+            "title": "Forge Controller"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "alloy_forgery:deepslate_bricks_forge",
+            "title": "Controller Recipe",
+            "text": "Craft the controller, then build the matching forge structure around it."
+        },
+        {
+            "type": "patchouli:multiblock",
+            "name": "Alloy Forge",
+            "multiblock": {
+                "mapping": {
+                    "D": "minecraft:deepslate_bricks",
+                    "0": "alloy_forgery:deepslate_bricks_forge_controller[facing=east]"
+                },
+                "pattern": [
+                    [
+                        " D ",
+                        "D D",
+                        " D "
+                    ],
+                    [
+                        " D ",
+                        "D D",
+                        " 0 "
+                    ],
+                    [
+                        "DDD",
+                        "DDD",
+                        "DDD"
+                    ]
+                ]
+            },
+            "enable_visualize": true,
+            "text": "Build the forge in the shown layout around its matching controller. Use the visualiser if you need help placing the blocks."
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "minecraft:netherite_ingot",
+            "title": "Tier 2 Netherite",
+            "text": "Netherite Ingots require a Tier 2 minimum Alloy Forge. View the Alloy Forgery recipe in EMI for the required inputs."
+        }
+    ]
+}

@@ -1,0 +1,59 @@
+{
+  "name": "Equipment Upgrades",
+  "icon": "kubejs:overworld_upgrade_template",
+  "category": "patchouli:relics_power",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "PotA uses the $(n)Smithing Table$() to progress many weapons, tools and armour sets. A stronger item is often made by upgrading a previous piece, not by crafting it from scratch.$(br2)Different equipment families have different paths. Search the item in EMI to see its own requirements."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "kubejs:overworld_upgrade_template",
+      "title": "Upgrade Template",
+      "text": "The $(n)Overworld Upgrade Template$() appears in medium- and high-risk Overworld structure loot. A Battle Tower's designated final reward chest guarantees one.$(br2)Finding your first template opens several important upgrades."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Using a Smithing Table",
+      "text": "At a Smithing Table, insert the $(n)template$(), the $(n)base item$() and the $(n)upgrade material$(). The preview shows the result.$(br2)Don't assume every recipe uses a Diamond. Class armour, specialised weapons and later tiers can need very different materials."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Diamond $(n)Pickaxes, Axes, Shovels and Hoes$() are made at a Smithing Table.$(br2)Combine the matching $(n)Iron tool$(), an $(n)Overworld Upgrade Template$() and a $(n)Diamond$(). Check the Smithing requirement before gathering your materials.",
+      "title": "Diamond Tools"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Make a $(n)Diamond Sword$() at the Smithing Table using an $(n)Iron Sword$(), an $(n)Overworld Upgrade Template$() and a $(n)Diamond$().$(br2)The template and material arrangement follows the same pattern as diamond tools.",
+      "title": "Diamond Sword"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "pota:overworld_upgrade_template",
+      "title": "Template Duplication",
+      "text": "Duplicate a template with seven Diamonds and Cobblestone. You need to discover the first template before making copies."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "LevelZ Requirements",
+      "text": "$(n)Crafting or upgrading$() an item and $(n)equipping$() it can require different LevelZ disciplines. Smithing governs many upgrades; the finished item uses the relevant combat or tool discipline.$(br2)Read the item tooltip before spending your materials."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Choose Your Path",
+      "text": "Many class armour sets begin with a crafted base piece. Later sets may use that piece, a template and a special material at the Smithing Table.$(br2)Weapons can branch too, and supported equipment has further Netherite upgrades. EMI shows the exact path for each set."
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "Related Chapters",
+      "entries": [
+        "patchouli:relics_power/rpg_equipment",
+        "patchouli:path_begins/levelz_attributes",
+        "patchouli:reference/using_emi"
+      ],
+      "text": "For equipment gates, read $(l:patchouli:path_begins/levelz_attributes)LevelZ Disciplines$(/l). For the other ways to improve a valuable item, see $(l:patchouli:relics_power/rpg_equipment)RPG Equipment$(/l)."
+    }
+  ]
+}

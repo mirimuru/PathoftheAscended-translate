@@ -1,0 +1,48 @@
+{
+  "name": "Villager Quests & Trade",
+  "icon": "minecraft:emerald",
+  "category": "patchouli:hearth_crown",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Finding Work",
+      "text": "Villagers are more than traders. Speak with residents offering work or use a $(n)Quest Board$() in a village to find contracts.$(br2)These are Mebahel's Villager Quests. They are separate from the Guild Jobs in Kaelen's Journal and can be repeated as you earn a village's trust."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Before You Accept",
+      "text": "Read the job's $(n)objective, difficulty and reward$() before accepting. Some contracts ask for supplies; others send you after hostile mobs.$(br2)Keep track of active work in the quest interface. Take food, healing and travel supplies if a contract sends you far from home."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "What Work Is Available?",
+      "text": "$(li)$(n)Hunts$() and $(n)Group Hunts$(): fight specified enemies$(li)$(n)Deliveries$(): collect and hand in supplies$(li)$(n)Protection$(): defend against threats$(li)$(n)Elite Hunts$(): pursue dangerous targets$(li)$(n)Incursions$(): face hostile events"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Completing a Contract",
+      "text": "Follow the objectives shown by your quest tracker. Once the task is finished, return to the relevant interface and $(n)claim your payment$(). Completing an objective and collecting its reward are separate steps.$(br2)Failed or expired contracts may leave you empty-handed."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Village Reputation",
+      "text": "Completing contracts raises your standing and opens more work. Quest Boards have five reputation thresholds: $(n)0, 50, 150, 350 and 700$().$(br2)As your reputation grows, you can access more demanding contracts. Build your standing with manageable work before taking on elite threats."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Difficulties & Risks",
+      "text": "Board contracts climb from $(n)Common$() through $(n)Dangerous, Deadly, Nightmare$() and $(n)Legendary$(). Higher difficulties can mean tougher targets, larger encounters and more valuable payments.$(br2)A high-tier commission is not a promise of an easy fight. Prepare as you would for a dangerous structure."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Rewards & Milestones",
+      "text": "Contracts can pay experience, coins and useful supplies. The actual payment depends on the job, so check its reward display.$(br2)Kaelen's Journal also has $(n)one-time$() milestones for village service. Those are claimed in the FTB Quest Book, not from the Quest Board."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Companions & Trade",
+      "text": "Some Mebahel content lets you recruit a companion for your travels. Village relationships, marriage and family life belong to the separate MCA system.$(br2)Ordinary villager trades can change over time and are not the same as Quest Board payments. For trading bonuses, see $(l:patchouli:path_begins/levelz_attributes)LevelZ Commerce$(/l)."
+    }
+  ]
+}

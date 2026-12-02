@@ -1,0 +1,22 @@
+{
+	hide_tooltip: true
+	icon: {
+		Count: 1
+		id: "minecraft:fishing_rod"
+		tag: {
+			Damage: 0
+		}
+	}
+	id: "63FC48B436FEAF08"
+	loot_size: 1
+	order_index: 78
+	rewards: [{
+		tags: [
+			"pota_dynamic_reward"
+			"pota_dynamic_extreme_fishing"
+		]
+		type: "custom"
+	}]
+	title: "Extreme Fishing Crate"
+	use_title: true
+}

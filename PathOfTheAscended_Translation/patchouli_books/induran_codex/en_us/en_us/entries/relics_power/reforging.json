@@ -1,0 +1,49 @@
+{
+    "name": "Reforging",
+    "icon": "zenith:reforging_table",
+    "category": "patchouli:relics_power",
+    "sortnum": 3,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "This chapter covers $(n)Zenith gear Reforging$(): generating a completely new set of affixes on a valid item using $(n)Rarity Materials$(), $(n)Sigils of Rebirth$(), and Minecraft XP.$(br2)This is separate from $(n)Runic Reforging$(), which uses a Runic Tablet and Runic Dust in an Anvil."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "zenith:simple_reforging_table",
+            "title": "Simple Reforging Table",
+            "text": "The Simple Reforging Table handles early gear crafting and can reforge equipment up to $(9)Rare$() rarity."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "zenith:sigil_of_rebirth",
+            "title": "Sigil of Rebirth",
+            "text": "Sigils of Rebirth are the fuel used during Reforging. The table consumes them together with the Rarity Material for the tier you want to roll."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "zenith:reforging_table",
+            "title": "Reforging Table",
+            "text": "The upgraded Reforging Table is required for $(5)Epic$() and $(6)Mythic$() reforging."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Place the item in the centre slot, the desired Rarity Material in the upper-left slot, and Sigils of Rebirth in the lower-right slot.$(br2)Reforging then presents three possible new versions of the item.",
+            "title": "Using the Table"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "No offered result is inherently stronger than another. The first choice uses the base resource cost, while the second and third choices cost twice and three times that amount.$(br2)Reforging can be repeated, and the starting item does not need to already have affixes.",
+            "title": "Choosing a Result"
+        },
+        {
+            "type": "patchouli:relations",
+            "title": "Related Chapters",
+            "entries": [
+                "patchouli:relics_power/runic_attunement",
+                "patchouli:relics_power/rarities_affixes"
+            ],
+            "text": "Runic Reforging handles Tablets; Zenith Reforging handles gear affixes."
+        }
+    ]
+}

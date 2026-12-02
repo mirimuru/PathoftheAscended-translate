@@ -1,0 +1,16 @@
+{
+	hide_tooltip: true
+	icon: "minecraft:bricks"
+	id: "143A36BD2C958988"
+	loot_size: 1
+	order_index: 75
+	rewards: [{
+		tags: [
+			"pota_dynamic_reward"
+			"pota_dynamic_extreme_architect"
+		]
+		type: "custom"
+	}]
+	title: "Extreme Architect Crate"
+	use_title: true
+}

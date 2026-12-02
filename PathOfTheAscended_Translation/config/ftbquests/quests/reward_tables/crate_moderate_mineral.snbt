@@ -1,0 +1,16 @@
+{
+	hide_tooltip: true
+	icon: "minecraft:raw_iron"
+	id: "74B22D0683B7D93B"
+	loot_size: 1
+	order_index: 23
+	rewards: [{
+		tags: [
+			"pota_dynamic_reward"
+			"pota_dynamic_moderate_mineral"
+		]
+		type: "custom"
+	}]
+	title: "Moderate Mineral Crate"
+	use_title: true
+}

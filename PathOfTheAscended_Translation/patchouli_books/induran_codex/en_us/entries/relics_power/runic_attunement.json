@@ -1,0 +1,137 @@
+{
+  "name": "Runic Attunement",
+  "icon": "runic_attunement:runic_tablet_tier_2",
+  "category": "patchouli:relics_power",
+  "sortnum": 6,
+  "priority": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Runic Attunement",
+      "text": "Use $(n)Runic Attunement$() to enchant your equipment. Find a reusable $(n)Runic Tablet$(), place it in a valid Chiseled Bookshelf near an Enchanting Table, then choose its enchantment from the table.$(br2)Each Attunement adds one enchantment level and costs the materials and Minecraft XP shown in the interface."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:enchanting_table",
+      "title": "The Table",
+      "text": "The Enchanting Table opens the Runic interface and requires $(n)Arcana 10$() to use.$(br2)$(n)Attunement$() applies enchantments. $(n)Transmutation$() moves them between compatible items. Tablets remain in nearby shelves."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": [
+        {
+          "item": "runic_attunement:runic_tablet_tier_1"
+        },
+        {
+          "item": "runic_attunement:runic_tablet_tier_2"
+        },
+        {
+          "item": "runic_attunement:runic_tablet_tier_3"
+        }
+      ],
+      "title": "Runic Tablets",
+      "text": "Each Tablet holds one enchantment and comes in $(2)Latent$(), $(6)Resonant$(), or $(d)Pristine$() potency. Tablets are reusable, non-stackable, and are not consumed by Attunement.$(br2)Potency and enchantment level are separate: each Attunement adds one enchantment level."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:chiseled_bookshelf",
+      "title": "Runic Library",
+      "text": "Only $(n)Chiseled Bookshelves$() supply Tablets. Place them in valid enchanting-table positions with a clear one-block air gap.$(br2)Each shelf keeps six slots, so one library can hold many attunements. Ordinary Bookshelves do not count."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "name": "Library Layout",
+      "multiblock": {
+        "mapping": {
+          "N": "minecraft:chiseled_bookshelf[facing=south]",
+          "S": "minecraft:chiseled_bookshelf[facing=north]",
+          "W": "minecraft:chiseled_bookshelf[facing=east]",
+          "0": "minecraft:enchanting_table"
+        },
+        "pattern": [
+          [
+            " WWW ",
+            "N   S",
+            "N   S",
+            "N   S",
+            "     "
+          ],
+          [
+            " WWW ",
+            "N   S",
+            "N 0 S",
+            "N   S",
+            "     "
+          ]
+        ]
+      },
+      "enable_visualize": true,
+      "text": "This example leaves the front open as an entrance. The other three sides are two shelves high: six Chiseled Bookshelves per side.$(br2)Keep the air gap clear and face the shelves inward for easy access."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Shelf Rules",
+      "text": "One Tablet unlocks one enchantment.$(li)Duplicates give no bonus or discount$(li)Blocked shelves are ignored$(li)Removing a Tablet hides that option from the table$(li)Enchantments already applied to gear are unaffected$(br2)A Tablet only needs a valid shelf position and a clear gap to the table."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Attuning Gear",
+      "text": "$(n)1.$() Insert compatible equipment.$(br)$(n)2.$() Pick a Tablet enchantment.$(br)$(n)3.$() Check the next level and its cost.$(br)$(n)4.$() Supply the materials and Minecraft XP.$(br)$(n)5.$() Choose $(n)Attune$().$(br2)Conflicting or maxed enchantments cannot be added."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:lapis_lazuli",
+      "title": "Attunement Costs",
+      "text": "Attunement spends $(n)raw Minecraft XP points$(), not LevelZ XP or a fixed number of XP levels. Each enchantment also has material costs, including Lapis.$(br2)The table shows the exact cost before you commit, so treat its display as the final check."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": [
+        {
+          "item": "runic_attunement:runic_dust_tier_1"
+        },
+        {
+          "item": "runic_attunement:runic_dust_tier_2"
+        },
+        {
+          "item": "runic_attunement:runic_dust_tier_3"
+        }
+      ],
+      "title": "Dust & Grinding",
+      "text": "Grind one Runic Tablet by itself to create one matching-potency $(n)Runic Dust$(). Dust is not tied to an enchantment and is used for Tablet reforging.$(br2)Grinding destroys the Tablet, so recycle Tablets you do not need."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:anvil",
+      "title": "Runic Reforging",
+      "text": "For $(n)Tablet Reforging$(), combine a Runic Tablet with Runic Dust of the same or a higher potency at an $(n)Anvil$().$(br2)Matching Dust rerolls the enchantment; stronger Dust can also raise its potency. The Tablet and Dust are consumed, but no XP levels are charged. This does not apply enchantments to gear."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Upgrade Chances",
+      "text": "$(2)Latent$() + $(6)Resonant Dust$(): $(n)50%$() → Resonant$(br)$(6)Resonant$() + $(d)Pristine Dust$(): $(n)50%$() → Pristine$(br)$(2)Latent$() + $(d)Pristine Dust$(): $(n)25%$() → Pristine$(br2)A failed upgrade keeps the Tablet's starting potency and rerolls its enchantment."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Transmutation",
+      "text": "Use $(n)Transmutation$() to move enchantments onto better compatible gear. Insert the source and target, choose the enchantments, review the materials and Minecraft XP cost, then press $(n)TRANSMUTE$().$(br2)Levels are preserved and normal conflicts apply. Compatible curses follow unless you pay an offered retention cost. The source item survives."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Finding Tablets",
+      "text": "Tablets are exploration rewards, not craftable enchantment books. Search structure loot throughout Indura; harder Nether and End content generally offers better chances at $(6)Resonant$() and $(d)Pristine$() Tablets.$(br2)Recycle unwanted duplicates into Dust or reroll them through Reforging."
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "Related Chapters",
+      "entries": [
+        "patchouli:roads_indura/structures",
+        "patchouli:path_begins/experience_progression",
+        "patchouli:relics_power/reforging",
+        "patchouli:relics_power/rarities_affixes",
+        "patchouli:reference/using_emi"
+      ],
+      "text": "Use these chapters for Tablet exploration, Minecraft XP, Zenith Reforging, affixes, and item lookup."
+    }
+  ]
+}

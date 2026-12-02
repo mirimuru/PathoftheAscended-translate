@@ -1,0 +1,36 @@
+{
+  "name": "Road to Ascension",
+  "icon": "minecraft:ender_eye",
+  "category": "patchouli:path_begins",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The End is sealed behind $(n)Twelve Rituals$(), each testing a different part of your journey through Indura.$(br2)$(o)The Road is meant to unfold across a full playthrough, not be rushed in one sitting.$()"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:ender_eye",
+      "title": "Twelve Rituals",
+      "text": "The Rituals draw on exploration, combat, crafting, gathering, progression, and other major systems.$(br2)Their purpose is to make the journey to the End reflect your wider progress through Indura rather than one isolated objective."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Progress Over Time",
+      "text": "Submit resources as you find them; you do not need every requirement at once.$(br2)If a Ritual points toward content you are not ready for, continue elsewhere and return later. The Road advances alongside the rest of your character."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Quest Checklist",
+      "text": "The Codex explains how the Road works. $(n)Kaelen's Journal$() tracks the exact Ritual objectives and submitted resources.$(br2)Open the Quest Book whenever you need your current checklist."
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "Related Chapters",
+      "entries": [
+        "patchouli:path_begins/journal_of_kaelen"
+      ],
+      "text": "Read these entries for details and related mechanics."
+    }
+  ]
+}

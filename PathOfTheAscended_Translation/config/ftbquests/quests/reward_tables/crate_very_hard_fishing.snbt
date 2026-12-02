@@ -1,0 +1,22 @@
+{
+	hide_tooltip: true
+	icon: {
+		Count: 1
+		id: "minecraft:fishing_rod"
+		tag: {
+			Damage: 0
+		}
+	}
+	id: "65A1B3EF3F3FCEDB"
+	loot_size: 1
+	order_index: 64
+	rewards: [{
+		tags: [
+			"pota_dynamic_reward"
+			"pota_dynamic_very_hard_fishing"
+		]
+		type: "custom"
+	}]
+	title: "Very Hard Fishing Crate"
+	use_title: true
+}

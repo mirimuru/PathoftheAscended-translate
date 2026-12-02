@@ -1,0 +1,57 @@
+{
+  "name": "Navigation",
+  "icon": "minecraft:compass",
+  "category": "patchouli:roads_indura",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Navigation is built around physical tools and preparation rather than a permanent minimap.$(br2)Several travel tools can be equipped in Trinket slots to keep useful information visible while you explore."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:compass",
+      "text": "The Compass displays X/Z coordinates and helps you orient yourself during travel by always pointing towards your home.",
+      "title": "Compass"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:clock",
+      "text": "The Clock displays the current time, making travel and night preparation easier.",
+      "title": "Clock"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "sereneseasons:calendar",
+      "text": "The Calendar tracks the current season and helps plan farming, travel, and weather expectations.",
+      "title": "Season Calendar"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "supplementaries:altimeter",
+      "text": "The Altimeter displays depth, which is useful while mining, caving, or exploring vertical terrain.",
+      "title": "Altimeter"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:map",
+      "text": "Maps help identify and record biome information as you explore Indura.",
+      "title": "Map"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tide:pocket_watch",
+      "title": "The Ascended Chronometer",
+      "text": "The $(n)Ascended Chronometer$() combines coordinates, depth, biome names, season, and time into a single navigation tool. Its recipe is deliberately expensive, making it a later-game convenience upgrade."
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "Related Chapters",
+      "entries": [
+        "patchouli:roads_indura/exploration_tools"
+      ],
+      "text": "Read these entries for details and related mechanics."
+    }
+  ],
+  "priority": true
+}

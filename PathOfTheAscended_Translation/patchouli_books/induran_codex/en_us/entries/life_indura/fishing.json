@@ -1,0 +1,52 @@
+{
+    "name": "Fishing",
+    "icon": "tide:stone_fishing_rod",
+    "category": "patchouli:life_indura",
+    "sortnum": 2,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "title": "Fishing in Indura",
+            "text": "Fishing is a full collection and progression system with specialised rods, bait, varied species, equipment upgrades, and timing-based catches.$(br2)Different waters, seasons, and equipment open access to different fishing opportunities."
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "tide:stone_fishing_rod",
+            "title": "Getting Started",
+            "text": "Start with a Fishing Rod, then branch into specialised rods from crafting or exploration.$(br2)Rod use belongs to LevelZ $(n)Agriculture$(), while $(n)Smithing$() may separately gate how advanced rods are manufactured. Check the exact rod in EMI for its requirements."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Casting and Bait",
+            "text": "Cast by holding and releasing right-click, then wait for a bite.$(br2)Bait can improve fishing speed or provide special effects. Different rods hold different amounts of bait, and compatible varieties can be combined for additional benefits."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "The Fishing Challenge",
+            "text": "Each catch uses a timing-based challenge. React when the moving bar enters the highlighted area to secure the fish.$(br2)Different species move in distinct ways, making rare or powerful catches harder to land."
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "tide:angling_table",
+            "title": "Rod Customisation",
+            "text": "Fishing rods can be fitted with hooks, lines, and bobbers at the Angling Table.$(br2)These components can alter speed, luck, capacity, or environmental access, while some bobbers provide cosmetic or specialised utility effects."
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "tide:fishing_journal",
+            "title": "Fishing Journal",
+            "text": "The Fishing Journal records discovered species, collection progress, and notable catches. Consult it when searching for unfamiliar fish or trying to complete a regional collection."
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "tide:golden_fishing_rod",
+            "title": "Advanced Rods",
+            "text": "Advanced rods provide specialised advantages or function in unusual environments. Some are connected to exploration, weather, rare treasures, or waters that ordinary equipment cannot safely reach."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Seasonal Catches",
+            "text": "Some fish are only available during particular seasons. The calendar and Fishing Journal are therefore valuable when hunting a specific species or completing a collection."
+        }
+    ]
+}

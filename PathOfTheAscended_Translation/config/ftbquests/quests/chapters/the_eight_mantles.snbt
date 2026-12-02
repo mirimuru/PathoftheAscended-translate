@@ -1,0 +1,371 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	disable_toast: true
+	filename: "the_eight_mantles"
+	group: "37BB129C78134CD3"
+	hide_quest_until_deps_visible: true
+	icon: "minecraft:smithing_table"
+	id: "13A817CEC528B501"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"34DEE4A4247961D3"
+				"52E8271C1C620625"
+			]
+			description: [
+				"\"By the time I found the first of the mantles, I had already learned that &6hide&r, &6iron&r, and a sharp edge only carry you so far. The body changes with use. So does the Spark. Train one habit long enough and the Veil seems to notice."
+				""
+				"There are eight paths I have been able to identify. Each favours a different way of surviving a fight. I chose the Archer's mantle because distance gave me time to think, but I studied the others carefully enough to know that none is inherently safer. Choose the one that matches the way you already move, not the one that sounds grandest."
+				""
+				"If you later discover that you chose poorly, there are strange draughts capable of loosening those learned disciplines. They are unpleasant, but they work. I left one with these notes.\""
+				""
+				"&bEquipment requirements are standardised by item type.&r"
+				""
+				"&dResilience&r&b governs all Armour and Shields.&r"
+				"&dVigour&r&b governs Melee Weapons.&r"
+				"&dMarksmanship&r&b governs Ranged and Thrown Weapons.&r"
+				"&dArcana&r&b governs Magical Weapons and Mana using Spells.&r"
+				"&dSmithing&r&b governs Crafting and Upgrading equipment.&r"
+				""
+				"&bThis means every class follows the same equipment rules. An Archer, for example, uses &dMarksmanship&r&b for ranged weapons and &dResilience&r&b for armour, while a Wizard uses &dArcana&r&b for magical equipment and &dResilience&r&b for robes.&r"
+				""
+				"&bComplete \"The Predator\" in \"The Art of Survival\" to unlock the class-specific chapters.&r"
+				""
+				"[ \"\\u00A7bShould you need more Strange Potions, you can fulfil this repeatable Trader Order \", { \"text\": \"HERE\", \"color\": \"aqua\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"1536DCFBF3A4FCB4\" } }, \"\\u00A7b!\" ]"
+				""
+				"&bMore information: Induran Codex - Classes and Skill Sets, page 2 (The Eight Classes).&r"
+			]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			icon: "minecraft:smithing_table"
+			id: "64E424976FC8E10B"
+			rewards: [{
+				id: "43DCEA81CC56650E"
+				item: "levelz:strange_potion"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "Class Progression Quests"
+			tasks: [{
+				advancement: "pota:journey/root"
+				criterion: ""
+				icon: "minecraft:smithing_table"
+				id: "23CF67AF491191BB"
+				title: "Class Quests Unlocked"
+				type: "advancement"
+			}]
+			title: "&bThe Eight Mantles&r"
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["64E424976FC8E10B"]
+			description: [
+				"\"I chose the Archer's mantle because a few extra paces often mattered more than thicker &earmour&r. It rewards a steady draw, quick feet, and the discipline to move before an enemy reaches you."
+				""
+				"&eSpears&r give the path an answer when distance collapses, but the &ebow&r should remain your first thought. Read the ground, use ridges and trees, and never assume one good shot has ended the danger.\""
+				""
+				"&bMore information: Induran Codex - Classes and Skill Sets, page 2 (The Eight Classes).&r"
+			]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "archers:archer_spell_book"
+				tag: { }
+			}
+			id: "5CA136C50517A164"
+			rewards: [{
+				auto: "enabled"
+				icon: {
+					Count: 1
+					id: "archers:archer_spell_book"
+					tag: { }
+				}
+				id: "3BAF5D32FD4C868B"
+				title: "Unlocks Archer Quests"
+				type: "custom"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "6BB7DD3748A9E55D"
+				type: "checkmark"
+			}]
+			title: "Way of the Archer"
+			x: 0.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["64E424976FC8E10B"]
+			description: [
+				"\"Some fights do not leave room to retreat. The Paladin's mantle is built for those moments: heavy &earmour&r, a dependable &eshield&r, and the willingness to remain where something dangerous wants you gone."
+				""
+				"I have always thought of it as becoming the anvil beneath the hammer. Hold the line, take the force cleanly, and give anyone behind you the time they need to survive.\""
+				""
+				"&bMore information: Induran Codex - Classes and Skill Sets, page 2 (The Eight Classes).&r"
+			]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "paladins:paladin_spell_book"
+				tag: { }
+			}
+			id: "574C2C5898FEE734"
+			rewards: [{
+				auto: "enabled"
+				icon: {
+					Count: 1
+					id: "paladins:paladin_spell_book"
+					tag: { }
+				}
+				id: "2A37850B57A64302"
+				title: "Unlocks Paladin Quests"
+				type: "custom"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "15FA0194219BDA94"
+				type: "checkmark"
+			}]
+			title: "Way of the Paladin"
+			x: 2.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["64E424976FC8E10B"]
+			description: [
+				"\"A sharp edge can win a fight and still leave everyone bleeding when it is over. The Priest's mantle is for the work that follows: mending wounds, purging venom and blight, and keeping life in a body that has almost spent it."
+				""
+				"The robes are light for a reason. Stay mobile, keep sight of the people relying on you, and remember that healing is easiest when you are not the next person who needs it.\""
+				""
+				"&bMore information: Induran Codex - Classes and Skill Sets, page 2 (The Eight Classes).&r"
+			]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "paladins:priest_spell_book"
+				tag: { }
+			}
+			id: "370B845B8EAEECEB"
+			rewards: [{
+				auto: "enabled"
+				icon: {
+					Count: 1
+					id: "paladins:priest_spell_book"
+					tag: { }
+				}
+				id: "5504D4370E087DF9"
+				title: "Unlocks Priest Quests"
+				type: "custom"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "56F6AFDD61D121D5"
+				type: "checkmark"
+			}]
+			title: "Way of the Priest"
+			x: -2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["64E424976FC8E10B"]
+			description: [
+				"\"The Warrior's mantle is direct in a way I respect. Heavy &earmour&r, hard-used &eweapons&r, and enough endurance to keep pressing when a cautious fighter would already have stepped away."
+				""
+				"It suits those who would rather break an enemy's rhythm than wait for a perfect opening. Keep your footing, keep breathing, and make every exchange cost the other side more than it costs you.\""
+				""
+				"&bMore information: Induran Codex - Classes and Skill Sets, page 2 (The Eight Classes).&r"
+			]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "rogues:warrior_spell_book"
+				tag: { }
+			}
+			id: "44320FCF023E3081"
+			rewards: [{
+				auto: "enabled"
+				icon: {
+					Count: 1
+					id: "rogues:warrior_spell_book"
+					tag: { }
+				}
+				id: "0DEC36FA17B99D9C"
+				title: "Unlocks Warrior Quests"
+				type: "custom"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "6D069B851E2799BE"
+				type: "checkmark"
+			}]
+			title: "Way of the Warrior"
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["64E424976FC8E10B"]
+			description: [
+				"\"The currents running through &3Indura&r can be gathered, shaped, and released through a trained focus. The Wizard's mantle gives those currents room to become flame, frost, wind, water, stone, or raw arcane force."
+				""
+				"That power comes with very little protection when something reaches you. Learn distance, learn control, and never call more energy than your hands can safely direct.\""
+				""
+				"&bMore information: Induran Codex - Classes and Skill Sets, page 2 (The Eight Classes).&r"
+			]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "wizards:fire_spell_book"
+				tag: { }
+			}
+			id: "6676C870BD4BA4D8"
+			rewards: [{
+				auto: "enabled"
+				icon: {
+					Count: 1
+					id: "wizards:fire_spell_book"
+					tag: { }
+				}
+				id: "5F8A0861D0EE3C56"
+				title: "Unlocks Wizard Quests"
+				type: "custom"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "23DB63551D463E05"
+				type: "checkmark"
+			}]
+			title: "Way of the Wizard"
+			x: -2.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["64E424976FC8E10B"]
+			description: [
+				"\"A Forcemaster carries the focus in the body itself. The hands become the &eweapon&r, and movement matters as much as strength. Done properly, a short step and a clean strike can carry frightening force."
+				""
+				"This path rewards speed, balance, and the nerve to fight close enough to feel every mistake. If you choose it, train the body before asking it to carry Resonance through a blow.\""
+				""
+				"&bMore information: Induran Codex - Classes and Skill Sets, page 2 (The Eight Classes).&r"
+			]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "forcemaster_rpg:forcemaster_spell_book"
+				tag: { }
+			}
+			id: "3CCFA99DD8BCAFF0"
+			rewards: [{
+				auto: "enabled"
+				icon: {
+					Count: 1
+					id: "forcemaster_rpg:forcemaster_spell_book"
+					tag: { }
+				}
+				id: "2589C27B35DF2441"
+				title: "Unlocks Forcemaster Quests"
+				type: "custom"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "4CC4D9EC3A65D83D"
+				type: "checkmark"
+			}]
+			title: "Way of the Forcemaster"
+			x: -2.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["64E424976FC8E10B"]
+			description: [
+				"\"The Death Knight's mantle binds martial skill to darker workings: rune-marked &eweapons&r, stolen vitality, and powers that feel uncomfortably eager to be used."
+				""
+				"I would not call the path evil. I would call it hungry. Anyone who follows it should learn the difference between using that hunger and feeding it.\""
+				""
+				"&bMore information: Induran Codex - Classes and Skill Sets, page 2 (The Eight Classes).&r"
+			]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "death_knights:blood_spell_book"
+				tag: { }
+			}
+			id: "3683A153A6E12CF2"
+			rewards: [{
+				auto: "enabled"
+				icon: {
+					Count: 1
+					id: "death_knights:blood_spell_book"
+					tag: { }
+				}
+				id: "7820E0152E8E70EA"
+				title: "Unlocks Death Knight Quests"
+				type: "custom"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "098778C849F0E251"
+				type: "checkmark"
+			}]
+			title: "Way of the Death Knight"
+			x: 2.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["64E424976FC8E10B"]
+			description: [
+				"\"The Rogue's mantle favours light feet, close &eweapons&r, and the sort of patience that lets another creature make the first mistake. Heavy &earmour&r only announces where you are."
+				""
+				"Strike where a defence is weakest, move before the answer comes, and do not stay simply because the first cut landed well. A quiet retreat is part of the attack.\""
+				""
+				"&bMore information: Induran Codex - Classes and Skill Sets, page 2 (The Eight Classes).&r"
+			]
+			entity_vis_size: 1.0f
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "rogues:rogue_spell_book"
+				tag: { }
+			}
+			id: "49E46FC33C7B7139"
+			rewards: [{
+				auto: "enabled"
+				icon: {
+					Count: 1
+					id: "rogues:rogue_spell_book"
+					tag: { }
+				}
+				id: "5FEFDE555FA63570"
+				title: "Unlocks Rogue Quests"
+				type: "custom"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "61748540D48EB02D"
+				type: "checkmark"
+			}]
+			title: "Way of the Rogue"
+			x: 2.0d
+			y: 1.0d
+		}
+	]
+	title: "The Eight Mantles"
+}

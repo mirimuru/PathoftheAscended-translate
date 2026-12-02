@@ -1,0 +1,16 @@
+{
+	hide_tooltip: true
+	icon: "passiveregen_bandages:cloth_bandage"
+	id: "5D902B90271DD464"
+	loot_size: 1
+	order_index: 26
+	rewards: [{
+		tags: [
+			"pota_dynamic_reward"
+			"pota_dynamic_moderate_healing"
+		]
+		type: "custom"
+	}]
+	title: "Moderate Healing Crate"
+	use_title: true
+}

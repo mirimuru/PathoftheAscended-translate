@@ -1,0 +1,85 @@
+{
+	icon: "minecraft:dragon_egg"
+	id: "43222B684F08E65A"
+	loot_size: 1
+	order_index: 11
+	rewards: [
+		{
+			table_id: 8515357527676386481L
+			type: "random"
+			weight: 6.0f
+		}
+		{
+			table_id: 7038263482150105440L
+			type: "random"
+			weight: 6.0f
+		}
+		{
+			table_id: 1457537615532493192L
+			type: "random"
+			weight: 7.0f
+		}
+		{
+			table_id: 6922510923483200730L
+			type: "random"
+			weight: 6.0f
+		}
+		{
+			table_id: 6007584257007779748L
+			type: "random"
+			weight: 10.0f
+		}
+		{
+			table_id: 4260142639740893855L
+			type: "random"
+			weight: 8.0f
+		}
+		{
+			table_id: 4021458993360656889L
+			type: "random"
+			weight: 9.0f
+		}
+		{
+			table_id: 9048556723743474964L
+			type: "random"
+			weight: 7.0f
+		}
+		{
+			table_id: 7204713442739924744L
+			type: "random"
+			weight: 9.0f
+		}
+		{
+			table_id: 3679617002231300067L
+			type: "random"
+			weight: 9.0f
+		}
+		{
+			table_id: 538437853309160305L
+			type: "random"
+			weight: 10.0f
+		}
+		{
+			table_id: 6634062587439955906L
+			type: "random"
+			weight: 11.0f
+		}
+		{
+			table_id: 7129283314209646938L
+			type: "random"
+			weight: 10.0f
+		}
+		{
+			table_id: 4676720782474921586L
+			type: "random"
+			weight: 3.0f
+		}
+		{
+			table_id: 7642608567647731718L
+			type: "random"
+			weight: 8.0f
+		}
+	]
+	title: "Extreme Reward"
+	use_title: true
+}

@@ -1,0 +1,9 @@
+{
+	chapter_groups: [
+		{ id: "6E78539B2E3F3FEC", title: "&bGear Progression&r" }
+		{ id: "37BB129C78134CD3", title: "&bClass Progression&r" }
+		{ id: "706DF1FE14564DF6", title: "&bSpecialised Systems&r" }
+		{ id: "1A7DE79858E225C2", title: "&bCombat and Exploration&r" }
+		{ id: "08427734E70F53AB", title: "&bCollections&r" }
+	]
+}

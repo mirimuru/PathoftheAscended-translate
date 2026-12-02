@@ -1,0 +1,16 @@
+{
+	hide_tooltip: true
+	icon: "minecraft:raw_iron"
+	id: "49101A9C590F4467"
+	loot_size: 1
+	order_index: 6
+	rewards: [{
+		tags: [
+			"pota_dynamic_reward"
+			"pota_dynamic_easy_mineral"
+		]
+		type: "custom"
+	}]
+	title: "Easy Mineral Crate"
+	use_title: true
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Death & Experience",
+  "icon": "xp_storage:xp_book",
+  "category": "patchouli:steel_sorcery",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Death keeps your inventory, armour, tools, weapons, Trinkets, and carried items.$(br2)Death removes unbanked $(n)Minecraft XP$(). LevelZ XP uses its own progression pool and is separate from the green XP bar."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "xp_storage:xp_book",
+      "title": "XP Storage",
+      "text": "XP Storage Books bank $(n)ordinary Minecraft XP$() before bosses, dangerous structures, or long expeditions.$(br2)Stored XP survives death and can later pay for Runic Attunement, Zenith Reforging, and other green-XP systems. They do not store LevelZ XP."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Experience Elsewhere",
+      "text": "This chapter covers what happens to ordinary Minecraft XP when you die.$(br2)For the difference between Minecraft XP, LevelZ XP, and Ascendant Path progress, use the dedicated progression chapter."
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "Related Chapters",
+      "entries": [
+        "patchouli:path_begins/experience_progression",
+        "patchouli:relics_power/runic_attunement"
+      ],
+      "text": "Read these entries for details and related mechanics."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+	hide_tooltip: true
+	icon: "minecraft:string"
+	id: "243CE600284B37AB"
+	loot_size: 1
+	order_index: 24
+	rewards: [{
+		tags: [
+			"pota_dynamic_reward"
+			"pota_dynamic_moderate_crafting_supplies"
+		]
+		type: "custom"
+	}]
+	title: "Moderate Crafter's Supplies Crate"
+	use_title: true
+}

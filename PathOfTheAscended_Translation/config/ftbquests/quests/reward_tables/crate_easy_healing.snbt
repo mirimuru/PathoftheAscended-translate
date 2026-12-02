@@ -1,0 +1,16 @@
+{
+	hide_tooltip: true
+	icon: "passiveregen_bandages:cloth_bandage"
+	id: "249096E53BC0C466"
+	loot_size: 1
+	order_index: 12
+	rewards: [{
+		tags: [
+			"pota_dynamic_reward"
+			"pota_dynamic_easy_healing"
+		]
+		type: "custom"
+	}]
+	title: "Easy Healing Crate"
+	use_title: true
+}

@@ -1,0 +1,16 @@
+{
+	hide_tooltip: true
+	icon: "zenith:sigil_of_rebirth"
+	id: "379ECAB65871FBA8"
+	loot_size: 1
+	order_index: 27
+	rewards: [{
+		tags: [
+			"pota_dynamic_reward"
+			"pota_dynamic_moderate_reforger"
+		]
+		type: "custom"
+	}]
+	title: "Moderate Reforger Crate"
+	use_title: true
+}

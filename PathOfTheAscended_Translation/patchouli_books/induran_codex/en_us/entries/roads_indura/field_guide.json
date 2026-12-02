@@ -1,0 +1,34 @@
+{
+  "name": "The Field Guide",
+  "icon": "minecraft:spyglass",
+  "category": "patchouli:roads_indura",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Your Field Guide",
+      "text": "Indura is full of creatures and plants you have not yet documented. The $(n)Field Guide$() records discoveries as you travel.$(br2)Open it with $(n)J$(). Rather than starting with a completed bestiary, you gradually identify the wildlife, hostile creatures and other supported subjects you encounter."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "How to Scan",
+      "text": "Look at an unfamiliar creature or supported plant through a $(n)Spyglass$() and hold it steady until the scan completes.$(br2)A successful scan records a discovery and may award experience. If nothing happens, check your distance, line of sight and whether that subject is supported.",
+      "item": "minecraft:spyglass"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Why Jade Shows ???",
+      "text": "Jade hides names of supported subjects that your Field Guide has not identified yet. $(n)???$() is intentional, not a missing translation.$(br2)Scan the creature or plant to reveal its name. Take care: discovering a dangerous mob can mean getting close enough to observe it."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Reading Enemies",
+      "text": "Jade can show a documented enemy's name and its $(n)Armour$(). Health bars appear when enemies take damage, rather than filling the screen whenever you look at them.$(br2)An enemy's armour is only one warning sign. Equipment, tier and abilities still matter."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Why Keep Scanning?",
+      "text": "A recorded entry can help you identify habitats, behaviour or useful materials. Different subjects reveal different details.$(br2)Carry a Spyglass on unfamiliar journeys, then revisit the Field Guide when you want to learn more about something you've found."
+    }
+  ]
+}
