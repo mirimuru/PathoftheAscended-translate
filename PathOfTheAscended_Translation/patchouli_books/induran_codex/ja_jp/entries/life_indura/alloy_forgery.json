@@ -1,0 +1,59 @@
+{
+  "name": "合金鍛造",
+  "icon": "alloy_forgery:deepslate_bricks_forge_controller",
+  "category": "patchouli:life_indura",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(n)合金鍛造$()では、上位素材の進行に使用できるマルチブロック鍛冶炉が追加されます。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "alloy_forgery:deepslate_bricks_forge_controller",
+      "text": "深層岩レンガの鍛冶炉コントローラーは、対応する深層岩レンガと組み合わせて設置すると、ティア1の鍛冶炉を構成します。",
+      "title": "鍛冶炉コントローラー"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "alloy_forgery:deepslate_bricks_forge",
+      "title": "コントローラーのレシピ",
+      "text": "まずコントローラーをクラフトし、その周囲に対応する鍛冶炉の構造を組み立てましょう。"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "name": "合金鍛冶炉",
+      "multiblock": {
+        "mapping": {
+          "D": "minecraft:deepslate_bricks",
+          "0": "alloy_forgery:deepslate_bricks_forge_controller[facing=east]"
+        },
+        "pattern": [
+          [
+            " D ",
+            "D D",
+            " D "
+          ],
+          [
+            " D ",
+            "D D",
+            " 0 "
+          ],
+          [
+            "DDD",
+            "DDD",
+            "DDD"
+          ]
+        ]
+      },
+      "enable_visualize": true,
+      "text": "対応するコントローラーを中心に、図の配置で鍛冶炉を組み立ててください。ブロックの置き方が分からない場合は、表示機能を使いましょう。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:netherite_ingot",
+      "title": "ティア2：ネザライト",
+      "text": "ネザライトインゴットの作成には、最低でもティア2の合金鍛冶炉が必要です。必要な素材はEMIで合金鍛造のレシピを確認してください。"
+    }
+  ]
+}
