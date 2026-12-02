@@ -1,0 +1,137 @@
+{
+  "name": "ルーンの調律",
+  "icon": "runic_attunement:runic_tablet_tier_2",
+  "category": "patchouli:relics_power",
+  "sortnum": 6,
+  "priority": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "ルーンの調律",
+      "text": "$(n)ルーンの調律$()を使って装備にエンチャントを付与します。再利用可能な$(n)ルーンのタブレット$()を見つけ、エンチャントテーブルの近くにある対応する模様入りの本棚に置いてから、テーブルでエンチャントを選択してください。$(br2)調律1回につきエンチャントレベルが1上昇し、画面に表示される素材とMinecraft経験値を消費します。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:enchanting_table",
+      "title": "エンチャントテーブル",
+      "text": "エンチャントテーブルを開くとルーンの画面が表示されます。使用には$(n)神秘学10$()が必要です。$(br2)$(n)調律$()ではエンチャントを付与し、$(n)変換$()では対応するアイテム間でエンチャントを移動します。近くの本棚にあるタブレットは使用後も残ります。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": [
+        {
+          "item": "runic_attunement:runic_tablet_tier_1"
+        },
+        {
+          "item": "runic_attunement:runic_tablet_tier_2"
+        },
+        {
+          "item": "runic_attunement:runic_tablet_tier_3"
+        }
+      ],
+      "title": "ルーンのタブレット",
+      "text": "各タブレットにはエンチャントが1つ記録されており、$(2)潜在$()、$(6)共鳴$()、$(d)純正$()の3段階の効力があります。タブレットは再利用でき、スタックできません。また、調律で消費されることもありません。$(br2)効力とエンチャントレベルは別のものです。調律するたびにエンチャントレベルが1上昇します。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:chiseled_bookshelf",
+      "title": "ルーンの書庫",
+      "text": "タブレットを供給するのは$(n)模様入りの本棚$()だけです。エンチャントテーブルの近くにある有効な位置に、1ブロック分の空気を挟んで設置してください。$(br2)本棚1つには6スロットあるため、1つの書庫に多くの調律用タブレットを保管できます。通常の本棚は対象になりません。"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "name": "書庫の配置例",
+      "multiblock": {
+        "mapping": {
+          "N": "minecraft:chiseled_bookshelf[facing=south]",
+          "S": "minecraft:chiseled_bookshelf[facing=north]",
+          "W": "minecraft:chiseled_bookshelf[facing=east]",
+          "0": "minecraft:enchanting_table"
+        },
+        "pattern": [
+          [
+            " WWW ",
+            "N   S",
+            "N   S",
+            "N   S",
+            "     "
+          ],
+          [
+            " WWW ",
+            "N   S",
+            "N 0 S",
+            "N   S",
+            "     "
+          ]
+        ]
+      },
+      "enable_visualize": true,
+      "text": "この例では、正面を入口として開けています。残りの3面には、本棚を2段ずつ、各面に6個配置します。$(br2)空気ブロックの隙間をふさがず、本棚の正面が内側を向くように配置すると使いやすくなります。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "本棚のルール",
+      "text": "タブレット1個につき、エンチャントを1種類解放できます。$(li)同じタブレットを複数置いてもボーナスや割引はありません$(li)遮られた本棚は無視されます$(li)タブレットを取り除くと、その選択肢はテーブルに表示されなくなります$(li)装備にすでに付与されているエンチャントには影響しません$(br2)タブレットは、有効な本棚の位置とテーブルまでの空気ブロックの隙間が確保されていれば使用できます。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "装備の調律",
+      "text": "$(n)1.$() 対応する装備を入れます。$(br)$(n)2.$() タブレットのエンチャントを選びます。$(br)$(n)3.$() 次のレベルと必要コストを確認します。$(br)$(n)4.$() 素材とMinecraft経験値を用意します。$(br)$(n)5.$() $(n)調律$()を選択します。$(br2)競合するエンチャントや、最大レベルに達したエンチャントは追加できません。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:lapis_lazuli",
+      "title": "調律のコスト",
+      "text": "調律ではLevelZ経験値や固定された経験値レベル数ではなく、$(n)Minecraft経験値ポイントそのもの$()を消費します。各エンチャントにはラピスラズリなどの素材コストもあります。$(br2)確定前にテーブルに正確なコストが表示されるため、最終確認には画面の表示を利用してください。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": [
+        {
+          "item": "runic_attunement:runic_dust_tier_1"
+        },
+        {
+          "item": "runic_attunement:runic_dust_tier_2"
+        },
+        {
+          "item": "runic_attunement:runic_dust_tier_3"
+        }
+      ],
+      "title": "ダストと粉砕",
+      "text": "ルーンのタブレットを単独で粉砕すると、同じ効力段階の$(n)ルーンダスト$()を1個作成できます。ダストは特定のエンチャントに紐づいておらず、タブレットの再鍛造に使用します。$(br2)粉砕するとタブレットは破壊されるため、不要なタブレットを再利用しましょう。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:anvil",
+      "title": "ルーンの再鍛造",
+      "text": "$(n)タブレットの再鍛造$()では、ルーンのタブレットと、同じかそれ以上の効力を持つルーンダストを$(n)金床$()で組み合わせます。$(br2)同じ効力のダストを使うとエンチャントが再抽選され、より強いダストを使うと効力も上げられる場合があります。タブレットとダストは消費されますが、経験値レベルは消費されません。この操作では装備にエンチャントは付与されません。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "効力の強化確率",
+      "text": "$(2)潜在$() + $(6)共鳴ダスト$()：$(n)50%$()で共鳴に上昇$(br)$(6)共鳴$() + $(d)純正ダスト$()：$(n)50%$()で純正に上昇$(br)$(2)潜在$() + $(d)純正ダスト$()：$(n)25%$()で純正に上昇$(br2)強化に失敗した場合、タブレットの効力は開始時の段階に保たれ、エンチャントが再抽選されます。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "変換",
+      "text": "$(n)変換$()を使うと、エンチャントをより優れた対応装備へ移動できます。移動元と移動先を入れ、エンチャントを選択し、素材とMinecraft経験値のコストを確認してから$(n)変換$()を押してください。$(br2)エンチャントレベルは維持され、通常の競合ルールも適用されます。対応する呪いは、提示された保持コストを支払わない限り一緒に移動します。移動元のアイテムは残ります。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "タブレットの入手",
+      "text": "タブレットは探索の報酬であり、エンチャント本のようにクラフトするものではありません。インデューラ各地の構造物の戦利品を探しましょう。難易度の高いネザーやエンドのコンテンツでは、$(6)共鳴$()や$(d)純正$()のタブレットを入手できる可能性が高くなります。$(br2)不要な重複タブレットはダストに変えるか、再鍛造で再抽選しましょう。"
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "関連する章",
+      "entries": [
+        "patchouli:roads_indura/structures",
+        "patchouli:path_begins/experience_progression",
+        "patchouli:relics_power/reforging",
+        "patchouli:relics_power/rarities_affixes",
+        "patchouli:reference/using_emi"
+      ],
+      "text": "タブレットの探索、Minecraft経験値、Zenithの再鍛造、能力補正、アイテム検索については、これらの章を参照してください。"
+    }
+  ]
+}
