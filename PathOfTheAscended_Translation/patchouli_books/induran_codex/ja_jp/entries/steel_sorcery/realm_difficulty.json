@@ -1,0 +1,57 @@
+{
+  "name": "領域ごとの難易度",
+  "icon": "minecraft:netherite_sword",
+  "category": "patchouli:steel_sorcery",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "インデューラでは、後半の領域や危険な場所に進むほど脅威が増します。ディメンション、構造物、自動生成されたバリエーション、装備、敵のティアは、いずれも戦闘に影響します。$(br2)$(o)見慣れた姿をしていても、同じ脅威とは限りません。$()"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "ディメンションによる難易度補正",
+      "anchor": "dimensional_scaling",
+      "text": "$(n)オーバーワールド$()が基本となります。$(n)ネザー$()では敵の力と報酬が大幅に増加し、$(n)ジ・エンド$()ではさらにゲーム終盤にふさわしい難易度になります。$(br2)後半のディメンションほど、危険な自動生成バリエーションやエリート敵も出現しやすくなります。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "構造物による難易度補正",
+      "anchor": "structure_scaling",
+      "text": "構造物には、ディメンションによる補正に加えて独自の危険度が設定されている場合があります。高危険度のダンジョン、要塞、その他の危険な場所にいる敵対Mobは、開けた地形で遭遇する同系統のMobよりも大幅に強い可能性があります。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "minecraft:zombie{HandItems:[{id:'minecraft:iron_sword',Count:1b,tag:{Enchantments:[{id:'minecraft:sharpness',lvl:1s}]}},{}],ArmorItems:[{id:'minecraft:iron_boots',Count:1b},{id:'minecraft:chainmail_leggings',Count:1b},{id:'minecraft:iron_chestplate',Count:1b},{id:'minecraft:golden_helmet',Count:1b}]}",
+      "name": "自動生成される敵のバリエーション",
+      "scale": 0.85,
+      "text": "敵のバリエーションは、Mobの系統、装備、ティア、属性、戦闘役割、ディメンション、構造物の状況などを組み合わせて自動生成されます。$(br2)上のモデルは一例にすぎません。実際の遭遇では、エンチャント付き装備を含め、非常に異なる装備を身に着けた敵が出現します。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "敵のティア",
+      "anchor": "enemy_tiers",
+      "text": "自動生成される敵は、大きく分けて$(n)コモン、アンコモン、レア、エリート$()の段階に分類されます。$(br2)ティアが高いほど、能力値、装備、攻撃の圧力、耐久力が上がる場合があります。実際の強さは、生物の種類とスポーンした場所によって異なります。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "エリートのバリエーション",
+      "anchor": "elite_variants",
+      "text": "$(n)エリート$()は、通常の自動生成システムにおける最上位の敵です。通常の敵対Mobよりも、はるかに注意して戦う必要があります。$(br2)後半のディメンションや高危険度コンテンツでは、エリートの出現率が上がります。ボスや侵攻してくるワールドボスは、これらとは別の脅威です。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "ディメンションごとの敵の構成",
+      "text": "ゲームの進行に伴って敵の種類も増えます。ネザーでは固有の脅威に加えて適した侵入者が混在し、ジ・エンドではより幅広い高ティアの敵が出現します。$(br2)後半の領域では、敵が強くなるだけでなく、より多様な戦闘への対応も求められます。"
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "関連する章",
+      "entries": [
+        "patchouli:roads_indura/structures",
+        "patchouli:steel_sorcery/bosses_elites"
+      ],
+      "text": "詳細や関連する仕組みについては、こちらの項目を読んでください。"
+    }
+  ]
+}
