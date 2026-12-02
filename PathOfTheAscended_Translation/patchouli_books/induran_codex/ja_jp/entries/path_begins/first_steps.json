@@ -1,0 +1,80 @@
+{
+  "name": "最初の一歩",
+  "icon": "minecraft:flint",
+  "category": "patchouli:path_begins",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "PotAでは$(n)原始的なサバイバル$()から始まります。$(br2)木製の道具は存在せず、素手で木を伐採することもできません。$(br2)通常の資源採集を始めるには、まず基本的な火打石の道具が必要です。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:flint",
+      "text": "火打石は、通常どおり$(n)砂利$()をふるいにかけることで入手できます。$(br2)また、相性のよい$(n)石片$()を集めて組み合わせても作成できます。$(br2)砂利のある場所には小さな$(n)砂利の塊$()が見つかることもあり、壊すと火打石が手に入ります。",
+      "title": "火打石の入手"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "地面に落ちている石を壊すと石片を入手できます。クラフト枠で$(n)相性のよい石片を2つ$()組み合わせると、火打石を1つ作れます。砂利が少ない場所で役立つ序盤の代替手段です。対応するレシピは次のページに表示されています。",
+      "title": "石片から火打石を作る"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "pota:splitter_to_flint",
+      "title": "クラフトレシピ",
+      "text": "相性のよい石片を2つ打ち合わせることで、火打石を作成できます。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "notreepunching:flint_shard",
+      "text": "硬い石の表面で火打石を打ち欠くと、$(n)火打石の欠片$()を作れます。$(br2)この鋭い破片は、最初の原始的な道具の刃として使います。レシピに応じて棒などの簡単な素材と組み合わせましょう。",
+      "title": "火打石の欠片"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "rocks:oak_stick",
+      "title": "落ちている棒を集める",
+      "text": "木の多い地域や草地では、地面に棒が落ちていることがあります。$(br2)木の下や茂みの周辺、草地を探してみましょう。落ちている棒を集めれば、木を傷つけずに最初の道具の柄を安全に入手できます。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": {
+        "tag": "regions_unexplored:branches"
+      },
+      "title": "葉と枝",
+      "text": "葉から棒がドロップすることがあり、低い枝は手で折ると1本の棒になります。$(br2)木の幹を伐採するには斧が必要です。本格的な伐採用の道具を作るため、枝や落ちている素材を集めましょう。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "pota:flint_knife_sapling_to_stick",
+      "title": "苗木から棒を作る",
+      "text": "$(n)火打石のナイフ$()を入手したら、余った苗木をクラフト枠で棒に加工できます。$(br2)余った苗木を有効活用でき、今後の道具の柄を確保するのに役立ちます。クラフト後もナイフは返却されます。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "notreepunching:flint_knife",
+      "title": "最初の道具",
+      "text": "$(n)火打石の欠片$()と棒を集めたら、最初の本格的な道具である$(n)火打石のナイフ$()を作成できます。$(br2)このナイフで草や小さな植物を切ると、植物繊維を入手できます。これを使って紐や結束材を作り、さらに多くの火打石製の道具や武器を作れるようになります。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": [
+        {
+          "item": "notreepunching:plant_fiber"
+        },
+        {
+          "item": "notreepunching:plant_string"
+        }
+      ],
+      "title": "植物繊維と植物の紐",
+      "text": "$(n)火打石のナイフ$()で草や小さな植物を切ると植物繊維を入手できます。それをクラフトして$(n)植物の紐$()を作りましょう。序盤のさまざまな結束レシピに使え、通常の糸の代わりになることもあるため、余った繊維も役立ちます。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l:patchouli:path_begins/journal_of_kaelen)カエレンの日誌$(/l)の最初の章では、サバイバルを始めた数日間の進め方を案内してくれます。探索を制限するものではなく、道しるべが必要なときに活用してください。$(br2)木材や石を安全に集められるようになったら、拠点を築くか、旅に出るか、次の挑戦に進むかを選びましょう。",
+      "title": "道しるべをたどる"
+    }
+  ],
+  "priority": true
+}
