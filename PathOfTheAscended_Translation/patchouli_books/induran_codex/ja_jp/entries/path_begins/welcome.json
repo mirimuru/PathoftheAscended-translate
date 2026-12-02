@@ -1,0 +1,24 @@
+{
+  "name": "インデュラへようこそ",
+  "icon": "minecraft:book",
+  "category": "patchouli:path_begins",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "インデュラへようこそ",
+      "text": "この世界では、あなたに大きな自由が与えられています。物語を追うもよし、拠点を築くもよし、道を旅するもよし、職人技を極めるもよし。$(br2)PotAの中心にある謎は、カエレンが始めたことを成し遂げることです。この旅の主役はあなたであり、進み方に唯一の正解はありません。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "最初の一日をうまく過ごすには",
+      "text": "最初の進め方を知りたい場合は、$(l:patchouli:path_begins/first_steps)最初の一歩$(/l)を読み、$(l:patchouli:path_begins/journal_of_kaelen)カエレンの日誌$(/l)を開きましょう。火打石と植物繊維を集め、最初の道具を作り、避難場所を見つけ、周囲の危険を把握してください。見慣れない仕組みがあれば、このコデックスで確認できます。アイテムのレシピはEMIで調べられます。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "次に読むべき項目",
+      "text": "まずは、簡単な疑問への回答がまとまった$(l:patchouli:reference/common_questions)よくある質問$(/l)を確認しましょう。$(l:patchouli:path_begins/levelz_attributes)LevelZの技能$(/l)では装備制限について、$(l:patchouli:relics_power/runic_attunement)ルーンの調律$(/l)ではエンチャントについて、$(l:patchouli:roads_indura/field_guide)フィールドガイド$(/l)では発見要素について説明しています。"
+    }
+  ],
+  "priority": true
+}
