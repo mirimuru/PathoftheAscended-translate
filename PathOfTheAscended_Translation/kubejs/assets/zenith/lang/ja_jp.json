@@ -1,0 +1,13 @@
+{
+  "misc.zenith.explosion": "爆発",
+  "affix.zenith:damage_reduction.desc": "受けるダメージ：-%s%%",
+  "pota.gem.guardian.defense": "%s と %s [基礎]",
+  "pota.gem.solar.offense": "%s と %s [基礎]",
+  "pota.gem.endersurge.offense": "%s と %s [基礎]",
+  "gem_class.core_armor_and_shield": "胴体防具と盾",
+  "gem_class.all_armor": "防具",
+  "gem_class.head_and_feet": "頭防具と足防具",
+  "pota.gem.base.single": "%s [基礎]",
+  "pota.gem.base.double": "%s と %s [基礎]",
+  "pota.gem.base.triple": "%s、%s、%s [基礎]"
+}
