@@ -1,0 +1,35 @@
+{
+  "name": "回復と休息",
+  "icon": "minecraft:golden_apple",
+  "category": "patchouli:steel_sorcery",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "満腹度は体力を回復しません。戦闘外では自然回復が発生し、戦闘中の能動的な回復には事前準備、装備、消耗品、能力が必要です。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "戦闘外では3秒ごとに体力が1HP回復し、時間の経過とともに回復速度が上昇して、最終的には毎秒1HPになります。$(br2)ダメージを受けると回復までの待機時間がリセットされ、10秒間自然回復が停止します。",
+      "title": "自然回復"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:campfire",
+      "title": "焚き火",
+      "text": "近くに焚き火があると自然回復が改善されます。長い遠征では、キャンプや安全な中継地点を用意することが重要です。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "passiveregen_bandages:cloth_bandage",
+      "title": "包帯",
+      "text": "包帯は安定した能動回復手段であり、序盤の探索で特に役立ちます。上位の包帯は回復効果をさらに高めたり、状態異常を解除したりできます。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:potion{Potion:\"minecraft:healing\"}",
+      "title": "戦闘中の回復",
+      "text": "回復や再生のポーション、回復魔法、クラス能力、消耗品、その他の能動効果を使うと、自然回復が利用できない状況でも生き残りやすくなります。$(br2)危険な戦闘中に、戦闘外の自然回復が助けてくれると期待してはいけません。意識して能動回復手段を持ち歩きましょう。"
+    }
+  ]
+}
