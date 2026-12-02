@@ -1,0 +1,8 @@
+{
+  "attribute.name.generic.item_use_stamina_cost": "アイテム使用時のスタミナ消費量",
+  "attribute.name.generic.stamina_regeneration": "スタミナ回復速度",
+  "attribute.name.generic.max_stamina": "最大スタミナ",
+  "attribute.name.generic.stamina_regeneration_delay_threshold": "スタミナ回復遅延（ティック）",
+  "attribute.name.generic.depleted_stamina_regeneration_delay_threshold": "スタミナ枯渇時の回復遅延（ティック）",
+  "hud.message.staminaTooLow": ""
+}
