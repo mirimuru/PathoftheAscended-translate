@@ -1,0 +1,57 @@
+{
+  "name": "ナビゲーション",
+  "icon": "minecraft:compass",
+  "category": "patchouli:roads_indura",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "ナビゲーションは、常時表示されるミニマップではなく、実際の道具と事前の準備を中心に構成されています。$(br2)探索中も必要な情報を確認できるよう、いくつかの旅行用道具をTrinketスロットに装備できます。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:compass",
+      "text": "コンパスにはX/Z座標が表示され、常に自分の拠点を指すため、移動中の方角を把握するのに役立ちます。",
+      "title": "コンパス"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:clock",
+      "text": "時計には現在時刻が表示されるため、移動や夜への備えがしやすくなります。",
+      "title": "時計"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "sereneseasons:calendar",
+      "text": "カレンダーでは現在の季節を確認でき、農業、移動、天候の見通しを立てるのに役立ちます。",
+      "title": "季節カレンダー"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "supplementaries:altimeter",
+      "text": "高度計には深度が表示され、採掘、洞窟探検、起伏の激しい地形の探索に役立ちます。",
+      "title": "高度計"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:map",
+      "text": "地図を使うと、インデューラを探索しながらバイオームの情報を確認・記録できます。",
+      "title": "地図"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tide:pocket_watch",
+      "title": "昇華のクロノメーター",
+      "text": "$(n)昇華のクロノメーター$()は、座標、深度、バイオーム名、季節、時刻を1つにまとめたナビゲーションツールです。レシピは意図的に高コストに設定されており、ゲーム後半で便利になる上位装備です。"
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "関連する章",
+      "entries": [
+        "patchouli:roads_indura/exploration_tools"
+      ],
+      "text": "詳細や関連する仕組みについては、こちらの項目を読んでください。"
+    }
+  ],
+  "priority": true
+}
