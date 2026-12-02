@@ -1,0 +1,173 @@
+{
+  "name": "移動手段",
+  "icon": "smallships:oak_cog",
+  "category": "patchouli:roads_indura",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "インデューラには、物資の運搬、険しい地形の通過、長期遠征の準備に役立つさまざまな移動手段があります。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": [
+        {
+          "item": "smallships:oak_cog"
+        },
+        {
+          "item": "smallships:oak_galley"
+        },
+        {
+          "item": "smallships:oak_drakkar"
+        },
+        {
+          "item": "smallships:oak_dhow"
+        },
+        {
+          "item": "smallships:oak_caravel"
+        },
+        {
+          "item": "smallships:oak_brigg"
+        },
+        {
+          "item": "smallships:oak_galleon"
+        }
+      ],
+      "text": "7種類の主要な船があり、移動、貨物、乗客、戦闘などに対応しています。コグは最初の船として適しており、ダウは貨物向き、キャラベルは扱いにくい風への対応に優れ、ブリッグは長い航海に適しています。ガレオンは最大級の船体を持ちます。ガレー船とドラッカーは帆と櫂を組み合わせています。$(br2)船ごとに操船感覚は異なります。",
+      "title": "船"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "smallships:dockyard",
+      "text": "大型船は、深く開けた水域のそばに$(n)造船所$()を建てて建造します。船と木材の種類を選び、表示された素材を用意したら、完成するまで待ちましょう。$(br2)造船所では、近くの船の修理、大砲やアップグレードの取り付け、一部外観パーツの変更もできます。",
+      "title": "造船所"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": [
+        {
+          "item": "smallships:iron_scantlings"
+        },
+        {
+          "item": "smallships:copper_plating"
+        },
+        {
+          "item": "smallships:cotton_sails"
+        }
+      ],
+      "text": "近くの造船所で船をカスタマイズできます。$(li)$(n)鉄の骨組み$()：船体の耐久度が上昇$(li)$(n)銅板$()：操縦性が向上$(li)$(n)綿の帆$()：最高速度が上昇$(br2)アップグレードを取り外すと破壊され、素材コストの一部しか戻りません。",
+      "title": "船のアップグレード"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": [
+        {
+          "item": "smallships:cannon"
+        },
+        {
+          "item": "smallships:cannon_ball"
+        },
+        {
+          "item": "smallships:chained_shot"
+        },
+        {
+          "item": "smallships:grape_shot"
+        }
+      ],
+      "text": "多くの船には舷側砲を搭載できます。砲弾は標準的な弾薬です。鎖弾は射程と衝撃力を犠牲にして帆へ大きなダメージを与え、散弾は射程が短いものの、甲板にさらされた乗組員にとって危険です。$(br2)風向きと風の強さも航行性能に影響し、船体ごとに反応が異なります。",
+      "title": "大砲と風"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": [
+        {
+          "item": "niftycarts:oak_supply_cart"
+        },
+        {
+          "item": "niftycarts:oak_reaper"
+        },
+        {
+          "item": "niftycarts:oak_plow"
+        }
+      ],
+      "text": "PotAでは、馬に引かせる運搬や農作業に$(n)NiftyCarts$()を使用します。補給カートは大量の物資を運び、プラウやリーパーは大規模な農場作業を補助します。$(br2)Better Horses独自のカートと車輪は無効化されているため、PotAではNiftyCartsがカートシステムとして使われます。",
+      "title": "馬車"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": [
+        {
+          "item": "minecraft:saddle"
+        },
+        {
+          "item": "icys-better-horses:upgraded_saddle"
+        }
+      ],
+      "text": "馬を完全に手懐けると$(n)自分の乗騎$()となり、Better Horsesのシステムを利用できるようになります。馬には品種、性別、絆、命令、登録リストがあり、移動時の挙動も改善されます。$(br2)2人のプレイヤーで1頭の馬を共有できます。騎乗中の馬は水場、荒れた地面、森林をより快適に移動できます。既存のバニラの馬も、読み込まれたときに品種システムへ変換されます。",
+      "title": "Better Horses"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": [
+        {
+          "item": "minecraft:name_tag"
+        },
+        {
+          "item": "minecraft:brush"
+        },
+        {
+          "item": "minecraft:golden_carrot"
+        }
+      ],
+      "text": "$(n)絆$()は0から100まで上昇します。20ポイント上がるごとに馬の速度と跳躍力が向上します。馬の近くにいると絆が少しずつ上がり、名札、金のリンゴ、ブラシを使って上げることもできます。$(br2)PotAでは繁殖に$(n)金のニンジン$()を使います。馬には性別があり、子馬は親の品種と毛色の候補を受け継ぎ、体力、速度、跳躍力にも一定の変動を伴って遺伝します。",
+      "title": "絆と繁殖"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": [
+        {
+          "item": "icys-better-horses:upgraded_saddle"
+        },
+        {
+          "item": "icys-better-horses:horse_hooves_gear"
+        },
+        {
+          "item": "icys-better-horses:horse_medkit_gear"
+        },
+        {
+          "item": "icys-better-horses:horse_stabilizer_gear"
+        }
+      ],
+      "text": "$(n)上位の鞍$()を装備すると、チェスト、蹄鉄、救急キット、グライドウィング用の専用スロットが解放されます。チェストは収納を追加し、蹄鉄は悪路での移動を改善して落下ダメージを軽減します。救急キットは負傷した馬を救助でき、グライドウィングハーネスは危険な落下を緩和します。$(br2)Better Horsesの馬専用戦闘システムと馬の蘇生システムは、PotAでは無効化されています。",
+      "title": "馬の装備"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": [
+        {
+          "item": "yo_hooks:gold_grappling_hook"
+        },
+        {
+          "item": "yo_hooks:diamond_grappling_hook"
+        },
+        {
+          "item": "yo_hooks:netherite_grappling_hook"
+        }
+      ],
+      "text": "グラップリングフックは、山、洞窟、急斜面を移動するためのアップグレード・エンチャント可能な道具です。$(br2)隙間を振り子のように越えたり、足場へ引き寄せたり、崖から降下したりできます。壊れやすいブロックはアンカーに適さないため、取り付ける場所を慎重に選びましょう。",
+      "title": "グラップリングフック"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "hangglider:hang_glider",
+      "text": "ハンググライダーを使うと、ゲーム序盤から空中を移動できます。エリトラとは異なりプレイヤーを加速させませんが、高所から長距離を移動するのに役立ちます。$(br2)グラップリングフックで高度を上げてから滑空を始めると、グライダーと自然に組み合わせられます。",
+      "title": "グライダー"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "waystones:waystone",
+      "title": "ウェイストーン",
+      "text": "ウェイストーンを使うと、発見済みの地点間を移動できます。村や一部の場所で見つかるほか、インデューラ各地に自分のネットワークを作ることもできます。$(br2)自然生成されたウェイストーンは採掘して移動できないため、それらを基点に移動ルートを作りましょう。"
+    }
+  ]
+}
