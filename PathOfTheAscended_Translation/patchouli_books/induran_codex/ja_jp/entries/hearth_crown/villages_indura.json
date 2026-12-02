@@ -1,0 +1,23 @@
+{
+  "name": "インデューラの村",
+  "icon": "minecraft:emerald",
+  "category": "patchouli:hearth_crown",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "村は物資を補充し、仕事を探し、長く続く人間関係を築ける場所です。住民にはそれぞれ性格や家族があり、取引内容も変化します。$(br2)多くの村にはウェイストーンや依頼掲示板もあり、遠征の合間に立ち寄る拠点として便利です。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "住民はあなたの接し方を覚えています。性格や気分は会話、贈り物、人間関係に影響します。ここに家や家族を築くことも、旅の途中で地元の人々と交流することもできます。",
+      "title": "暮らす住民"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "村では取引、移動、集落の建設、メバヘルの契約などを利用できます。$(br2)依頼や評判については$(l:patchouli:hearth_crown/bounties_trade)村人の依頼と取引$(/l)を、建物や村の階級の管理については$(l:patchouli:hearth_crown/village_management)村の管理$(/l)を読んでください。",
+      "title": "村のサービス"
+    }
+  ],
+  "priority": true
+}
