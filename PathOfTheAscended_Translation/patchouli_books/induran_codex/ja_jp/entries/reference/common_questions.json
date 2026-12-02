@@ -1,0 +1,68 @@
+{
+  "name": "よくある質問",
+  "icon": "minecraft:written_book",
+  "category": "patchouli:reference",
+  "sortnum": -15,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "どのように遊べばいい？",
+      "text": "必須のクラス、進行ルート、プレイ速度はありません。探索したり、拠点を築いたり、契約をこなしたり、お気に入りの武器を中心にキャラクターを育てたりしましょう。$(br2)方向性が欲しいときは$(l:patchouli:path_begins/journal_of_kaelen)カエレンの日誌$(/l)が役立ちます。長い旅の目的は、カエレンが始めたことを成し遂げることです。その途中をどう過ごすかは、あなた次第です。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "なぜ装備できない？",
+      "text": "アイテムの装備、クラフト、強化には、より高い$(n)LevelZの熟練度$()が必要な場合があります。これらはそれぞれ別の条件です。ツールチップを確認し、$(n)Kキー$()を押して熟練度を調べましょう。$(l:patchouli:path_begins/levelz_attributes)LevelZの熟練度$(/l)で必要条件を説明しています。装飾品は指定されたスロットに装備する必要もあります。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "エンチャント本はどこにある？",
+      "text": "エンチャントは、探索中に見つかる再利用可能な$(n)ルーンのタブレット$()から得られます。エンチャントテーブルの近くにある模様入りの本棚に保管し、適用するエンチャントを選びましょう。$(br2)金床で$(n)タブレット + ルーンダスト$()を組み合わせると、タブレットを再抽選できます。詳しくは$(l:patchouli:relics_power/runic_attunement)ルーンの調律$(/l)を参照してください。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "なぜアイテム名に色が付いている？",
+      "text": "色付きの装備名は、通常$(n)レアリティ$()を示しています。レアリティの高い装備ほど、多くのステータス補正、特殊効果、ジェムスロットが付く可能性があります。名前が紫色だからといって、自分のビルドに合うボーナスが付いているとは限りません。ツールチップを読み、実際の能力値を比較しましょう。$(l:patchouli:relics_power/rarities_affixes)アイテム性能とレアリティ$(/l)で各段階を説明しています。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "なぜJadeに「???」と表示される？",
+      "text": "見慣れない生物や対応する植物の名前は、記録するまで隠されています。$(n)望遠鏡$()を使って対象をスキャンし、フィールドガイドに記録しましょう。その後、Jadeに名前が表示されるようになります。敵の体力バーは、生物がダメージを受けると表示されます。スキャンについては$(l:patchouli:roads_indura/field_guide)フィールドガイド$(/l)を参照してください。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "なぜダイヤモンド装備をクラフトできない？",
+      "text": "多くの上位武器や防具は、強化段階を踏んで作成します。ダイヤモンドのツールや剣は、鍛冶台で対応する$(n)鉄製$()の装備、$(n)オーバーワールドの鍛冶型$()、$(n)ダイヤモンド$()を使用します。クラス防具には独自の素材進行がある場合があります。$(l:patchouli:relics_power/equipment_upgrading)装備の強化$(/l)を参照し、EMIでも確認してください。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "どのクエストを進めればいい？",
+      "text": "$(l:patchouli:path_begins/journal_of_kaelen)カエレンの日誌$(/l)では、ストーリーに沿った目標やギルドの仕事が案内されますが、自分のペースで進められます。村人や依頼掲示板では、評判や報酬が別々に設定された繰り返し可能な契約を受けられます。$(l:patchouli:hearth_crown/bounties_trade)村人の依頼と取引$(/l)を参照してください。達成した報酬の受け取りも忘れずに。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "なぜ経験値ゲージが複数ある？",
+      "text": "$(n)Minecraft経験値$()はエンチャントや一部の装備作業に使います。$(n)LevelZ経験値$()はステータスポイントを獲得するためのものです。戦闘では$(n)Ascendant Path$()も進行し、スキルポイントを獲得できます。これらのシステムは互いの進行状況を消費しません。$(l:patchouli:path_begins/experience_progression)経験値と成長$(/l)を参照してください。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "アイテムを素早く移動するには？",
+      "text": "$(n)Actually QuickStack$()を使うと、近くの収納に同じアイテムをまとめて移動したり、収納から補充したりできます。対応するインベントリでは中クリックで整理でき、Ctrlキーを押しながらクリックするとアイテムを1個移動できます。金色と赤色の枠は保護されたアイテムを示します。操作方法の詳細は$(l:patchouli:reference/inventory_quickstack)インベントリとQuickStack$(/l)を参照してください。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "なぜ回復しない？",
+      "text": "食事で満腹度は回復しますが、体力は回復しません。戦闘から離れて回復する、焚き火の近くで休む、包帯やポーション、回復能力を危険な状況で使う、といった方法を試しましょう。$(l:patchouli:steel_sorcery/healing_recovery)回復と休息$(/l)を参照してください。食事によるボーナスは、さまざまな食品を食べることで得られる別の効果です。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "レシピはどこで調べられる？",
+      "text": "$(n)EMI$()でアイテムを検索すると、クラフトレシピ、鍛冶に必要な素材、用途を確認できます。一部の素材はクラフトグリッドではなく、構造物や専用の作業台から入手します。詳しくは$(l:patchouli:reference/using_emi)EMIの使い方$(/l)または$(l:patchouli:roads_indura/structures)構造物と危険な場所$(/l)を読んでください。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "ビルドを変更できる？",
+      "text": "はい。クラス、LevelZの熟練度、Ascendant Pathはそれぞれ独立した選択肢です。不思議なポーションを使うとLevelZをリセットでき、レーテーの水を使うとAscendant Pathをリセットできます。別の武器を試すだけなら、どちらも必要ありません。$(l:patchouli:path_begins/classes)クラスとスキルセット$(/l)、$(l:patchouli:path_begins/sixfold_path)Ascendant Path$(/l)を参照してください。"
+    }
+  ]
+}
