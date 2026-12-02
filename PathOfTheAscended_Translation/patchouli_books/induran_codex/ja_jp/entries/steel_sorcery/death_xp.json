@@ -1,0 +1,12 @@
+{
+  "name": "死亡と経験値",
+  "icon": "xp_storage:xp_book",
+  "category": "patchouli:steel_sorcery",
+  "sortnum": 3,
+  "pages": [
+    {"type":"patchouli:text","text":"死亡しても、インベントリ、防具、道具、武器、装身具、所持アイテムは保持されます。$(br2)一方、保管していない$(n)Minecraftの経験値$()は失われます。LevelZの経験値は独立した成長システムであり、緑色の経験値バーとは別です。"},
+    {"type":"patchouli:spotlight","item":"xp_storage:xp_book","title":"経験値の保管","text":"経験値保管の本を使うと、ボスや危険な構造物、長期遠征に挑む前に$(n)通常のMinecraft経験値$()を保管できます。$(br2)保管した経験値は死亡しても失われず、後からルーンの調律、Zenithの再鍛造、その他の緑色の経験値を使うシステムに利用できます。LevelZの経験値は保管できません。"},
+    {"type":"patchouli:text","title":"ほかの経験値について","text":"この章では、死亡したときに通常のMinecraft経験値がどうなるかを説明しています。$(br2)Minecraftの経験値、LevelZの経験値、昇華者の道の進行度の違いについては、専用の進行ガイドを参照してください。"},
+    {"type":"patchouli:relations","title":"関連する章","entries":["patchouli:path_begins/experience_progression","patchouli:relics_power/runic_attunement"],"text":"詳しい説明や関連する仕組みについては、こちらの項目を読んでください。"}
+  ]
+}
