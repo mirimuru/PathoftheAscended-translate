@@ -1,0 +1,14 @@
+{
+  "name": "経験値と進行システム",
+  "icon": "minecraft:experience_bottle",
+  "category": "patchouli:path_begins",
+  "sortnum": 3,
+  "pages": [
+    {"type":"patchouli:text","text":"PotAには、互いに独立した3種類の成長システムがあります。$(li)$(n)Minecraftの経験値$()：装備関連のシステムで使う緑色の経験値バー$(li)$(n)LevelZの経験値$()：LevelZのステータスポイントを獲得するための経験値$(li)$(n)昇華への道$()：戦闘を通じてスキルポイントを獲得する進行システム$(br2)これらは相互に変換できず、互いの支払いにも使用できません。"},
+    {"type":"patchouli:text","title":"Minecraftの経験値","text":"戦闘、採掘、精錬、農業、取引、クエスト、探索など、通常のプレイを通じてMinecraftの経験値を獲得できます。$(br2)獲得した経験値は、ルーンの調律やZenithの再鍛造などに使用します。LevelZでは緑色の経験値バーを消費しません。"},
+    {"type":"patchouli:text","title":"LevelZの経験値","text":"LevelZには専用の経験値バーがあります。戦闘、採掘、精錬、釣り、繁殖、取引、経験値瓶、対応する収穫作業、クエスト報酬などで増加します。$(br2)次の必要量に達すると、$(n)ステータスポイント$()を自動的に獲得します。$(n)Kキー$()を押して、ビルドに合った技能にポイントを振り分けましょう。"},
+    {"type":"patchouli:text","title":"協力プレイ時の経験値","text":"複数のプレイヤーが短時間のうちに同じ敵へダメージを与えた場合、各参加者は分割されることなく、LevelZの戦闘報酬をそれぞれ全額獲得できます。$(br2)敵が炎、落下、その他の環境要因で倒された場合も、直近に攻撃へ参加したプレイヤーが報酬を得られることがあります。"},
+    {"type":"patchouli:text","title":"経験値の保管","text":"経験値保管の本は、通常のMinecraft経験値を保護します。LevelZの経験値や昇華への道の進行度は保管できません。$(br2)ルーンの調律、Zenithの再鍛造、その他の経験値を消費するシステムに備え、危険な場所へ向かう前に緑色の経験値を保管しておきましょう。"},
+    {"type":"patchouli:relations","title":"関連する章","entries":["patchouli:path_begins/levelz_attributes","patchouli:path_begins/sixfold_path","patchouli:steel_sorcery/death_xp","patchouli:relics_power/runic_attunement"],"text":"これらの章では、3種類の進行システムと、Minecraftの経験値を消費する主な仕組みについて説明しています。"}
+  ]
+}
