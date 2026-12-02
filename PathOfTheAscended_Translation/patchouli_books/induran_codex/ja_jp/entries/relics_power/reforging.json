@@ -1,0 +1,49 @@
+{
+  "name": "再鍛造",
+  "icon": "zenith:reforging_table",
+  "category": "patchouli:relics_power",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "この章では$(n)Zenith装備の再鍛造$()について説明します。$(n)レアリティ素材$()、$(n)転生の印章$()、Minecraft経験値を使い、対応するアイテムの能力補正一式をまったく新しいものに変更します。$(br2)これは、金床でルーンのタブレットとルーンダストを使用する$(n)ルーンの再鍛造$()とは別のシステムです。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "zenith:simple_reforging_table",
+      "title": "簡易再鍛造台",
+      "text": "簡易再鍛造台は序盤の装備作成に使用し、$(9)レア$()までの装備を再鍛造できます。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "zenith:sigil_of_rebirth",
+      "title": "転生の印章",
+      "text": "転生の印章は再鍛造時に消費する素材です。台では、希望するレアリティ段階のレアリティ素材と一緒に使用します。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "zenith:reforging_table",
+      "title": "再鍛造台",
+      "text": "強化版の再鍛造台は、$(5)エピック$()および$(6)ミシック$()の再鍛造に必要です。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "中央のスロットにアイテム、左上のスロットに希望するレアリティ素材、右下のスロットに転生の印章を置いてください。$(br2)再鍛造を行うと、新しい性能を持つアイテムが3つ候補として表示されます。",
+      "title": "台の使い方"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "提示される結果のうち、どれかが必ずほかより強いわけではありません。1つ目の候補は基本コストで選択でき、2つ目と3つ目の候補はそれぞれ2倍、3倍のコストがかかります。$(br2)再鍛造は繰り返し行え、元のアイテムに能力補正が付いている必要もありません。",
+      "title": "結果の選択"
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "関連する章",
+      "entries": [
+        "patchouli:relics_power/runic_attunement",
+        "patchouli:relics_power/rarities_affixes"
+      ],
+      "text": "ルーンの再鍛造ではタブレットを扱い、Zenithの再鍛造では装備の能力補正を扱います。"
+    }
+  ]
+}
