@@ -1,0 +1,33 @@
+{
+  "name": "魔法の詠唱",
+  "icon": "wizards:arcane_spell_book",
+  "category": "patchouli:steel_sorcery",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "魔法の詠唱では、装備した$(n)魔導書$()、対応する武器、マナを使用します。魔導書によって使用できる魔法が決まり、クラス装備やゲームの進行状況によって詠唱方法が変わります。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "wizards:arcane_spell_book",
+      "title": "魔導書",
+      "text": "$(n)魔導書は2冊$()同時に装備できます。それぞれの魔導書のツールチップで使用できる魔法を確認し、設定済みの魔法操作キーも確認してください。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "戦闘の熟練度",
+      "text": "$(n)神秘学$()は大部分の術者用魔導書に関係し、$(n)活力$()は近接クラス用の魔導書を、$(n)射撃術$()は弓使い用の魔導書を支えます。$(br2)戦闘中にどの魔法を詠唱できるかは、マナと関連する戦闘リソースにも左右されます。"
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "関連する章",
+      "entries": [
+        "patchouli:steel_sorcery/combat_resources",
+        "patchouli:path_begins/levelz_attributes",
+        "patchouli:reference/using_emi"
+      ],
+      "text": "リソース、必要条件、装備については、これらの項目を参照してください。"
+    }
+  ]
+}
