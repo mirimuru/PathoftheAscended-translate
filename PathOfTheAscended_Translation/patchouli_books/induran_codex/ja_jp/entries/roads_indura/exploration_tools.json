@@ -1,0 +1,33 @@
+{
+  "name": "探索用ツール",
+  "icon": "naturescompass:naturescompass",
+  "category": "patchouli:roads_indura",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "2種類の専用コンパスを使うと、漠然とした探索目標を具体的な目的地に変えられます。$(br2)$(n)自然のコンパス$()はバイオームを、$(n)探検家のコンパス$()は構造物を探します。$(br2)どちらかのコンパスで目的地を選び、検索が終わったら、表示された方向へ進みましょう。珍しい目的地は非常に遠くにある場合があります。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "naturescompass:naturescompass",
+      "title": "自然のコンパス",
+      "text": "自然のコンパスを使うとバイオームの一覧が開き、探したいバイオームを選択できます。$(br2)目的地が見つかると、コンパスがその方向を示し、移動中に検索情報も表示します。$(br2)レシピはEMIで確認してください。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "explorerscompass:explorerscompass",
+      "title": "探検家のコンパス",
+      "text": "探検家のコンパスでは構造物を選択し、条件に合う場所を検索できます。$(br2)見つかったら、コンパスの示す方向へ進みましょう。クエストや必要素材で指定された場所を、まだ自然に発見していない場合に特に便利です。"
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "関連する章",
+      "entries": [
+        "patchouli:roads_indura/navigation",
+        "patchouli:roads_indura/structures"
+      ],
+      "text": "詳細や関連する仕組みについては、こちらの項目を読んでください。"
+    }
+  ]
+}
