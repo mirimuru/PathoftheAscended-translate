@@ -1,0 +1,49 @@
+{
+  "name": "エンチャント",
+  "icon": "minecraft:enchanting_table",
+  "category": "patchouli:relics_power",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(n)エンチャントテーブル$()を使うと、$(n)ルーンの調律$()を行えます。再利用可能な$(n)ルーンのタブレット$()を近くの模様入りの本棚に保管すると、そのエンチャントを選択できるようになります。$(br2)手順と必要素材の詳細は$(l:patchouli:relics_power/runic_attunement)ルーンの調律$(/l)を参照してください。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:enchanting_table",
+      "title": "エンチャントテーブル",
+      "text": "$(n)エンチャントテーブル$()には$(n)神秘学10$()が必要です。レシピには本、ダイヤモンド、アメジストブロック、磨かれた深層岩が含まれます。$(br2)完全なレシピはEMIで確認できます。使用方法については「ルーンの調律」の章を参照してください。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "runic_attunement:runic_tablet_tier_1",
+      "title": "ルーンのタブレット",
+      "text": "ルーンのタブレットには、エンチャントが1つ記録されています。有効な$(n)模様入りの本棚$()に入れると、そのエンチャントをテーブルで選択できるようになります。タブレットは使用後も残ります。$(br2)主に危険な場所を含む構造物を探索して、さらに入手しましょう。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "対応する装備",
+      "text": "画面には、投入したアイテムに適用できるエンチャントだけが表示されます。候補が表示されない場合は、ライブラリ内のタブレット、アイテムの種類、すでに付いているエンチャントとの競合を確認してください。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "ハンター",
+      "text": "$(n)ハンター$()は、弓やクロスボウによるキル時のドロップ増加効果を高めます。とどめを刺した射撃の距離に応じて効果が上昇するため、遠距離から狙いすましたキルが報われます。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "装備の強化要素",
+      "text": "能力補正、ジェムスロット、エンチャントは、それぞれ異なる強化要素です。エンチャントにはルーンテーブル、能力補正にはZenithの各種テーブル、ジェムスロットには鍛冶を使用します。$(br2)それぞれに独自のコストと互換性のルールがあります。"
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "関連する章",
+      "entries": [
+        "patchouli:relics_power/runic_attunement",
+        "patchouli:reference/using_emi",
+        "patchouli:relics_power/rarities_affixes"
+      ],
+      "text": "ルーンの調律の手順、アイテムの検索方法、その他の装備成長要素については、これらの章を参照してください。"
+    }
+  ]
+}
