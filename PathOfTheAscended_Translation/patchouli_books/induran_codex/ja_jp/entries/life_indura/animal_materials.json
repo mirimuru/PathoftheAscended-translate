@@ -1,0 +1,36 @@
+{
+  "name": "動物素材",
+  "icon": "fleshz:hide",
+  "category": "patchouli:life_indura",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "動物素材の加工は$(n)生皮$()から始まります。$(br2)多くの陸上動物は生皮をドロップします。これを加工して乾燥させると、使用可能な革になります。以降のページでは、それぞれの加工手順を説明します。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "fleshz:hide",
+      "text": "生皮は革を作るうえで重要な動物素材です。$(br2)動物を探して倒し、生皮を集めましょう。大型の動物ほど、多くの生皮をドロップします。",
+      "title": "生皮"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "fleshz:prepared_hide",
+      "text": "加工済みの皮は、生皮と砂糖から作られます。生皮は乾燥させて革にする前に、加工しておく必要があります。",
+      "title": "加工済みの皮"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "fleshz:wood_rack",
+      "text": "木製ラックは加工済みの皮を乾燥させます。一定時間が経過すると、使用可能な革になります。",
+      "title": "木製ラック"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "fleshz:rotten_leather",
+      "text": "腐った肉2個から腐った革をクラフトできます。腐った革を乾燥させて皮にし、それを加工して再び乾燥させると革になります。",
+      "title": "腐った革"
+    }
+  ]
+}
