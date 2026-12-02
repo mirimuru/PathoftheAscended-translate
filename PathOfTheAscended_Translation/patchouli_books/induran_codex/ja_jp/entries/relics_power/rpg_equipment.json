@@ -1,0 +1,32 @@
+{
+  "name": "RPG装備",
+  "icon": "zenith:gem",
+  "category": "patchouli:relics_power",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "戦利品の中には、色付きのレアリティ名、追加の能力値、特殊効果、ジェムスロットを持つものがあります。これらの特性は通常のエンチャントではなく、$(n)Zenithの能力補正システム$()によるものです。$(br2)高ティアのアイテムには価値がありますが、最も優れた性能とは、自分のビルドを支えてくれるものです。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "PotAでは装備の耐久度が無効になっているため、優れた武器や防具は長期間使い続けられます。戦闘で使い込んだからという理由だけで交換せず、気に入った装備を強化して調整しましょう。",
+      "title": "長く使える装備"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "有用なボーナスが付いた装備は保管しておきましょう。不要な能力補正付き装備は素材に分解し、再鍛造で新しい性能を狙い、ジェムを装着して効果を増やし、能力補正強化で選択した補正を細かく調整できます。$(br2)ルーンの調律では、これらとは別にエンチャントを付与します。",
+      "title": "装備強化の流れ"
+    },
+    {
+      "type": "patchouli:relations",
+      "title": "装備を大切にしよう",
+      "entries": [
+        "patchouli:relics_power/equipment_upgrading",
+        "patchouli:relics_power/rarities_affixes"
+      ],
+      "text": "価値のある装備を強化し、能力補正をさらに改善する方法を学びましょう。"
+    }
+  ],
+  "priority": true
+}
