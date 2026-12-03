@@ -140,7 +140,7 @@ jobs:
               "minecraft": "1.20.1",
               "modpack": "Path of the Ascended: Next Gen 2.2.2.1 (Fabric)",
               "files": len(files) + 1,
-              "json_files": len(json_files),
+              "json_files": len(json_files) + 1,
               "snbt_files": len(snbt_files),
               "quest_chapters": len(chapters),
               "patchouli_ja_jp_files": len(ja_codex),
@@ -150,8 +150,9 @@ jobs:
           }
           manifest["commit"] = __import__("os").environ.get("GITHUB_SHA", "unknown")
           (stage / "MANIFEST.json").write_text(
-              json.dumps(manifest, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8"
+              json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
           )
+          json.loads((stage / "MANIFEST.json").read_text(encoding="utf-8"))
 
           archive = Path("PathOfTheAscended_Japanese_Translation.zip")
           with zipfile.ZipFile(archive, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as zf:
