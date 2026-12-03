@@ -283,6 +283,7 @@ def main() -> None:
         copy_tree_files(
             book_src / locale,
             STAGE / "patchouli_books/induran_codex" / locale,
+            skip_first="en_us" if locale == "en_us" else None,
         )
     copy_tree_files(SOURCE / "kubejs", STAGE / "kubejs")
 
