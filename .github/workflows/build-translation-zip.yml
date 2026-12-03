@@ -1,0 +1,175 @@
+name: Build Japanese Translation ZIP
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "PathOfTheAscended_Translation/**"
+      - ".github/workflows/build-translation-zip.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Build and validate translation package
+        shell: bash
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib
+          import json
+          import shutil
+          import zipfile
+
+          source = Path("PathOfTheAscended_Translation")
+          stage = Path("build/PathOfTheAscended_Japanese_Translation")
+          stage.mkdir(parents=True, exist_ok=True)
+
+          def copy_tree_files(src: Path, destination: Path, *, skip_first=None):
+              if not src.exists():
+                  raise FileNotFoundError(src)
+              for item in src.rglob("*"):
+                  relative = item.relative_to(src)
+                  if skip_first and relative.parts and relative.parts[0] == skip_first:
+                      continue
+                  if item.is_file():
+                      target = destination / relative
+                      target.parent.mkdir(parents=True, exist_ok=True)
+                      shutil.copy2(item, target)
+
+          # FTB Quests uses config/ftbquests/quests directly.
+          # Ignore the repository's duplicate nested "quests/quests" copy.
+          config_src = source / "config/ftbquests/quests"
+          copy_tree_files(config_src, stage / "config/ftbquests/quests", skip_first="quests")
+
+          # Patchouli book metadata plus the original English and Japanese locales.
+          book_src = source / "patchouli_books/induran_codex"
+          shutil.copy2(book_src / "book.json", stage / "patchouli_books/induran_codex/book.json")
+          for locale in ("en_us", "ja_jp"):
+              copy_tree_files(
+                  book_src / locale,
+                  stage / "patchouli_books/induran_codex" / locale,
+                  skip_first="en_us" if locale == "en_us" else None,
+              )
+
+          # KubeJS and mod language assets.
+          copy_tree_files(source / "kubejs", stage / "kubejs")
+
+          readme = """Path of the Ascended 日本語翻訳パッケージ
+
+          対象: Path of the Ascended: Next Gen 2.2.2.1 / Minecraft 1.20.1 Fabric
+
+          導入方法
+          1. MinecraftとCurseForgeを終了してください。
+          2. ワールドのバックアップを作成してください。
+          3. このZIPの中身（config / kubejs / patchouli_books）を、
+             対象インスタンスのルートフォルダーへ展開してください。
+          4. 同名ファイルの上書きを許可してください。
+          5. Minecraftを起動し、言語を「日本語」に設定してください。
+
+          注意
+          - このZIPは翻訳・言語リソースのみを含み、MOD本体は含みません。
+          - 既存のFTB Questsデータを上書きする前に必ずバックアップしてください。
+          - JSONとSNBTの構造検査は実施済みですが、Minecraft内での表示・読み込み確認は
+            まだ行われていません。問題があればバックアップから戻してください。
+          """
+          (stage / "README_日本語化導入.txt").write_text(readme, encoding="utf-8")
+
+          files = sorted(p for p in stage.rglob("*") if p.is_file())
+          json_files = [p for p in files if p.suffix.lower() == ".json"]
+          snbt_files = [p for p in files if p.suffix.lower() == ".snbt"]
+
+          # Validate every JSON file.
+          for path in json_files:
+              json.loads(path.read_text(encoding="utf-8"))
+
+          # Lightweight bracket/string integrity check for all SNBT files.
+          pairs = {")": "(", "]": "[", "}": "{"}
+          for path in snbt_files:
+              text = path.read_text(encoding="utf-8-sig")
+              stack = []
+              quoted = False
+              escaped = False
+              for index, char in enumerate(text):
+                  if quoted:
+                      if escaped:
+                          escaped = False
+                      elif char == "\\\\":
+                          escaped = True
+                      elif char == '"':
+                          quoted = False
+                      continue
+                  if char == '"':
+                      quoted = True
+                  elif char in "([{":
+                      stack.append((char, index))
+                  elif char in ")]}":
+                      if not stack or stack[-1][0] != pairs[char]:
+                          raise ValueError(f"Unbalanced SNBT delimiter in {path} at {index}")
+                      stack.pop()
+              if quoted or stack:
+                  raise ValueError(f"Unclosed SNBT string/delimiter in {path}")
+
+          # Packaging invariants: 20 chapters, FTB language, 59 Japanese Codex files,
+          # 59 English Codex files, and all six KubeJS language/resource files.
+          chapters = list((stage / "config/ftbquests/quests/chapters").glob("*.snbt"))
+          if len(chapters) != 20:
+              raise ValueError(f"Expected 20 quest chapters, found {len(chapters)}")
+          if not (stage / "config/ftbquests/quests/lang/ja_jp.snbt").is_file():
+              raise FileNotFoundError("FTB Quests ja_jp.snbt is missing")
+          ja_codex = list((stage / "patchouli_books/induran_codex/ja_jp").rglob("*.json"))
+          en_codex = list((stage / "patchouli_books/induran_codex/en_us").rglob("*.json"))
+          if len(ja_codex) != 59 or len(en_codex) != 59:
+              raise ValueError(f"Codex file count mismatch: ja_jp={len(ja_codex)}, en_us={len(en_codex)}")
+          kube_lang = list((stage / "kubejs/assets").rglob("*.json"))
+          if len(kube_lang) != 6:
+              raise ValueError(f"Expected 6 KubeJS resource JSON files, found {len(kube_lang)}")
+
+          manifest = {
+              "repository": "mirimuru/PathoftheAscended-translate",
+              "commit": "${GITHUB_SHA}",
+              "minecraft": "1.20.1",
+              "modpack": "Path of the Ascended: Next Gen 2.2.2.1 (Fabric)",
+              "files": len(files) + 1,
+              "json_files": len(json_files),
+              "snbt_files": len(snbt_files),
+              "quest_chapters": len(chapters),
+              "patchouli_ja_jp_files": len(ja_codex),
+              "patchouli_en_us_files": len(en_codex),
+              "kubejs_json_files": len(kube_lang),
+              "checks": "JSON parse, SNBT delimiter/string check, expected directory/file counts"
+          }
+          manifest["commit"] = __import__("os").environ.get("GITHUB_SHA", "unknown")
+          (stage / "MANIFEST.json").write_text(
+              json.dumps(manifest, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8"
+          )
+
+          archive = Path("PathOfTheAscended_Japanese_Translation.zip")
+          with zipfile.ZipFile(archive, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as zf:
+              for path in sorted(p for p in stage.rglob("*") if p.is_file()):
+                  zf.write(path, path.relative_to(stage).as_posix())
+
+          with zipfile.ZipFile(archive, "r") as zf:
+              bad_member = zf.testzip()
+              if bad_member:
+                  raise ValueError(f"ZIP integrity failure: {bad_member}")
+              if len(zf.namelist()) != len([p for p in stage.rglob("*") if p.is_file()]):
+                  raise ValueError("ZIP member count mismatch")
+
+          print(json.dumps({**manifest, "archive": str(archive), "bytes": archive.stat().st_size}, ensure_ascii=False))
+          PY
+
+      - name: Upload package
+        uses: actions/upload-artifact@v4
+        with:
+          name: PathOfTheAscended_Japanese_Translation
+          path: PathOfTheAscended_Japanese_Translation.zip
+          if-no-files-found: error
+          retention-days: 30
