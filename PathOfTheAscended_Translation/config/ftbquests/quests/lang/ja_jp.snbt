@@ -4695,4 +4695,36 @@
   ]
   task.5D4BE5414F84AC86.title: "ヴォイドブロッサムを倒す"
 
+  quest.1587EE669C4C767D.title: "「帰還した」騎士"
+  quest.1587EE669C4C767D.quest_subtitle: "&7難易度：&5非常に困難&r | 帰還した騎士を倒す"
+  task.2BBE9AE9CBADB2A0.title: "帰還した騎士を倒す"
+
+  quest.4210E8123018D61E.title: "三つ首の災厄を祓う"
+  quest.4210E8123018D61E.quest_subtitle: "&7難易度：&5非常に困難&r | ウィザーを倒す"
+  task.6BE48DB4132DC3C8.title: "ウィザーを倒す"
+
+  quest.173E532DF0BFBA06.title: "混沌の王冠を鎮める"
+  quest.173E532DF0BFBA06.quest_subtitle: "&7難易度：&5非常に困難&r | 混沌の君主を倒す"
+  task.1089D6F6B514A472.title: "混沌の君主を倒す"
+
+  quest.3208B799E6157F2B.title: "腐敗した血統を断つ"
+  quest.3208B799E6157F2B.quest_subtitle: "&7難易度：&5非常に困難&r | 腐敗した王を倒す"
+  task.562E7990B36AE5F5.title: "腐敗した王を倒す"
+
+  quest.2477DEEDE04F7E9C.title: "影の獣を狩る"
+  quest.2477DEEDE04F7E9C.quest_subtitle: "&7難易度：&4極限&r | ナイト・プラウラーを倒す"
+  task.4303D57726993639.title: "ナイト・プラウラーを倒す"
+
+  quest.360DF8DDE332F97C.title: "昼光のささやきを鎮める"
+  quest.360DF8DDE332F97C.quest_subtitle: "&7難易度：&4極限&r | デイ・ストーカーを倒す"
+  task.4DBE1DBEE86FF370.title: "デイ・ストーカーを倒す"
+
+  quest.3F0C671D63DC5055.title: "月の魂器を砕く"
+  quest.3F0C671D63DC5055.quest_subtitle: "&7難易度：&c困難&r | ナイトリッチを倒す"
+  task.7A1B858C8AEF1A86.title: "ナイトリッチを倒す"
+
+  quest.5058236692284A45.title: "盲目の怒りを退ける"
+  quest.5058236692284A45.quest_subtitle: "&7難易度：&5非常に困難&r | ウォーデンを倒す"
+  task.077BB66E98333160.title: "ウォーデンを倒す"
+
 }
