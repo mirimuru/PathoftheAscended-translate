@@ -4826,4 +4826,23 @@
   quest.0F6589D6F1425740.title: "伝説の武器庫"
   quest.0F6589D6F1425740.quest_subtitle: "&7難易度：&4極限&r | すべての伝説の武器を集める"
 
+  quest.13917A4AD8429E5E.title: "闇の植物を根絶する"
+  quest.13917A4AD8429E5E.quest_subtitle: "&7難易度：&c困難&r | ヴォイドブロッサムを倒す"
+  task.42D4CD328E2F324B.title: "ヴォイドブロッサムを倒す"
+
+  quest.7856959EA8081056.title: "硫黄の試練を生き延びる"
+  quest.7856959EA8081056.quest_subtitle: "&7難易度：&5非常に困難&r | ネザー・ガントレットを制する"
+  task.27C2C68AC44134A2.title: "ネザー・ガントレットを制する"
+
+  quest.584B96C410E406DE.title: "火山の核を砕く"
+  quest.584B96C410E406DE.quest_subtitle: "&7難易度：&4極限&r | オブシディリスを倒す"
+  task.2C1B4D110B085A7C.title: "オブシディリスを倒す"
+
+  quest.7F6906AA69431BDD.title: "戦士の最期の安息"
+  quest.7F6906AA69431BDD.quest_subtitle: "&7難易度：&5非常に困難&r | 古のチャンピオンを倒す"
+
+  quest.612A2A9C5EC6530F.title: "壊れた像を打ち倒す"
+  quest.612A2A9C5EC6530F.quest_subtitle: "&7難易度：&5非常に困難&r | 堕ちた偶像を倒す"
+  task.0A7B5381C263B52C.title: "堕ちた偶像を倒す"
+
 }
