@@ -1,0 +1,5 @@
+{
+  "book.patchouli.induran_codex.name": "§6インデューラ・コーデックス",
+  "book.patchouli.induran_codex.subtitle": "インデューラを旅する者の手引き",
+  "book.patchouli.induran_codex.landing": "$(n)インデューラを進む道は一つではない。$()$(br2)探索、建築、戦闘、農業、交易に取り組むもよし、$(n)カエレンの日誌$()を手がかりに旅を進めるもよし。大きな謎の中心にあるのは、カエレンが始めたことを成し遂げること。しかし、どのようにそこへたどり着くかはあなた次第だ。$(br2)このコーデックスでは世界の仕組みを解説する。$(l:patchouli:path_begins/first_steps)最初の一歩$(/l)から始め、簡単な疑問には$(l:patchouli:reference/common_questions)よくある質問$(/l)を開き、レシピの検索には$(n)EMI$()を活用しよう。"
+}
