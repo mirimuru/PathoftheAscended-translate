@@ -6,4 +6,4 @@ FTB Questsは全20章・1,014件のクエストオブジェクトを確認済み
 
 章ごとの翻訳状況、技術的な確認事項、今後の作業は [TRANSLATION_PROGRESS.md](TRANSLATION_PROGRESS.md) を確認してください。
 
-Induran Codex（Patchouli）とMOD・KubeJSの言語ファイルも引き続き確認・翻訳します。翻訳とゲーム内での動作確認が完了するまで、完成版ZIPは作成しません。
+Induran Codex（Patchouli）は英語版・日本語版の59ファイルを照合し、表紙メタデータも翻訳キー化しました。KubeJS・MODの言語ファイルは4名前空間・885キーを原文と照合済みです。現在はゲーム内での表示確認が残っています。
