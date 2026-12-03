@@ -1,7 +1,7 @@
 {
-  "name": "§6The Induran Codex",
-  "subtitle": "A Traveller's Guide to Indura",
-  "landing_text": "$(n)There is no single road through Indura.$()$(br2)Explore, build, fight, farm, trade or follow $(n)Kaelen's Journal$() for a guided journey. The greater mystery is to finish what Kaelen began, but how you reach it is yours to decide.$(br2)This Codex explains the rules of the world. Start with $(l:patchouli:path_begins/first_steps)First Steps$(/l), open $(l:patchouli:reference/common_questions)Frequently Asked Questions$(/l) for quick answers, and use $(n)EMI$() to find recipes.",
+  "name": "book.patchouli.induran_codex.name",
+  "subtitle": "book.patchouli.induran_codex.subtitle",
+  "landing_text": "book.patchouli.induran_codex.landing",
   "version": "2.6",
   "creative_tab": "minecraft:tools_and_utilities",
   "show_progress": false,
