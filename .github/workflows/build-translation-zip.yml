@@ -51,7 +51,9 @@ jobs:
 
           # Patchouli book metadata plus the original English and Japanese locales.
           book_src = source / "patchouli_books/induran_codex"
-          shutil.copy2(book_src / "book.json", stage / "patchouli_books/induran_codex/book.json")
+          book_target = stage / "patchouli_books/induran_codex/book.json"
+          book_target.parent.mkdir(parents=True, exist_ok=True)
+          shutil.copy2(book_src / "book.json", book_target)
           for locale in ("en_us", "ja_jp"):
               copy_tree_files(
                   book_src / locale,
@@ -101,7 +103,7 @@ jobs:
                   if quoted:
                       if escaped:
                           escaped = False
-                      elif char == "\\\\":
+                      elif char == "\\":
                           escaped = True
                       elif char == '"':
                           quoted = False
